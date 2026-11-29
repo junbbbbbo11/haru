@@ -1,0 +1,662 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-11-29",
+  "weekday": "일요일",
+  "vol": 48,
+  "generated_at": "2026-11-29T10:07:59+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 4915.68,
+      "change": 204.47,
+      "change_pct": 4.34,
+      "direction": "up",
+      "display": "4,915.68",
+      "change_display": "▲ 4.34%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1333.9,
+      "change": -9.6,
+      "change_pct": -0.72,
+      "direction": "down",
+      "display": "1,333.9원",
+      "change_display": "▼ 0.72%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 80448000.0,
+      "change": -347000.0,
+      "change_pct": -0.43,
+      "direction": "down",
+      "display": "8,045만원",
+      "change_display": "▼ 0.43%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 6,
+    "t_min": -3,
+    "rain_pct": 0,
+    "sky": "대체로 맑음",
+    "display": "서울 -3~6°C · 대체로 맑음 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "연금",
+      "headline": "연금 30% 깎아도 조기 수령 가능",
+      "summary": "연금이 30% 인하돼도 1967년생 4713명이 조기 수령했다.",
+      "source": "콜뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lRjh2OENaeGlGc1dqOGtkMnE3eTY4MjBHZUZubnlKQTV2alljYnczUlpnd2hLX1Q2ZWY1bEc4c0lMTjc3ejBXa1o4cFUzQWxYZlNrbEFQWkdvRUFlcTM3TVNsejhjNVl6cEk0TQ?oc=5",
+      "original_title": "연금 30% 깎여도 먼저 받는다…1967년생 4713명 조기 수령",
+      "sources": [
+        {
+          "name": "콜뉴스24",
+          "title": "연금 30% 깎여도 먼저 받는다…1967년생 4713명 조기 수령",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lRjh2OENaeGlGc1dqOGtkMnE3eTY4MjBHZUZubnlKQTV2alljYnczUlpnd2hLX1Q2ZWY1bEc4c0lMTjc3ejBXa1o4cFUzQWxYZlNrbEFQWkdvRUFlcTM3TVNsejhjNVl6cEk0TQ?oc=5",
+          "image": "https://cdn.callnews.co.kr/news/photo/202611/63859_65591_341.jpg",
+          "url": "https://www.callnews.co.kr/news/articleView.html?idxno=63859"
+        }
+      ]
+    },
+    {
+      "kicker": "공적주택",
+      "headline": "공적주택, 영세민주택 낙인 벗고 중산층까지",
+      "summary": "공적주택이 영세민주택의 낙인을 벗고 중산층까지 확대되었다.",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0Q0lxbmhLRl90M0ZyTEJaYV9CSV9hODhybDRUSmtOVVpCaGItRzJaQ3owMFVXWTdUVHdOelFVdklqWmgzNmNlMFhMTlVtaU5RaXRsM0lISGZuTU4xX0liVWR1dUNEcm8xWkHSAW9BVV95cUxQem9LVUpFd3JpR1VyemJxMEN3N3lXcXA2emtkd2F3WEs1RERMRXY0WU5oWnVsMlo4ZTJNaUZuUnhHOEg4ejdTOFUtTUJJdjZ0Y1lROTV5aVdmZHFwNEpmdG05elE5WWtxSndaNnA2cE0?oc=5",
+      "original_title": "영세민주택 낙인 벗고 중산층까지… 李 대통령 강조한 '공적주택'의 의미",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "title": "영세민주택 낙인 벗고 중산층까지… 李 대통령 강조한 '공적주택'의 의미",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0Q0lxbmhLRl90M0ZyTEJaYV9CSV9hODhybDRUSmtOVVpCaGItRzJaQ3owMFVXWTdUVHdOelFVdklqWmgzNmNlMFhMTlVtaU5RaXRsM0lISGZuTU4xX0liVWR1dUNEcm8xWkHSAW9BVV95cUxQem9LVUpFd3JpR1VyemJxMEN3N3lXcXA2emtkd2F3WEs1RERMRXY0WU5oWnVsMlo4ZTJNaUZuUnhHOEg4ejdTOFUtTUJJdjZ0Y1lROTV5aVdmZHFwNEpmdG05elE5WWtxSndaNnA2cE0?oc=5",
+          "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/11/2026112712400562347_1.jpg",
+          "url": "https://www.mt.co.kr/estate/2026/11/28/2026112712400562347"
+        }
+      ]
+    },
+    {
+      "kicker": "순찰",
+      "headline": "순찰 중 족구, 경찰관 중징계 불복 소송 패소",
+      "summary": "순찰 시간에 족구를 하던 경찰관이 중징계 불복 소송을 패소했다.",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261127159400054",
+      "original_title": "'순찰 시간에 족구' 파출소 경찰관, 중징계 불복 소송 패소",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "'순찰 시간에 족구' 파출소 경찰관, 중징계 불복 소송 패소",
+          "link": "https://www.yna.co.kr/view/AKR20261127159400054",
+          "image": "https://img2.yna.co.kr/photo/cms/2019/05/14/53/PCM20190514000253990_P4.jpg"
+        },
+        {
+          "name": "경향신문",
+          "title": "근무 도중 순찰차 세워두고 ‘족구’ 시합···“경찰관 중징계는 정당”",
+          "link": "https://www.khan.co.kr/article/202611290900031",
+          "image": "https://img.khan.co.kr/news/2026/11/29/news-p.v1.20261129.62bfaf6b32154ff193b9c60c3ce42fe9_P1.jpeg"
+        },
+        {
+          "name": "news.sbs.co.kr",
+          "title": "순찰 시간에 족구했다가 중징계 받은 경찰…불복 소송 냈다가 패소",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZnN0dlZSNHFHOHdXTVpOMThpUzl0Ukt6dkp0Zjd3MVV2MEZxaDB4bjY4WkRQcHoxMXpHQkxmX3NFbUMyTUh5WFRhTUotdHVtbzh0QUJPRzV3anZpcFhtZkJYa21wWnhTVXg5YlI0MlczLUJoaVJuUnlxVnJRUGJOTjNyajMycms?oc=5",
+          "image": "https://img.sbs.co.kr/newimg/news/20261129/202245238_1280.jpg",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868411&plink=ORI&cooper=ATOM"
+        },
+        {
+          "name": "강원일보",
+          "title": "순찰 중 근무지 벗어나 족구한 경찰관…정직 처분 불복 소송 패소",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ENEJhOFFWZDJVOWpLc2lQenVsc2M4WTVKdXd1OHdvYzRBVzhGTDc1YVFTeXNzQjcyVm9VRi1hanJKMlgwcDQ0aVNlUWI0eE02dXJHV3lGYTUwUGM?oc=5",
+          "image": "https://kbhvfnyo14945.edge.naverncp.com/data2/content/image/2026/11/29/.cache/512/20261129500070.jpg",
+          "url": "https://www.kwnews.co.kr/article/20261129500071"
+        },
+        {
+          "name": "헤럴드경제",
+          "title": "“순찰차 세워두고 족구한다” 112 신고…중징계 불복 경찰관 패소 [세상&]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hNnpPaURkdV84V29YX1NyZlFYQTVVY2dhelgwRGx1bE9lVlpORzhRTjRxTERUM2VLbTBjaHVONUdTR1oyblpVSVZtTzlXS3M2Rk50dDF3?oc=5",
+          "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.0b2c4ef68b694b7d8e413a381f783434_P1.png",
+          "url": "https://biz.heraldcorp.com/article/10952710"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "트럼프家 '월드 리버티' 코인, 하루새 50% 이상 폭락",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261129003800091",
+          "original_title": "트럼프家 '월드 리버티' 코인, 하루새 50% 이상 폭락",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "트럼프家 '월드 리버티' 코인, 하루새 50% 이상 폭락",
+              "link": "https://www.yna.co.kr/view/AKR20261129003800091",
+              "image": "https://img5.yna.co.kr/photo/ap/2026/11/27/PAP20261127142001009_P4.jpg"
+            },
+            {
+              "name": "YTN",
+              "title": "트럼프 일가 가상화폐 '월드 리버티' 하루 새 50% 넘게 폭락",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rM2ZtVkxFSTB1LTMxTTNwNXlmYk02Nl9MYzhWR1VSWm0xU2g5Z0hSUGRhU3ROWXh3dEtpOW9iSUVjQnBUcFkyREtSOWdfbDA2RkV2TF9xOUxuZHZRTlE?oc=5",
+              "url": "https://www.ytn.co.kr/_ln/0104_202611290551186141"
+            }
+          ]
+        },
+        {
+          "headline": "SK AI위원회, K-AI 얼라이언스 '100개사·100조원' 생태계로 키운다",
+          "summary": "",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tRjF0YU1JdE43Z01MWi0wRVZYbmstZk5PLTFoMkN0THR3UVZfLV9wbVlJUTZqZTZabjM4alVLV1J4MXlPX0p2dzM1bFhDSW9IWlVlZWNzcUR0YzVpam0xNEFwNFk4WXZmY3F6d0ZxWUs?oc=5",
+          "original_title": "SK AI위원회, K-AI 얼라이언스 '100개사·100조원' 생태계로 키운다",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합인포맥스",
+              "title": "SK AI위원회, K-AI 얼라이언스 '100개사·100조원' 생태계로 키운다",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tRjF0YU1JdE43Z01MWi0wRVZYbmstZk5PLTFoMkN0THR3UVZfLV9wbVlJUTZqZTZabjM4alVLV1J4MXlPX0p2dzM1bFhDSW9IWlVlZWNzcUR0YzVpam0xNEFwNFk4WXZmY3F6d0ZxWUs?oc=5",
+              "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202611/4447077_360043_442_v150.jpg",
+              "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447077"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "자라·컬러·월드유니폼 협업 컬렉션 출시",
+          "summary": "자라가 도쿄 브랜드 컬러와 협업한 여성·남성·아동복 컬렉션을 선보였다.",
+          "source": "싱글리스트",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJa2RPMGxOWmJ4MTU5ZVBkOFB1ZkNRdWFtVWNPbE5BbVdUOVJ5VFVDNVV0Sm5sMUw1el84YWl5MlNaSlZ4Tm56aHNfM2htelprYm9wdzZRRUJ5bHhPRGtKQ0Q2TU5QUQ?oc=5",
+          "original_title": "자라, 도쿄 패션 브랜드 '컬러'와 '월드유니폼' 협업 컬렉션 출시",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "싱글리스트",
+              "title": "자라, 도쿄 패션 브랜드 '컬러'와 '월드유니폼' 협업 컬렉션 출시",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJa2RPMGxOWmJ4MTU5ZVBkOFB1ZkNRdWFtVWNPbE5BbVdUOVJ5VFVDNVV0Sm5sMUw1el84YWl5MlNaSlZ4Tm56aHNfM2htelprYm9wdzZRRUJ5bHhPRGtKQ0Q2TU5QUQ?oc=5",
+              "image": "https://cdn.slist.kr/news/thumbnail/202611/785619_1199244_3152_v150.jpg",
+              "url": "https://www.slist.kr/news/articleView.html?idxno=785619"
+            },
+            {
+              "name": "머니투데이",
+              "title": "자라, 도쿄 브랜드 컬러와 협업 컬렉션 선봬",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ydnNJY1ZNbmN0czhPLUtxSFU3aUZlUFg0TkR0NXVTeDg4ZUg5SHhEM3p5NE1hcGFPUk5YMC1IeUlVaV9rdHRHRDUyUnVzV0tzNzFsT25KNXI4YXN1NEdHT3NVc1JTYzNMRFljTTlmMNIBb0FVX3lxTE0ydnNJY1ZNbmN0czhPLUtxSFU3aUZlUFg0TkR0NXVTeDg4ZUg5SHhEM3p5NE1hcGFPUk5YMC1IeUlVaV9rdHRHRDUyUnVzV0tzNzFsT25KNXI4YXN1NEdHT3NVc1JTYzNMRFljTTlmMA?oc=5",
+              "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1502,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/11/2026112822014648186_1.jpg",
+              "url": "https://www.mt.co.kr/amp/living/2026/11/28/2026112822014648186"
+            },
+            {
+              "name": "국제뉴스",
+              "title": "자라, 도쿄 패션 브랜드 컬러와 협업…여성·남성·아동복 출시",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRYmVQNFVyREozczZIZkdaaGQ3bnhRUDU0ODQwdFN2dU9ibmxNZFcwc2NJbWVocTB2N2UxNTJlMXhZT3JfdU1UN3E5LTNFaXJUdi0yeXVLdEh0ZXh2OUwzZk1aUEpHUWY3RFJLVUxn?oc=5",
+              "image": "https://cdn.gukjenews.com/news/thumbnail/202611/3765966_3950505_2955_v150.jpg",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765966"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "올리브영, 2026 어워즈 발표로 K-뷰티 트렌드 선도",
+          "summary": "올리브영이 2026 올리브영 어워즈를 공개하며 글로벌·웰니스 강화에 주력해 K-뷰티 트렌드를 선도했다",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tcFFPbS0zVEZ4b3BwazQ0Y2JoT2w3TGJIY01ORmhSS1NvQVNpM3RWLUMtTGJYVkx6cndkZThEcmN5QjdQX0l3Mm9VdVU0dw?oc=5",
+          "original_title": "올리브영, '2026 어워즈' 발표…글로벌·웰니스 강화해 K뷰티 트렌드 선도",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "전자신문",
+              "title": "올리브영, '2026 어워즈' 발표…글로벌·웰니스 강화해 K뷰티 트렌드 선도",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tcFFPbS0zVEZ4b3BwazQ0Y2JoT2w3TGJIY01ORmhSS1NvQVNpM3RWLUMtTGJYVkx6cndkZThEcmN5QjdQX0l3Mm9VdVU0dw?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/11/29/news-p.v1.20261129.47883e738d59486994019ccafc561e7e_P1.png",
+              "url": "https://www.etnews.com/20261129000026"
+            },
+            {
+              "name": "뉴스스페이스",
+              "title": "[공간혁신] 1억9000만건 구매데이터로 보는 K-뷰티 트렌드…CJ올리브영, ‘2026 올리브영 어워즈’ 공개",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xc3NvcHVnMFRSVzJoME9OV1N5VHdTWTR5V2NSZXMtRVItRVhoRTFIVEJCZXBFYi1xbnNCWE9pM3psR2pMYU53Q1lWOGVrTS1TWUVqQzdyRmNueE0tUGJQTQ?oc=5",
+              "image": "https://www.newsspace.kr/data/photos/20261148/art_17957670104987_f71d85.jpg",
+              "url": "https://www.newsspace.kr/news/article.html?no=16908"
+            },
+            {
+              "name": "이투데이",
+              "title": "1억9000만건 구매로 읽은 K뷰티…올리브영이 꼽은 올해의 상품은?",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jMjg1ZS1SZjZJaV9UTHRRUFdfaHg3ajFrTGVCQW9BRkRWYm4wMlFOcEk5dEZfbGQ5X3EtMnpNYTJqQlFNWXVvZExKZjBnV2tfdlloNQ?oc=5",
+              "image": "https://img.etoday.co.kr/pto_db/2026/10/20261001103217_2395782_651_434.JPG",
+              "url": "https://www.etoday.co.kr/news/view/2654043"
+            },
+            {
+              "name": "뉴시스",
+              "title": "CJ올리브영, 2026 어워즈 발표…글로벌 K뷰티·웰니스 트렌드 조명",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03Tm9rSmtiTnZ5cFNCdnRQSmpRMHJ2aHoyTmt3ZjF4WmVCcDd2OEt4ZjR5SDFUTm1ETjdINWNFcjFvOWNJT1lGc1lrZjFrXzlqMlZjVk9KYmV3QURIQ29hONIBeEFVX3lxTE82SUVzZlhwNEZpVEU2Q19qZHRmNlNrLU9nTWk1M1NiSkdBV1JEeFZiMmJ0TXdmRFBkSnFHRWpiNEZDVlBEU1lOajM1dDNaWk5iZjVKZjlsQTNBSHh1SWZCT1JkMGQyYjhURFQ4YXF2d3ZvQl9tdFVoVA?oc=5",
+              "image": "https://img1.newsis.com/2026/11/27/NISI20261127_0002304721_web.jpg",
+              "url": "https://www.newsis.com/view/NISX20261127_0003886735"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "CJ올리브영, 인기 상품 158개 선정…올해 마지막 ‘올영세일’ 돌입",
+          "summary": "",
+          "source": "서울타임즈뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxRHRSRW1vTTdqeS00WWtfR1JrLTdPbURYdFM2MmU4eF9WbmtLeks5M1lKcEYxUzhwbFNfUTIwV0tFemwyd3NEMG4zd0UyTkJueklLUFNSSnhLSUtyRk9iQ2lkeTMxekJvRHhR?oc=5",
+          "original_title": "CJ올리브영, 인기 상품 158개 선정…올해 마지막 ‘올영세일’ 돌입",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "서울타임즈뉴스",
+              "title": "CJ올리브영, 인기 상품 158개 선정…올해 마지막 ‘올영세일’ 돌입",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxRHRSRW1vTTdqeS00WWtfR1JrLTdPbURYdFM2MmU4eF9WbmtLeks5M1lKcEYxUzhwbFNfUTIwV0tFemwyd3NEMG4zd0UyTkJueklLUFNSSnhLSUtyRk9iQ2lkeTMxekJvRHhR?oc=5",
+              "image": "https://www.seoultimes.news/data/photos/20261148/art_17957640080711_34086a.jpg",
+              "url": "https://www.seoultimes.news/news/article.html?no=2000102820"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "CJ올리브영, 올리브영상 발표…38개 부문·158개 상품 선정",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zRnlLUUNFdW5BZDNpZ2d5NE9hMWpGbWc2TWZtYllJcnN3WkVsVzB3cnJvNi01dTZiOVd6OFNXWDk0bERGakN2ckhUX1YwOXdLOExPZkR1aExucWFrb3dPdNIBYEFVX3lxTE5zRnlLUUNFdW5BZDNpZ2d5NE9hMWpGbWc2TWZtYllJcnN3WkVsVzB3cnJvNi01dTZiOVd6OFNXWDk0bERGakN2ckhUX1YwOXdLOExPZkR1aExucWFrb3dPdA?oc=5",
+              "image": "https://img1.yna.co.kr/etc/inner/KR/2026/11/27/AKR20261127143400030_01_i_P4.jpg",
+              "url": "https://www.yna.co.kr/amp/view/AKR20261127143400030"
+            },
+            {
+              "name": "뉴스1",
+              "title": "올리브영, 1.9억만건 구매 데이터로 뽑았다…'2026 어워즈' 158개 상품 선정",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SU04wWlI4T3JZMjhldV9aTnN5a0tZc1l3YnIyU0RwSzJ2Y1hYM2lhVVR1TjZjeVU5R0ZCVUFVbWlrQ3J3R3lkSTRxRGc5QlZ0dGFlYmFLNlpsRTNGaS1B?oc=5",
+              "url": "https://www.news1.kr/industry/distribution/6368830"
+            },
+            {
+              "name": "쿠키뉴스",
+              "title": "‘뷰티 넘어 웰니스까지’…올리브영, 올해 인기 상품 158개 선정",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XNkp5WC1Ra1B1cTRCT2s2M29HZC1OeXpEbHNOb1lUUUE4ZnNrd0I1a243akVFcnFTOWJFdXNKckVWdlJEQmQzb0t1WkpiSUtVRkZ0U19oNjlfeHU3bUVzMEZmcw?oc=5",
+              "url": "https://www.kukinews.com/article/view/kuk202611270164"
+            }
+          ]
+        },
+        {
+          "headline": "만성적 외로움, 치매 위험 38% 높이는 것과 연관돼",
+          "summary": "",
+          "source": "연구 결과",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNejI5cGZfMDYwS2tJanBKLW1DdWlIUVJ0Y05XdmgyREFHN0xGaHRwOVFuUmt0eHFqLWpvSnVlVUJLZVpPRXVkdXJuR0ZuWC1nTUtqNlVnSVNsQnI5YUlpenNsNlRlbHJNRFpBdnhOdVJUNGtiN1gtanVFR3Brd21OVXpNdHBSVTd5RVVLQzhQdzNxMkVCMHhLTlZaSUE?oc=5",
+          "original_title": "만성적 외로움, 치매 위험 38% 높이는 것과 연관돼",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연구 결과",
+              "title": "만성적 외로움, 치매 위험 38% 높이는 것과 연관돼",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNejI5cGZfMDYwS2tJanBKLW1DdWlIUVJ0Y05XdmgyREFHN0xGaHRwOVFuUmt0eHFqLWpvSnVlVUJLZVpPRXVkdXJuR0ZuWC1nTUtqNlVnSVNsQnI5YUlpenNsNlRlbHJNRFpBdnhOdVJUNGtiN1gtanVFR3Brd21OVXpNdHBSVTd5RVVLQzhQdzNxMkVCMHhLTlZaSUE?oc=5",
+              "image": "https://mezha.net/ko/wp-content/mezha-og-r205/kd_image_generate/ko/1737083-38619c9dcee4.jpg",
+              "url": "https://mezha.net/ko/news/mezha-3d3a2c907741942b598ab09e_chronic-loneliness-linked-to-38-higher/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "서울 대치동 아파트 화재 2명 심정지",
+          "summary": "29일 오전 6시 32분 서울 강남구 대치동 지상 15층·지하 1층 아파트 1층에서 화재가 발생해 2명이 심정지 상태로 병원에 이송됐다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261129010051004",
+          "original_title": "휴일 아침 서울 대치동 아파트 화재…2명 심정지 이송(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "휴일 아침 서울 대치동 아파트 화재…2명 심정지 이송(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261129010051004",
+              "image": "https://img4.yna.co.kr/etc/inner/KR/2026/11/29/AKR20261129010051004_02_i_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "서울 대치동 아파트에서 불‥70대 2명 심정지 병원 이송",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwUDB0NWNwYWFDS0RNdEctOEJQM3hhaU1xcVp1cUtOMXE1UkZZQnU0OEMyVUVja05SYzhhbHVnazZpNGpQcnJKY2tnNUJmdTJUVE9vdXhHS3d1YktfZWJrMHhmV3NyTHFEeWdkY0hIdjZsamp4blZ30gF3QVVfeXFMTTZ6MWV6TVFVWlpMZU9LS182VkpEMHNjSVJGZGFvOW1BNTFKV3JnR0pmR1JxUlViTXlia05jLUhPUHl2TFdWY3Z3SE9DVHlBSFFvdC0tYXhZZnlYVEl1WUZFZkpzOXBuY1A4YXdSaENERkZrd2R2NGc?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/11/29/yen_20261125_34.jpg",
+              "url": "https://imnews.imbc.com/news/2026/society/article/6869392_36918.html"
+            }
+          ]
+        },
+        {
+          "headline": "경주 양남면 야산 산불 1단계 대응",
+          "summary": "29일 경북 경주시 양남면 상라리 야산에서 불이 발생해 소방본부가 1단계 대응을 발령하고 장비 55대, 인력 212명이 투입돼 진화 작업을 진행했다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202611290840001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "경주 야산서 산불, 대응 1단계 발령···진화율 80%",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "경주 야산서 산불, 대응 1단계 발령···진화율 80%",
+              "link": "https://www.khan.co.kr/article/202611290840001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/11/29/news-p.v1.20261129.964d05539efa4aba8fbb3f9bf71f8f32_P1.png"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "경북 경주 양남면서 산불‥대응 1단계 발령",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xSzh4NFBuXzVDSjMxSElwV2ZXSkZjbF9ZTmdiRFhpYnBHVzR0WE1yRk1UWXJfaGVvZUNVTXZrV0NjWFdCM2ZVcUJzdC1lekQ4MFZPQm5PRVFrLU9leUJ4TWNfdVhPN1IzcEF2aVFERU11bUhxTnY40gF3QVVfeXFMT2xqRENnOGM1VDNQdldVUG1aNk9NSnNYZ3ZIS2JFbVlGX2FXY2IwVlh5aUk4REtpV1R3RzROWVpHek1RcnRiRXZPc2p5blZPRXZsS3lUQWFuaEtNUmgxTlB0ZnI5TUN3d1gxRVhBRWlpTW1LdGV4cTg?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/11/29/jhp_20261129_14.jpg",
+              "url": "https://imnews.imbc.com/news/2026/society/article/6869374_36918.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "단둥 가림막 등장 북중 정상회담 가능성",
+          "summary": "김정은과 시진핑이 평양에서 대화를 나누며 단둥 철로 주변 가림막이 등장해 12월 초 북중 정상회담 가능성이 제기되었다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868378",
+          "original_title": "\"단둥 철로 주변 가림막…12월 초 북중정상회담 가능성\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "\"단둥 철로 주변 가림막…12월 초 북중정상회담 가능성\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868378",
+              "image": "https://img.sbs.co.kr/newimg/news/20261129/202245234_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "\"12월 초 북중정상회담 가능성\"…단둥 압록강변 호텔 예약 중단(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261129012151073",
+              "image": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060902040004200_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "\"12월 초 북중정상회담 가능성‥단둥 철로 주변 가림막 등장\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WWk1pbDdVWHhvWTBhTE9RaEhzaWlRRE9ZUy1pa3VnWnU4LVo4ejN2am5TSUtKQVBzU05RbUtCSnI1R1RkYXFENE44T0lJd3RCNkRaOGZUb21kajQtN1RBbDctLURhbXlFYmw2Q2htZEZmcHVC0gF0QVVfeXFMUGsyYUVBalBtSzVLQm50czcwU2N2c3NlNFJMekp4cjhsZ1FiQ2JmYV9SS0RPYmdMYzVubjRxenBjblpTQklKWHlhdlo5OUw2TDVIVk4zVmZ1WG1yTGhXV0xWZHM1dmFDZFFZN2Y3ZUlXcjllWEo?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/11/29/jhp_20261129_15.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/6869387_36925.html"
+            }
+          ]
+        },
+        {
+          "headline": "후티-사우디 맞불 예멘 수도 사나에서 충돌 격화",
+          "summary": "현지 시간 28일 예멘 수도 사나에서 친이란 반군 후티와 사우디아라비아가 서로를 겨냥해 맞불 전투가 격화되었다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868323",
+          "original_title": "후티-사우디, 서로 수도 겨냥해 '맞불'…예멘 내전 충돌 격화",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "후티-사우디, 서로 수도 겨냥해 '맞불'…예멘 내전 충돌 격화",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868323",
+              "image": "https://img.sbs.co.kr/newimg/news/20261129/202245230_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWZWJ6aWFtakxMUEdZUF9zR25iRmJGU283M3JrRU9rcXpBb2FoeXZSQl9qMC1iT19xa2FBV3U4c2N1T0RJdF92cjFBYnJCa25vRnFxa3NyZUNyYU3SAWBBVV95cUxPZkNlRDJkRjZxb0lJLXVKZDhULUhPZi1vOVMwZG1FdjNPSGRhZjVmbm5OdFN4QmpJRGtWU0RUOUgzaU9zVlNPVGJnMU1zaXk1UDJPTTlPLWtRODMzdTdZck8?oc=5",
+              "image": "https://img6.yna.co.kr/photo/etc/xi/2026/11/29/PXI20261129005801009_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261129008300009"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시",
+          "summary": "KT가 소상공인을 위한 AI 마케팅 서비스 ‘소마AI’를 출시했다. 가게 홍보부터 성과 분석까지 AI가 지원했다.",
+          "source": "전파신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1QW1VY1NnZHU2NXk4SmFhNW00ZWhraWFTQndydUdVLWJzMjBpSDZyS0xvUm9NeGtyc1hMU01DTEN3TkpNMGhic09fQXMxTWR6Mk9ZeUNla1o2UFlFNzd6bW85dE5oOEZrb3c?oc=5",
+          "original_title": "KT, 소상공인 AI 마케팅 '소마AI' 출시",
+          "coverage": 9,
+          "sources": [
+            {
+              "name": "전파신문",
+              "title": "KT, 소상공인 AI 마케팅 '소마AI' 출시",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1QW1VY1NnZHU2NXk4SmFhNW00ZWhraWFTQndydUdVLWJzMjBpSDZyS0xvUm9NeGtyc1hMU01DTEN3TkpNMGhic09fQXMxTWR6Mk9ZeUNla1o2UFlFNzd6bW85dE5oOEZrb3c?oc=5",
+              "url": "http://www.jeonpa.co.kr/news/articleView.html?idxno=229282"
+            },
+            {
+              "name": "아주경제",
+              "title": "KT, 소상공인 마케팅 서비스 소마AI 출시…마케팅 제안부터 성과 분석까지",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QdFZDN2g1NEZWcWxoS25vNUJ0LXJjb1VBTWF4a0c4VmJ4ZERLdG93aWo3Y2lpS3E5ektEY2Fod3ViUUJwS0lZREJRT0lUSmtRR3hWcVFqLV9Vd9IBWEFVX3lxTE9ZQXhxVE5sWWhMelU0WHFOWk1yU0ZIQzJDd09fQXBIV015M1YtSEFFajAxWnJ5OEdSNVNYYkI0d1czVXdiOUIwa0Q4TElrS25hemhVOWpNSGQ?oc=5",
+              "image": "https://image.ajunews.com/content/image/2026/11/29/20261129094757908000.jpg",
+              "url": "https://www.ajunews.com/view/20261129094741129"
+            },
+            {
+              "name": "이데일리",
+              "title": "“가게 홍보도 AI가 척척”…KT, 소상공인 마케팅 서비스 ‘소마AI’ 출시",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWW1sc3NneW1JR0ZHZ1BrcjBVZDNHUF85bllhRkRxa1dWMUlMa1B1LTVjRGpCckVPaGNQNXNRd0RvNmp3M0NVdTJkTTE5VUVxY2pmXzc1RlNEYU5FVm1Qdlp6U19YQWNXdWRJQUc2TzVoYmZ5R2Fsd0p1cEtydU9oUg?oc=5",
+              "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/11/PS26112900109.jpg",
+              "url": "https://www.edaily.co.kr/News/Read?newsId=01295606645650640&mediaCodeNo=257"
+            },
+            {
+              "name": "전자신문",
+              "title": "KT, 소상공인 AI 마케팅 서비스 출시…홍보 문구부터 이미지까지 생성",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pOU40MGJCV3ZWYThaN3hMUHBDQ1ljQWZJOWZhUF9sQ1FreDFXaVBXb05nRUtXbGhEVjRQYll6VVZCTFljdGFOOWY4VWJHdw?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/11/29/news-p.v1.20261129.d2900751f8af41a4bcc1a5f5b0c1ad7a_P1.jpg",
+              "url": "https://www.etnews.com/20261129000030"
+            },
+            {
+              "name": "나눔경제뉴스",
+              "title": "KT, 소상공인 마케팅에 AI 접목…‘사장이지’ 통해 홍보부터 매출 분석까지 지원",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwbXhmN1N0dHlucmNCcTJOS3RVQnNaTUxRMi1ZaFc3cGdsbEg0RWF3OW4waEZFeUIweGYya1RQN0dQUXd3TjNPcWVSZEc4Q1EtNGVDazZtem1XRV9ob1RzVEl4LUVoRTFFVk9pVQ?oc=5",
+              "image": "https://cdn.nanumy.co.kr/news/photo/202611/4011974_66826_2524.jpg",
+              "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4011974"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "‘어벤져스: 둠스데이’, 국내 아이맥스 상영 안 한다",
+          "summary": "영화 ‘어벤져스: 둠스데이’가 북미에 이어 국내에서도 아이맥스 상영을 하지 않는다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261128044800005",
+          "original_title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
+          "coverage": 1,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
+              "link": "https://www.yna.co.kr/view/AKR20261128044800005",
+              "image": "https://img1.yna.co.kr/etc/inner/KR/2026/11/28/AKR20261128044800005_01_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "'인생 연기' 신지아, 시니어 그랑프리서 첫 금메달",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868103",
+          "original_title": "'인생 연기' 신지아, 시니어 그랑프리서 첫 금메달",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'인생 연기' 신지아, 시니어 그랑프리서 첫 금메달",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868103",
+              "image": "https://img.sbs.co.kr/newimg/news/20261128/202245201_1280.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "피겨 신지아, 생애 첫 시니어 그랑프리 ’금메달’…개인 최고점 기록",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4bllqQjlEcTd5eGZqUHN5UWVON3RSdnpad0U0SWpsbTRNWDFIdGRRcF8teGV5QzVYZWM5V1VwNmFwVkRuQkRBUVNFMU9oVUpjVUNoQjd4Q3hYZkhjWUxCUGRvV0ctRms?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129080605j0A_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261129080605j0A"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "피겨 신지아, 쇼트 2위 뒤집고 시니어 그랑프리 첫 금메달(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261128049051007",
+              "image": "https://img4.yna.co.kr/photo/etc/epa/2026/11/28/PEP20261128131301009_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "피겨 신지아, 생애 첫 시니어 그랑프리 메달 '금빛'…6차 대회 역전 우승",
+              "link": "https://www.newsis.com/view/NISX20261128_0003887264",
+              "image": "https://img1.newsis.com/2026/11/28/NISI20261128_0001782055_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "블랙 테일러드 팬츠",
+    "tagline": "포멀한 기본 바지의 가벼운 변주",
+    "description": "블랙 테일러드 팬츠는 단정한 재단과 차분한 색이 특징이다. 포멀한 자리뿐 아니라 일상에서도 활용할 수 있는 기본 아이템으로 소개됐다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "차콜 울 코트",
+        "color": "차콜",
+        "hex": "#36424A"
+      },
+      {
+        "category": "top",
+        "name": "아이보리 니트",
+        "color": "아이보리",
+        "hex": "#F2EBDD"
+      },
+      {
+        "category": "bottom",
+        "name": "블랙 테일러드 팬츠",
+        "color": "블랙",
+        "hex": "#171717"
+      },
+      {
+        "category": "shoes",
+        "name": "블랙 가죽 부츠",
+        "color": "블랙",
+        "hex": "#242424"
+      },
+      {
+        "category": "bag",
+        "name": "브라운 가죽 가방",
+        "color": "브라운",
+        "hex": "#70452F"
+      }
+    ],
+    "tips": [
+      "니트와 함께 입고 허리선을 정돈해 단정한 인상을 만든다.",
+      "긴 코트와 매치해 팬츠의 곧은 실루엣을 살린다.",
+      "가죽 부츠를 더해 격식을 유지하면서 계절감을 살린다."
+    ],
+    "weather_tip": "맑고 추운 날에는 울 코트와 니트를 겹쳐 입고 부츠를 더한다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 6,
+      "t_min": -3,
+      "rain_pct": 0,
+      "sky": "대체로 맑음",
+      "display": "서울 -3~6°C · 대체로 맑음 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "헤일리 비버가 청바지 대신 입는 이 바지",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/11/28/%ed%97%a4%ec%9d%bc%eb%a6%ac-%eb%b9%84%eb%b2%84%ea%b0%80-%ec%b2%ad%eb%b0%94%ec%a7%80-%eb%8c%80%ec%8b%a0-%ec%9e%85%eb%8a%94-%ec%9d%b4-%eb%b0%94%ec%a7%80/",
+        "note": "블랙 테일러드 팬츠를 면접이나 격식 있는 자리에서 활용하는 기본 아이템으로 다룬다.",
+        "image": "https://www.wkorea.com/wp_data/w/2026/11/style_6b0a9acb52dd1-scaled-1920x1080.jpg?x=1707&y=1944&ver=1.2.12",
+        "url": "https://www.wkorea.com/2026/11/28/%ED%97%A4%EC%9D%BC%EB%A6%AC-%EB%B9%84%EB%B2%84%EA%B0%80-%EC%B2%AD%EB%B0%94%EC%A7%80-%EB%8C%80%EC%8B%A0-%EC%9E%85%EB%8A%94-%EC%9D%B4-%EB%B0%94%EC%A7%80/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "감히 알려고 하라. 너 자신의 지성을 사용할 용기를 가져라.",
+    "author": "칸트",
+    "work": "계몽이란 무엇인가"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 기회가 찾아온다."
+      },
+      {
+        "animal": "소",
+        "text": "조심스러운 웃음이 퍼진다."
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전이 열매를 맺는다."
+      },
+      {
+        "animal": "토끼",
+        "text": "빠른 발걸음이 미래를 연다."
+      },
+      {
+        "animal": "용",
+        "text": "창의력이 폭발한다."
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 길을 밝혀준다."
+      },
+      {
+        "animal": "말",
+        "text": "자유로운 생각이 흐른다."
+      },
+      {
+        "animal": "양",
+        "text": "평온이 마음을 감싼다."
+      },
+      {
+        "animal": "원숭이",
+        "text": "재주가 빛난다."
+      },
+      {
+        "animal": "닭",
+        "text": "정확한 계획이 성과를 낸다."
+      },
+      {
+        "animal": "개",
+        "text": "친근함이 인연을 끌어당긴다."
+      },
+      {
+        "animal": "돼지",
+        "text": "풍요가 마음을 채운다."
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
