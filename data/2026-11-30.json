@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-11-30",
+  "weekday": "월요일",
+  "vol": 49,
+  "generated_at": "2026-11-30T10:52:39+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5086.0,
+      "change": 170.32,
+      "change_pct": 3.46,
+      "direction": "up",
+      "display": "5,086.00",
+      "change_display": "▲ 3.46%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1340.4,
+      "change": -3.1,
+      "change_pct": -0.23,
+      "direction": "down",
+      "display": "1,340.4원",
+      "change_display": "▼ 0.23%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 81582000.0,
+      "change": 122000.0,
+      "change_pct": 0.15,
+      "direction": "up",
+      "display": "8,158만원",
+      "change_display": "▲ 0.15%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 14,
+    "t_min": 3,
+    "rain_pct": 2,
+    "sky": "구름 조금",
+    "display": "서울 3~14°C · 구름 조금 · 강수 2%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "엘니뇨",
+      "headline": "엘니뇨 폭우로 페루·에콰도르 홍수",
+      "summary": "엘니뇨로 인한 폭우가 페루와 에콰도르를 강타해 홍수가 발생했다.",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261129002200087",
+      "original_title": "엘니뇨 폭우 페루·에콰도르 강타…후지모리, 콜롬비아행 취소",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "엘니뇨 폭우 페루·에콰도르 강타…후지모리, 콜롬비아행 취소",
+          "link": "https://www.yna.co.kr/view/AKR20261129002200087",
+          "image": "https://img7.yna.co.kr/etc/inner/KR/2026/11/29/AKR20261129002200087_01_i_P4.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "보험연체",
+      "headline": "보험사 부실채권비율 10년 최고",
+      "summary": "보험사 부실채권비율이 10년 만에 최고치를 기록하며 중소기업 연체율이 두 배를 넘어섰다.",
+      "source": "Investing.com 한국어",
+      "link": "https://kr.investing.com/news/stock-market-news/article-2191468",
+      "original_title": "보험사 기업 부실채권비율 10년 최고…중소기업 연체율 1년 새 두 배 넘겨 By 알파경제 alphabiz",
+      "sources": [
+        {
+          "name": "Investing.com 한국어",
+          "title": "보험사 기업 부실채권비율 10년 최고…중소기업 연체율 1년 새 두 배 넘겨 By 알파경제 alphabiz",
+          "link": "https://kr.investing.com/news/stock-market-news/article-2191468"
+        }
+      ]
+    },
+    {
+      "kicker": "농지법",
+      "headline": "농지법 처분 유예 발의",
+      "summary": "농지법 처분 유예가 발의되며 거래 절벽이 우려된다.",
+      "source": "KBS 뉴스",
+      "link": "https://news.kbs.co.kr/news/view.do?ncd=8725493",
+      "original_title": "‘농지법 처분 유예’ 발의…‘거래 절벽’은?",
+      "sources": [
+        {
+          "name": "KBS 뉴스",
+          "title": "‘농지법 처분 유예’ 발의…‘거래 절벽’은?",
+          "link": "https://news.kbs.co.kr/news/view.do?ncd=8725493",
+          "image": "https://news.kbs.co.kr/data/news/title_image/newsmp4/changwon/news9/2026/11/29/20_8725493.jpg",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725493"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "거래소 상장공시시스템 해킹 피해…138명 개인정보 유출(종합)",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261130045652008",
+          "original_title": "거래소 상장공시시스템 해킹 피해…138명 개인정보 유출(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "거래소 상장공시시스템 해킹 피해…138명 개인정보 유출(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261130045652008",
+              "image": "https://img4.yna.co.kr/photo/yna/YH/2026/10/15/PYH2026101518220001300_P4.jpg"
+            },
+            {
+              "name": "YTN",
+              "title": "한국거래소 상장공시시스템 악성코드로 138명 정보 유출",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeGRfVHk2WHE2ZV93ZHJPY2lfUUdMX3JIU0NaaUlsVnhKX2trclhwU2pZd0ZkZ2s3V1AwdkZuVGxxQlFhWC1VREFqbjE3YUNweVprd2hBSTdybGM0NERSd1M1UHN5bXdGcWRrSGkyZFVOVG1kdlE?oc=5",
+              "url": "https://m.ytn.co.kr/news_view.php?key=202611301002144527&s_mcd=0102"
+            },
+            {
+              "name": "매일경제",
+              "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
+              "link": "https://www.mk.co.kr/news/stock/12221342",
+              "image": "https://pimg.mk.co.kr/news/cms/202611/30/news-p.v1.20261130.d8a2f98f7ad640f8b371bdfb31c91866_R.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "한국거래소 상장공시시스템 해킹…138명 이름·회사 전화번호 유출",
+              "link": "https://www.donga.com/news/Economy/article/all/20261130/135113130/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135113131.1.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "코스피, 美 훈풍·증안펀드 기대감에 2%대 상승 출발…5000선 회복",
+          "summary": "",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261130/135113048/1",
+          "original_title": "코스피, 美 훈풍·증안펀드 기대감에 2%대 상승 출발…5000선 회복",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "코스피, 美 훈풍·증안펀드 기대감에 2%대 상승 출발…5000선 회복",
+              "link": "https://www.donga.com/news/Economy/article/all/20261130/135113048/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135113049.1.jpg"
+            },
+            {
+              "name": "연합인포맥스",
+              "title": "증안펀드 가동 기대감…코스피 '오천피' 회복 출발",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oNE5UYklvYjNQUXBtdndVdjl3XzNjWWVtUmdtcHd4QWpjNXBOa0JWcDJqUERXeF9zbmNBTUM1NUc2S0FTaW84R0lXSlYwS2RORE5WdnpITVdXRVdEMFBtYmNxTTNuajJOam5rN2FDVjM?oc=5",
+              "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202611/4447162_360146_206_v150.jpg",
+              "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447162"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "[마켓뷰] 증안펀드 가동 기대감…코스피, 상승세 이어갈까",
+              "link": "https://www.yna.co.kr/view/AKR20261130017300008",
+              "image": "https://img1.yna.co.kr/photo/yna/YH/2026/11/27/PYH2026112712670001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "하고하우스, 창사 10주년 '쇼핑 릴레이' 행사 진행",
+          "summary": "",
+          "source": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56Vk45Nk1SUHdoMU9wV0I1VGZFaXFOSjZ3bG8xLXBubW4yV3ctRzZsWkJvd0JlWjlLYnI1aTVnLWhCcEVFdm9ZMTJ5bExGTTlYT2xtV2ZseXFYNXVNcjRv?oc=5",
+          "original_title": "하고하우스, 창사 10주년 '쇼핑 릴레이' 행사 진행",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "뉴스1",
+              "title": "하고하우스, 창사 10주년 '쇼핑 릴레이' 행사 진행",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56Vk45Nk1SUHdoMU9wV0I1VGZFaXFOSjZ3bG8xLXBubW4yV3ctRzZsWkJvd0JlWjlLYnI1aTVnLWhCcEVFdm9ZMTJ5bExGTTlYT2xtV2ZseXFYNXVNcjRv?oc=5",
+              "url": "https://www.news1.kr/industry/distribution/6370033"
+            },
+            {
+              "name": "패션엔",
+              "title": "하고하우스, 창사 10주년 K패션 주역으로! 전국 120여개 매장에서 ‘쇼핑 축제’ 개최",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GOURNNHYyblZvX0owNkpTVmVLa3FoOGlrLW1aa3BJUnBiSHc0M25TTFdCcFlLTGVtWVZLREw0N2hfMFR6V2YyNjZNamxzb0U4bWxaWGtBVHM1THYxTFROY1ZRSzVXajBOZHR5VXpCd1RCV05QaTc2UHhpQlE?oc=5",
+              "image": "https://fashionn.com/files/board/2026/11/image/o_1k8kuk8m3n1n1q4r1vls1ib3s30b.jpg",
+              "url": "https://fashionn.com/board/read_new.php?table=1003&number=63315&sel_cat="
+            },
+            {
+              "name": "패션비즈",
+              "title": "'10주년' 하고하우스, 전국 120여개 매장서 고객 감사 행사 진행",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnd0ZLY1R5TGNrN3dpTXhsaWN3WHltaDVDZEFYVGRUZ05HVlRTb0FhQ1J1bUxhdWZhUDk4RUotR3VWeUxIWGpDMUlPRzhmcVZR?oc=5",
+              "image": "https://www.fashionbiz.co.kr/images/articleImg/mainImg/1795997744862-[%EC%9D%B4%EB%AF%B8%EC%A7%80]%20%E2%80%98%EC%B0%BD%EC%82%AC%2010%EC%A3%BC%EB%85%84%E2%80%99%20%EB%A7%9E%EB%8A%94%20%ED%95%98%EA%B3%A0%ED%95%98%EC%9A%B0%EC%8A%A4,%20%EC%A0%84%EA%B5%AD%20120%EC%97%AC%20%EA%B0%9C%20%EB%A7%A4%EC%9E%A5%EC%84%9C%20%EA%B3%A0%EA%B0%9D%20%EA%B0%90%EC%82%AC%20%ED%96%89%EC%82%AC%20%E2%80%98%ED%95%98%EA%B3%A0%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%87%BC%ED%95%91%20%EB%A6%B4%EB%A0%88%EC%9D%B4%E2%80%99%20%EA%B0%9C%EC%B5%9C.jpg",
+              "url": "https://fashionbiz.co.kr/article/231440"
+            },
+            {
+              "name": "싱글리스트",
+              "title": "하고하우스, 10주년 ‘하고하우스 쇼핑 릴레이’ 개최",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vbktKY2l3ZkFMS2NURFVOY1JRa2hkRWt4Z29jYTdtOEd0Y3FkdjE0UUlzeFVpLTl1WjkwOG1lUXRTLTJLcURtaW1qTzJUay0zNXE1UWNVNjFDbVZHS05qNFo3Qi1iUQ?oc=5",
+              "image": "https://cdn.slist.kr/news/thumbnail/202611/785791_1199486_4240_v150.jpg",
+              "url": "https://www.slist.kr/news/articleView.html?idxno=785791"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "K-뷰티 수출기업 10년 새 4배 성장",
+          "summary": "5000만달러 이상 기업 수가 10년 동안 4배 증가했다",
+          "source": "에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vZ1NacTZ4VGh1aFZ5UnJpVU5HRWQwaTNjSlpMY2VXY0hkendiVkM0cjZZU3hhVjZyVEpjcEFsbkszdkt6Q0JMMDNmX2wtdjg3M0pHMUs4NVgyU2c?oc=5",
+          "original_title": "K-뷰티 수출기업 ‘세대교체’…5000만달러 이상 기업 10년 새 4배",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "에너지경제신문",
+              "title": "K-뷰티 수출기업 ‘세대교체’…5000만달러 이상 기업 10년 새 4배",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vZ1NacTZ4VGh1aFZ5UnJpVU5HRWQwaTNjSlpMY2VXY0hkendiVkM0cjZZU3hhVjZyVEpjcEFsbkszdkt6Q0JMMDNmX2wtdjg3M0pHMUs4NVgyU2c?oc=5",
+              "image": "https://www.ekn.kr/mnt/file/202611/news-p.v1.20261130.eb11c75d2e59408a9885264001d1e1ab_R.png",
+              "url": "https://m.ekn.kr/view.php?key=20261130028016441"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "'K-뷰티 수출기업' 10년새 4배 증가…미국·일본 등으로 수출 다변화",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zNjJ6bkk0aktRaEk2MzNjZExUTm8wUWFGU3JuSzhmTGFoZklYSEVJYXM0VTVrX2djcnBFUXl5a1lmX0dXajZ6ZTVNZ1ZMNVpISDRiQnlrcDR3Y3V3?oc=5",
+              "image": "https://img.newspim.com/news/2020/01/08/2001081534593930_805_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261129000120"
+            },
+            {
+              "name": "경향신문",
+              "title": "세계로 판로 넓히는 K-뷰티…5천만달러 이상 수출기업 수 10년 새 4배",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5McXVlQkNpZUhtT1RtYkkySWp1OXQzTDYwbVJWNVJTRnJIT0FNUTktNWZiT2YzM3JYNGJLZ1pjeTBoU2ZoTVZFMjlNT0JLbUhMdU5aLWk4dnpxQdIBX0FVX3lxTE05ZE5YcHJITXB1d0t5OXJpTDhzbDkzVHhVN28wb3BuZWlsZXNyQnl3VF9JS1VTZVBjN3hzWjZBMlQxSXVNaDBBVUJSY3FNaS1mSGNCMFRJdTh6Wmtna29Z?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/11/29/news-p.v1.20261129.89f3f8c8cd8f4faa9c7444fe404ef27e_P1.jpg",
+              "url": "https://www.khan.co.kr/article/202611291537001"
+            },
+            {
+              "name": "신아일보",
+              "title": "K-뷰티 수출 판도 변화…5000만달러 이상 수출기업 10년 새 4배",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90R25oUXJRNkhOZ2JMXy1aNXNJclM5cUZHdGgzS0x0aVB6dldkV00yOXRSTVF2RldoTWhJT1YtMGFhRU1lZURzeTdSZkFlcnRUR0YzU0xoVEVYakozc2otWEVfdG9OOXNjVzFjX2ljM3Y?oc=5",
+              "image": "https://cdn.shinailbo.co.kr/news/photo/202611/5089026_2086365_2950.png",
+              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089026"
+            },
+            {
+              "name": "글로벌이코노믹",
+              "title": "K-뷰티 5000만달러 이상 수출기업 10년 새 4배…수출시장 다변화",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNDVRb05JQ05pSkc0SHkwcjdjT0lhLXlKUjh6XzN1dVF5U3M1ZW9Kb2NXOTdnV0VaR0JIUHdDQUxaVVZpUEJycXZYOUp5aThWa0hOU3owNXBTOEhoRjN6dnBnejNza1JUN2hubi1pODU3VGt3cWZUMGtSX3h2ZS1uRDFRbEZMTXdoTXdR?oc=5",
+              "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261129114059087902aa6f4cdad10625224987.jpg",
+              "url": "https://www.g-enews.com/article/Distribution/2026/11/2026112911395160072aa6f4cdad_1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "대전시, 겨울 체류형 관광객 유치 홍보 마케팅 전개",
+          "summary": "",
+          "source": "뉴스인뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QNEpaOXVoNFk2aElOSDVZbHUtZ00zSV94WlRsUVd1c1B1cDhhUEg1c1pRTG9xa0xoUnF6S2xvM2JTbXhxMHhCaWF6QkN5a1V1Ny1xYWdGaTJpVm9FMV82blpsX3kyR3pyNXJDWQ?oc=5",
+          "original_title": "대전시, 겨울 체류형 관광객 유치 홍보 마케팅 전개",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴스인뉴스",
+              "title": "대전시, 겨울 체류형 관광객 유치 홍보 마케팅 전개",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QNEpaOXVoNFk2aElOSDVZbHUtZ00zSV94WlRsUVd1c1B1cDhhUEg1c1pRTG9xa0xoUnF6S2xvM2JTbXhxMHhCaWF6QkN5a1V1Ny1xYWdGaTJpVm9FMV82blpsX3kyR3pyNXJDWQ?oc=5",
+              "image": "https://www.newsinnews.net/news/thumbnail/202611/64481_74994_2855_v150.jpg",
+              "url": "https://www.newsinnews.net/news/articleView.html?idxno=64481"
+            },
+            {
+              "name": "뉴스홈(newshome)",
+              "title": "‘빵의 도시’ 넘어 겨울 체류형 관광객 유치 나선다",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5obVdCc0FTeWw0YjJhcWhkVlRIb3gtR0RnNlk2blhxRFZ4bVBqRXJadDJReHhzWlNwYV9lelU0TVhPZVZuazNjUzV6VUxrWWs4dXQ2OVgyQkNEWVRhLW5TckptVnhwaHdURnNIUWpB?oc=5",
+              "image": "https://cdn.news-home.co.kr/news/thumbnail/202611/80834_115170_430_v150.jpg",
+              "url": "https://www.news-home.co.kr/news/articleView.html?idxno=80834"
+            },
+            {
+              "name": "일간투데이",
+              "title": "대전시, 체류형 관광객 유치위한 홍보 마케팅 시동",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5dHI0TW54VUY1UXJqQmViZFJiNWxUcWRvNFVBOU96ZUtnaW1rbWk1NGVoVWQ0S1dwMkZJX0NXT0xSYXlXLUJ4N0ZXT3VGVFBzbnFVb0tSbWEtaHgyclNiMTl4bzlSUTFfdENF?oc=5",
+              "image": "https://cdn.dtoday.co.kr/news/thumbnail/202611/807104_680354_1925_v150.jpg",
+              "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807104"
+            },
+            {
+              "name": "헤럴드경제",
+              "title": "빵빵한 대전, ‘체류형 관광객’ 유치 마케팅 시동",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aQlVkQkF5amgyUm1NRzk5MldaWER2Zm14Z1FSbEJBUkN4WW9ocGMwRDUwdWMyRE9PTlRSYy1QaGowa1RyeU9CZ2FFeE16cWdSNjN4dm5B?oc=5",
+              "image": "https://wimg.heraldcorp.com/news/cms/2026/11/30/news-p.v1.20261130.71c067d1af2543c787eccd429ef91383_P1.jpg",
+              "url": "https://biz.heraldcorp.com/article/10953289"
+            },
+            {
+              "name": "뉴스충청인",
+              "title": "대전시, ‘겨울의 발견, 대전편’ 관광 캠페인…체류형 관광객 유치 본격화",
+              "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oYXljSmJtUTg4V0tvdVF1bmFjcGVYT1k0OWt2U0tZcGdBS3NRVXV5VVI2ekg0M0htOGdSekc5R2dab3NTOUE?oc=5",
+              "image": "https://www.cndnews.co.kr/data/cndnews_co_kr/mainimages/202611/2026113030479315.jpg",
+              "url": "http://www.cndnews.co.kr/464735"
+            }
+          ]
+        },
+        {
+          "headline": "CJ올리브영, ‘2026 올리브영 어워즈’ 공개∙∙∙12월 올영세일 실시",
+          "summary": "",
+          "source": "비즈트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ld3BvaXNjZ0R1YlJkUUpYTHg0aW1rRXRHVGk5QVFkdUVQVzBVX0ROUHFZZFpVN2I3S196cGdYLWhLMDdCVl9HQXB0S01melZUQi1Eb09oNGJNUE01NUp4SVpjZW8tNDJOZElmdjE0QlI?oc=5",
+          "original_title": "CJ올리브영, ‘2026 올리브영 어워즈’ 공개∙∙∙12월 올영세일 실시",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "비즈트리뷴",
+              "title": "CJ올리브영, ‘2026 올리브영 어워즈’ 공개∙∙∙12월 올영세일 실시",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ld3BvaXNjZ0R1YlJkUUpYTHg0aW1rRXRHVGk5QVFkdUVQVzBVX0ROUHFZZFpVN2I3S196cGdYLWhLMDdCVl9HQXB0S01melZUQi1Eb09oNGJNUE01NUp4SVpjZW8tNDJOZElmdjE0QlI?oc=5",
+              "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=363417"
+            },
+            {
+              "name": "미래경제",
+              "title": "CJ올리브영, '2026 올리브영 어워즈' 공개…올해 마지막 올영세일",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6T1ZwNlNZbTc1azlCWFhrZzlKWVNWVndaY2NRZThvTlUxcUhtTHRDNUxPdkM5UHZ4dEdRc1JkM1pUSjB5MW1zd1dqNUtOcG1RR3FaS3JOTE5GV2wwVFgwaTZ2QkxXdVVyOU9WaQ?oc=5",
+              "image": "https://www.mirae-biz.com/news/thumbnail/202611/113950_120052_5219_v150.jpg",
+              "url": "https://www.mirae-biz.com/news/articleView.html?idxno=113950"
+            },
+            {
+              "name": "마이데일리",
+              "title": "CJ올리브영, ‘2026 올리브영 어워즈’ 공개…12월 올영세일 돌입",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14Um9XRy1Id0VhRXpHZDlQVzV0cUFjVFY3Yi1tdFhvVlZ0VmdIYUN4YVdpZTljblZ1cW8xVnYzQWxtTVR3VUY4WkRkcHRfSGFza1l6Sm9xXzExQkpKLXNLRQ?oc=5",
+              "image": "https://img.mydaily.co.kr/photos/2026/11/29/2026112911385253415_x.png",
+              "url": "https://mydaily.co.kr/page/view/2026112911454933542"
+            },
+            {
+              "name": "보건신문",
+              "title": "올리브영 '2026 어워즈' 공개… 38개 부문 158개 상품 선정",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OTVRsY3lYZk5GR1Bnd0VHbnBGMnBaNTJmUExRWW5TSTNlYUN6cHpveXd2NUN0cndrNVNQcThrM0VYSnR0V1E4cF9zYno2cnpsenVOMFd1SDN0QnNOODBqQUp4cmQ?oc=5",
+              "image": "https://www.bokuennews.com/data/photos/cdn/20261148/art_1795917730.png",
+              "url": "https://www.bokuennews.com/news/article.html?no=287918"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "이재명 대통령 지지율 36.3% 최저치",
+          "summary": "연합뉴스에 따르면 이재명 대통령의 국정 지지율이 30일 공개된 여론조사에서 36.3%로 3주 만에 하락했다",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261130019351001",
+          "original_title": "李대통령 지지율 36.3％…민주, 31.8%로 4년 10개월만 최저치[리얼미터](종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "李대통령 지지율 36.3％…민주, 31.8%로 4년 10개월만 최저치[리얼미터](종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261130019351001",
+              "image": "https://img6.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112803170001300_P4.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "리얼미터 \"이 대통령 국정 지지율 36.3%…민주 31.8%·국힘 42.6% 오차 범위 밖\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zZkdjMU94cUE2dXQxT1dlLWc4bXIzbXI3ZWlxSWhJWVk2UXRKQU9zLUdrYWRFaFJzZHdUdV9wR09jM2ZYTFpQaDhQYkJ2VE1kWWdNRmxhZEQ1Q21FaWpiUXFDMHFCVEk?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR202611300901146L2_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR202611300901146L2"
+            },
+            {
+              "name": "경향신문",
+              "title": "민주당 지지율, 국힘에 10%포인트 뒤져…4년 10개월 만에 최저치",
+              "link": "https://www.khan.co.kr/article/202611300752001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/11/30/news-p.v1.20261130.50bc50c307cb42bc864807fca7e0c40c_P1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "김정은, 시진핑 초청에 중국 국빈 방문 예정",
+          "summary": "중국 관영 신화통신이 보도한 바에 따르면 북한 국무위원장 김정은이 시진핑 주석의 초청으로 중국을 국빈 방문한다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869504",
+          "original_title": "중국 \"김정은, 시진핑 초청으로 중국 국빈 방문 예정\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "중국 \"김정은, 시진핑 초청으로 중국 국빈 방문 예정\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869504",
+              "image": "https://img.sbs.co.kr/newimg/news/20261130/202245383_1280.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "中 \"김정은, 시진핑 초청으로 중국 국빈 방문 예정\"",
+              "link": "https://www.newsis.com/view/NISX20261130_0003888370",
+              "image": "https://img1.newsis.com/2026/11/29/NISI20261129_0002305456_web.jpg"
+            },
+            {
+              "name": "조선일보",
+              "title": "[속보] 신화통신 \"김정은, 중국 국빈 방문 예정\"",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3Y5U084UnZHR0RNN3VieldwR3ZoMy05RlRNbmdyVkt2aUNUdzAtaVUzeEdxT1FxdENwM3ViSXM3VjJNV0RpOG81MmNBQW1sRGM4bTJzR2FNalJmcHBvaHhQajVNcHJTTm5IcnF2V2tBYUxMTVhNZDJZZ1lGTXdTNURQWlhUYmUtdUFKS3RQQzRsaEVFOFVUY0FZRE9odw?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/KABIEFSOVRHXPC32CN2KR22R4A.jpg?auth=d3adedcc07a4864114cb280d1048c6ed1b1bd102022e9b06450fb217787dac08&width=1200&height=630&smart=true",
+              "url": "https://www.chosun.com/international/international_general/2026/11/30/COJFCMOGKFH6PF7J6SWTLJZGEM/"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "中 \"김정은, 시진핑 초청으로 중국 국빈 방문 예정\"",
+              "link": "https://www.yna.co.kr/view/AKR20261130054600083",
+              "image": "https://img0.yna.co.kr/photo/yna/YH/2026/06/10/PYH2026061002450004200_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "COP31 결렬돼도 기후 신호등은 켜진다",
+          "summary": "기후 신호등이 켜진 상황에서 COP31 회의가 결렬되었으나, 국제 기후 협력은 계속 진행되고 있다.",
+          "source": "기후에너지데이터뱅크",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpd3hyQTJJNG5sMHZyam5oOV9HUG85OExlZmRVQi1sM3hjR3hxNHhGa21JMTNudHc2ZU5FSVkyR0t3aExObkw1NFNaNjZLVGltaGxJX3FNNVh3YW5aUWc?oc=5",
+          "original_title": "COP31 결렬됐지만…빨간불 켜졌다고 길이 끝난 것은 아니다 [기후 신호등]",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "기후에너지데이터뱅크",
+              "title": "COP31 결렬됐지만…빨간불 켜졌다고 길이 끝난 것은 아니다 [기후 신호등]",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpd3hyQTJJNG5sMHZyam5oOV9HUG85OExlZmRVQi1sM3hjR3hxNHhGa21JMTNudHc2ZU5FSVkyR0t3aExObkw1NFNaNjZLVGltaGxJX3FNNVh3YW5aUWc?oc=5",
+              "image": "https://edata.ekn.kr/data/ekn/image/2026/11/29/ekn20261129000004.jpg",
+              "url": "https://edata.ekn.kr/article/view/ekn202611290003"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "빗썸, AI 투자정보 서비스 PC 확대",
+          "summary": "빗썸은 AI 기반 투자정보 서비스를 PC에서 제공하며 누적 이용자 수가 50만명을 돌파했다.",
+          "source": "디지털투데이",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xMHFoYVVlZlgwZG45R3JrWkNDN1dtSm1zbUQ2ekxMRXJsaUVRRjVIT2lpZExJUVppaVVxNDFsN3pncUt3ajdKd0Y5cWVKTUtiSGFucWZGOTBOZDFmUG9VenJ1em1GVjA1T1gtZVJuQmFMbkE?oc=5",
+          "original_title": "빗썸, AI 투자정보 서비스 PC로 확대...누적 이용자 50만명 돌파",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "디지털투데이",
+              "title": "빗썸, AI 투자정보 서비스 PC로 확대...누적 이용자 50만명 돌파",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xMHFoYVVlZlgwZG45R3JrWkNDN1dtSm1zbUQ2ekxMRXJsaUVRRjVIT2lpZExJUVppaVVxNDFsN3pncUt3ajdKd0Y5cWVKTUtiSGFucWZGOTBOZDFmUG9VenJ1em1GVjA1T1gtZVJuQmFMbkE?oc=5",
+              "image": "https://cdn.digitaltoday.co.kr/news/photo/202611/719059_666283_5343.jpg",
+              "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719059"
+            },
+            {
+              "name": "와이드경제",
+              "title": "빗썸, AI 투자정보 서비스 PC로 확대…정보 접근성 강화",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9naG5Ib1VaLXZzMWRRc2lMQm9NRXBQV2Z5R2RqSWxxQndqTkh0X2pTSDctZVVmTFZKRzY0VFh5aC1LYnhJZDZfak5STTEzTm5JellnMnNLc0VCc3JGYnloQ2U3Y0xhUmMwa3ZmQw?oc=5",
+              "image": "https://cdn.widedaily.com/news/thumbnail/202611/305069_312466_579_v150.jpg",
+              "url": "https://www.widedaily.com/news/articleView.html?idxno=305069"
+            },
+            {
+              "name": "위키리크스한국",
+              "title": "빗썸, AI 투자정보 서비스 본격화…거래 플랫폼 경쟁력 강화",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yY2ZiTlVWbzZNa1dOZXhoSFRxN3hRbGpYdXMtclcyQnpxWDJPUklzYkFyaE9VUDVRelJiY2IwLUtmNDJ6WWdzNHgxWkNocE5RNUhtbTMxUzUtSUNMeHdTQXhBSlp2VWRVNFJCeW9hbXE?oc=5",
+              "image": "https://www.wikileaks-kr.org/news/thumbnail/202611/195469_214443_347_v150.jpg",
+              "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195469"
+            },
+            {
+              "name": "블루밍비트",
+              "title": "빗썸, AI 투자정보 서비스 PC 버전 출시…이용자 접근성 강화",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fVXZsZWxXaXhZWHFMRzA4NkRyMHRiT2R3THVuVXdNZzF6djFoUVFqb0xPRXUwc3JKLUtzTXRvUGJBaFVmdmgzQm5MbmpRZUJm?oc=5",
+              "image": "https://media.bloomingbit.io/news/27dfb938-c0c7-40fa-a269-7a5d736e8d00.webp",
+              "url": "https://bloomingbit.io/feed/news/125480"
+            },
+            {
+              "name": "뉴시스",
+              "title": "빗썸, AI 투자정보 서비스 PC로 확대…투자자 정보 접근성 강화",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KdEo0VDhDdUllY1NSUUJpOTRlbE02dW5sUUsxVFc2RHpBNElFNU1ZZGhxLTlhTXZNTDBBaXR3cVJ1ZW1EQ21OSzU4Z2hSMnllekRTaUUwdkd0RUg3TVRlWWJtbFdiU3ExNVM0SjRIMXFPOHBSbHRKYtIBeEFVX3lxTE1KdEo0VDhDdUllY1NSUUJpOTRlbE02dW5sUUsxVFc2RHpBNElFNU1ZZGhxLTlhTXZNTDBBaXR3cVJ1ZW1EQ21OSzU4Z2hSMnllekRTaUUwdkd0RUg3TVRlWWJtbFdiU3ExNVM0SjRIMXFPOHBSbHRKYg?oc=5",
+              "image": "https://img1.newsis.com/2024/10/30/NISI20241030_0001690190_web.jpg",
+              "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261130_0003888214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "[박스오피스] 김윤석·구교환 '폭설' 2주 연속 주말 1위…누적 관객 80만명",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261130037300005",
+          "original_title": "[박스오피스] 김윤석·구교환 '폭설' 2주 연속 주말 1위…누적 관객 80만명",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "[박스오피스] 김윤석·구교환 '폭설' 2주 연속 주말 1위…누적 관객 80만명",
+              "link": "https://www.yna.co.kr/view/AKR20261130037300005",
+              "image": "https://img4.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130037300005_01_i_P4.jpg"
+            },
+            {
+              "name": "데일리안",
+              "title": "김윤석·구교환 '폭설' 2주 연속 주말 1위…누적 80만 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LUE11LWU3cFNacWNnWjRXdG84dEpVXzYtVThrT2dxNWxaU0tGLUZ3VUdYUXZIeDl3dkNJZUNwVGtxd2ZNLU1GUEk3Z2hLUUJRTzdr?oc=5",
+              "image": "https://cdnimage.dailian.co.kr/news/202611/news_1795997176992_1721075_m_1.jpg",
+              "url": "https://m.dailian.co.kr/news/view/1721075"
+            },
+            {
+              "name": "싱글리스트",
+              "title": "김윤석X구교환 '폭설', 주말 박스오피스 1위…누적 관객 80만 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XQXdVeHg5OV9Edm9hbTZHVnhlUG5NM2tnX0xfdmFHRTFkYVhRQllJaVR5SDNmRC12aWwtRzJscmw5c3lLY3ZuTVIwU1c2QmZHR2NYM3JtMWU0SVlBSXJEY3RyWk5nZw?oc=5",
+              "image": "https://cdn.slist.kr/news/thumbnail/202611/785707_1199368_5932_v150.jpg",
+              "url": "https://www.slist.kr/news/articleView.html?idxno=785707"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "신생팀 SOOP, 감격의 '창단 첫 승'",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868983",
+          "original_title": "신생팀 SOOP, 감격의 '창단 첫 승'",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "신생팀 SOOP, 감격의 '창단 첫 승'",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868983",
+              "image": "https://img.sbs.co.kr/newimg/news/20261130/202245425_1280.jpg"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "[AI그래픽] 29일 KOVO 광주 SOOP-도로공사전, '7연패 탈출'SOOP 창단 첫 승리",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXYlNfUlhBUXVWeWg0Y0dpeEFtcWZfRm51RnEwVGlkUTNocUIzdzUtRGdST0VfYy12VVR2WUNoVm9vWE1GYUZ1d0U5enVkV25sV2lOdG0wSWpJRFZ3?oc=5",
+              "image": "https://img.newspim.com/news/2026/11/29/2611291806421450_708_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261129000144"
+            },
+            {
+              "name": "뉴시스",
+              "title": "여자배구 신생팀 SOOP, 도로공사 7연승 저지하고 창단 첫 승(종합)",
+              "link": "https://www.newsis.com/view/NISX20261129_0003887757",
+              "image": "https://img1.newsis.com/2026/11/29/NISI20261129_0002305454_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "여자배구 막내 SOOP, 도로공사 제물로 7연패 끊고 창단 첫 승(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261129043051007",
+              "image": "https://img1.yna.co.kr/etc/inner/KR/2026/11/29/AKR20261129043051007_02_i_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "셀틱 양현준 인종차별 피해…'눈 찢기' 상대 관중 체포",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261130_0003887962",
+          "original_title": "셀틱 양현준 인종차별 피해…'눈 찢기' 상대 관중 체포",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "셀틱 양현준 인종차별 피해…'눈 찢기' 상대 관중 체포",
+              "link": "https://www.newsis.com/view/NISX20261130_0003887962",
+              "image": "https://img1.newsis.com/2026/05/10/NISI20260510_0001243036_web.jpg"
+            },
+            {
+              "name": "머니투데이",
+              "title": "손흥민·이강인 이어 양현준도 당했다…'눈 찢기' 인종차별 피해",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01Y2pfdXVHenpsd1NITXVNN2ZZeVJFdHhDQW5DbWJqUWt3V29EQ1prRWN1dzNmOEZhZ2o1S2duOS1pdXlGS09OaVFWeGl5M1ZvbW5JdEUyajdaNkNHOGN2d3h1VFFvWEF50gFuQVVfeXFMTnVuZ3hwalJIeFlPVG9KVW1TWHBpOXB2OVBfeDVZSUxHUGRKUlR0YjJkUXBRNkxLd3NzbElscnpnTWF0eGRTRnBsODlRNkx3RDRZZFgxc2xSVnl4d1R4aDlrNHRGdlZ6UjdzaFA2TVE?oc=5",
+              "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/11/2026113007541017628_1.jpg",
+              "url": "https://www.mt.co.kr/world/2026/11/30/2026113007541017628"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "셀틱 양현준, 경기 중 인종차별 피해…2호 도움에도 팀은 역전패",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869194",
+              "image": "https://img.sbs.co.kr/newimg/news/20261130/202245442_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "셀틱 양현준, 리그 첫 도움 기록한 경기서 인종차별 피해",
+              "link": "https://www.yna.co.kr/view/AKR20261130014900007",
+              "image": "https://img1.yna.co.kr/photo/ap/2025/11/28/PAP20251128052801009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "rule",
+    "title": "비아리츠 해변에서 발견한 샤넬 2026/27 크루즈 컬렉션",
+    "tagline": "W Korea 최신 기사",
+    "description": "",
+    "items": [],
+    "tips": [],
+    "weather_tip": "",
+    "weather": {
+      "city": "서울",
+      "t_max": 14,
+      "t_min": 3,
+      "rain_pct": 2,
+      "sky": "구름 조금",
+      "display": "서울 3~14°C · 구름 조금 · 강수 2%"
+    },
+    "articles": [
+      {
+        "title": "비아리츠 해변에서 발견한 샤넬 2026/27 크루즈 컬렉션",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/11/29/%eb%b9%84%ec%95%84%eb%a6%ac%ec%b8%a0-%ed%95%b4%eb%b3%80%ec%97%90%ec%84%9c-%eb%b0%9c%ea%b2%ac%ed%95%9c-%ec%83%a4%eb%84%ac-2026-27-%ed%81%ac%eb%a3%a8%ec%a6%88-%ec%bb%ac%eb%a0%89%ec%85%98/",
+        "image": "https://www.wkorea.com/wp_data/w/2026/11/style_6b099c200cc7b-scaled-1920x1080.jpg?x=2560&y=1439&ver=1.2.12",
+        "url": "https://www.wkorea.com/2026/11/29/%EB%B9%84%EC%95%84%EB%A6%AC%EC%B8%A0-%ED%95%B4%EB%B3%80%EC%97%90%EC%84%9C-%EB%B0%9C%EA%B2%AC%ED%95%9C-%EC%83%A4%EB%84%AC-2026-27-%ED%81%AC%EB%A3%A8%EC%A6%88-%EC%BB%AC%EB%A0%89%EC%85%98/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "서두르지 말되, 쉬지도 말라.",
+    "author": "괴테",
+    "work": ""
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새벽 빛에 길을 찾아, 활짝 웃는다."
+      },
+      {
+        "animal": "소",
+        "text": "따뜻한 차 한 잔, 오늘도 상쾌히."
+      },
+      {
+        "animal": "호랑이",
+        "text": "용기 있는 발걸음, 새로운 도전."
+      },
+      {
+        "animal": "토끼",
+        "text": "가벼운 발로, 웃음이 넘친다."
+      },
+      {
+        "animal": "용",
+        "text": "불꽃 같은 열정, 오늘을 가득 채워."
+      },
+      {
+        "animal": "뱀",
+        "text": "유연한 길동무, 부드럽게 흐른다."
+      },
+      {
+        "animal": "말",
+        "text": "바람을 가르며, 자유로운 시간."
+      },
+      {
+        "animal": "양",
+        "text": "따스한 햇살에, 평온을 찾는다."
+      },
+      {
+        "animal": "원숭이",
+        "text": "재치 넘치는 아이디어, 오늘 펼쳐진다."
+      },
+      {
+        "animal": "닭",
+        "text": "새벽을 깨우는 깜빡임, 활력 충전."
+      },
+      {
+        "animal": "개",
+        "text": "맹세 같은 충성, 하루를 지켜준다."
+      },
+      {
+        "animal": "돼지",
+        "text": "달콤한 꿈을 품고, 오늘을 마무리."
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
