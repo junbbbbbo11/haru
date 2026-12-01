@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-01",
+  "weekday": "화요일",
+  "vol": 50,
+  "generated_at": "2026-12-01T18:19:53+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5284.58,
+      "change": 63.41,
+      "change_pct": 1.21,
+      "direction": "up",
+      "display": "5,284.58",
+      "change_display": "▲ 1.21%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1325.8,
+      "change": -5.7,
+      "change_pct": -0.43,
+      "direction": "down",
+      "display": "1,325.8원",
+      "change_display": "▼ 0.43%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 81630000.0,
+      "change": 1395000.0,
+      "change_pct": 1.74,
+      "direction": "up",
+      "display": "8,163만원",
+      "change_display": "▲ 1.74%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 12,
+    "t_min": 3,
+    "rain_pct": 0,
+    "sky": "대체로 맑음",
+    "display": "서울 3~12°C · 대체로 맑음 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "AI정책",
+      "headline": "모두의 AI 15일 정식 출시",
+      "summary": "정부가 전 국민을 대상으로 한 AI 서비스 '모두의 AI'를 15일 정식 출시한다. 서비스는 무료로 제공된다.",
+      "source": "뉴스21 통신",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91LW5vMHhqUmpTMFJ3aHFmVWVnMnE5M0tjTDhDWWV0OUVEbE56WTE1UWRFNUhPWTJtNTBqU3RwUWg2ZGFfbTZ4aUZsZXpZVUNHSlk3QlNn?oc=5",
+      "original_title": "정부, 전 국민 무료 AI 서비스 ‘모두의 AI’ 오는 15일 정식 출시",
+      "sources": [
+        {
+          "name": "뉴스21 통신",
+          "title": "정부, 전 국민 무료 AI 서비스 ‘모두의 AI’ 오는 15일 정식 출시",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91LW5vMHhqUmpTMFJ3aHFmVWVnMnE5M0tjTDhDWWV0OUVEbE56WTE1UWRFNUhPWTJtNTBqU3RwUWg2ZGFfbTZ4aUZsZXpZVUNHSlk3QlNn?oc=5",
+          "image": "https://www.news21tongsin.co.kr/data/cheditor4/2612/eed0bf9f65f698637faaf9680b735144f3ff0fba.jpg",
+          "url": "https://www.news21tongsin.co.kr/news/311747"
+        },
+        {
+          "name": "공감신문",
+          "title": "국가대표 AI '모두의 AI' 15일 정식 출시… 전 국민 무료",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CdmRfVUJqb3VscVBLbTQtd0xhT19KYmMxQUFVRms2T2I4REdBTG5PaWlMbF9iT1BiUzJoSTl4VURPaVlHcGktSTdOMzRDYTlvWk5UOGFsbXRMZmtqMmtCZExLOG12U0Rn?oc=5",
+          "image": "https://cdn.gokorea.kr/news/thumbnail/202612/887776_165479_4458_v150.jpg",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=887776"
+        },
+        {
+          "name": "매일일보",
+          "title": "전 국민 무료 ‘모두의 AI’ 15일 출시…정부 “유료 AI 90% 수준”",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pSklPbGJTVTVOVXh1TnBhbFBIOHhjZHJ4Y21NSkpYM3F5M3pYbHk2c2NLTmlyc1VaU29WclpRZlBZZ2FvTmZEdjlHQmcxN2xiR0lXQnlUTVRVSG9OYWNNaWxXTXQ?oc=5",
+          "image": "https://cdn.m-i.kr/news/photo/202612/2025801_2026739_250.jpg",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2025801"
+        },
+        {
+          "name": "뉴스;트리",
+          "title": "‘모두의 AI’ 15일 나온다…전국민 무료 AI시대 열리나?",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpVUZVZEFfSUZpYlFfazE2U0dVeklqZDRMRzJyWW9HNTR2RHI2NHlqN2pIQWlyWm1Hb21LSjlTVWEyNnNteGdhNTk0aVd4VkNrZklzeTQ3dG9NOTU5cXVIWkFR?oc=5",
+          "url": "https://www.newstree.kr/article/view/ntr202612010017"
+        },
+        {
+          "name": "이뉴스투데이",
+          "title": "‘모두의 AI’ 15일 나온다···李 대통령, 데이터 배당·바우처 경쟁 제안",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ScUotME5QWVlDMHlzYXozLXVOTkJNMjdyM3RVcm5oUkx5NVJLanhEQ0ZWZ0c1R3d5SFIzUHFiTnRsemx3MzdJR1c0UERfX3BlbHlLbG1OOXRrTktwa1lQRlh6Yl8tNWR4NklqSGotVlZpZ9IBdEFVX3lxTE1XV1V3MWNua0hndFBUeXY3X29iRkJLbm9WWnNOWUh4RG5GTGw3SlJGcFNQMEsweGF1djRORVZwMVNfaUU2Y0FxcUc4c09UdWxkZl9lek1qS0ZMWG9kVHhsbVNpdW1PQTFEQUNObGRVTGJrMEtY?oc=5",
+          "image": "https://cdn.enewstoday.co.kr/news/thumbnail/202612/2499348_1347166_2948_v150.jpg",
+          "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2499348"
+        }
+      ]
+    },
+    {
+      "kicker": "스타벅스",
+      "headline": "스타벅스 헬로키티 컵 2종 출시",
+      "summary": "스타벅스가 헬로키티 리유저블 컵 두 종류를 출시했다. 이벤트 기간과 대상 음료는 지정된다.",
+      "source": "금강일보",
+      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
+      "original_title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는?",
+      "sources": [
+        {
+          "name": "금강일보",
+          "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는?",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
+          "image": "https://cdn.ggilbo.com/news/photo/202611/1196535_1049969_5618.jpg"
+        },
+        {
+          "name": "브릿지경제",
+          "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 통했다",
+          "link": "https://www.viva100.com/article/20261201500454",
+          "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/11/27/.cache/512/20261127500821.jpg?v=20261201183738"
+        },
+        {
+          "name": "www.diarypoint.com",
+          "title": "스타벅스 헬로키티 컵 2차, 12월 7~10일 매일 오후 2시부터",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QeDRTM1ZmUU8yZGZCUmVXUVBGTFFTLXpyOXJzNEJ6NDA4eUtub0NQZE01b2Y0amNBSVM1djktSWYzZFV5dXJDTWNyS1o0eDFCWDA4ZXIzSjJPbzZVRW9xS2pVWmpEN1JUNlln?oc=5",
+          "image": "https://www.diarypoint.com/media/803e9d8a-1df7-4ade-bf81-247cea33a5a9.jpg",
+          "url": "https://www.diarypoint.com/news/articleView.html?idxno=7783"
+        }
+      ]
+    },
+    {
+      "kicker": "드라마",
+      "headline": "박보경 '대시' 캐스팅 확정",
+      "summary": "W컨셉이 발표한 '대시' 드라마에 박보경이 출연하기로 확정됐다. 다른 주요 출연진과 함께 제작된다.",
+      "source": "YTN",
+      "link": "https://www.ytn.co.kr/_ln/0117_202611301028240783",
+      "original_title": "'대시', 신혜선·김준한·박보경 캐스팅 확정…미스터리 서스펜스 예고",
+      "sources": [
+        {
+          "name": "YTN",
+          "title": "'대시', 신혜선·김준한·박보경 캐스팅 확정…미스터리 서스펜스 예고",
+          "link": "https://www.ytn.co.kr/_ln/0117_202611301028240783",
+          "image": "https://image.ytn.co.kr/general/jpg/2026/1130/202611301028240783_t.jpg"
+        },
+        {
+          "name": "조선일보",
+          "title": "'6살차' 신혜선·김준한, 부부된다..'진선규♥' 박보경까지 '대시' 라인업 확정[공식]",
+          "link": "https://www.chosun.com/entertainments/broadcast/2026/12/01/HE2TOOLFHA3DCYRRMVSGIMLGHE/",
+          "image": "https://www.chosun.com/resizer/v2/GQZTKNBQHE2TCMBVGM2TENTFME.jpg?auth=3b21e70838f46d56b39d51c4fb390ebc299f8ab9aa16504fe730e9e88bea08c7&width=650&height=341&smart=true"
+        },
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "title": "신혜선·김준한·박보경 ‘대시’ 출연…내년 2월 방송",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yN09Lelp0bDA4bF83dWpIY2RGdlBwUTRPbUFfcEFqSFdDWHE0T0d2S3hsNFhBNVRYWFh2QlAwdkpMTkNILU9yNW9FSFU4WFJlcUtF?oc=5",
+          "url": "https://twaslnews1.twaslnews.com/8595714/"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "유진證, 다올證 인수… 2년 내 합병도 추진",
+          "summary": "",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/stock/12223083",
+          "original_title": "유진證, 다올證 인수… 2년 내 합병도 추진",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "유진證, 다올證 인수… 2년 내 합병도 추진",
+              "link": "https://www.mk.co.kr/news/stock/12223083",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/02/20261202_01110121000002_L00.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "유진증권, 다올증권 3천억원에 경영권 인수…2년내 합병 추진(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261201152151008",
+              "image": "https://img6.yna.co.kr/photo/cms/2026/12/01/43/PCM20261201000043990_P4.jpg"
+            },
+            {
+              "name": "인베스트조선",
+              "title": "유진투자증권, 다올證 지분 52% 3000억에 인수…\"합병 추진 계획\"",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTUZTTjh6Ri02QWtPd3gwYzhQS3ozSzZwYU4zMzhNVXdYdHRHWEVQZHRfREdFNldlSHRrM2V0UXVqUEJWb1JyRGVZVzNUUFVVeUNrN1BJVWJZQ19LSlJWYUpSb1Y2cTRhdHAxRHF1NllaNGxwa3gwWlFvaDFDZmxiOEVlVQ?oc=5",
+              "image": "https://img.investchosun.com/site/data/img_dir/2026/12/01/2026120180182_0.png",
+              "url": "https://www.investchosun.com/site/data/html_dir/2026/12/01/2026120180183.html"
+            }
+          ]
+        },
+        {
+          "headline": "11월 수출 1216억弗 최대… 반도체 비중 첫 50% 돌파",
+          "summary": "",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12223034",
+          "original_title": "11월 수출 1216억弗 최대… 반도체 비중 첫 50% 돌파",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "11월 수출 1216억弗 최대… 반도체 비중 첫 50% 돌파",
+              "link": "https://www.mk.co.kr/news/economy/12223034",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/02/20261202_01110110000007_S00.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "반도체가 수출 절반 넘었다…11월 수출 1216억달러 ‘역대 최대’",
+              "link": "https://www.donga.com/news/Economy/article/all/20261201/135122339/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/01/135123163.1.jpg"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "11월 수출 1216억달러로 또 역대 최대…올해 누적 1조 518억달러",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53cFJCWnQzeS1MWWdPQ3dZQmpVaU13YzlobkdqTWV1bktqNWFEaFhNZnZDTHhtRzNYSWVrQ25NX3o1Z2lIZjU1S0tPeEU0U0dOTVFiN0FKeF96c3pHNlE2WDdrUzBYdw?oc=5",
+              "image": "https://news.kbs.co.kr/data/news/title_image/newsmp4/news12/2026/12/01/150_8726997.jpg",
+              "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726997"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "29CM ‘이구키즈’ 거래액 3배 급증…2030 여성 지갑 열었다",
+          "summary": "",
+          "source": "한국섬유신문",
+          "link": "http://www.ktnews.com/news/articleView.html?idxno=150570",
+          "original_title": "29CM ‘이구키즈’ 거래액 3배 급증…2030 여성 지갑 열었다",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "한국섬유신문",
+              "title": "29CM ‘이구키즈’ 거래액 3배 급증…2030 여성 지갑 열었다",
+              "link": "http://www.ktnews.com/news/articleView.html?idxno=150570",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/150570_134373_5917_v150.jpg"
+            },
+            {
+              "name": "서울경제",
+              "title": "키즈 패션에 눈뜬 2030 여성…29CM 거래액 3배↑",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iTF9VVUlIOGlXbGR2akVqZVRiMGdHYmNpcC1YRUVpOUhYOGQ3UkNlcnNYQVJVLXFEY2ExN1Rzbjk3ZmtKQVdsLTByRmNBT2JOTXfSAVNBVV95cUxPMHlOZ3NsR0podzJpalNYVEJNVk03U3p1Xy1nTTd1NnVhbkplZ3RjY2cxM1BRQ2ZNZmhpaHl2Z0JlM2kyRnlaN0lpVmdwQ2tnS3o5aw?oc=5",
+              "image": "https://wimg.sedaily.com/news/cms/2026/12/01/news-p.v1.20261201.bd44a7712e9443ae99f0d283391f239e_Z1.jpg",
+              "url": "https://www.sedaily.com/article/20121093"
+            },
+            {
+              "name": "이데일리",
+              "title": "“엄마도 이모도 지갑 열었다”…29CM, 키즈 거래액 3배 ‘껑충’",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2VRUE03WlFCNTRUc1RHMDU0V3JRa3hGR3lPbHI3X3l5TlhfYUxKaGZZZDVvTW9rN29yM3FON0JNT2UtZ09UMWtTcG9qaURZdzB3RzBybjlwbVM2aHlYdFhiekc3eWRtRFA5UHVDRnJ6TVdJTjdEU2l1cjVWVTFSRQ?oc=5",
+              "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26120100481.jpg",
+              "url": "https://www.edaily.co.kr/News/Read?newsId=02161526645674256&mediaCodeNo=257"
+            },
+            {
+              "name": "패션비즈",
+              "title": "2030 여성 지갑 열었다… 29CM, ‘이구키즈’ 거래액 3배 껑충",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yWjJSMTJaZVZhclRWTUlmVExaNUNZdVpJSTNzeEtNY3ZKenpXSW05VDhPejEyelN1dExSU2dEeHc5Yi13b2tvOUhodkhLNUpj?oc=5",
+              "image": "https://www.fashionbiz.co.kr/images/articleImg/mainImg/1796083735768-[29CM%20%EC%82%AC%EC%A7%84%EC%9E%90%EB%A3%8C]%20%EC%9D%B4%EA%B5%AC%ED%82%A4%EC%A6%88%20%EC%84%B1%EC%88%98%EC%A0%90%EC%97%90%EC%84%9C%20%EC%87%BC%ED%95%91%ED%95%98%EB%8A%94%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B4%80%EA%B4%91%EA%B0%9D%20(1).jpg",
+              "url": "https://fashionbiz.co.kr/article/231488"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "봉산탈춤부터 K-뷰티까지…프랑스 한국문화 체험 강좌",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02Ry15WWtRWDBOZExmYVNud0ZNSENxajNuek9Xb3B4ZzB0eWNvUFJEei1vUXBfRGFxcDlPbnBPZzBYZnVCNGdQRG96cE1rZi1WVzNjLWxjd3ZrNGhJcF94edIBeEFVX3lxTE4wOXlUSVF0OG1sYjhIVVprN3hnNGM0UWZ3M0VGTHRWdDNKMlU4REd1WnhPemg0WF9rOUN2U255VllsNTI4WFpRYS1ITDdyWEZfNHV5YmZJV0NVUWlnVzFOcnJQX05ScjlyYXkxc2VaQ1hSSTZtd2xZTg?oc=5",
+          "original_title": "봉산탈춤부터 K-뷰티까지…프랑스 한국문화 체험 강좌",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "봉산탈춤부터 K-뷰티까지…프랑스 한국문화 체험 강좌",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02Ry15WWtRWDBOZExmYVNud0ZNSENxajNuek9Xb3B4ZzB0eWNvUFJEei1vUXBfRGFxcDlPbnBPZzBYZnVCNGdQRG96cE1rZi1WVzNjLWxjd3ZrNGhJcF94edIBeEFVX3lxTE4wOXlUSVF0OG1sYjhIVVprN3hnNGM0UWZ3M0VGTHRWdDNKMlU4REd1WnhPemg0WF9rOUN2U255VllsNTI4WFpRYS1ITDdyWEZfNHV5YmZJV0NVUWlnVzFOcnJQX05ScjlyYXkxc2VaQ1hSSTZtd2xZTg?oc=5",
+              "image": "https://img1.newsis.com/2026/12/01/NISI20261201_0002307151_web.jpg",
+              "url": "https://www.newsis.com/view/NISX20261201_0003890549"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "탈춤부터 K-뷰티까지…프랑스 세종문화아카데미서 한국문화 보급",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4za3dZZzcybk1XUGQza3R1ajNzRWtXYjV3VnkxckdraTVrZXBYY1Q5SGRDVzdZeHZVdHQwenNPalNCSDRBeW5KVkhtMHBJOHJHX2NqdThtS191OVYtVjRWcdIBYEFVX3lxTE4za3dZZzcybk1XUGQza3R1ajNzRWtXYjV3VnkxckdraTVrZXBYY1Q5SGRDVzdZeHZVdHQwenNPalNCSDRBeW5KVkhtMHBJOHJHX2NqdThtS191OVYtVjRWcQ?oc=5",
+              "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201113300371_01_i_P4.jpg",
+              "url": "https://www.yna.co.kr/amp/view/AKR20261201113300371"
+            },
+            {
+              "name": "매일경제 마켓",
+              "title": "탈춤부터 K-뷰티까지…프랑스 세종문화아카데미서 한국문화 보급",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIbFFhcnpNdHVHbW5tSHM2X2pGVFRXRFdQREFReHRhYjZmR2VVTGFtdlZ5V2NKLWVKV0w2bi1CV2owamdxYlJkanRyMlpwU2Qydmc?oc=5",
+              "image": "https://stock.mk.co.kr/photos/20261201/AKR20261201113300371_01_i_P4.jpg",
+              "url": "https://stock.mk.co.kr/news/view/1209007"
+            },
+            {
+              "name": "K스피릿",
+              "title": "봉산탈춤부터 K-뷰티까지…프랑스에 한국문화 매력 전하다",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rd1p0UUhlSXdwTE9PTG51RFpXeE45Vkg5MmdnLUo2dmVpTTRWbVBzTVRFWURmdDFhSDRYYlJCRjg3SFc1R3I4eVVIOGlGc0I5YXNvYkhqLW1GLXludjdhOTcyUGNGcmxrc1BsbzQ4ONIBc0FVX3lxTE8tbEcya3NYWFA3cmVqSi1yNnJoUC1idG1QbXFXVldEeUlVZXc5TW10U0xIYjV3cmtFdHFBZ0s1MDlINkFrMTNvMVdGelN6YXBTYlNEVHF0M0lSTk1vV25vTTk4cWxzM01UanhYcTRIdEFTbm8?oc=5",
+              "image": "https://cdn.ikoreanspirit.com/news/photo/202612/88552_114726_4711.jpg",
+              "url": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88552"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "W컨셉, 한남동 웰니스랩 개장",
+          "summary": "한남동에 W컨셉이 웰니스 전문관 ‘W웰니스랩’을 론칭하고 팝업·클래스를 운영했다.",
+          "source": "바이라인네트워크",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpWlBTZ0h4bkZlZVpXUTVjbDhGc2lQcm1rakZqbjFWQTFXMndqeVBQaE9mZTBTOUxnYXF5cjJ0UGRhc2RZMnJZa3hYWGk4ZTdxRVJfcg?oc=5",
+          "original_title": "W컨셉, 웰니스 전문관 ‘W웰니스랩’ 출시…한남동서 팝업·클래스 운영",
+          "coverage": 12,
+          "sources": [
+            {
+              "name": "바이라인네트워크",
+              "title": "W컨셉, 웰니스 전문관 ‘W웰니스랩’ 출시…한남동서 팝업·클래스 운영",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpWlBTZ0h4bkZlZVpXUTVjbDhGc2lQcm1rakZqbjFWQTFXMndqeVBQaE9mZTBTOUxnYXF5cjJ0UGRhc2RZMnJZa3hYWGk4ZTdxRVJfcg?oc=5",
+              "image": "https://cdn.byline.network/wp-content/uploads/2026/12/20261201_wconcept.jpg",
+              "url": "https://byline.network/2026/12/01_4928712/"
+            },
+            {
+              "name": "스타뉴스",
+              "title": "W컨셉, 웰니스 큐레이션 'W웰니스랩' 론칭…",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wUmJrSFFWUzF2eHpuTDdKV1hCQzUyWVJOTkpoMl9sZ28ySmNCM215Vk1ydHZnTC1McFpobjJEUnZRM25oWG56cTNybHQyNDgxaVRTLXVGY29NNHlpbHpMTTJ1NHg4VW1VdWFQOFhaZGdkNTJwYnFMZFg1bmlvcHc?oc=5",
+              "image": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high,sharpen=2/21/2026/12/2026120113505762631_1.jpg",
+              "url": "https://www.starnewskorea.com/business-life/2026/12/01/2026120113505762631"
+            },
+            {
+              "name": "전자신문",
+              "title": "W컨셉, 수면·멘탈 아우르는 웰니스 전문관 'W웰니스랩' 론칭",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZaHhJcE1BVWlrQ0x1MGNXUG5MWEEtS0VFVEtnbTU0WXJ5SEFnVEhGZFFKMEdrVUNXakZWN2dTZzlibEQtaDBzS0Nfbmh2UQ?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.b312a4e1edcf48d0b758157f299829ea_P1.jpg",
+              "url": "https://www.etnews.com/20261201000100"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "W컨셉, 웰니스 전문 'W웰니스랩' 개설…운동·수면·콘텐츠 소개",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fNzVlVGcyZTFnb0FDNE5NT1JBU2lLV21HWk93UDU2T1JpYVdmaHRUSmdBQTBNcDJXNkVSY2F4cWczeEVjVmR0N01BaGVNbVJ6c1FjV1JhbFA5aFnSAWBBVV95cUxNNGZ0SE5NajVJeVpBUWlQM2M3UGNoSF9uaV9NQUVzVU5zUlJTeEtIV1Y3NXFONkRBdm5PWWxwTXNtWnZqMTdaWHRIdjV0LVBTbXhLY1ZWWXRraTRZZEdWVmk?oc=5",
+              "image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201040600030_01_i_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261201040600030"
+            },
+            {
+              "name": "한경매거진",
+              "title": "W컨셉, 휴식·건강에 힘준다…‘W웰니스랩’ 론칭",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHVVZyNlRwNTNUUUw1bkhzVmNUQjJhcld6dC1EOEE5ZmY2WFFibTZGMWJLVFNYQU91LVR2TUJhYWlabjlaMXJkQ214a0RLa0E2OXpLQmlsd0tzX3JLLVpoNVg5U1FEbnJGZTdBSw?oc=5",
+              "image": "https://img.hankyung.com/photo/202612/AD.46597631.1.jpg",
+              "url": "https://magazine.hankyung.com/business/article/202612010994b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "오세훈 한강버스 허위공표 불송치 결정",
+          "summary": "경찰은 오세훈 서울시장이 한강버스 사업과 관련해 허위사실을 공표했다는 의혹을 수사한 뒤 사건을 불송치했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261201057751004",
+          "original_title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 불송치 결정(종합)",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 불송치 결정(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261201057751004",
+              "image": "https://img3.yna.co.kr/photo/yna/YH/2026/11/24/PYH2026112413170001300_P4.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "경찰, 오세훈 ‘한강버스 허위사실 공표’ 불송치···박주민 “봐주기 결정문”",
+              "link": "https://www.khan.co.kr/article/202612011725001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/01/news-p.v1.20261015.801ab86157694cbfbdc0ecc3b5a20c65_P1.jpeg"
+            },
+            {
+              "name": "동아일보",
+              "title": "경찰 ‘한강버스 허위공표 의혹’ 오세훈 불송치…박주민 “봐주기” 반발",
+              "link": "https://www.donga.com/news/Politics/article/all/20261201/135123469/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/01/135123475.1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "시진핑, 베이징에서 김정은 환영식 개최",
+          "summary": "시진핑 중국 국가주석은 1일 오후 베이징 인민대회당에서 김정은 북한 국무위원장의 국빈 방문을 환영했다",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872598",
+          "original_title": "시진핑, 베이징 인민대회당서 김정은 환영식 개최",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "시진핑, 베이징 인민대회당서 김정은 환영식 개최",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872598",
+              "image": "https://img.sbs.co.kr/newimg/news/20261201/202245891_1280.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "[속보]시진핑-김정은, 베이징 인민대회당서 환영식 후 회담 시작",
+              "link": "https://www.newsis.com/view/NISX20261201_0003891314",
+              "image": "https://img1.newsis.com/2020/12/11/NISI20201211_0000654239_web.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "[속보] 시진핑, 베이징 인민대회당서 김정은 국빈 방중 환영식 개최",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UbHJFV1F4ZjFJY1ZETEdEenYzcHpnckhkUHJLams3cXV5Y0dxeHo1T0JYZ2F0UTBic3RGSUtraWpnSnFKbDdJU1oyNUc4ZklMeUpRYlZUYkVSYy1LUnQ5bUZyZ180VnNrNkJiaHBmcDhad3dM0gF0QVVfeXFMUDhQQXQyc2w5cFYySmRyWUVXTnJEMTZWR0VkUW9JVVYzUjkzM3RWWThRQUhPSUEtV3BWQ0JpalUwWE1oTlNBY2NTYnV1bW85eHphMVFHYTFaV210YWtoN0RDYTJ1S1hydG9pZWE0OHNYNGhVSUU?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/01/sa_20261201_21.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/6870081_36925.html"
+            }
+          ]
+        },
+        {
+          "headline": "독일 총리, 우크라에 지중해·발트해 확전 경고",
+          "summary": "독일 총리 메르츠는 30일 이탈리아 로마에서 우크라이나에 지중해·발트해로 러시아의 군사작전 확전을 자제하라고 경고했다",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261201_0003890860",
+          "original_title": "독일 총리, 우크라에 경고 \"지중해·발트해로 대러 확전 자제하라\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "독일 총리, 우크라에 경고 \"지중해·발트해로 대러 확전 자제하라\"",
+              "link": "https://www.newsis.com/view/NISX20261201_0003890860",
+              "image": "https://img1.newsis.com/2026/11/04/NISI20261104_0001718557_web.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "독일, 우크라에 \"지중해·발트해로 확전 안돼\" 공개 경고",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872008",
+              "image": "https://img.sbs.co.kr/newimg/news/20261104/202237657_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "獨총리, 우크라에 공개 경고…\"지중해·발트해로 확전 안돼\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51a0JwZVlIdjRreFVvMXlhQXNidFd6ZDZHTlR1T2F5R0pTb1A0b0dUVTdRdlpQME1hNjd3bElCM2UxalFvdWF4U29HRWJoYkxhbzkxc25HMW5hU0HSAWBBVV95cUxOQk5xQ2lGcEw0Rjc2TmdkSzcyOGY1LUUtZVNnSkhocmxsQ1lnN2ZIV1RyTEtMVVJPNWQ4YkJ0QVQ5NHVnVFF5SmV1RXBBdWdVdmU3U3BIdzRzM1hvQkpCajQ?oc=5",
+              "image": "https://img6.yna.co.kr/photo/etc/epa/2026/12/01/PEP20261201007101009_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261201072100009"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "수원특례시, 홈페이지에 생성형 인공지능 챗봇 ‘AI 새빛봇’ 도입… 15일 서비스 개시",
+          "summary": "",
+          "source": "경인종합일보",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Bdll4VWpMV0w4Sk1SRFVWSW1hRjBOQVkxUXA4MzZEeWwwMG9CYkthTE85TVpzeG5TVzdUdnI0bHpvXzhSOHNwSW9zVm1JblFpN3FpTFlsTEJkWEQxYzMxaEVxbmZpalliTzY1T3Z30gFyQVVfeXFMTndleTBQc3NNRHZBbHd3YzJZRjFQaWJsbm92MUVHU0hFa0d5RzVNT3A4VmZfQ0hwLW5xb0xtdThtTW9aRFhVQ3N4QnRNamRFckJ6X0tIcEYtQW1QTVdRNU5BT3NJZmdGS3FrUVIzeC04Zi13?oc=5",
+          "original_title": "수원특례시, 홈페이지에 생성형 인공지능 챗봇 ‘AI 새빛봇’ 도입… 15일 서비스 개시",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "경인종합일보",
+              "title": "수원특례시, 홈페이지에 생성형 인공지능 챗봇 ‘AI 새빛봇’ 도입… 15일 서비스 개시",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Bdll4VWpMV0w4Sk1SRFVWSW1hRjBOQVkxUXA4MzZEeWwwMG9CYkthTE85TVpzeG5TVzdUdnI0bHpvXzhSOHNwSW9zVm1JblFpN3FpTFlsTEJkWEQxYzMxaEVxbmZpalliTzY1T3Z30gFyQVVfeXFMTndleTBQc3NNRHZBbHd3YzJZRjFQaWJsbm92MUVHU0hFa0d5RzVNT3A4VmZfQ0hwLW5xb0xtdThtTW9aRFhVQ3N4QnRNamRFckJ6X0tIcEYtQW1QTVdRNU5BT3NJZmdGS3FrUVIzeC04Zi13?oc=5",
+              "image": "https://cdn.jonghapnews.com/news/thumbnail/202612/497436_418898_1510_v150.jpg",
+              "url": "http://www.jonghapnews.com/news/articleView.html?idxno=497436"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "수원시, 공식 홈페이지에 생성형 인공지능 챗봇 서비스 도입",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93SVJVRG9PM1BwamoxWFJiLUNzeHloZ2tFQUZBWXhGZjhwNnRONXhrcnZfVUVkaXBqWWVDd3U1M2Y0a1ZGZ1VuaUNHUEhoTE1STFY5WnlSS2p1OGs0?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/01/2612011426571630_t1.jpg",
+              "url": "https://www.newspim.com/news/view/20261201000889"
+            },
+            {
+              "name": "경인매일",
+              "title": "수원특례시, 홈페이지에 인공지능 챗봇 ‘AI 새빛봇’ 도입",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByaDJkc2xYeUk4Vy1NaU9RUWFqUl80MFhmV2JMREFkYy1Ed1JPNjk2THV6WUYxbldiS3ZmOXFkVERuTnE3VGNwenZXTTJnbDlUMmFxZmxTYmpUQmZoR2h4NlRxakJBcG02?oc=5",
+              "image": "https://cdn.kmaeil.com/news/photo/202612/660478_459197_846.jpg",
+              "url": "https://www.kmaeil.com/news/articleView.html?idxno=660478"
+            },
+            {
+              "name": "경기평화신문",
+              "title": "수원특례시, 홈페이지에 생성형 인공지능(AI) 챗봇 `AI 새빛봇` 도입… 12월 15일 서비스 개시",
+              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZR0x2NlFZbE0zeEItWjRlOUNvV0JzYlY3Qk5PYVNmclN3M0VhblNwNThkSVFvR1dKMENJYlVpVG5TMjctM2hQSW1B?oc=5",
+              "image": "https://tr.xza.kr/imgdata/tr_xza_kr/202612/20261201075313-59768.jpg",
+              "url": "https://www.ggpyeonghwa.com/635321"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "제8회 구미아트페어 3일 개막…구미코서 작품 2000여 점",
+          "summary": "",
+          "source": "경북일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUUJhVjJWMUpQSW1KYXNqakFpZksyT21RT0E3bElRdG1iRG4wRE1iUzMzYUV1MzdtMG81UU1LSmJ0LUZiTV9UaUFqQWdpdHVFRDVaSWVGTUI5NUlCYnZoSjIzNjgwT094Z3EyN0Z6Yw?oc=5",
+          "original_title": "제8회 구미아트페어 3일 개막…구미코서 작품 2000여 점",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "경북일보",
+              "title": "제8회 구미아트페어 3일 개막…구미코서 작품 2000여 점",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUUJhVjJWMUpQSW1KYXNqakFpZksyT21RT0E3bElRdG1iRG4wRE1iUzMzYUV1MzdtMG81UU1LSmJ0LUZiTV9UaUFqQWdpdHVFRDVaSWVGTUI5NUlCYnZoSjIzNjgwT094Z3EyN0Z6Yw?oc=5",
+              "image": "https://cdn.kyongbuk.co.kr/news/photo/202612/4092772_833093_0349.jpg",
+              "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092772"
+            },
+            {
+              "name": "국제i저널",
+              "title": "구미시, 12월 3일 제8회 구미아트페어 개막",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fY0NZWGJDVnVaZUFDQmktTFk4ZDlrT1RiTVIwMHhuVm41WnhkbjMtTnJ6UXBtaFZKNnZvOVA4Q2M2T01EbmpYQUR4QnVxZ1NfTnFJTjNKbVBFOWlER2VKRDJ6M3pvbFU?oc=5",
+              "image": "https://cdn.iij.co.kr/news/thumbnail/202612/397573_201112_4925_v150.jpg",
+              "url": "https://www.iij.co.kr/news/articleView.html?idxno=397573"
+            },
+            {
+              "name": "신아일보",
+              "title": "제8회 구미아트페어 3일 개막…작가 199명·작품 2000여점 한자리에",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rRlBDQ1o1V0NjYTluU1dlNEswaWtzemRKRlZxRlNWUVBxbnpLY3VWWERuLW9RSWxpc2xfaTNXNFNpLUhvaENUeURpQ1h0SmliWUstX2dVa3J4U1VYNW9jZ2xXUlplZUQ3T1ZvamZyYlM?oc=5",
+              "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5090044_2087301_346.png",
+              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090044"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "구미 아트페어 3일 개막…91개 부스서 2천여 작품 전시",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zakU3N21nUi1yZXBXa09vdnJ3TmxNVzJjRWl0dDhaZXQ5cU5DdW96Qng1LWZvU2NGZmplLXN3OE53bmg1SHBNWDliVW9NUWFSbDgyaktEa3k3djjSAWBBVV95cUxNUjg0dXQ5UzZUMEo1SnEyWkw0eDRUTEYyZ2Q3TTVNSFNNZWRjd3FFMG8tY1VjamVjNzV6cjBaQUZGZGhyLURIcU1zT3BiUWpZU3h4aWk1UENjU3ZvRmFBZ3o?oc=5",
+              "image": "https://img2.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201103800053_01_i_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261201103800053"
+            },
+            {
+              "name": "BBS불교방송",
+              "title": "'제8회 구미아트페어' 3일 개막...2,000여 점 전시",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hbjgwdVhrZ0h5LU9aSl9COHNvbjhjRjZhNmoyRTZVVlNVZV9IbDN0MHhmZ3JCNXdVX1NJQzZwSEhFSG5vVWI2OW1FUXh1MmpqQkw1dGtUNlRwUDVCU3N3VjZ4d0dUWlRJT3lB?oc=5",
+              "image": "https://cdn.news.bbsi.co.kr/news/thumbnail/202612/4122066_789390_2827_v150.jpg",
+              "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122066"
+            }
+          ]
+        },
+        {
+          "headline": "올해 판매 1위 책 '프로젝트 헤일메리'…해외소설↑",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261201_0003890879",
+          "original_title": "올해 판매 1위 책 '프로젝트 헤일메리'…해외소설↑",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "올해 판매 1위 책 '프로젝트 헤일메리'…해외소설↑",
+              "link": "https://www.newsis.com/view/NISX20261201_0003890879",
+              "image": "https://img1.newsis.com/2026/12/01/NISI20261201_0002307399_web.jpg"
+            },
+            {
+              "name": "MHN스포츠",
+              "title": "‘프로젝트 헤일메리’, 2026 예스24 연간 1위…해외소설 12년 만→영화 개봉 후 ‘역주행 뒷심’",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93QUkyZDlQRnJvaXpydTVZTVgwVHBxREV5Y1NMNzE2akNJN3ZBYTNBS1Rrd0ZRTGFENG5jYlFEQXZmcUN0aGlHaF9vLWNzSVFtWFNMMktqSWswa0V4MlFPYk1uRQ?oc=5",
+              "url": "https://mhnse.com/news/articleView.html?idxno=1718342"
+            },
+            {
+              "name": "경향신문",
+              "title": "‘프로젝트 헤일메리’ 예스24 연간 종합 베스트셀러 1위",
+              "link": "https://www.khan.co.kr/article/202612011345001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+              "image": "https://img.khan.co.kr/news/2026/12/01/news-p.v1.20261201.279917c169884d67b270d398ff21fba4_P1.png"
+            },
+            {
+              "name": "미주중앙일보",
+              "title": "올해 책 판매 1위 『프로젝트 헤일메리』…TOP10 중 신간은 1권뿐",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQZmRYaGNBaWVQMFd2RTNoUXYzOXRETW5HeHd1QmFtZllwTFRhcFpxaE0xSUNsRXhZazJaU3lQMXAzdzdTVVhJWk1nbDB0TXAwNHdNQ28yX2dKRWVmcmVwUk5n?oc=5",
+              "image": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/01/1cdc5b23-3bdc-42cd-bdd8-1cd5c0237984.jpg",
+              "url": "https://www.koreadaily.com/article/20261130174848484"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "예스24 연간 베스트셀러 톱10 중 9종 '구간'…1위 '프로젝트 헤일메리'",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nX3Jqd0N2Y0N4ZGg1SHgtTUh5MmZ0a2ZSZGVuWnE4UjB1VThpUWxxQ09ZWm40NFFDbWxOZ0twWlEtT2tOS0J2YmR1MFZOSlE4b25lbXFZbXFqbmUt?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/01/2612011029465340_736_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261201000452"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "유승민 체육회장, 2일 축구협회 방문…FIFA 면담 전 소통",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261201_0003890567",
+          "original_title": "유승민 체육회장, 2일 축구협회 방문…FIFA 면담 전 소통",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "유승민 체육회장, 2일 축구협회 방문…FIFA 면담 전 소통",
+              "link": "https://www.newsis.com/view/NISX20261201_0003890567",
+              "image": "https://img1.newsis.com/2026/10/21/NISI20261021_0021498070_web.jpg"
+            },
+            {
+              "name": "머니투데이",
+              "title": "대한축구협회, 2일 긴급 이사회 소집...남자대표팀 감독 관련 안건 심의→유승민 대한체육회장도 방문 예정",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EQVotS3hHVjJfUHhNOVB3TUtMQjNuVDhzSURYeVRBX0VKWUczUFRvUmRXRkJTZ3ktX2J2TEFyRnFHOXptMnZvYUtxRkZkMEFOa0syZGpYVzVUb0xPTS03NEJzb1lzS2czbkHSAW9BVV95cUxNU1dCaktjek5lQlR3WWdEQVlZN3cxOXpHVDQ3LTBpWVlUd1kwZHVKc2RqQ2VOQmZORXVtVFhnSkNCUk1RWkhyVEs5N2FCWW8xZWFXMzNlQlVqOWxkZHVqckJ5V1FTMWN4d002aTdWYzA?oc=5",
+              "image": "https://menu.mt.co.kr/cdn-cgi/image/w=1200,h=870,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/mobile/osen/data/2026/12/01/202612011248777854_1.jpg",
+              "url": "https://www.mt.co.kr/sports/2026/12/01/202612011248777854O"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "유승민 대한체육회장, 내일 축구협회 방문…\"선거인단 확대 등 논의\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oYkdqWjV6cHhYQ0FQWTFveG5QbWVfeHBCZXp1VjgwajNUZXVYdWpLWkZMVFFRWFZTRkdBcWdjRmxreFBMLTFvWVFQNG1LZENZdHU4bmhQNmRHRnV0RzNJRERwUjltOUk?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261201/AKR20261201143632NJi_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261201143632NJi"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "유승민 체육회장, FIFA 면담 앞서 축구계 의견 수렴",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871904",
+              "image": "https://img.sbs.co.kr/newimg/news/20261201/202245911_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "유승민 체육회장, FIFA 대표단 만나기 전 축구협회 의견 듣는다",
+              "link": "https://www.yna.co.kr/view/AKR20261201095600007",
+              "image": "https://img8.yna.co.kr/photo/yna/YH/2026/10/21/PYH2026102106210001300_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "올 시즌 첫 국내 선수 '해트트릭' 최병찬, K리그1 37R MVP",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261201_0003890740",
+          "original_title": "올 시즌 첫 국내 선수 '해트트릭' 최병찬, K리그1 37R MVP",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "올 시즌 첫 국내 선수 '해트트릭' 최병찬, K리그1 37R MVP",
+              "link": "https://www.newsis.com/view/NISX20261201_0003890740",
+              "image": "https://img1.newsis.com/2026/11/29/NISI20261129_0002305466_web.jpg"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "[프로축구] '해트트릭' 강원 최병찬, K리그1 37라운드 MVP 선정",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4LXlFX3cxYUdxQy1YWnlGQ0t3Z1pUeVQ3Y09oVHg0ZHV0NXRHd3FOeUtfbE93dWdadldxdE5yaW5GQm1PLWZHbGttS0ctMWFBMndnUFJiM0pPcUZa?oc=5",
+              "image": "https://img.newspim.com/news/2026/11/29/2611291910463541_t1.jpg",
+              "url": "https://www.newspim.com/news/view/20261201000814"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "K리그1 올 시즌 국내 선수 첫 '해트트릭' 강원 최병찬, 37라운드 MVP",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871898",
+              "image": "https://img.sbs.co.kr/newimg/news/20261201/202245909_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "'해트트릭' 강원 최병찬, 프로축구 K리그1 37라운드 MVP",
+              "link": "https://www.yna.co.kr/view/AKR20261201095100007",
+              "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201095100007_01_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "rule",
+    "title": "날씨가 갈팡질팡할 땐 가을옷과 겨울옷을 섞어 입으세요",
+    "tagline": "ELLE Korea 최신 기사",
+    "description": "",
+    "items": [],
+    "tips": [],
+    "weather_tip": "",
+    "weather": {
+      "city": "서울",
+      "t_max": 12,
+      "t_min": 3,
+      "rain_pct": 0,
+      "sky": "대체로 맑음",
+      "display": "서울 3~12°C · 대체로 맑음 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "날씨가 갈팡질팡할 땐 가을옷과 겨울옷을 섞어 입으세요",
+        "name": "ELLE Korea",
+        "link": "https://www.elle.co.kr/article/1914070",
+        "image": "https://www.elle.co.kr/resources/online/thumbnail/hf/2026/12/01/65cc895d-06ff-4dd6-8ec2-d5a2b78e1bb2.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "오늘 할 수 있는 일을 내일로 미루지 마라.",
+    "author": "벤저민 프랭클린",
+    "work": ""
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 기회가 찾아온다"
+      },
+      {
+        "animal": "소",
+        "text": "친구와의 대화가 빛난다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전이 즐거워진다"
+      },
+      {
+        "animal": "토끼",
+        "text": "창의력이 폭발한다"
+      },
+      {
+        "animal": "용",
+        "text": "새로운 시작을 맞이한다"
+      },
+      {
+        "animal": "뱀",
+        "text": "마음이 가벼워진다"
+      },
+      {
+        "animal": "말",
+        "text": "성취감이 상승한다"
+      },
+      {
+        "animal": "양",
+        "text": "친절이 늘어난다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머가 빛을 발한다"
+      },
+      {
+        "animal": "닭",
+        "text": "조용히 계획을 세운다"
+      },
+      {
+        "animal": "개",
+        "text": "웃음이 퍼지는 순간"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 가득하다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
