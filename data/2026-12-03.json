@@ -1,0 +1,718 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-03",
+  "weekday": "목요일",
+  "vol": 51,
+  "generated_at": "2026-12-03T01:00:24+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5284.58,
+      "change": 63.41,
+      "change_pct": 1.21,
+      "direction": "up",
+      "display": "5,284.58",
+      "change_display": "▲ 1.21%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1325.9,
+      "change": 1.9,
+      "change_pct": 0.14,
+      "direction": "up",
+      "display": "1,325.9원",
+      "change_display": "▲ 0.14%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 80403000.0,
+      "change": 97000.0,
+      "change_pct": 0.12,
+      "direction": "up",
+      "display": "8,040만원",
+      "change_display": "▲ 0.12%"
+    }
+  ],
+  "weather": null,
+  "cover_stories": [
+    {
+      "kicker": "지하철",
+      "headline": "지하철 물품보관함 활용, 당일 배송 시범운영",
+      "summary": "서울지하철이 물품보관함을 이용해 당일 배송 시범운영을 시작했다.",
+      "source": "철도경제신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42MGd4RGl6RjdtUlBwNmpHcm1nYzV6cGdCbEZEa05Qdjd5SlhRakMxYVJVRmFwRHYtTGxmVVk4eDR5ZzVfdl9Sc1ROSjNsMTVqNV9YMnNHRUFpMEdCTlJNelZOR0FLNmtfOHFV?oc=5",
+      "original_title": "서울지하철 물품보관함 활용, 당일 배송서비스 시범운영",
+      "sources": [
+        {
+          "name": "철도경제신문",
+          "title": "서울지하철 물품보관함 활용, 당일 배송서비스 시범운영",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42MGd4RGl6RjdtUlBwNmpHcm1nYzV6cGdCbEZEa05Qdjd5SlhRakMxYVJVRmFwRHYtTGxmVVk4eDR5ZzVfdl9Sc1ROSjNsMTVqNV9YMnNHRUFpMEdCTlJNelZOR0FLNmtfOHFV?oc=5",
+          "image": "https://cdn.redaily.co.kr/news/thumbnail/202612/18387_32187_380_v150.jpg",
+          "url": "https://www.redaily.co.kr/news/articleView.html?idxno=18387"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "지하철역 물품보관함 이용해 배송 서비스…주중 건당 7천400원",
+          "link": "https://www.yna.co.kr/view/AKR20261201083200004",
+          "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201083200004_02_i_P4.jpg"
+        },
+        {
+          "name": "서울경제",
+          "title": "서울교통공사, 지하철 물품보관함 활용 당일 배송",
+          "link": "https://www.sedaily.com/article/20121529",
+          "image": "https://wimg.sedaily.com/news/cms/2026/12/01/news-p.v1.20261201.84bf35f029de4e179d351098f11a936d_Z1.jpeg"
+        },
+        {
+          "name": "데일리안",
+          "title": "기존 지하철역 물품보관함 활용…서울교통공사, '물품전달서비스' 시범운영",
+          "link": "https://www.dailian.co.kr/news/view/1721908/%EA%B8%B0%EC%A1%B4-%EC%A7%80%ED%95%98%EC%B2%A0%EC%97%AD-%EB%AC%BC%ED%92%88%EB%B3%B4%EA%B4%80%ED%95%A8-%ED%99%9C%EC%9A%A9%EC%84%9C%EC%9A%B8%EA%B5%90%ED%86%B5-2026",
+          "image": "https://cdnimage.dailian.co.kr/news/202612/news_1796101772483_1721908_m_1.jpeg"
+        }
+      ]
+    },
+    {
+      "kicker": "스포티파이",
+      "headline": "Spotify Wrapped 2026, 팬 순위 공개",
+      "summary": "스포티파이 사는 2026년 리스팅에서 팬의 최애 아티스트 순위가 공개됐다.",
+      "source": "Martin Cid Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcHVkUDRqYWg0aVN6UmNtWE1PSjl1aFkwa3FEOG0zdTdxVldkcHlmbXhiRGJrcThDRktUZWlPUFZYbWZ2X3k3bU5peUlaREJrTU8tTzRESHVqNVBJWVQxSnZiX3BCMnVlN3BtLTEwUHVpc2JGVWh3TWVQeGZXTXUwdHYxTVJRNDVOaktvRWZOVlcxRXVfRmlUZUQ0NGVjSkEzcDhyanRPdU9NMnozQ3Rnc1lCMTRBZFVnczVnZHpzbW5SeDBuSUZhUEdQbWtFQjZVUl9UcWh4UkxpcncyME1ZZHltc3hRSTdBVHVYVjRaa05DYzM3bmp0b2p6Mlp2Q0J4aDlyUHBIbnB3Nks5dmtaanlDdmd6T0UzOUliQnIzcy13RVU?oc=5",
+      "original_title": "Spotify Wrapped 2026, 최애 아티스트 팬 중 내 순위까지 공개",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "title": "Spotify Wrapped 2026, 최애 아티스트 팬 중 내 순위까지 공개",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcHVkUDRqYWg0aVN6UmNtWE1PSjl1aFkwa3FEOG0zdTdxVldkcHlmbXhiRGJrcThDRktUZWlPUFZYbWZ2X3k3bU5peUlaREJrTU8tTzRESHVqNVBJWVQxSnZiX3BCMnVlN3BtLTEwUHVpc2JGVWh3TWVQeGZXTXUwdHYxTVJRNDVOaktvRWZOVlcxRXVfRmlUZUQ0NGVjSkEzcDhyanRPdU9NMnozQ3Rnc1lCMTRBZFVnczVnZHpzbW5SeDBuSUZhUEdQbWtFQjZVUl9UcWh4UkxpcncyME1ZZHltc3hRSTdBVHVYVjRaa05DYzM3bmp0b2p6Mlp2Q0J4aDlyUHBIbnB3Nks5dmtaanlDdmd6T0UzOUliQnIzcy13RVU?oc=5",
+          "image": "https://images.martincid.com/2026/12/spotify-wrapped-2026-fan-ranking-listening-power.jpg?f=orig",
+          "url": "https://ko.martincid.com/music-ko/spotify-wrapped-2026-%EC%B5%9C%EC%95%A0-%EC%95%84%ED%8B%B0%EC%8A%A4%ED%8A%B8-%ED%8C%AC-%EC%A4%91-%EB%82%B4-%EC%88%9C%EC%9C%84%EA%B9%8C%EC%A7%80-%EA%B3%B5%EA%B0%9C/"
+        }
+      ]
+    },
+    {
+      "kicker": "K리그",
+      "headline": "파울루 벤투·카사스 외인, K리그1 감독 대전",
+      "summary": "K리그1에서 파울루 벤투와 카사스가 외인 감독으로 논란이 일었다.",
+      "source": "스포츠경향",
+      "link": "https://sports.khan.co.kr/article/202612021115003",
+      "original_title": "“국내 감독 갈 자리가 없다” 한탄…벤투·카사스까지 뛰어들 K리그1 외인 대전",
+      "sources": [
+        {
+          "name": "스포츠경향",
+          "title": "“국내 감독 갈 자리가 없다” 한탄…벤투·카사스까지 뛰어들 K리그1 외인 대전",
+          "link": "https://sports.khan.co.kr/article/202612021115003",
+          "image": "https://images.khan.co.kr/article/2026/12/02/news-p.v1.20260628.a4ae5c37731a49de80785e1ef8f8281a_P1.jpeg"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261202184651001",
+          "original_title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261202184651001",
+              "image": "https://img1.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120220920001301_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "실거주 1주택 종부세 공제 14억·미래대응기금 신설‥국회 통과",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1USnpzLW5wQXJlWnpyVzdUMDg0ODJlUWNWTzNMWDVfUTdQOHdWdUxyVTdfWHNna3haMzh1cG13T2ItRW9jb2lET1BrUlFzS1hWSFBaVjBXaUZ2a3hRNEsxOWJ0MzJWbTVIQUpqeE5GSS15MWF6Q25DRtIBeEFVX3lxTE9JT0lIU2pxQlpzcjdyc0d2QlhWNHNMSnhDbE41RGtEYWQ5YlJiV1JBeEpuQnZwU0VIMllGc2NVamdjT1A5WmZleXhiT3JmeklqOE92a1RISHBxaG5VVTN2dVJBaUNPWDBFUmpvSjM1UjdnZUxVMF93Tw?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/02/lyj_261202_48.jpg",
+              "url": "https://imnews.imbc.com/news/2026/politics/article/6870473_36911.html"
+            },
+            {
+              "name": "동아일보",
+              "title": "1주택 종부세 공제, 실거주 14억-비거주 12억…개정안 본회의 통과",
+              "link": "https://www.donga.com/news/Politics/article/all/20261202/135133958/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/02/135133967.1.jpg"
+            },
+            {
+              "name": "매일경제",
+              "title": "실거주 1주택자 종부세 공제 12억→14억",
+              "link": "https://www.mk.co.kr/news/economy/12224277",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/03/20261203_01160103000004_L00.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "신임 하나은행장에 강성묵…은행·증권 두루거친 영업통",
+          "summary": "",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12224495",
+          "original_title": "신임 하나은행장에 강성묵…은행·증권 두루거친 영업통",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "신임 하나은행장에 강성묵…은행·증권 두루거친 영업통",
+              "link": "https://www.mk.co.kr/news/economy/12224495",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/03/20261203_01170110000002_M00.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "차기 하나은행장에 강성묵 하나금융 부회장",
+              "link": "https://www.yna.co.kr/view/AKR20261202181151002",
+              "image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202181151002_01_i_P4.jpg"
+            },
+            {
+              "name": "연합인포맥스",
+              "title": "하나금융, 차기 행장에 강성묵 하나금융 부회장(상보)",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xOW9QcWlLcWFYRVUyOWFMSmdSVFFyYVZDRHBkaHlpUDlWQXNOczFkeWNneUhvSTV6RTVtMHBIQVlvV0hUN1BWVWFrMnBFcnB4bTJmYVJGQmlidXJ4WHFaaUJpd0hrLXNTR0ZfeUdFa0zSAXRBVV95cUxOcW9fZS1vWm50Q0tZVk1YQ0pfSGtVb0tUR2FvNmxZRjB4dTMxTHBqSlkwLUlPY0JHaExTVEp3YkZLV3dJcTVRZjN1VGJjdlB2U3JIV18xUkJlRF9wdml2R1lLb0h2Nml6UE94V05FNGRGNGZHSg?oc=5",
+              "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4447723_360986_432_v150.jpg",
+              "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447723"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "무신사, 시부야 팝업스토어 개최…98개 브랜드 참여",
+          "summary": "무신사는 일본 도쿄 시부야에서 연말 팝업스토어를 개시하고, 한국 패션·뷰티 98개 브랜드가 참여했다.",
+          "source": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wQkNlRzFaeTlBYU1kdXFjVERTSmJsUklmdWdaNEl3NTBuU2V5eVpwNkpUT3c5RnR4cWY5YmU4ZEhvelZzTVp0SzJmMlVEQ0RUMXZLZXpUTEd5bGo0WF9jRVlwOC02NklXcXBIYlRKMWFneUtEaGNtMQ?oc=5",
+          "original_title": "무신사, 도쿄 시부야서 연말 팝업스토어…K패션·뷰티 98개 브랜드 참여",
+          "coverage": 17,
+          "sources": [
+            {
+              "name": "스포츠조선",
+              "title": "무신사, 도쿄 시부야서 연말 팝업스토어…K패션·뷰티 98개 브랜드 참여",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wQkNlRzFaeTlBYU1kdXFjVERTSmJsUklmdWdaNEl3NTBuU2V5eVpwNkpUT3c5RnR4cWY5YmU4ZEhvelZzTVp0SzJmMlVEQ0RUMXZLZXpUTEd5bGo0WF9jRVlwOC02NklXcXBIYlRKMWFneUtEaGNtMQ?oc=5",
+              "image": "https://www.sportschosun.com/article/html/2026/12/02/2026120201000161000008821_w.jpg",
+              "url": "https://www.sportschosun.com/life/2026-12-02/202612020100016100000882"
+            },
+            {
+              "name": "뉴스저널리즘",
+              "title": "무신사, 日 연말 공략 나선다…98개 브랜드 시부야 집결",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1YXYtWnBRQ3d6aXhyTGRDRl9rUllqQW1BTEdWN1lTRXFHc2VhbFh1MXBXdXRuMjRObzZhcHB2ZFdreC1OUVFjWEhvaFo4b0ZRWVRuWG11Z0hTVTNDSXdWUzZOckVhT1VPMDVj?oc=5",
+              "image": "https://cdn.ngetnews.com/news/thumbnail/202612/556518_124329_4358_v150.jpg",
+              "url": "https://www.ngetnews.com/news/articleView.html?idxno=556518"
+            },
+            {
+              "name": "컨슈머타임스",
+              "title": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nRWpvUUJTTE1DSVdYMnB5eE9NU3J6NzRDT25BOEpTbl82UFdLT2hpaDlzT000YmRQOW56ejdtZ3MybnRaTEdJb0dWLS1zV3R3enVpZ1R3b1lFalRWM1B4WG1jeFhsXzl0T3c?oc=5",
+              "image": "https://www.cstimes.com/news/photo/202612/730379_652188_3551.jpg",
+              "url": "https://www.cstimes.com/news/articleView.html?idxno=730379"
+            },
+            {
+              "name": "뉴스투데이",
+              "title": "무신사, 도쿄서 K패션 연말 대전…역대 최대 98개 브랜드 집결",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12MWtfQWR0Nkl6dm45RVI3YWVvcVRTa1AxajhvRE9iZ1h3SW9DcnRPWlFuNzRQTEhSXzZKQTFiX3Zld1YwQzNWYWp6VmVMUEl1azd0ZXUzUFpjT3lmMmc?oc=5",
+              "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/02/.cache/512/20261202500159.jpg",
+              "url": "https://www.news2day.co.kr/article/20261202500160"
+            },
+            {
+              "name": "한국면세뉴스",
+              "title": "무신사, 日 도쿄서 K패션 판로 넓힌다…역대 최다 98개 브랜드 팝업",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UU9ONFpyU21wMWozdU9hYzZqM21hel8wcjRiMXdIY3NXeUJyN3V6Zk94N3R0RTJnUTVpV0wxTWxHQXE1Z3VtNkpxWG1ZQ3IzMHotRkpCYUhBc183NXVlS01peHNwQXNJR1E?oc=5",
+              "image": "https://www.kdfnews.com/news/thumbnail/202612/191718_245955_3111_v150.jpg",
+              "url": "https://www.kdfnews.com/news/articleView.html?idxno=191718"
+            }
+          ]
+        },
+        {
+          "headline": "지엔코 ‘써스데이 아일랜드’ 2026년 결산 베스트오브베스트",
+          "summary": "지엔코 대표 김석주가 이끄는 ‘써스데이 아일랜드’가 2026년 결산에서 베스트오브베스트에 선정되었다.",
+          "source": "한국섬유신문",
+          "link": "http://www.ktnews.com/news/articleView.html?idxno=150645",
+          "original_title": "2026년 결산 베스트오브베스트★써스데이아일랜드★",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "한국섬유신문",
+              "title": "2026년 결산 베스트오브베스트★써스데이아일랜드★",
+              "link": "http://www.ktnews.com/news/articleView.html?idxno=150645",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/150645_134498_1252_v150.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "[포토뉴스] 목원대, 뷰티화장품과 K-뷰티 전문인력 양성 위한 업무협약 체결",
+          "summary": "",
+          "source": "데일리한국",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zRnlBSGJicFpKdnlScDJ2dHJrVWxXTThUd1J2VHBIOE1SMU84YzRyNC1LX0FqQUVvNTcxaUwtaEVhRFpOWk5vYjYyUy1LS2Jma2pzUXRZQUN1QWJ5NFBxUXZrWlRVWDZKZWExOGs5ONIBc0FVX3lxTE9lVm9OSGJzOHVFWFBOdVpZYVI5dFh1UEd4VEZ0SzFqSk9VVkVkcjhabHlreWlMaWx2cURxUFNYVTFIWlFCSmw4VG9nNVJSaElyNjN5dDBfZEswSktJV1NUSHR2MllKQnJsOUFVbUJrbEIyRzg?oc=5",
+          "original_title": "[포토뉴스] 목원대, 뷰티화장품과 K-뷰티 전문인력 양성 위한 업무협약 체결",
+          "coverage": 8,
+          "sources": [
+            {
+              "name": "데일리한국",
+              "title": "[포토뉴스] 목원대, 뷰티화장품과 K-뷰티 전문인력 양성 위한 업무협약 체결",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zRnlBSGJicFpKdnlScDJ2dHJrVWxXTThUd1J2VHBIOE1SMU84YzRyNC1LX0FqQUVvNTcxaUwtaEVhRFpOWk5vYjYyUy1LS2Jma2pzUXRZQUN1QWJ5NFBxUXZrWlRVWDZKZWExOGs5ONIBc0FVX3lxTE9lVm9OSGJzOHVFWFBOdVpZYVI5dFh1UEd4VEZ0SzFqSk9VVkVkcjhabHlreWlMaWx2cURxUFNYVTFIWlFCSmw4VG9nNVJSaElyNjN5dDBfZEswSktJV1NUSHR2MllKQnJsOUFVbUJrbEIyRzg?oc=5",
+              "image": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1431529_1609339_4556_v150.jpg",
+              "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431529"
+            },
+            {
+              "name": "뉴스체크",
+              "title": "목원대, 뷰티화장품과 손잡고 K-뷰티 전문인력 양성",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MNU1yejYzWExNQ0E5X0FSM0c1TkM4RlhqR1NYRENCd0xzc29reWE2RG94WGd2Wk5uVTR1bFktcElTNHRURUFRSzVVYUhKUGo2V25FLW1RU256VExqT1NvUzBVVG8zSE5aV01yeEVuaELSAXBBVV95cUxPTDVNcno2M1hMTUNBOV9BUjNHNU5DOEZYakdTWERDQndMc3Nva3lhNkRveFhndlpOblU0dWxZLXBJUzR0VEVBUUs1VWFISlBqNlduRS1tUVNuelRMak9Tb1MwVVRvM0hOWldNcnhFbmhC?oc=5",
+              "url": "http://www.newscheck.co.kr/news/articleViewAmp.html?idxno=65002"
+            },
+            {
+              "name": "대전일보",
+              "title": "목원대·뷰티화장품, 업무협약 체결… K-뷰티 전문인력 양성",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GOHNWdUVvOUpmbnF6S0hVNGhzMUxMd19HaDVSNlRWQUZ5eHFOcUlSdjQ3OGtHSmRWREo0M2VaV0JrcmdLVnJ2Vk4tM1JxUjZ4UXExeVZ2ZWxVUTdJU1hNNjI0eUZsZTMwc01oZFJQS2ZQcmPSAXNBVV95cUxORjhzVnVFbzlKZm5xektIVTRoczFMTHdfR2g1UjZUVkFGeXhxTnFJUnY0NzhrR0pkVkRKNDNlWldCa3JnS1ZydlZOLTNScVI2eFFxMXlWdmVsVVE3SVNYTTYyNHlGbGUzMHNNaGRSUEtmUHJj?oc=5",
+              "url": "https://www.daejonilbo.com/news/articleViewAmp.html?idxno=2318157"
+            },
+            {
+              "name": "중부매일",
+              "title": "목원대, ㈜뷰티화장품과 산학협력 협약… 화장품 전문인력 양성 나서",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QZjdYem1LVllVckRwX0F3ajhHSGwzQk1sNlNjSmpGWmUwdEVZc2lyMzE2ZTJLQ3M4RTU0STBLYmg1VXd4bEE2ZDdJZTY3YjVZRjQtLU4tOXoyRXhzemZTTGFGN1ZoSWg5T2tNVUhn0gFuQVVfeXFMT1BmN1h6bUtWWVVyRHBfQXdqOEdIbDNCTWw2U2NKakZaZTB0RVlzaXIzMTZlMktDczhFNTRJMEtiaDVVd3hsQTZkN0llNjdiNVlGNC0tTi05ejJFeHN6ZlNMYUY3VmhJaDlPa01VSGc?oc=5",
+              "url": "https://www.jbnews.com/news/articleViewAmp.html?idxno=1517429"
+            }
+          ]
+        },
+        {
+          "headline": "경성대, 화장품·뷰티·바이오 국제학술대회 개최",
+          "summary": "",
+          "source": "브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KTjhQWWZmSFpRelBfMHlvSWdWVnJYNlRBYU42T2tzTUVFUmRuQzRJUk96QlMtOXZxT1V0eDE2cGtsNldhUWtpb2dsU3daZEtTWlM1VzZwbUZRdw?oc=5",
+          "original_title": "경성대, 화장품·뷰티·바이오 국제학술대회 개최",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "브릿지경제",
+              "title": "경성대, 화장품·뷰티·바이오 국제학술대회 개최",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KTjhQWWZmSFpRelBfMHlvSWdWVnJYNlRBYU42T2tzTUVFUmRuQzRJUk96QlMtOXZxT1V0eDE2cGtsNldhUWtpb2dsU3daZEtTWlM1VzZwbUZRdw?oc=5",
+              "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/02/.cache/512/20261202501381.jpg?v=20261203011856",
+              "url": "https://www.viva100.com/article/20261202501384"
+            },
+            {
+              "name": "인더스트리뉴스",
+              "title": "경성대, K-뷰티·바이오 혁신 이끈다…국제학술대회 개최",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLYVo4NWxWMDV2UG1BaGdMYjNBSWlIWlVlamo1U0xiYmxTYVV2b2ZXVlA2eWZCZVFmQlhFTTNuQ191S05pcW1aN2x2cE94Q2xOZzd0c1luN0JqZGhBOEdNeEVad0RNb0N4dUVmNEhzQkxYZw?oc=5",
+              "image": "https://cdn.industrynews.co.kr/news/photo/202612/90667_112726_2631.jpg",
+              "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90667"
+            },
+            {
+              "name": "부산일보",
+              "title": "경성대, ‘화장품·뷰티·바이오 국제학술대회’ 개최… 국내외 전문가 초청",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc2dNZXlrQ1NtZDBNWEVxQTlPdExPcjh1NmNPOXhObkp0SU85YTB2OGU5S1dPVXVjcDhGMzZqR0tWSmo2NmtEdTh3N2tiOElKcnZraVdheU9tWVB6RkNEUzN6WjdpbFNVejJkVlV2azMta25ELWtzLWtuTldNREZRMlRR?oc=5",
+              "image": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/02/2026120214070195600_m.jpg",
+              "url": "https://www.busan.com/view/newsunicollvill/view.php?code=2026120214154291643"
+            },
+            {
+              "name": "CNB뉴스",
+              "title": "경성대, 화장품·뷰티·바이오 국제학술대회 4일 개최",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TbnlGZjNVbll1STBrcnF0Q01IUTgyWVlQR253eERsbG5NSnNILUVYc1lLZWo3eXhibkhQT1lBbjlTUnp4ZGhIbFRrZVRLSWp6eTFCUHhtSGRFMWJwV1VFU19fT0tOX2xtNEE0?oc=5",
+              "image": "https://cdn.cnbnews.com/news/photo/202612/1026288_529354_1796188072.jpg",
+              "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026288"
+            },
+            {
+              "name": "BBS불교방송",
+              "title": "경성대, '화장품·뷰티·바이오 국제학술대회' 4일 개최",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zR09JOE1ycHhlVU9GU1hjS1Q1djZmZkxLRDNxVzFSMWNPaGt3NjJtclRiS1FGTE5QY2JSamdvVDlza2J0VEVqazVuOXVMa19QZ01FVThHVGRJNFJTWElqLUpVNGlsRjh5NXBn?oc=5",
+              "image": "https://cdn.news.bbsi.co.kr/news/thumbnail/202612/4122411_789833_2256_v150.jpg",
+              "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122411"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "쿠팡이츠, 모던하우스 입점",
+          "summary": "쿠팡이츠가 모던하우스 리빙 상품을 전국 60개 매장에 입점시켜 확대했다.",
+          "source": "뉴스웍스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82UmNlV0hYMU5DTWJIdUJfMFJkNmE3ajJMR2RvTFZlMWo1dloxanRIZXhfZVZ2MW9MVk1IUkcxb20teUhTWEZ2QUtGYV9IRnMxMkoyYUIyOU1BMG9XSDkwdUVTdFNTenZqNjh5Q0xPONIBc0FVX3lxTE02bWRCNUdWZnZ0cUQteWNyN1paTi1VWkROa0tPd2tCaHNONWhISlF3cFRrOUhmd2hhd2xwRXJidXlpaExBdzd6MDRWc3NOdC1jeEg4MzZOTkVyYVQwQUpBRFk3VTJESDl5bnEtazF4LXh6RHc?oc=5",
+          "original_title": "쿠팡이츠, 장보기·쇼핑에 '모던하우스' 입점…전국 60개 매장 확대",
+          "coverage": 14,
+          "sources": [
+            {
+              "name": "뉴스웍스",
+              "title": "쿠팡이츠, 장보기·쇼핑에 '모던하우스' 입점…전국 60개 매장 확대",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82UmNlV0hYMU5DTWJIdUJfMFJkNmE3ajJMR2RvTFZlMWo1dloxanRIZXhfZVZ2MW9MVk1IUkcxb20teUhTWEZ2QUtGYV9IRnMxMkoyYUIyOU1BMG9XSDkwdUVTdFNTenZqNjh5Q0xPONIBc0FVX3lxTE02bWRCNUdWZnZ0cUQteWNyN1paTi1VWkROa0tPd2tCaHNONWhISlF3cFRrOUhmd2hhd2xwRXJidXlpaExBdzd6MDRWc3NOdC1jeEg4MzZOTkVyYVQwQUpBRFk3VTJESDl5bnEtazF4LXh6RHc?oc=5",
+              "image": "https://cdn.newsworks.co.kr/news/photo/202612/905371_907724_5719.jpg",
+              "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905371"
+            },
+            {
+              "name": "로이슈",
+              "title": "쿠팡이츠, 모던하우스 입점으로 리빙 상품군 확대",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UUnpHbUtrdWxJQ2QxSmNyU0tJTlBUN3FaMjB5WkdBNi05alZOY1gzUzQyS3Y1b2FSS0d0SDhqcmx6YkNIR2xuYnZMMGNRZEVxLTBaLWtheHhrd1RSbnRxZkQxY1ZGTUQ5THhaQ0xpV1NYbktNWGdlaERn?oc=5",
+              "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261202175305052870204ead079118023320059.jpg&nmt=12",
+              "url": "https://www.lawissue.co.kr/view.php?ud=202612021751458638204ead0791_12"
+            },
+            {
+              "name": "뉴스인사이드",
+              "title": "쿠팡이츠에 모던하우스 입점…이달 전국 60여개 매장으로 확대",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wdU03V0xaR1J5VnBCV2RqSGNveEl2V0VKNGJncFAtYWs5UlZNaVBzZ1dDRjVoVUFoT2NJSEhCdXNSR3dLQnFoWXd6OUJhQndaaFc3QVcydFFzOGhYSnB1Y29ZOF9ncG1WMUNFY0J3?oc=5",
+              "image": "https://cdn.newsinside.kr/news/photo/202612/5062221_943676_501.jpg",
+              "url": "https://www.newsinside.kr/news/articleView.html?idxno=5062221"
+            },
+            {
+              "name": "포인트데일리",
+              "title": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qZ3RHNXJVcnV2dHQwNVBlNHlTTWhQSm8wakVRazhXRDd2VnBXSXU2aExSV2RvWVpMLUItY0VudXNvYXo0UE5FQlFHOXJqWU5FZVFrUF9JUGVYYWZ5S00ydlVFUmVlMkxMUlk1WlNVY0pXcnpy0gF0QVVfeXFMTWpndEc1clVydXZ0dDA1UGU0eVNNaFBKbzBqRVFrOFdEN3ZWcFdJdTZoTFJXZG9ZWkwtQi1jRW51c29hejRQTkVCUUc5cmpZTkVlUWtQX0lQZVhhZnlLTTJ2VUVSZWUyTExSWTVaU1VjSldyenI?oc=5",
+              "url": "https://www.pointdaily.co.kr/news/articleViewAmp.html?idxno=328432"
+            },
+            {
+              "name": "잡포스트",
+              "title": "쿠팡이츠, 모던하우스 입점...생활용품 3000여개 판매",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PeEY4aldrQ29HOWM5Zy1uRW5lXzd1bHd3WWtxNlN0WkFpU3J1eldnY1ltaUt4Z0JTVXhDS2lVZjhCclRMVW94bzh2QWxqNGJQNEhYVlJoamdPYXRwZG1sYW1xSHVRV19wTFpjcnpn0gFyQVVfeXFMUE5XRlBpUDZSQVhRSFJmNkNiOVhhUFgwOUJiX0t1RjZXY0h4YnRqcVFRd2RlQjg0RE41R2RCR2V0aHdUOG9BVWtJR1VlLWM2WE9aOVh0c2tHUDQ5QVA4QTRZWm8ycEZ1TTEtVndQX1JKWldB?oc=5",
+              "image": "https://cdn.job-post.co.kr/news/photo/202612/242568_347094_3246.png",
+              "url": "https://www.job-post.co.kr/news/articleView.html?idxno=242568"
+            }
+          ]
+        },
+        {
+          "headline": "CJ푸드빌, 커먼이츠 론칭",
+          "summary": "CJ푸드빌이 커먼이츠라는 신규 브랜드를 론칭해 직장인 일상식에 웰니스 라이트밀을 접목했다.",
+          "source": "미래경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mSTBxbV91LW04LWNRVVJFUDFGcTY2cEtXcnc3eXlOVzRmTHJkMm9uR0x4ZkpJMGdHa09pMUVldHNkTE54V2RTODVtLUw5NFlGV0U4M3NMVkF3TnJMWkkwekdpT3I1OHFnQlJCMQ?oc=5",
+          "original_title": "CJ푸드빌, 신규 브랜드 '커먼이츠' 론칭…직장인 일상식에 '웰니스' 접목",
+          "coverage": 10,
+          "sources": [
+            {
+              "name": "미래경제",
+              "title": "CJ푸드빌, 신규 브랜드 '커먼이츠' 론칭…직장인 일상식에 '웰니스' 접목",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mSTBxbV91LW04LWNRVVJFUDFGcTY2cEtXcnc3eXlOVzRmTHJkMm9uR0x4ZkpJMGdHa09pMUVldHNkTE54V2RTODVtLUw5NFlGV0U4M3NMVkF3TnJMWkkwekdpT3I1OHFnQlJCMQ?oc=5",
+              "image": "https://www.mirae-biz.com/news/thumbnail/202612/114067_120211_1856_v150.jpg",
+              "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114067"
+            },
+            {
+              "name": "스포츠조선",
+              "title": "CJ푸드빌, 웰니스 간편식 시장 공략…신규 브랜드 '커먼이츠' 선보여",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zZ3RxbzJXSnFYa1FjcDdmRGhsdnZudjQwRUd2aDQyd2MydWZhUVhER3hQLXhlTVdRaWtLZkN3cmFhdHJOM1RsMXVRcDFUVm92dGdHQ2NSR21Vdkc3ZlI4OG5WNzJoZHRzZFkyNEV0OXBHelFubFk2ag?oc=5",
+              "image": "https://www.sportschosun.com/article/html/2026/12/02/2026120201000156400008611_w.jpg",
+              "url": "https://www.sportschosun.com/life/2026-12-02/202612020100015640000861"
+            },
+            {
+              "name": "동아일보",
+              "title": "CJ푸드빌, 신규 브랜드 ‘커먼이츠’ 론칭…웰니스 라이트밀 시장 공략",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GbnYwT0ZQQnE0OXBVc1RvLWM2YnpPdHNETUJjbHVWdUlsMXYzLVBsS2tXUk0xcW00dGMwWjJ3T0JHcmE5SnJNb1BmY3JtQlA0NmxaMlBMM2JQaTQ3VGFLY1Z4bWEtNDlqYkRJb01fM2RNdFRsd3fSAWZBVV95cUxOMUhTNGRMOS1EbGljMUdtdDVIZU1yVXJCd0lGeU9aNVdfbVlhSnBuNGtFQmZHckl5WC00OU1KTUFfRWFwdjV5RFY3WGRGeVNxQy03N3BpNElQWjdBRUI2LTR3bHhqcnc?oc=5",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/02/135130647.1.jpg",
+              "url": "https://www.donga.com/news/Economy/article/all/20261202/135129919/1"
+            },
+            {
+              "name": "한국금융신문",
+              "title": "CJ푸드빌, 강남역서 웰니스 간편식 승부수…‘커먼이츠’ 첫선",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyeEdaMkh1REhWeUJWZ0RIWUdaZkRnT3p2NjdDMW1xN1I0QWpOcThVWEwwYkI0VmI4ZGc2VmJrb0JGWnR0MkIyU1JXWmgxWTRaaGhseXJLUFQ1cnhpTWN4czFjX29ZSnQ2aUlpQXZ5Z1VxRFhEUWkxNUt1NHE?oc=5",
+              "image": "https://cfnimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261202150604013950923defd0cc582951122.jpg&nmt=18",
+              "url": "https://www.fntimes.com/html/view.php?ud=202612021502402996923defd0cc_18"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "“간편하고, 건강하게“…CJ푸드빌, 웰니스 식당 ’커먼이츠’ 연다",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoR001SmVQaWc2d3VxZ2xQTEwwRFo2YVhnQ3lZQkFoSlFNYXZ4MGlpQ0F2bUFYaWZBN2RWdUdKaEwtXzlsQXRjLTFEWDhGVlcwRXllVlVfdk9BOS1udHU3RkRHLWVfcW8?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261202150246U2b_03_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261202150246U2b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "825조 예산안 국회 본회의 통과",
+          "summary": "2027년도 예산안이 국회 본회의에서 181명 찬성, 34명 반대, 36명 기권으로 통과되었다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874970",
+          "original_title": "'사상 최대' 825조 규모 내년도 예산안, 국회 본회의 통과",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'사상 최대' 825조 규모 내년도 예산안, 국회 본회의 통과",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874970",
+              "image": "https://img.sbs.co.kr/newimg/news/20261202/202246544_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "'사상 최대' 825조원 내년도 예산안, 본회의 통과…5년만에 순증(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261202182351001",
+              "image": "https://img5.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120220990001300_P4.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "[속보] 825조원 규모 내년도 예산안, 국회 본회의 통과",
+              "link": "https://www.khan.co.kr/article/202612022343001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/02/rcv.YNA.20261202.PYH2026120220990001300_P1.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "[속보]‘사상 최대’ 825조 규모 내년도 예산안, 국회 본회의 통과",
+              "link": "https://www.donga.com/news/Politics/article/all/20261202/135134131/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/02/135134147.1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "美국무 \"트럼프, 김정은 만남 간절하진 않아…일정 잡힌것 없다\"",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261202_0003893349",
+          "original_title": "美국무 \"트럼프, 김정은 만남 간절하진 않아…일정 잡힌것 없다\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "美국무 \"트럼프, 김정은 만남 간절하진 않아…일정 잡힌것 없다\"",
+              "link": "https://www.newsis.com/view/NISX20261202_0003893349",
+              "image": "https://img1.newsis.com/2026/12/02/NISI20261202_0001791690_web.jpg"
+            },
+            {
+              "name": "VOA 한국어 홈페이지",
+              "title": "루비오 “트럼프, 김정은과 만날 의향…일정 잡힌 것 없어”",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EZGRmOWFGaThscEV4Q0ZmSFFQQnQ2TGtYcmt4UGRJdUQzS0wxT1pXVkc1SFNYVjJ2b0NMV0YwRXc3RVltY0Y4NjZTbkdseXFSMG1fdzJqalBJcU9jNWZMYkh0ZUhkNjFzemlQazNIX0nSAXNBVV95cUxORlA1eFViT2xPM1FVVWxZVXBUWmlLRUNxZms5ZG1yVXluMC1Pd3BkTUZtSHZtQm5YZmxnT09feVRWb1BZOVllZ1BlVVFWM2hRM1JYcl9zMFZSdUhhRFR2MVlGbnpEQUhuYjFNQm5FZFBUOEdv?oc=5",
+              "image": "https://gdb.voanews.com/f345220c-6847-4eec-a193-f3b4b8a3d0bf_cx0_cy5_cw0_w1200_h630.jpg",
+              "url": "https://www.voakorea.com/a/rubio-on-trump-and-kim-/8230331.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "美국무 \"트럼프, 북미회담 간절히 원하진 않아…잡힌 일정 없어\"",
+              "link": "https://www.yna.co.kr/view/AKR20261202192500071",
+              "image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202192500071_01_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "출격 앞둔 모두의 AI…SKT·KT·카카오, 외산 공세 속 전략 시험대",
+          "summary": "",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=680264",
+          "original_title": "출격 앞둔 모두의 AI…SKT·KT·카카오, 외산 공세 속 전략 시험대",
+          "coverage": 25,
+          "sources": [
+            {
+              "name": "블로터",
+              "title": "출격 앞둔 모두의 AI…SKT·KT·카카오, 외산 공세 속 전략 시험대",
+              "link": "https://www.bloter.net/news/articleView.html?idxno=680264",
+              "image": "https://cdn.bloter.net/news/thumbnail/202612/680264_295659_210_v150.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "KTX 예매도 ‘모두의 AI’로",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OQmt3YUpOS1JGa29BUm45akFzb0R2V0JkVHlieGtTRUFtTGp0czhyTlVsYk14Tnp3U0dwZVJRN2tPU0NJTXNmWDQ4UURoaThfOXZVRE9tUWttOW8ycU9N0gFfQVVfeXFMTk5Ca3dhSk5LUkZrb0FSbjlqQXNvRHZXQmRUeWJ4a1NFQW1ManRzOHJOVWxiTXhOendTR3BlUlE3a09TQ0lNc2ZYNDhRRGhpOF85dlVET21Ra205bzJxT00?oc=5",
+              "image": "https://img.khan.co.kr/spko/company/Khan_CI_180212.jpg",
+              "url": "https://www.khan.co.kr/article/202612022045055/amp"
+            },
+            {
+              "name": "디일렉",
+              "title": "해외 평가서 KT 11점, SKT 9점인데...'모두의 AI' 90% 성능 믿을 수 있나?",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0OHJjdEZBdUJrMURhY00tNk5fbHJMbGFxcldJa0VFdjZTaldNcGtxQThMWlZFMk1FRXJnSkhDYjBOdHpxX3BsTzZEYXZOdFJUYzFMa3RYT1loZ01kOXFIazBWNVZEUQ?oc=5",
+              "image": "https://cdn.thelec.kr/news/photo/202612/66272_52186_814.jpg",
+              "url": "https://www.thelec.kr/news/articleView.html?idxno=66272"
+            },
+            {
+              "name": "이뉴스투데이",
+              "title": "‘모두의 AI’ 15일 출격···SKT·카카오·KT, KTX 예매부터 생활 서비스까지",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05allPV2N2UkZGYUhhczFZMURjamxjSXFBc3RkLXVjU3hrSGF2V25pNlh0RUpvWWNlY1RUb3ZGT2ZWZXdwX1I3WDMxWi13cGl2alFIcVJEVHJoWFpLRHNoVl9CZVJWb2RUTFlib1o5MXTSAXRBVV95cUxQQmUybUl1VzBGQVRDZmoyMVVKc2l0RTdNbkxXTEVVbUxJd1R4V1VPVXBubU05SmJTVWxTaXA2VmVkb0pMR0N1eHBBVTBjNDhDQ3RXMlJoai11VTVMU19mdG9paTlvdno1YnJGUV9KNDRGWl9WSg?oc=5",
+              "image": "https://cdn.enewstoday.co.kr/news/thumbnail/202612/2499890_1347729_1512_v150.jpg",
+              "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499890"
+            },
+            {
+              "name": "DongA Science",
+              "title": "[사이언스게시판] 전국민 AI 서비스 ‘모두의 AI’로 확정 外",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MTEdzeDhrNU5TVEp4MERjaThZeExzTjdna3EwQzNxZDkyV1NkZ2R4LURlMWhIYmpPeHgyMTQtdS1hX2toWTB0NUJ3WjUzS0FzV2xWeg?oc=5",
+              "image": "https://image.dongascience.com/Photo/2026/12/17962014298365.jpg",
+              "url": "https://www.dongascience.com/ko/news/81214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "한지, 유네스코 무형문화유산 등재",
+          "summary": "한국 전통 종이 한지가 유네스코 인류무형문화유산에 등재되었다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612022032005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+          "original_title": "한지, 유네스코 인류무형문화유산에…한국 총 24건",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "한지, 유네스코 인류무형문화유산에…한국 총 24건",
+              "link": "https://www.khan.co.kr/article/202612022032005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+              "image": "https://img.khan.co.kr/news/2026/12/02/l_2026120301000115700008131.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'한지' 유네스코 인류무형문화유산 등재 [뉴시스Pic]",
+              "link": "https://www.newsis.com/view/NISX20261202_0003892888",
+              "image": "https://img1.newsis.com/2026/12/02/NISI20261202_0021553172_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "레소토 '바소토 모자', 한지와 함께 유네스코 인류무형유산 등재",
+              "link": "https://www.yna.co.kr/view/AKR20261202135800371",
+              "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202135800371_01_i_P4.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "우리 종이 ‘한지’, 유네스코 인류무형유산 등재…韓 24번째 쾌거",
+              "link": "https://www.donga.com/news/Culture/article/all/20261202/135129006/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/02/135128933.1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "모레노, 한국 축구대표팀 정식 사령탑 선임…2027 아시안컵까지(종합)",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261202100951007",
+          "original_title": "모레노, 한국 축구대표팀 정식 사령탑 선임…2027 아시안컵까지(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "모레노, 한국 축구대표팀 정식 사령탑 선임…2027 아시안컵까지(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261202100951007",
+              "image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202100951007_01_i_P4.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "모레노, 축구대표팀 정식 감독 선임…2027 아시안컵까지",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FOEdIWjB5NDBmdVVSTWV1MkQ1RTMweWxFdWpKY2NObWhQNTc0UmlYVktQaWc3eVpYX21FWWs4OHZ2UWFldHZpYllzUUFvQ0o5dDdFMXhDeHh1MTlwMDc2QVY1Rkk?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/600/400/imgdb/original/2026/1202/20261202501733.webp",
+              "url": "https://www.hani.co.kr/arti/sports/soccer/1290149.html"
+            },
+            {
+              "name": "뉴시스",
+              "title": "축구협회, 모레노 '임시→정식' 감독 선임…내년 아시안컵까지 동행",
+              "link": "https://www.newsis.com/view/NISX20261202_0003892371",
+              "image": "https://img1.newsis.com/2026/12/02/NISI20261202_0002308371_web.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "모레노, 한국 축구대표팀 정식 사령탑 선임…2027 아시안컵까지",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874029",
+              "image": "https://img.sbs.co.kr/newimg/news/20261202/202246322_1280.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "rule",
+    "title": "뷔의 화보부터 제니의 공항 패션까지, ‘영앤생’ 옷이 특별한 이유",
+    "tagline": "Harper's BAZAAR Korea 최신 기사",
+    "description": "",
+    "items": [],
+    "tips": [],
+    "weather_tip": "",
+    "weather": null,
+    "articles": [
+      {
+        "title": "뷔의 화보부터 제니의 공항 패션까지, ‘영앤생’ 옷이 특별한 이유",
+        "name": "Harper's BAZAAR Korea",
+        "link": "https://www.harpersbazaar.co.kr/article/1914218",
+        "image": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/02/2c6788f9-6d18-49ac-93b1-297a6e256bd8.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "준비가 전부다.",
+    "author": "셰익스피어",
+    "work": "햄릿"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "창의력이 빛나는 날"
+      },
+      {
+        "animal": "소",
+        "text": "친구와의 대화가 즐거워질 것"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전이 보상을 가져다 줄 수 있다"
+      },
+      {
+        "animal": "토끼",
+        "text": "새로운 인연이 가까워질 듯"
+      },
+      {
+        "animal": "용",
+        "text": "열정이 주변을 밝히는 순간"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 길을 안내한다"
+      },
+      {
+        "animal": "말",
+        "text": "행동이 기회를 열어준다"
+      },
+      {
+        "animal": "양",
+        "text": "마음이 편안해지는 시간"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머가 분위기를 살려준다"
+      },
+      {
+        "animal": "닭",
+        "text": "계획이 구체화될 기회"
+      },
+      {
+        "animal": "개",
+        "text": "신뢰가 깊어지는 순간"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 가득 찬 하루가 될 듯"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
