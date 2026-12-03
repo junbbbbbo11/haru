@@ -1,0 +1,750 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-04",
+  "weekday": "금요일",
+  "vol": 52,
+  "generated_at": "2026-12-04T05:30:36+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5348.86,
+      "change": 64.28,
+      "change_pct": 1.22,
+      "direction": "up",
+      "display": "5,348.86",
+      "change_display": "▲ 1.22%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1318.6,
+      "change": -8.8,
+      "change_pct": -0.67,
+      "direction": "down",
+      "display": "1,318.6원",
+      "change_display": "▼ 0.67%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 71754000.0,
+      "change": -7811000.0,
+      "change_pct": -9.82,
+      "direction": "down",
+      "display": "7,175만원",
+      "change_display": "▼ 9.82%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 10,
+    "t_min": 0,
+    "rain_pct": 0,
+    "sky": "대체로 맑음",
+    "display": "서울 0~10°C · 대체로 맑음 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "AI",
+      "headline": "젠슨 황, 칩 밀반입 인정",
+      "summary": "엔비디아 CEO가 중국으로 칩을 밀반입한 사실을 인정했다.",
+      "source": "연합뉴스 한민족센터",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BOW1LelpmTTIxOHhUcjdjdXZIN0gzdHNaZjExQ3JBRmo1VFhvcFJJZFdfb2g2S2MxOExBSXNPeDhtZUFuandidk5DR25sb2hYakx1dE1iM25JekZqb0o3RHZOUEhVeVd4QmkzTERzendndkFq?oc=5",
+      "original_title": "젠슨 황, 엔비디아 칩 중국 밀반입 공개 인정",
+      "sources": [
+        {
+          "name": "연합뉴스 한민족센터",
+          "title": "젠슨 황, 엔비디아 칩 중국 밀반입 공개 인정",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BOW1LelpmTTIxOHhUcjdjdXZIN0gzdHNaZjExQ3JBRmo1VFhvcFJJZFdfb2g2S2MxOExBSXNPeDhtZUFuandidk5DR25sb2hYakx1dE1iM25JekZqb0o3RHZOUEhVeVd4QmkzTERzendndkFq?oc=5",
+          "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449293"
+        },
+        {
+          "name": "조선일보",
+          "title": "젠슨 황 \"엔비디아의 지정학적 위상 제대로 몰랐다\"",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNlRPX29vVGNEejFIa2VnWENaYmJZLVE2a2J1S1RBT1pjNm1LV3BsanpmOE16bkZwWUhDOS01ZjVmdDNWU19VeGVQUTJ2VXd0MVQtaUtmYjhEdGpxbHVyeU9EcVZqWVhBZW5RVm0zSDY1Q1FKRHlKdk9Oenk1Mm9ySnRDazU0T1ZBV0J6dXRmdUItTXpKbmM3OGs1WXdWZw?oc=5",
+          "image": "https://www.chosun.com/resizer/v2/J2QAHMIY5RM5HMCKV4X57BVWXI.jpg?auth=c9de58ea39946236ba478511b0f88451e5fb416e92297ff330ba16456c53b189&width=1200&height=630&smart=true",
+          "url": "https://www.chosun.com/international/international_general/2026/12/04/VUDVRI35CJGKXCCODCTDCU2BKA/"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "트럼프, 젠슨 황 청문회 중 엄호‥\"엔비디아 성장에 집중케 해야\"",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmSWc0T3dIRFdKdlcyWGhnVjRqXzFTd1F2U0NGWTZkTzJmM213N3BmNmVnUzRlSHhlYXh5d0FRb1d0eE84WkNieThscUVQT1M1SmVfZERaRGtjZXFUV3pLM1dfbmdRaVAzZjNsQmVpTWJSemZa0gF0QVVfeXFMT0hITFJQNjBfTDAwbExDZm9IRFFiUXJ6NzlQZEFhLWMxdG9HSkhCZGZqd0NhZG5sVlk5QWFzZEFTNXRPU0hCb2hoMjJvWjRoUmJRWXV0d1VXUnVDRTdRRU5VY1RJaFZjYUljTDNucWxreFNBdVA?oc=5",
+          "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/04/yj20261203-08.jpg",
+          "url": "https://imnews.imbc.com/news/2026/world/article/6870833_36925.html"
+        }
+      ]
+    },
+    {
+      "kicker": "탄핵",
+      "headline": "조희대 탄핵 추진, 예산안 처리한 與",
+      "summary": "예산안 처리한 여당이 조희대 대법원장 탄핵을 본격화했다.",
+      "source": "뉴시스",
+      "link": "https://www.newsis.com/view/NISX20261203_0003895083",
+      "original_title": "예산안 처리한 與, 조희대 탄핵 추진 본격화…탄핵안 발의 시점 주목",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "예산안 처리한 與, 조희대 탄핵 추진 본격화…탄핵안 발의 시점 주목",
+          "link": "https://www.newsis.com/view/NISX20261203_0003895083",
+          "image": "https://img1.newsis.com/2026/12/02/NISI20261202_0021552439_web.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "주거",
+      "headline": "IPARK, 서울 취약가구 겨울나기 지원",
+      "summary": "IPARK현대산업개발이 서울시와 협력해 취약가구의 겨울나기 지원을 진행했다.",
+      "source": "마켓인",
+      "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=03447286645674912",
+      "original_title": "IPARK현대산업개발, 서울시와 주거 취약가구 겨울나기 지원",
+      "sources": [
+        {
+          "name": "마켓인",
+          "title": "IPARK현대산업개발, 서울시와 주거 취약가구 겨울나기 지원",
+          "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=03447286645674912",
+          "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26120301078.jpg"
+        },
+        {
+          "name": "로이슈",
+          "title": "IPARK현대산업개발, 서울 은평구 취약가정 주거환경 개선",
+          "link": "https://www.lawissue.co.kr/view.php?ud=20261203161243216567191f6c6e_12",
+          "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026120316131706675067191f6c6e219250129182.jpg&nmt=12"
+        },
+        {
+          "name": "뉴스핌",
+          "title": "IPARK현대산업개발, 서울시와 취약계층 주거환경 개선...장판·창호 교체",
+          "link": "https://www.newspim.com/news/view/20261203001120",
+          "image": "https://img.newspim.com/news/2026/12/03/2612031547091150_t1.jpg"
+        },
+        {
+          "name": "뉴스투데이",
+          "title": "IPARK현대산업개발, 서울시와 은평구 취약가정 주거환경 개선 헌정식 진행",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EZDd5ai1wbnQtQWhXcmRGRWxzTWVocE9rbERrZE9yVjBSU3J6NnA3OUljQWhyX05kYmtiZlZMdnRiei1lckV1bllSZldNUzM4ZFRoeHhNQVd3WHgwMkE?oc=5",
+          "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/03/.cache/512/20261203500428.jpg",
+          "url": "https://www.news2day.co.kr/article/20261203500429"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "하나증권, 정영균·박재현 각자대표 체제 도입",
+          "summary": "하나증권은 정영균 부사장과 박재현 전 한국투자증권 전무를 관리대표이사와 WM 대표이사로 선임했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261203/135140059/2",
+          "original_title": "하나증권 각자대표 정영균-박재현",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "하나증권 각자대표 정영균-박재현",
+              "link": "https://www.donga.com/news/Economy/article/all/20261203/135140059/2"
+            },
+            {
+              "name": "인베스트조선",
+              "title": "하나증권, 정영균·박재현 각자대표 체제로…하나캐피탈은 연임",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVhYODR4VXo3b0pCWGc2UkVaMHFnd0F6YS1tMHdaa3VfSXluR2k4cXNTMlp4bklkZS14UzhWLXlDb0VKYU5WMW9EeTVsbC1xbDEyM24yNW1mOWROS2VqdFVhUk1wdHo5WjFtTFBIOW9EdjNSUFNtZzc1LUt6eFozRGFEUQ?oc=5",
+              "image": "https://img.investchosun.com/site/data/img_dir/2026/12/03/2026120380213_0.png",
+              "url": "https://www.investchosun.com/site/data/html_dir/2026/12/03/2026120380215.html"
+            },
+            {
+              "name": "매일경제",
+              "title": "하나증권 각자대표 체제로 … 관리 정영균·WM 박재현",
+              "link": "https://www.mk.co.kr/news/stock/12225420",
+              "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "하나증권, 각자대표 체제로 전환…정영균·박재현 내정",
+              "link": "https://www.yna.co.kr/view/AKR20261203170100002",
+              "image": "https://img0.yna.co.kr/photo/cms/2026/06/13/06/PCM20260613000006990_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "비트코인, 5만달러 선까지 급락",
+          "summary": "인공지능과 양자컴퓨터의 발전이 암호 체계 위협을 경고하며 비트코인 가격이 5만달러 선으로 하락했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261204003700091",
+          "original_title": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포",
+              "link": "https://www.yna.co.kr/view/AKR20261204003700091",
+              "image": "https://img1.yna.co.kr/photo/reuters/2026/12/03/PRU20261203359301009_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "비트코인 5만 달러 선까지 추락‥미 양자·AI 보안경고에 시장 공포",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EeG56Qi1aYWFPckVjVVYxa01nX25pdDJCbzFLUFBCd1drT1lpcEQ1anpuZGk4TzdSVGpCR0tuMHUySUozeVpZWTM4c2JoWmVYVEhhMjMxZ3Y4TWNBM2xnX2hqQkJuazAxZWRUa1p2Z0VPZEVJ0gF0QVVfeXFMUFhKQ05yNFZua3RBSkFQWWhCcEFkMWtRS0RVZDJRMGdKcmFKdDNzYXlOQ0VGUVFUamRNT3ItbWtvOGMxS2IzaGtJbmNUeHM0T0p6ajhOY3ltcHVsQ1pPMVVpdWMyU2Q0Sy1JY3BUTHRSa01VajA?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/04/yj20261203-11.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/6870836_36925.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "GS샵 단독 패션 주문액 40% 증가",
+          "summary": "GS리테일 GS샵이 단독 패션 브랜드 주문액이 40% 증가했다.",
+          "source": "비건뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6cW1uWWJwRloybE9nVEFhZkpkLXotZDZCN08zSTdlMzFjUEpHa0hFS09OQ204NUhsNHZjczBWa1BrMXJiUXVvVVUwcUlHN3JvbGxNaGd1Xy1tZ2ZLNVk3REotTl81UQ?oc=5",
+          "original_title": "[종목 브리핑] GS리테일 GS샵 단독 패션 주문액 40% 증가",
+          "coverage": 17,
+          "sources": [
+            {
+              "name": "비건뉴스",
+              "title": "[종목 브리핑] GS리테일 GS샵 단독 패션 주문액 40% 증가",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6cW1uWWJwRloybE9nVEFhZkpkLXotZDZCN08zSTdlMzFjUEpHa0hFS09OQ204NUhsNHZjczBWa1BrMXJiUXVvVVUwcUlHN3JvbGxNaGd1Xy1tZ2ZLNVk3REotTl81UQ?oc=5",
+              "image": "https://www.vegannews.co.kr/data/photos/aimaker/20261203d3ad98.gif",
+              "url": "https://www.vegannews.co.kr/news/article.html?no=415955"
+            },
+            {
+              "name": "한국금융신문",
+              "title": "GS샵, 단독 패션 브랜드 주문액 40% 증가…‘코어 어센틱’ 1000억 돌파",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kT21TM1kwTzNJUHpGWWNIbHVMY196OVRRYVZHLVNtNXRibDhVOWozaEN3WVo0SDRxNWdDR1VPZUxpS3FHeHVzTlNjbTNUM19aLXlOemtfb0MwbXRXN1dKeHFyZ3J2SWdlVlBUSXctWG9ydlZsYzc1Z3dwU3M?oc=5",
+              "image": "https://cfnimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261203150848060560b5b890e35c211521823.jpg&nmt=18",
+              "url": "https://www.fntimes.com/html/view.php?ud=202612031457514746b5b890e35c_18"
+            },
+            {
+              "name": "비즈트리뷴",
+              "title": "GS샵, “단독 패션 브랜드 주문 40% 늘어...자체 브랜드 전략 효과”",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qRDlXRGZoRkFTdk9leU9JOWUxbnV0VFVMU2JoZUtfQkNhZnBxNGlFSkJIVzVubmtLbUxNNUhlU0JtS0RyT3VLVkdqbk55OXlZVkRvSkpkSzdva1BMWThYcjVnU0pnMEhDcnJvRDY2NTE?oc=5",
+              "image": "https://www.biztribune.co.kr/news/thumbnail/202612/363685_269969_5559_v150.jpg",
+              "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=363685"
+            },
+            {
+              "name": "매일일보",
+              "title": "GS샵, 패션 브랜드 코어 어센틱 주문액 1000억 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jRkxyX3NpVkI3ODM1SWJsalN0d1l1bURoUjhGa2c5MjFTLXR4QWV4X2ZacWVBYndPbjRvdllaaXRpMWxlYkxMdTBpZHB2Z0hhNGJuakE0SnZwSzQxWHhYSWwxZnQ?oc=5",
+              "image": "https://cdn.m-i.kr/news/photo/202612/2026684_2027649_4724.jpg",
+              "url": "https://www.m-i.kr/news/articleView.html?idxno=2026684"
+            },
+            {
+              "name": "브레이크뉴스",
+              "title": "GS샵 단독 브랜드 '코어 어센틱' 통했다..주문액 1000억원 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9CZ1JRTkw0RFJtYjZtYTlYMXRITWk2M3RnT3pkYjNPMDZ6Z2FCcWV0VU55TUU1b1hrM0k0V1I0NGdPQQ?oc=5",
+              "image": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/202612035603928.jpg",
+              "url": "http://breaknews.com/1256365"
+            }
+          ]
+        },
+        {
+          "headline": "미스토 무센트 대만 3호점 오픈",
+          "summary": "미스토 그룹이 K패션 브랜드 ‘무센트’의 대만 3호점을 오픈했다.",
+          "source": "스포츠경향",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wVGNhQ1E1cjFvZUpHMHloc2tzTGczRmdkOXJqMlBhbnMxQXVCR0lONmR3NHZnb2NvbXZ2QlktcGthNVZhREtPSG9GOW9RY3ZMZDRyNkdXTFFyZ2o0THfSAWNBVV95cUxOUWpfekJMZTQxM2JSdTBpcU40NkVrVWs3Zzc1U0xwX1pFWnh5dmIzZ0VVR3BIY1BWd1BTTmoxb045VFU1UmNqYmt1VlA3aVBJTWFqU21IZ1RhcVRwQ3dZOGZlN1k?oc=5",
+          "original_title": "미스토 그룹, K패션 브랜드 ‘무센트’ 대만 3호점 오픈",
+          "coverage": 9,
+          "sources": [
+            {
+              "name": "스포츠경향",
+              "title": "미스토 그룹, K패션 브랜드 ‘무센트’ 대만 3호점 오픈",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wVGNhQ1E1cjFvZUpHMHloc2tzTGczRmdkOXJqMlBhbnMxQXVCR0lONmR3NHZnb2NvbXZ2QlktcGthNVZhREtPSG9GOW9RY3ZMZDRyNkdXTFFyZ2o0THfSAWNBVV95cUxOUWpfekJMZTQxM2JSdTBpcU40NkVrVWs3Zzc1U0xwX1pFWnh5dmIzZ0VVR3BIY1BWd1BTTmoxb045VFU1UmNqYmt1VlA3aVBJTWFqU21IZ1RhcVRwQ3dZOGZlN1k?oc=5",
+              "image": "https://images.khan.co.kr/article/2026/12/04/news-p.v1.20261204.33bc5d2b8dd248c5a09de352b44c8be2_P1.jpg",
+              "url": "https://sports.khan.co.kr/article/202612040108003"
+            },
+            {
+              "name": "비즈트리뷴",
+              "title": "미스토 그룹, K패션 브랜드 ‘무센트’ 대만 3호점 오픈",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByajl2eUdsQXVRczhjN3Q1M3hxQnVuNDlmanNMLUE3VklLZW1GV3AySXFvM09RbGVtLXp6djg2YXRENG1ad2N2bEhYV0QtWXNYTWRBUm5mbVRHM3NqWEJnTkxlYjBMdDliNGZ5Rk5oRDI?oc=5",
+              "image": "https://www.biztribune.co.kr/news/thumbnail/202612/363693_269979_3316_v150.jpg",
+              "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=363693"
+            },
+            {
+              "name": "패션엔",
+              "title": "미스토그룹, K스트리트웨어 ‘무센트’ 대만 진출 3개월만에 3호점 주요 도시에 유통망 구축",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGRsM2xYS3lnazJxQkQ4OUV4WjBnc2ZtdmtaTGV4RnNxcnJ5OVBmR0x6N1luQy1lRHhGMDROLW93anEtUGdobEJOa2ZyakdPc0dyTHlkLUlGaTN5Vmh4UEZoNXYwNXlpWTI5NE9Sa2Vha0VoV1RnMnVlYVpjWDF0ZVNR?oc=5",
+              "image": "https://www.fashionn.com/files/board/2026/12/image/o_1k8son28b17jnhkc16rflvjkkcb.jpg",
+              "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63361&sel_cat="
+            },
+            {
+              "name": "뉴스1",
+              "title": "미스토그룹, K패션 브랜드 '무센트' 대만 3호점 오픈",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Fa0VxUGU0LXJvVlFCSi1XSHJmT09SLXUzU1ptQlZsNU1ESXltdDJLOHBNUFdCUWpfNHRkdzFuOGtaelYwanZzOHhxNnlsUmd6eWRKa2pSV0RKZEttTnhz?oc=5",
+              "url": "https://www.news1.kr/industry/distribution/6374499"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "“신뢰부터 다시 쌓겠다”... 초심으로 돌아간 화해, K뷰티 성장 플랫폼 도약 선언",
+          "summary": "",
+          "source": "시장경제신문",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wR2VicHhZalI5Wm53ZWZGYUQ3dGxSeDNlcnNkc2dielZ1QXowNnI5eDBrMDZCY0lQQjZfcWdESkQzR1FleXJhNEFXSF9CejI5MGlZYkRIak9iSzVhRHBwUkRaOUhnY1RZV2czQy00YnY?oc=5",
+          "original_title": "“신뢰부터 다시 쌓겠다”... 초심으로 돌아간 화해, K뷰티 성장 플랫폼 도약 선언",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "시장경제신문",
+              "title": "“신뢰부터 다시 쌓겠다”... 초심으로 돌아간 화해, K뷰티 성장 플랫폼 도약 선언",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wR2VicHhZalI5Wm53ZWZGYUQ3dGxSeDNlcnNkc2dielZ1QXowNnI5eDBrMDZCY0lQQjZfcWdESkQzR1FleXJhNEFXSF9CejI5MGlZYkRIak9iSzVhRHBwUkRaOUhnY1RZV2czQy00YnY?oc=5",
+              "image": "https://cdn.meconomynews.com/news/photo/202612/204505_209096_1432.jpg",
+              "url": "https://www.meconomynews.com/news/articleView.html?idxno=204505"
+            },
+            {
+              "name": "테넌트뉴스",
+              "title": "[현장] 화해, ‘쇼핑’에서 ‘리뷰 중심’으로 리브랜딩…’K-뷰티 성장 플랫폼’ 도약",
+              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rRjBsbnY2T1FCSjhFQWJPazE5ekE0R183MlVHVV9iNmJjUnUzcGV6Q2Izbks2RFNIS3J3UGZPazZIVjUyS0E2N2EtSVU?oc=5",
+              "image": "https://tnnews.co.kr/wp-content/uploads/2026/12/KakaoTalk_20261203_204229982_21.jpg",
+              "url": "https://tnnews.co.kr/archives/301050"
+            },
+            {
+              "name": "디지털데일리",
+              "title": "상품 탐색부터 브랜드 발굴까지…화해 “K뷰티 성장 플랫폼 도약”",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94NDhvdTdBYVVvVXVtajV6RG9rMVhkQ1VJS0VIazdlQ2dwSmF1Z1VwS2xuZVNFSXpPQk1ya0VzTmlTX21sUlRLdm5GVnh0MUxkeGFmS3U5MG1sMmpiR1lLcDBqWXk?oc=5",
+              "image": "https://www.ddaily.co.kr/photos/2026/12/03/2026120315563449408_l.jpg",
+              "url": "https://www.ddaily.co.kr/page/view/2026120316000673277"
+            },
+            {
+              "name": "이데일리",
+              "title": "검증된 1000만 리뷰 앞세운 화해 \"K뷰티 성장 플랫폼 도약\"",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOVNTWVROQTBjdjVQdW5CMkdRMWY4Z3VrQ2Zldy1kNTl4R0VzaUFPUXdsQXNZQ0h5TnNWUmhmemZ6eTExMkJFYjdLSzhGYnp3T0U5RFplUFdkUm15TktQb0hQdVZIQW5vQVg4RjBOQXZVelRDb1pPYzBsLTV5TFhkOQ?oc=5",
+              "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26120301549.jpg",
+              "url": "https://www.edaily.co.kr/News/Read?newsId=03742486645674912&mediaCodeNo=257"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "롯데면세점 연말 총결산 전시 개최",
+          "summary": "롯데면세점이 올해 쇼핑·여행 트렌드를 담은 연말 총결산 전시를 개최했다.",
+          "source": "CNB뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDWkV3VmczRjN4Z0lnY1RkM1ZLcldyQlBHLXctbUFpZ0daWXZHUzM5ZnB1UzQxTW1zdkUya1QzNmZnWGhkdV9abkFBWXRJRzFCc3NJaElFQUpqLWNpdHlkTVVJQTR5azM5ckR3?oc=5",
+          "original_title": "롯데면세점, 올해 쇼핑·여행 트렌드 담은 ‘연말 총결산’ 기획전 개최",
+          "coverage": 12,
+          "sources": [
+            {
+              "name": "CNB뉴스",
+              "title": "롯데면세점, 올해 쇼핑·여행 트렌드 담은 ‘연말 총결산’ 기획전 개최",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDWkV3VmczRjN4Z0lnY1RkM1ZLcldyQlBHLXctbUFpZ0daWXZHUzM5ZnB1UzQxTW1zdkUya1QzNmZnWGhkdV9abkFBWXRJRzFCc3NJaElFQUpqLWNpdHlkTVVJQTR5azM5ckR3?oc=5",
+              "image": "https://cdn.cnbnews.com/news/photo/202612/1026529_529641_1941.png",
+              "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026529"
+            },
+            {
+              "name": "비즈트리뷴",
+              "title": "롯데免, 올해 쇼핑·여행 트렌드 담은 ‘연말 총결산’ 기획전",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BVDQwTXYwZFMxUERMMURVeWhWbXFBRFNiamZuelBaSFlRQks2ZnRzd3dkeTRpZ1ZQQlVYZVRaeXB6UlNLYTkyQU82QzNqd25Kb1lhTlJ4VTFfLWF6SXdOOV9wZEdLU3NSaHowcXFCbjg?oc=5",
+              "image": "https://www.biztribune.co.kr/news/thumbnail/202612/363695_269982_21_v150.jpg",
+              "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=363695"
+            },
+            {
+              "name": "전자신문",
+              "title": "롯데면세점, 인기상품 한 자리에 모은 '연말 총결산' 기획전 실시",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tVGx4ZjZvbHZxRDZBcTJQR2szTzFNY2hIOFFZc3ZGbUhXMFpVNG84amZIdEttLUk0YURZbjRha2wxamh2UEVoTzlZVnZiZw?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.02ea059f527c4c08adfd08cbbaacf996_P2.png",
+              "url": "https://www.etnews.com/20261203000265"
+            },
+            {
+              "name": "글로벌이코노믹",
+              "title": "롯데면세점 ‘연말 총결산’ 기획전…다양한 쇼핑 혜택도 마련",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcXdRSDBUc0lSZnBrNUVpcklYWm4zZVlpMll6T2liRDBvX2tISFpUcDNiOUVORnlWOXhqVEJwSHhpaWs0UGNCUmhnV082LVR1YjM3MFR0UWY2cXBpTU9KeFlScHBDRTZQaWp4aE8weWoxbDdLVTZzc1lGNnZFYzdJa21TWk1ic3NJYTY4?oc=5",
+              "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120310443004970056c1628031211677722.jpg",
+              "url": "https://www.g-enews.com/article/Distribution/2026/12/202612031042373238056c162803_1"
+            },
+            {
+              "name": "뉴시스",
+              "title": "올해 가장 많이 팔린 면세품은?…롯데免, 연말 총결산 기획전",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55T2l1Sk5TLWc5UVZMeDN6enhZcTJXUkxOT3FlZHlaQWJIZGlBQ0dCLU1SQzV0WmtUeXAzVkE0amRWZnVFREZHYktMblFnRGVyMGd4ZGQ0cGpvNWJXS0NDNtIBeEFVX3lxTE56OUIyWGJqWEhiNkZiOHpJeS1TR1Z3Y3pKT3pSbC1jaGdLM1h0REJCSVlBUVZkVWZUS2txUTdWMkp1aTRCWEJJY2VHc0g5VkxDNlVpRlRjWUxPOWpMSU1KNjRmVnFBMnFXb0RHVHg3Wnh1Mmx5eDRObg?oc=5",
+              "image": "https://img1.newsis.com/2026/12/03/NISI20261203_0002309374_web.jpg",
+              "url": "https://www.newsis.com/view/NISX20261203_0003893834"
+            }
+          ]
+        },
+        {
+          "headline": "보령시 웰니스 정책 공유·토론회 개최",
+          "summary": "보령시가 웰니스 정책 69개 과제를 재점검하고 토론회를 개최했다.",
+          "source": "엠뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2ZGF2eWNDRDg0TnFkSVdIdDQwSi1QeW4zblpiZ0NYNFNkUTBBUkpPZkh2ekhGLU83Tmo0MUliSUtGcVlJYW1xVFVLNVFoMGZzaW9rcGVLTlV2SmNNVWRmbG9SWQ?oc=5",
+          "original_title": "보령시, 웰니스 정책 공유·토론회 개최",
+          "coverage": 10,
+          "sources": [
+            {
+              "name": "엠뉴스",
+              "title": "보령시, 웰니스 정책 공유·토론회 개최",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2ZGF2eWNDRDg0TnFkSVdIdDQwSi1QeW4zblpiZ0NYNFNkUTBBUkpPZkh2ekhGLU83Tmo0MUliSUtGcVlJYW1xVFVLNVFoMGZzaW9rcGVLTlV2SmNNVWRmbG9SWQ?oc=5",
+              "url": "http://m.cmni.news/news/articleView.html?idxno=107609"
+            },
+            {
+              "name": "에이티엔뉴스",
+              "title": "보령시, 웰니스 정책 69개 과제 재점검",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrNGlnOC1uYV9iM1J6X25qWjdyZWMxWS1vQ1pFSTVja1o1Y1ByZjZzeWVSWDJBNW5aX2xYTWJlMWZrXzdHSTRiRnY3c191a3pIRUhpMGZaSGZZQTh0Ym9ndDVZMEppZ0NIa1I3Qg?oc=5",
+              "image": "https://cdn.atnnews.co.kr/news/photo/202612/112288_220356_2155.jpg",
+              "url": "https://www.atnnews.co.kr/news/articleView.html?idxno=112288"
+            },
+            {
+              "name": "보도자료 | 기사",
+              "title": "보령시, 웰니스 정책 69개 과제 점검…시민 행복도 높인다",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ScFhtN2RHVW1rQzJ4Rjk4LXg0WkFjVnZBSWJBR0dJMTJ3S0ZvSWhWYV83VlRzZ1JRcnVNYWFIUk5XSHhjWTVMUUdjd1Y3UWVEbS1FYTVOOWpCWmNTS2NJ?oc=5",
+              "image": "https://img.tf.co.kr/article/home/2026/12/03/20268644179628042200.jpg",
+              "url": "https://news.tf.co.kr/read/releasecopy/2396682.htm"
+            },
+            {
+              "name": "뉴스1",
+              "title": "보령시 '보령형 웰니스 정책 공유·토론회'…실천 과제 점검",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmeFlPNUUxWWVUbmhocGpXQkR1SjZQWWU5dEpvMzN1TEU4UVl6Q3dXVmNxRXZ6anF0bF9EM2xQUmp1S3c2WGpZTUhEWm5PVWtQdHlHRi1nV0QwS1JGQm14SQ?oc=5",
+              "url": "https://www.news1.kr/local/daejeon-chungnam/6375089"
+            },
+            {
+              "name": "매일일보",
+              "title": "보령시, 웰니스 정책 실천과제 69개 점검…추진체계 구체화",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GLUlJN3lXckFKU2puc01vc3d4cVI5ZllKem85NXFDdEZINldnS2VMdjFoWl96UjNuQlRJUjZqUG56bUp0Qm96eTM3VERQbEh2MlNSSFlMOXZUaDd3QzhzZjRiSTU?oc=5",
+              "image": "https://cdn.m-i.kr/news/photo/202612/2026800_2027748_253.jpg",
+              "url": "https://www.m-i.kr/news/articleView.html?idxno=2026800"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "한준호, 원광보건대 졸업증명서 미제출 논란",
+          "summary": "",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Society/article/all/20261204/135141115/2",
+          "original_title": "한준호, 원광보건대 졸업증명서 미제출 논란",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "한준호, 원광보건대 졸업증명서 미제출 논란",
+              "link": "https://www.donga.com/news/Society/article/all/20261204/135141115/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135141114.3.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "한준호 “원광보건대 졸업 누락, 사과드린다”…인사청문요청안에 ‘연세대 졸업’만 기재",
+              "link": "https://www.khan.co.kr/article/202612032207001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/03/news-p.v1.20261203.40253e5baa1b4046ab70c262f040da55_P1.jpeg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "한준호, ’원광보건대 졸업증명 누락’ 사과…“최종 학력 제출로 인지“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1aE5OVDJJUldKaXl4d2pLZFgzalc5REl3MVgxSm5MbmFSdm8zWGk2bmF4aTF0TmdRX2J0NFA4aXQzMEMtQjZEWkl4Z3FoVzJHd1dXNXJ5Rm9RMnhWN2hYb3VPYWRrYlE?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203211411hx5_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261203211411hx5"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "한준호 \"인사청문요청안에 원광보건대 졸업증명서 누락…사과\"",
+              "link": "https://www.yna.co.kr/view/AKR20261203184800530",
+              "image": "https://img4.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120304520001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "후티반군 \"사우디 공항·송유관·군기지 등 공격…사우디군 다수 사상\"",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261204_0003895239",
+          "original_title": "후티반군 \"사우디 공항·송유관·군기지 등 공격…사우디군 다수 사상\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "후티반군 \"사우디 공항·송유관·군기지 등 공격…사우디군 다수 사상\"",
+              "link": "https://www.newsis.com/view/NISX20261204_0003895239",
+              "image": "https://img1.newsis.com/2026/07/21/NISI20260721_0002192068_web.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwWHBybkNFZUw2Y3VXd1pLbVFieWo4MlNBWmRNYjZ4R09JRFhZY2NRdEdwU2liLU1yTkRFRFNpdm12cUZNX183cDJlejhrQ3pLRmFkSmg0NTVUMW5FNVRFVVBRQ2pkTXc3VTBWbG5iT1NCOG1P0gF0QVVfeXFMTXVHVmtCZUh5REkwRXhaUmxSVHhZNHAtLUlnd3RvVkk3TmJCWEV5bE9RR3hhUG5PaXhSaEdLR0UtVEVfelVuSlkwR2NGM1FwZlc1QTFvZkhQZFNELW5LT2s4Y3JUaDZ4RDlMM0ZlaVdiTTJwbTM?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/04/yj20261203-10.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/6870835_36925.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
+              "link": "https://www.yna.co.kr/view/AKR20261204002300079",
+              "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204002300079_01_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "SK텔레콤·카카오·KT, ‘모두의 AI’ 15일 출시",
+          "summary": "SK텔레콤·카카오·KT가 15일 ‘모두의 AI’를 출시해 대국민 AI 서비스 경쟁을 시작했다. 코레일과 연동해 대화로 승차권 예매가 가능해졌다.",
+          "source": "아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BNXlGY3ByMWNSMU5JSWYzTG0zUkYwQW03SkNQMWNXX2VPQmlkYVgzM0FKeTgwNUFsTHZmbkhQYTkzYlFMaWJCVjNoZ3BXeF9QNFJrOHl0TmhLNVJxVGZaa1Y0TkN5SHJFSTJhUg?oc=5",
+          "original_title": "출시 앞둔 ‘모두의 AI’…서비스 경쟁력은 넘어야 할 과제",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "아시아투데이",
+              "title": "출시 앞둔 ‘모두의 AI’…서비스 경쟁력은 넘어야 할 과제",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BNXlGY3ByMWNSMU5JSWYzTG0zUkYwQW03SkNQMWNXX2VPQmlkYVgzM0FKeTgwNUFsTHZmbkhQYTkzYlFMaWJCVjNoZ3BXeF9QNFJrOHl0TmhLNVJxVGZaa1Y0TkN5SHJFSTJhUg?oc=5",
+              "image": "https://img.asiatoday.co.kr/file/2026y/12m/04d/2026120301000309200015151.jpg",
+              "url": "http://www.asiatoday.co.kr/kn/view.php?key=20261203010001515"
+            },
+            {
+              "name": "폴리뉴스 Polinews",
+              "title": "SK텔레콤·카카오·KT, 대국민 AI 서비스 경쟁···'모두의 AI' 15일 출시",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QcjNKTEpnTTBCb3pKdWx1SmlleDlRWG5qYTB6V3FDOEhXQ2FPdDBOOUVva2FmcG5tTmp4dG1YZUt1Y0g3V0NyZzVUQXA3TTB2OEtNYzZ2dVctOTl1ckhra182UDVrNVVUZVR5bWdn?oc=5",
+              "image": "https://cdn.polinews.co.kr/news/photo/202612/749862_575189_339.jpg",
+              "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749862"
+            },
+            {
+              "name": "테크데일리",
+              "title": "SKT·카카오·KT '모두의 AI' 15일 출시… KTX 승차권도 대화로 예매한다",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yRkwweW5mQ18xeFF1dHg3VzhuNHMzT3hHR3dham9UTGxuVUMzekJiaTF3QzNZazR4eDRFU0ZaSjdxWXFWRzVCZmllUlFLSVdZZ24waTlaV3NLNktnSXZKeVhlQ2ZwNmgyM1V3QXg4MjFFd9IBckFVX3lxTE0yRkwweW5mQ18xeFF1dHg3VzhuNHMzT3hHR3dham9UTGxuVUMzekJiaTF3QzNZazR4eDRFU0ZaSjdxWXFWRzVCZmllUlFLSVdZZ24waTlaV3NLNktnSXZKeVhlQ2ZwNmgyM1V3QXg4MjFFdw?oc=5",
+              "url": "https://www.techdaily.co.kr/news/articleViewAmp.html?idxno=30524"
+            },
+            {
+              "name": "강소기업뉴스",
+              "title": "SKT·카카오·KT ‘모두의 AI’ 15일 출범…대화로 KTX 예매한다",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52T0RLaTVSdTNQTUVoN2MzcWlPWlp6bGpick1uVE5HdVAwTS1TR1REazQyYnJGaUFkR3FNekhLaURmekk0RU5zSFlnTzdVck5rWjl3?oc=5",
+              "image": "https://cdn.coenworks.com/Files/27/News/202612/1868_20261203103506177.jpg",
+              "url": "https://kangso.co.kr/View.aspx?No=4341304"
+            },
+            {
+              "name": "디지털포용뉴스",
+              "title": "모두의 AI, 12월 15일 3개 서비스 동시 출시",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53MnZjbTBwTUpGNFRLc0tJbWtmeEJwMWJfdk96bGFaWnUzZ0R2cU5YS1NjWFN0TWg4R0g2OW1KZUI0Z2U2ZVd4U3BBaEI3dw?oc=5",
+              "image": "https://www.dginclusion.com/og/news/1447.png?v=1796249950.3",
+              "url": "https://www.dginclusion.com/news/1447"
+            }
+          ]
+        },
+        {
+          "headline": "애플, ‘아이폰 듀오’ 화면 균열·수리 부품 부족",
+          "summary": "애플이 출시한 폴더블폰 ‘아이폰 듀오’에서 화면 균열이 자주 발생해 수리 부품이 부족해졌다. 품질·AS 이중고가 우려된다.",
+          "source": "엠투데이",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fLV93UlZtMzFqbGVwcDMyQ2ttaVV0Vy11TzZQc1hRRHN1M0xiYnZxdGFUR2I5M0FBMVFpdXpvNTNwVTNJMTVyRjRvb2xQdF8xRzdaRXplakpMTHRJSlZEVnlsTlhlTE8tcjhvOThGaw?oc=5",
+          "original_title": "애플 첫 폴더블폰 ‘아이폰 듀오’, 화면 균열에 수리 부품 부족까지⋯품질·AS 이중고",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "엠투데이",
+              "title": "애플 첫 폴더블폰 ‘아이폰 듀오’, 화면 균열에 수리 부품 부족까지⋯품질·AS 이중고",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fLV93UlZtMzFqbGVwcDMyQ2ttaVV0Vy11TzZQc1hRRHN1M0xiYnZxdGFUR2I5M0FBMVFpdXpvNTNwVTNJMTVyRjRvb2xQdF8xRzdaRXplakpMTHRJSlZEVnlsTlhlTE8tcjhvOThGaw?oc=5",
+              "image": "https://cdn.autodaily.co.kr/news/photo/202612/602717_205148_3134.jpg",
+              "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602717"
+            },
+            {
+              "name": "매일경제",
+              "title": "애플 폴더블폰 ‘아이폰 듀오’ 화면 균열 속출…수리 부품마저 부족",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nYXNmV3Z6WW1LZms1OWZ3bTlkSk1QUU11T2MtSTFsY1lkSTFxZUo4MnJDSU1jUXR2akc4ZXlWYS1LUzhhd3MxbklRWWFpUQ?oc=5",
+              "image": "https://static.mk.co.kr/facebook_mknews.jpg",
+              "url": "https://www.mk.co.kr/news/it/12225139"
+            },
+            {
+              "name": "شبكة تواصل الإخبارية",
+              "title": "애플, 폴더블 아이폰 듀오 수리 부품 부족…교체용 디스플레이 공급난",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5ck16bkpfcjJrNC1ERUxBdWNkTHlxS1VXNU16WXBISklNeUo3TFpqdHRnM3o2QWJCbWZmdHFidUVkODVpbkRWU1NGZ21tX1hzVmlF?oc=5",
+              "image": "https://twaslnews1.twaslnews.com/wp-content/uploads/2026/12/1796274598_1140906.jpg",
+              "url": "https://twaslnews1.twaslnews.com/8729027/"
+            },
+            {
+              "name": "조선일보",
+              "title": "애플 첫 폴더블폰, 화면 균열·힌지 문제 속출에 수리 부품마저 부족",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcXVhZW82TE1Id1lNNnFHSzJ6ZFV2cm4xajVoZldCR0Z0OW9FVGFiUVpUajhBbHlXZDMwREZWUG45Y01pYURoY3lZUWF6QTBBNF8wV1NHQ0RQVlpJQnZqbHZoazA2aXJhdWVuSU9ncjhwSGNxV2NQczk2VVBVZGt5Smd6MA?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/MI4ZFPEDUJBDXDI2SLHKJKNTYQ.png?auth=1ea313686b43ba90617c9e5b5bb0bcf8dc824e0e44e68d7110e02e7033d1a110&width=1122&height=589&focal=862,473",
+              "url": "https://www.chosun.com/economy/tech_it/2026/12/03/KRK6FDZBG5H2XNW36ZRIAQRB5A/"
+            },
+            {
+              "name": "www.ebn.co.kr",
+              "title": "애플, 아이폰 듀오 화면 균열에 수리 부품까지 부족…교체 절차 변경",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvRm1UeHBxemFlbjV6OWVMamVYNm9SZDZwSTE0Q0RJZElHUVhGNW4yV2hjaUhxM0R4Nzh6V3daX3hfcXN5YV9FRjRqb2ExWmZVQUpodjczRGh1aU00Q0pRWXJPTlNHLW94?oc=5",
+              "image": "https://cdn.ebn.co.kr/news/thumbnail/202612/1733781_770503_1824_v150.jpg",
+              "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733781"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "태권도, 북한 유네스코 무형문화유산 공식 등재 전 세계 인정",
+          "summary": "북한이 태권도를 유네스코 무형문화유산에 등재했고, 한국은 등재에 관심을 보이며 대화가 이어지고 있다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261203_0003895097",
+          "original_title": "태권도, 남북 유네스코 공동등재 결국 무산…韓 등재 가능성은?",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "태권도, 남북 유네스코 공동등재 결국 무산…韓 등재 가능성은?",
+              "link": "https://www.newsis.com/view/NISX20261203_0003895097",
+              "image": "https://img1.newsis.com/2026/12/03/NISI20261203_0002309620_web.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "북한 태권도, 유네스코 단독 등재",
+              "link": "https://www.khan.co.kr/article/202612032031015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+              "image": "https://img.khan.co.kr/spko/company/Khan_CI_180212.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "북한, 태권도 유네스코 인류무형유산 단독 등재",
+              "link": "https://www.donga.com/news/Culture/article/all/20261203/135136373/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135136389.1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "구자욱, SSG와 8년 308억 계약",
+          "summary": "구자욱이 삼성에서 SSG로 이적해 8년 총액 308억 원을 기록했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876815",
+          "original_title": "구자욱, SSG행…8년 308억 원 '역대 최고액'",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "구자욱, SSG행…8년 308억 원 '역대 최고액'",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876815",
+              "image": "https://img.sbs.co.kr/newimg/news/20261203/202246913_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "구자욱, SSG와 8년 총액 308억원 FA 계약…KBO 역대 최고액(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261203130151007",
+              "image": "https://img6.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120313370000700_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'308억원 사나이' SSG 구자욱, 노시환 넘어 KBO 최고액 새 역사 썼다",
+              "link": "https://www.newsis.com/view/NISX20261203_0003894664",
+              "image": "https://img1.newsis.com/2026/12/03/NISI20261203_0002309928_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "rule",
+    "title": "미래적인 룩으로 레드 카펫 평정한 ‘여전사’ 젠데이아",
+    "tagline": "VOGUE Korea 최신 기사",
+    "description": "",
+    "items": [],
+    "tips": [],
+    "weather_tip": "",
+    "weather": {
+      "city": "서울",
+      "t_max": 10,
+      "t_min": 0,
+      "rain_pct": 0,
+      "sky": "대체로 맑음",
+      "display": "서울 0~10°C · 대체로 맑음 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "미래적인 룩으로 레드 카펫 평정한 ‘여전사’ 젠데이아",
+        "name": "VOGUE Korea",
+        "link": "https://www.vogue.co.kr/2026/12/03/%eb%af%b8%eb%9e%98%ec%a0%81%ec%9d%b8-%eb%a3%a9%ec%9c%bc%eb%a1%9c-%eb%a0%88%eb%93%9c-%ec%b9%b4%ed%8e%ab-%ed%8f%89%ec%a0%95%ed%95%9c-%ec%97%ac%ec%a0%84%ec%82%ac-%ec%a0%a0%eb%8d%b0%ec%9d%b4%ec%95%84/",
+        "image": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b113100b8652-1920x1080.jpg?x=1200&y=717&ver=1.1.82",
+        "url": "https://www.vogue.co.kr/2026/12/03/%EB%AF%B8%EB%9E%98%EC%A0%81%EC%9D%B8-%EB%A3%A9%EC%9C%BC%EB%A1%9C-%EB%A0%88%EB%93%9C-%EC%B9%B4%ED%8E%AB-%ED%8F%89%EC%A0%95%ED%95%9C-%EC%97%AC%EC%A0%84%EC%82%AC-%EC%A0%A0%EB%8D%B0%EC%9D%B4%EC%95%84/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "끝이 좋으면 다 좋다.",
+    "author": "셰익스피어",
+    "work": "끝이 좋으면 다 좋아"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새벽 길에서 반짝이는 기회"
+      },
+      {
+        "animal": "소",
+        "text": "구름 위에서 편안히 물음"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전의 발걸음 용감한 길"
+      },
+      {
+        "animal": "토끼",
+        "text": "달콤한 웃음 작은 행복"
+      },
+      {
+        "animal": "용",
+        "text": "불꽃보다 뜨거운 열정이"
+      },
+      {
+        "animal": "뱀",
+        "text": "조용한 흐름 속에서 자신감"
+      },
+      {
+        "animal": "말",
+        "text": "바람 따라 가는 자유로운 길"
+      },
+      {
+        "animal": "양",
+        "text": "평온한 마음으로 새로운 시작"
+      },
+      {
+        "animal": "원숭이",
+        "text": "재치 넘치는 아이디어가"
+      },
+      {
+        "animal": "닭",
+        "text": "새벽의 첫 빛 열정의 시작"
+      },
+      {
+        "animal": "개",
+        "text": "충성심이 빛나는 오늘의 순간"
+      },
+      {
+        "animal": "돼지",
+        "text": "풍성한 웃음 풍요로운 하루"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
