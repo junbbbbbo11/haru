@@ -1,0 +1,705 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-05",
+  "weekday": "토요일",
+  "vol": 53,
+  "generated_at": "2026-12-05T11:22:00+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5518.27,
+      "change": 169.41,
+      "change_pct": 3.17,
+      "direction": "up",
+      "display": "5,518.27",
+      "change_display": "▲ 3.17%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1316.4,
+      "change": -9.2,
+      "change_pct": -0.69,
+      "direction": "down",
+      "display": "1,316.4원",
+      "change_display": "▼ 0.69%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 61000000.0,
+      "change": -1886000.0,
+      "change_pct": -3.0,
+      "direction": "down",
+      "display": "6,100만원",
+      "change_display": "▼ 3.00%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 9,
+    "t_min": 3,
+    "rain_pct": 100,
+    "sky": "비",
+    "display": "서울 3~9°C · 비 · 강수 100%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "경제",
+      "headline": "한국 경제 3.1% 성장 전망",
+      "summary": "동아일보가 발표, 내년 한국 경제가 3.1% 성장할 것으로 전망했다.",
+      "source": "동아일보",
+      "link": "https://www.donga.com/news/Economy/article/all/20261204/135147179/2",
+      "original_title": "“내년 韓경제 3.1% 성장”",
+      "sources": [
+        {
+          "name": "동아일보",
+          "title": "“내년 韓경제 3.1% 성장”",
+          "link": "https://www.donga.com/news/Economy/article/all/20261204/135147179/2",
+          "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135145430.1.jpg"
+        },
+        {
+          "name": "대한민국 정책브리핑",
+          "title": "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1%",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TNzZabng3NVRGajdnWTNQY0djSEljN0N2LWZyb1NlcEZteUd6dnFockZ4WlVUR084WHRQVmVGckp6Rk01WGE4SUVQTVJ6akVtQW1LSmdmbXd5bldqQ0pNR0h4S3pvUXJfZVFjTw?oc=5",
+          "image": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/04/05adb574dc8fe5c1a60e865ae9796788.jpg",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977271"
+        },
+        {
+          "name": "매일경제",
+          "title": "[속보] OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+          "link": "https://www.mk.co.kr/news/economy/12226491",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/04/news-p.v1.20261204.ca93865980d648519c30e60c24df8127_R.png"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+          "link": "https://www.yna.co.kr/view/AKR20261204130700002",
+          "image": "https://img1.yna.co.kr/photo/yna/YH/2026/08/06/PYH2026080604680005100_P4.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "AI",
+      "headline": "엔비디아, 분기보고서 제출연기",
+      "summary": "연합뉴스에 따르면 엔비디아가 재무통제 문제로 분기보고서 제출을 연기했다.",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261205005651091",
+      "original_title": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종합)",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261205005651091",
+          "image": "https://img8.yna.co.kr/photo/etc/af/2026/12/04/PAF20261204123701009_P4.jpg"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "엔비디아, 분기보고서 제출 연기‥\"재무통제 중대결함\"",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzdGIxd3BvMEFpaElvUmZDQkh0a1pjTW8zWVhaMHlhMkp4M3VxYmNqdDJiUGVydktQMzlRcGk4QWdLU1ZYanZhZkhsQzlac0VzVDVMWW42Zl9pUGRzbjRqVTJRRGlhZ3FmSWVTbHl6Mzc1XzVQ0gF0QVVfeXFMTVgyNzBCMmY5cFQ3Qk56ZkNiX2Rqbzg0a1hmMDhzaWo2bTBjNG5tR1dqUUZZbWk2NVlSOVdvRFFHNDE4MzV6WWlfeTVPQW9vaGowWGp2T0ZvN2IyZU1IZm5oZnU1ZS1vZEZNSE5NbzJvYkVnRHg?oc=5",
+          "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/05/jhp_20261205_13.jpg",
+          "url": "https://imnews.imbc.com/news/2026/world/article/6871145_36925.html"
+        },
+        {
+          "name": "동아일보",
+          "title": "“엔비디아 보고서 제출 연기” 소식에 뉴욕 증시 하락",
+          "link": "https://www.donga.com/news/Inter/article/all/20261205/135147371/1",
+          "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147372.1.jpg"
+        },
+        {
+          "name": "뉴시스",
+          "title": "\"엔비디아 보고서 제출 연기\" 소식에 뉴욕 증시 하락",
+          "link": "https://www.newsis.com/view/NISX20261205_0003896866",
+          "image": "https://img1.newsis.com/2026/11/09/NISI20261109_0002287234_web.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "문화",
+      "headline": "AGF 2026, 킨텍스에서 개막",
+      "summary": "시사포커스에 따르면 AGF 2026이 킨텍스에서 열리며 게임·애니 팬들이 모인다.",
+      "source": "시사포커스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxWmlBWU5KYnRTU2JvbWc0eFF1ZkNncHctbFZ3aE15RUN0aWFGa3pXcjRHOFJLSEtHTjlXaUZ0SEdPelNKRWZWM21oYk9Iay1aWWl5NWhvcVJBWm8xbWxIc2hVWW9FUWtwM0FuZ2c3RQ?oc=5",
+      "original_title": "[가보니] 'AGF 2026' 개막…킨텍스로 향하는 게임·애니 팬들",
+      "sources": [
+        {
+          "name": "시사포커스",
+          "title": "[가보니] 'AGF 2026' 개막…킨텍스로 향하는 게임·애니 팬들",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxWmlBWU5KYnRTU2JvbWc0eFF1ZkNncHctbFZ3aE15RUN0aWFGa3pXcjRHOFJLSEtHTjlXaUZ0SEdPelNKRWZWM21oYk9Iay1aWWl5NWhvcVJBWm8xbWxIc2hVWW9FUWtwM0FuZ2c3RQ?oc=5",
+          "image": "https://cdn.sisafocus.co.kr/news/thumbnail/202612/368493_452656_1557_v150.jpg",
+          "url": "https://www.sisafocus.co.kr/news/articleView.html?idxno=368493"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "엔비디아·오픈AI 악재에 나스닥 2.4% 하락",
+          "summary": "엔비디아 분기보고서 제출 지연 전망과 오픈AI 매출 목표 달성 난항 보도가 인공지능 악재로 나스닥이 2.4% 하락했다",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261205008951072",
+          "original_title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261205008951072",
+              "image": "https://img0.yna.co.kr/photo/reuters/2026/12/04/PRU20261204145701009_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락‥나스닥 2.37% ↓",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wd2R5SThDSE5vNm9LMzJrbFZUY05FMmVKcnViUm5ELTg0SVB5NnBQaEJscmNTY1lnazZYZXBwWTFKZWlfREZjTU5XbWRkcmNqcWhacGtPNnd5WTM5eUVlTzd3SXMzUW5MZkVLNUJkY1R5ZGh30gF0QVVfeXFMUHk2N2RmM01UcXk1V0FhRXItdndDd1AxT0o0a0thelhTM3k3emtaRl9qVE5pWUptM3NzYzc5YXpEb01FTjhNREhuT1JGQklWQ1R1aW5lbzVqOGEzbVNHQWtacHBRVW9raHVyRVhrNlc4YU04SzY?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/05/s261205_0017.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/6871126_36925.html"
+            },
+            {
+              "name": "뉴시스",
+              "title": "뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓",
+              "link": "https://www.newsis.com/view/NISX20261205_0003896850",
+              "image": "https://img1.newsis.com/2026/12/04/NISI20261204_0001794868_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "베트남 국적 최초 K팝 여성 솔로 ‘카이링’, 할머니가 지은 아오자이 입고 ‘PLAY OR NOT’ 데뷔",
+          "summary": "",
+          "source": "스포츠경향",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WelNJV1RtV3YxUF9xd2xPUWtwd1N1WE9iYXExbFI0Vzc3bkVWV09HUS1ZN3JGU21jMVhiWUNHWFNRc0NwRkhMSEZUaU1LM1NDeE5ZOU5lMHkwVVVkUXpsTHluWdIBY0FVX3lxTE1WelNJV1RtV3YxUF9xd2xPUWtwd1N1WE9iYXExbFI0Vzc3bkVWV09HUS1ZN3JGU21jMVhiWUNHWFNRc0NwRkhMSEZUaU1LM1NDeE5ZOU5lMHkwVVVkUXpsTHluWQ?oc=5",
+          "original_title": "베트남 국적 최초 K팝 여성 솔로 ‘카이링’, 할머니가 지은 아오자이 입고 ‘PLAY OR NOT’ 데뷔",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "스포츠경향",
+              "title": "베트남 국적 최초 K팝 여성 솔로 ‘카이링’, 할머니가 지은 아오자이 입고 ‘PLAY OR NOT’ 데뷔",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WelNJV1RtV3YxUF9xd2xPUWtwd1N1WE9iYXExbFI0Vzc3bkVWV09HUS1ZN3JGU21jMVhiWUNHWFNRc0NwRkhMSEZUaU1LM1NDeE5ZOU5lMHkwVVVkUXpsTHluWdIBY0FVX3lxTE1WelNJV1RtV3YxUF9xd2xPUWtwd1N1WE9iYXExbFI0Vzc3bkVWV09HUS1ZN3JGU21jMVhiWUNHWFNRc0NwRkhMSEZUaU1LM1NDeE5ZOU5lMHkwVVVkUXpsTHluWQ?oc=5",
+              "image": "https://images.khan.co.kr/article/2026/12/04/news-p.v1.20261204.6d906287082a4ed1a7931cadf23b73f0_P1.jpeg",
+              "url": "https://sports.khan.co.kr/article/202612042351003/amp"
+            },
+            {
+              "name": "EPN엔피나우",
+              "title": "카이링, ‘할머니 손끝의 아오자이’로 K팝 솔로 데뷔…‘PLAY OR NOT’ 뮤직비디오도 공개",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rOWF6VnluRTRIeHVTdVVvNmJUcGlwMEVlZjd3aUdnTFpfS2NzVFZORDY3V1llNkwtVXhLMjQtX2FKSjRweHRucGpSOTdHMVVPaDdaY1J2ckd1SGRKcTYzdng5UmxjQjRyUmxUWtIBbEFVX3lxTE5rOWF6VnluRTRIeHVTdVVvNmJUcGlwMEVlZjd3aUdnTFpfS2NzVFZORDY3V1llNkwtVXhLMjQtX2FKSjRweHRucGpSOTdHMVVPaDdaY1J2ckd1SGRKcTYzdng5UmxjQjRyUmxUWg?oc=5",
+              "url": "https://www.enpnow.com/news/articleViewAmp.html?idxno=110362"
+            },
+            {
+              "name": "ABC뉴스",
+              "title": "베트남 출신 카이링, 7년간의 K팝 도전 담은 데뷔곡 ‘PLAY OR NOT’ 발표",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MUnBuSlhBUWtWWkFZSGdQMmdrV1RWS0dKWkdEaHczbm5QS29NMlc0OXFWQ1p4TEZPaXJNYVRuWmJUR2pqZ0JpSDNGSkZOanNhNHNoRm9jcHJHbUs1d3JwTWdiSdIBZ0FVX3lxTFBfYzM2LWFEUFNtdzZ0Y19NWmFsbmN2a1BkS3NBMG9BNUhsMHN3N0dUbXEyUjZpLUFLUEJaMWVhQnBLNFhDNWJRVWw5Znk2OXl0T1RmNDNpd1R3NktxUzEwS2diWGZNRXM?oc=5",
+              "image": "https://cdn.abcn.kr/news/thumbnail/202612/95424_55462_2058_v150.jpg",
+              "url": "https://www.abcn.kr/news/articleView.html?idxno=95424"
+            },
+            {
+              "name": "ppss.kr",
+              "title": "할머니가 지은 아오자이 입은 카이링, 데뷔곡 'PLAY OR NOT'에 베트남 정체성 담아",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GNDF1VkpDY0xzbDJmQmE4MEJKOUFwT3BTM3Jkek82eWtyaVFLc0NOOWFsejlmQTdNYTUwSGdYRUxYS05HTFZIQ2sycXZIclNrUDQ2OWVWN3NkWjU2SXhUMVNZYzA?oc=5",
+              "image": "https://cdn.ppss.kr/news/photo/202612/325000_149427_1320.jpg",
+              "url": "https://www.ppss.kr/news/articleView.html?idxno=325000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "인천 남동구, '인천 K-뷰티 산학 협의체 상생협력 포럼'서 협력 논의",
+          "summary": "",
+          "source": "매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByUjgtQWltR3NLOUlIN3pWOE40ZUJkbDNTU0ZsZlU0UUZ0TjRDYVZQcVhGQVlITURWOFZHc0ZKbHlNTzg0TldXVk9oSmp4eWlJUDdhWEVNV0d1ei11ano5bnY1M2s?oc=5",
+          "original_title": "인천 남동구, '인천 K-뷰티 산학 협의체 상생협력 포럼'서 협력 논의",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일일보",
+              "title": "인천 남동구, '인천 K-뷰티 산학 협의체 상생협력 포럼'서 협력 논의",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByUjgtQWltR3NLOUlIN3pWOE40ZUJkbDNTU0ZsZlU0UUZ0TjRDYVZQcVhGQVlITURWOFZHc0ZKbHlNTzg0TldXVk9oSmp4eWlJUDdhWEVNV0d1ei11ano5bnY1M2s?oc=5",
+              "image": "https://cdn.m-i.kr/news/photo/202612/2027420_2028400_4555.jpg",
+              "url": "https://www.m-i.kr/news/articleView.html?idxno=2027420"
+            },
+            {
+              "name": "경인미래신문",
+              "title": "인천 남동구, K-뷰티 산학 포럼서 남동산단 뷰티 기업 협력 모색",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14b2VzbFN4akwwdGs2eGdMWi1JemJMdXktTTBIYmVWMWVTUDB1RDNsU0lFS2RmLVd2RzZfUDdIdXp0Ny1LdUY5NG1HejVMVi1RNEZwaHd2X3ZWWVZsZ2JuT2xB?oc=5",
+              "image": "https://www.kifuture.com/data/photos/20261249/art_17963605729949_92e919.jpg",
+              "url": "https://www.kifuture.com/news/article.html?no=178912"
+            },
+            {
+              "name": "데일리스포츠한국",
+              "title": "인천 남동구, ‘인천 K-뷰티 산학 협의체 상생협력 포럼’ 참여… 지역 화장품 산업 경쟁력 강화 모색",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OX2E4MkdpZ0dDMGlWZ2FfZDBsT0g4OVFrZ0h0eXZSMlFIbmJMMFJkSC01SXVDV1lLeG44N05LTjVBb1lfRko5ZnBmSWpQZUdxUVpPY24xdG5vMTVRM0t0T0xPbGtnVmNKMlNYeFdkcVJJUVdSU1A0NFJLMVZsdDDSAX9BVV95cUxNTl9hODJHaWdHQzBpVmdhX2QwbE9IODlRa2dIdHl2UjJRSG5iTDBSZEgtNUl1Q1dZS3huODdOS041QW9ZX0ZKOWZwZklqUGVHcVFaT2NuMXRubzE1UTNLdE9MT2xrZ1ZjSjJTWHhXZHFSSVFXUlNQNDRSSzFWbHQw?oc=5",
+              "image": "https://cdn.dailysportshankook.co.kr/news/photo/202612/436303_453175_2712.jpg",
+              "url": "https://www.dailysportshankook.co.kr/news/articleViewAmp.html?idxno=436303"
+            },
+            {
+              "name": "녹색경제신문",
+              "title": "인천 남동구, K-뷰티 산학연 협력 본격화…화장품 기업 경쟁력 높인다",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XazFsUjJtSHFTYnF2d3hWWS0xc2hwWjRHeHotcWtGUjhyNVktN3UyenJIUFJtenFkRU0teWFYZW51VEljUFo3N0dLQUgza0htWHI0ZXRuRVl0ZDI1UDh0MXFFNmtZLThv?oc=5",
+              "image": "https://www.greened.kr/news/photo/202612/356456_408757_1337.jpg",
+              "url": "https://www.greened.kr/news/articleView.html?idxno=356456"
+            },
+            {
+              "name": "애드뉴스인천",
+              "title": "남동구, K-뷰티 산업 경쟁력 강화 나서",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QUVlPNW9wQnQxeWdQNnpZeEVSeGpiY3hRYUtNZ2ZWU2xsQ1pGRzdfR1Ztd1pYUm05WElSREtPUm5UVlZLS3lCNmlTbHNiNUNheGt4alBTNF96bldtMmZ4NjRHNjhESlpUai1R?oc=5",
+              "image": "https://cdn.addnewsin.com/news/photo/202612/64353_18873_200.jpg",
+              "url": "https://www.addnewsin.com/news/articleView.html?idxno=64353"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "마른 당뇨, 식도암 위험 13배 상승",
+          "summary": "마른 당뇨가 식도암 사망 위험을 13배 높인 것으로 조사됐다.",
+          "source": "www.twig24.com",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5",
+          "original_title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "www.twig24.com",
+              "title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5",
+              "image": "https://img.seoul.co.kr//img/upload/2026/10/21/SSC_20261021171303.jpg.webp",
+              "url": "https://www.twig24.com/news/lifestyle/healthcare/2026/12/03/20261203500236"
+            }
+          ]
+        },
+        {
+          "headline": "고혈압·이상지질·비만 통합 관리, CKM 치료 방향 제시",
+          "summary": "고혈압·이상지질·비만 통합 관리가 CKM 치료의 새로운 방향을 제시했다.",
+          "source": "THE MOST(더모스트)",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5",
+          "original_title": "고혈압·이상지질혈증·비만 통합관리의 시대 CKM 치료의 새로운 방향 제시",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "THE MOST(더모스트)",
+              "title": "고혈압·이상지질혈증·비만 통합관리의 시대 CKM 치료의 새로운 방향 제시",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5",
+              "image": "https://cdn.mostonline.co.kr/news/photo/202612/100721_41394_2850.png",
+              "url": "https://www.mostonline.co.kr/news/articleView.html?idxno=100721"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "한준호 장관 후보자 학력 누락 고발",
+          "summary": "원광보건대 학력 누락이 확인돼, 한준호 행안부 장관 후보자가 중수청에 고발되었다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261205025900004",
+          "original_title": "'원광보건대 학력 누락' 한준호, 중수청에 고발당해",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발당해",
+              "link": "https://www.yna.co.kr/view/AKR20261205025900004",
+              "image": "https://img4.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120304520001300_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "'원광보건대 학력 누락' 한준호 행안부 장관 후보자, 중수청에 고발당해",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxT2dYOHBQVUJJMHpHUVRtUTdNLXBvWlNBZFJQblBFelNhamhDcUVwNjR2MXZSVHd1UW5LOXQ3Z0NSQWJYbXluZjMtWExHOWtxN3U0Y0NuajdwYV9ZZkZZdjlHQTNXdWVlR2RuUG5TemM2Nlh5cmpV0gF3QVVfeXFMUHZkT2pjaVBiUEppdGpYSC15NTJNeGxaN0RMOHViS2hCUW10NEl0QmdwREtvUG9HVzBnZkhHS1FfcUF6SGtibUxZUmJacDVsR014VmltT2dYdlMzbndab05jQnh0Zzh3WUZfSmJFa0c1ZGpOYU92OG8?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/05/jhp_20261205_22.jpg",
+              "url": "https://imnews.imbc.com/news/2026/society/article/6871153_36918.html"
+            },
+            {
+              "name": "동아일보",
+              "title": "‘학력 누락 논란’ 한준호 행안부 장관 후보, 중수청에 고발당해",
+              "link": "https://www.donga.com/news/Politics/article/all/20261205/135147546/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147547.1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "미 F-16 호르무즈 인근 추락",
+          "summary": "미 전투기 F-16이 호르무즈 해협 인근에서 추락해 무인수상정이 구조에 나섰다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878821",
+          "original_title": "미 F-16, 호르무즈 인근서 추락…\"무인수상정이 조종사 구조\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "미 F-16, 호르무즈 인근서 추락…\"무인수상정이 조종사 구조\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878821",
+              "image": "https://img.sbs.co.kr/newimg/news/20261021/202233348_1280.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "美 F-16, 호르무즈 인근서 추락…트럼프 \"조종사 상태 양호\"(종합)",
+              "link": "https://www.newsis.com/view/NISX20261205_0003896929",
+              "image": "https://img1.newsis.com/2026/08/06/NISI20260806_0002205432_web.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "美 F-16, 호르무즈 인근서 추락…조종사 구조",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iZ1Y2LXZNOVRPUmVTbFhUYm56V2h0SDFTVFZIemFYRDV0WHFYM0p3N3JJaUlNdjRrX2l1Rk9XUVhCSlprd1g1Ry1VYTZjNTRFOVN0WjNrTFQyd1oteGtQZmFEYzJVelk?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261205090849r5S_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205090849r5S"
+            },
+            {
+              "name": "동아일보",
+              "title": "“美 F-16, 이란인근 추락…조종사 수상드론으로 구조”",
+              "link": "https://www.donga.com/news/Inter/article/all/20261205/135147469/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147468.3.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "SK하이닉스 솔리다임, 59조원 낸드 공장 계획 철회",
+          "summary": "SK하이닉스 미국 자회사 솔리다임이 뉴욕주 북부에 낸드 플래시 메모리 공장 건설 계획을 철회했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261205/135147512/1",
+          "original_title": "“SK하이닉스 솔리다임, 59조원 美낸드 공장 건설 계획 철회”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "“SK하이닉스 솔리다임, 59조원 美낸드 공장 건설 계획 철회”",
+              "link": "https://www.donga.com/news/Inter/article/all/20261205/135147512/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147513.1.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "\"SK하이닉스 솔리다임, 59조원 美낸드 공장 건설 계획 철회\"",
+              "link": "https://www.newsis.com/view/NISX20261204_0003896830",
+              "image": "https://img1.newsis.com/2026/08/08/NISI20260808_0002207569_web.jpg"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "SK하이닉스 美 자회사, 뉴욕 낸드 공장 건설 계획 철회…美 대중 수출통제에 발목",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SaF9FRmlZQXd0Y1l3ZHlsb1BJcVJ5Uy1UMWZVZFc2TzhtMHM1blZRSW1fT1ctT2dQRGZrUXRSd2tmLTJuclZ3Tk55MWdQaHFwM2Y4dUVTaGJKb2sz?oc=5",
+              "image": "https://img.newspim.com/news/2026/08/11/2608110826016790_t1.jpg",
+              "url": "https://www.newspim.com/news/view/20261204001180"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "정부, AI 에이전트 장터 개장",
+          "summary": "정부가 AI 에이전트 장터를 개설해 여행 일정과 예약을 지원한다.",
+          "source": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lak44WVJPaTFya0tjbi1qQWoxZm9zLXhzeENLVXJOYUM3ekJ3MU5PU2ZtYU1lTTFnbzhnblJ2OXBERUtsVmp2cGJOejMxT0hzWVJr?oc=5",
+          "original_title": "정부 AI 에이전트 장터 개장…여행 일정부터 예약까지 돕는다",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "شبكة تواصل الإخبارية",
+              "title": "정부 AI 에이전트 장터 개장…여행 일정부터 예약까지 돕는다",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lak44WVJPaTFya0tjbi1qQWoxZm9zLXhzeENLVXJOYUM3ekJ3MU5PU2ZtYU1lTTFnbzhnblJ2OXBERUtsVmp2cGJOejMxT0hzWVJr?oc=5",
+              "image": "https://twaslnews1.twaslnews.com/wp-content/uploads/2026/12/1142565.jpg",
+              "url": "https://twaslnews1.twaslnews.com/8819702/"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "정부, ‘AI 에이전트 장터’ 선보인다…AI 여행서비스도 출시",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVcjZLS29VRzREaXdqU3lYTWV6NW9EcEVObHJqX1RoMWh5dFVfQ1hrR0hjMXF1bkFNVlBMOTh1RVhEYzJkLVVQUkRieEJQM0kwd0ZxczdkUmJCd00?oc=5",
+              "image": "https://news.kbs.co.kr/data/news/2026/12/04/20261204_GQ07mq.png",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8730374"
+            },
+            {
+              "name": "엠에스투데이",
+              "title": "정부, AI 에이전트 장터 연다…여행 예약까지",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRzdJTnJHT1cyOW9PUF9sanA4a0FfNFYxM2U0TlFzZExHM0VkdWthYk9MV19JTU5VZ0huQ3pBZktZVF9ZM0h0Vmo5YTVsN09PZ3NsWlNPM2lPLWl3WXBDRmVfOGJnR2JLNnJ6eDk1M1rSAXBBVV95cUxQT0c3SU5yR09XMjlvT1BfbGpwOGtBXzRWMTNlNE5Rc2RMRzNFZHVrYWJPTFdfSU1OVWdIbkN6QWZLWVRfWTNIdFZqOWE1bDdPT2dzbFpTTzNpTy1pd1lwQ0ZlXzhiZ0diSzZyeng5NTNa?oc=5",
+              "image": "https://cdn.mstoday.co.kr/news/photo/202612/200696_200844_1924.png",
+              "url": "https://www.mstoday.co.kr/news/articleViewAmp.html?idxno=200696"
+            },
+            {
+              "name": "매일경제 마켓",
+              "title": "정부가 만든 'AI 에이전트 장터' 나온다…AI 여행서비스도 출시",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wLUkwUjlfS1pzNEVrN3h1VnBhX28xTjZkalFQRjBGV3RVVnYtdzVRNHNjOEkwYThBM21MQjVHakFNYXNwTnBZQWRMdFhDbTJFQVE?oc=5",
+              "image": "https://stock.mk.co.kr/photos/20261204/AKR20261203145200017_01_i_P4.jpg",
+              "url": "https://stock.mk.co.kr/news/view/1211575"
+            },
+            {
+              "name": "뉴시스",
+              "title": "AI 에이전트 장터 열린다…여행 계획부터 항공·숙박 예약까지 AI로",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOT2wyZFRsZ2dZcWhVYm50MEhobTZDZHhYWGZrdjdsb3FMRVZSVWhfTVZ0RmVRM2dFRDRNZ1daZU9CeWVuWTQtcHhkQUdiSVhjbEw2RF9jRnhWZUgxXzhLWlkyaUJ5SWxTYWlsSDZ1WFJrWGY2dFo3btIBeEFVX3lxTFBOT2wyZFRsZ2dZcWhVYm50MEhobTZDZHhYWGZrdjdsb3FMRVZSVWhfTVZ0RmVRM2dFRDRNZ1daZU9CeWVuWTQtcHhkQUdiSVhjbEw2RF9jRnhWZUgxXzhLWlkyaUJ5SWxTYWlsSDZ1WFJrWGY2dFo3bg?oc=5",
+              "image": "https://img1.newsis.com/2026/12/04/NISI20261204_0002310396_web.jpg",
+              "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261204_0003895432"
+            }
+          ]
+        },
+        {
+          "headline": "NOL, AI노리 실행형 컨시어지 출시",
+          "summary": "NOL이 AI노리 컨시어지를 출시해 여행 준비와 결제를 한 번에 돕는다.",
+          "source": "마이데일리",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LS1ZnZGlUUk1paUZad1ctRlZHSG1qaUdxTlZ1cGlERDRUdVJjRkhVRzExNldEWmcxUVJ6Tm81Vm5fcUFCbTFFYnZqQUhlVFl4Nld6Z2s5QThPVkw5ZUN5Tg?oc=5",
+          "original_title": "NOL, 실행형 AI 컨시어지 ‘AI노리’ 출시…여행 준비·결제 한 번에",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "마이데일리",
+              "title": "NOL, 실행형 AI 컨시어지 ‘AI노리’ 출시…여행 준비·결제 한 번에",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LS1ZnZGlUUk1paUZad1ctRlZHSG1qaUdxTlZ1cGlERDRUdVJjRkhVRzExNldEWmcxUVJ6Tm81Vm5fcUFCbTFFYnZqQUhlVFl4Nld6Z2s5QThPVkw5ZUN5Tg?oc=5",
+              "image": "https://img.mydaily.co.kr/photos/2026/12/04/2026120418170112036_x.jpg",
+              "url": "https://mydaily.co.kr/page/view/2026120418182623127"
+            },
+            {
+              "name": "마일드경제",
+              "title": "NOL, 실행형 AI 컨시어지 'AI노리' 출시",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DSkpWNURzNXptVXhaYlh3YXBQVlFWUXVtc1pWVUtOQjlYSzVVR3VGVWY5RWNfajRHUUVqN3Vpcm4yLS0tOGlPQnlJWkZhT2RMc2R2cW9FS0J0emNwelRCSHZacW9BVFJ0S0hZ?oc=5",
+              "image": "https://cdn.todaymild.com/news/thumbnail/202612/41970_49222_353_v150.jpg",
+              "url": "https://www.todaymild.com/news/articleView.html?idxno=41970"
+            },
+            {
+              "name": "포인트데일리",
+              "title": "N﻿OL, 실행형 AI 컨시어지 'AI노리' 출시",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tMDBPNDJVbklDTzZ3Z19BdmhTTmJNYXlITENSRGJuNnZsX3RMQ0p4NFdMZVNIWnJvRURvSFFSQ0UxbFlIdU9jRkhPR0MwaVdZRC1hTGJuVnlteFdDMW1FXzZrWGRiSFJIZ1E5eGlxeE3SAXRBVV95cUxOb1JPVWVndlV6VklLU3NLdGRHM2JHcm9QRzhfcHRiWXVhcUV5TDB0RXlUa0x2SVBDZUlvY2E1M0xScWdhbk5reGdVT0xleHpsWmZuN3JjNEd2bzJYd21IWk5BcVMxT0p2NF9tWTl3YXVXNmVUeQ?oc=5",
+              "image": "https://cdn.pointdaily.co.kr/news/thumbnail/202612/328825_326168_4056_v150.jpg",
+              "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328825"
+            },
+            {
+              "name": "우먼타임스",
+              "title": "놀유니버스 NOL, AI 여행 컨시어지 ‘AI노리’ 정식 출시",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ad196YjlyTXp5NTFaRmRTWVJwc1pTRjd4ZklRTlhzMkg2TjY1a0wtUUh3SmZyS0NpQXNIYXZLWDYwUFBTa3llTDdZc0U3aFpsWlFzOFYxb2R3ZFdRN004Ty15LXlxR2tLY1dxVThHZEHSAXRBVV95cUxNbEV4aGFudEc4NGtNUTJKb3JELTQ2SmVMeWZuSXpRX08xTnVPTDY0RDBHNmEwYUc3a0FwakViRzJjenZrZExnRTdUZDIyY1BFel9Gb3VPWEVqRHNhQVk3cnJtbk5mRE9iYVNIVUZVZ1pfRkpseA?oc=5",
+              "image": "https://cdn.womentimes.co.kr/news/photo/202612/108539_210287_941.jpg",
+              "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108539"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스: 둠스데이, 예매 32만 장 돌파",
+          "summary": "예매 오픈 24시간 만에 사전 예매량이 32만 장을 넘어, 3년간 개봉작 중 가장 빠른 속도로 기록됐다.",
+          "source": "https://www.frame-less.co.kr/",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40MGRlZXJnSWMxMnBxclBFNHlHbTNWWnZ6WUJGRW9temNGWmZGM2dBbnphbzQ4d2FuaVE3X1M5S19pTlg4LWlMdDU2QWxQZ29SZzg3TXNzb2c0TGpRaXZwcGh2RXJuSUtLbm1xOWZ3?oc=5",
+          "original_title": "영화 ‘어벤져스: 둠스데이’, 예매 오픈 약 24시간 만에 사전 예매량 32만 장 돌파",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "frame-less.co.kr",
+              "title": "영화 ‘어벤져스: 둠스데이’, 예매 오픈 약 24시간 만에 사전 예매량 32만 장 돌파",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40MGRlZXJnSWMxMnBxclBFNHlHbTNWWnZ6WUJGRW9temNGWmZGM2dBbnphbzQ4d2FuaVE3X1M5S19pTlg4LWlMdDU2QWxQZ29SZzg3TXNzb2c0TGpRaXZwcGh2RXJuSUtLbm1xOWZ3?oc=5",
+              "image": "https://cdn.frame-less.co.kr/news/photo/202612/6375_17097_3812.jpg",
+              "url": "https://www.frame-less.co.kr/news/articleView.html?idxno=6375"
+            },
+            {
+              "name": "싱글리스트",
+              "title": "'어벤져스: 둠스데이' 예매량 40만장 육박…'듄3' IMAX 열풍",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jVmZoR1N2RkdKdy1KbzBOUnFNTTI2bndtaXh0ODRQNmVubkp4dy1oQ2hIclBpbDJYNnVaVWJlbUREME5LVl8xenNVRGhndzFxVTk0SWlUZmZPZXpSRy1HbHdENGR3dw?oc=5",
+              "image": "https://cdn.slist.kr/news/thumbnail/202612/787334_1201561_5848_v150.jpg",
+              "url": "https://www.slist.kr/news/articleView.html?idxno=787334"
+            },
+            {
+              "name": "브레이크뉴스",
+              "title": "‘어벤져스: 둠스데이’, 예매 오픈 24시간만 32만장 돌파..3년간 개봉작 중 최고 속도",
+              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1qZDBxeTA5QzdpRkxpWkZCVFFQczhvWDYySnk0dUVqclllNVFSV0toY2tXTnZ3a2dMMlRVdXk1aGZRUQ?oc=5",
+              "image": "https://www.breaknews.com/data/breaknews_com/bigimg/2026120451165981.jpg",
+              "url": "http://breaknews.com/1256969"
+            },
+            {
+              "name": "맥스무비",
+              "title": "[이슈] ‘어벤져스: 둠스데이’ 하루 만에 예매 31만장 찍었다",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoVjk5bzBjOHdzTEpveTgxSEtNSVJjVUJVREFYNmp1NkhQckJkbEloUE9OOEVzTkZvSzhnQlh1TWQ2bTJYVktxQmJUYW9qQmVuVjlMVXY1aUtnZ1dUM3pUTGo3cDNBX0h4eUE0?oc=5",
+              "image": "https://cdn.maxmovie.com/news/photo/202612/503315_44785_186.jpeg",
+              "url": "https://www.maxmovie.com/news/articleView.html?idxno=503315"
+            },
+            {
+              "name": "뉴스플릭스",
+              "title": "‘어벤져스: 둠스데이’ 개봉 12일 앞두고 예매 30만장 돌파…‘듄: 파트 3’와 흥행 격돌",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94WXpCQ0ZiRkVBM2k1OE5jRGpfeXpMLXItMktLV2FWdEhwWkdZX0V6ZnFSMTJoZVpMR2E5TUN2bkNKUlM4NDdWVkNwRHFsYWc4N2M5NlRic1BQMl9uMHpham9QRjNQUFMyU2JuTA?oc=5",
+              "image": "https://cdn.newsflix.co.kr/news/photo/202612/33516_33991_3024.png",
+              "url": "https://www.newsflix.co.kr/news/articleView.html?idxno=33516"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "바이에른 뮌헨, 파더보른 꺾고 12경기 무패",
+          "summary": "바이에른 뮌헨이 파더보른을 1-0으로 이기며 개막 12경기 무패 행진을 이어갔다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878868",
+          "original_title": "'김민재 풀타임' 뮌헨, 파더보른 꺾고 개막 12경기째 무패",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'김민재 풀타임' 뮌헨, 파더보른 꺾고 개막 12경기째 무패",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878868",
+              "image": "https://img.sbs.co.kr/newimg/news/20261205/202247343_1280.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'김민재 풀타임' 뮌헨, 개막 12경기 무패…파더보른 1-0 제압",
+              "link": "https://www.newsis.com/view/NISX20261205_0003896895",
+              "image": "https://img1.newsis.com/2026/12/05/NISI20261205_0001797816_web.jpg"
+            },
+            {
+              "name": "YTN",
+              "title": "'김민재 풀타임 활약' 바이에른 뮌헨, 개막 12경기째 무패 행진",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85c1JxVmNldmJ4OGpUY1BibndrVjRJWm0wUEVvTnR2Y1ZNMTBEUFZPRkJUYXBtRXNSRlBrQmVGaGtXN1o3MzRBVU85RHdHNnZ2NzdrTVJmdElaVl90aXc?oc=5",
+              "url": "https://www.ytn.co.kr/_ln/0107_202612050905342726"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "'김민재 풀타임' 뮌헨, 파더보른 1-0 꺾고 개막 12경기째 무패",
+              "link": "https://www.yna.co.kr/view/AKR20261205014100007",
+              "image": "https://img6.yna.co.kr/photo/reuters/2026/12/05/PRU20261205050401009_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "MLS, 내년부터 추춘제 전환",
+          "summary": "미국 메이저리그사커는 2027~2028시즌부터 추춘제(하반기 시작·봄에 종료)로 전환한다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261204_0003895847",
+          "original_title": "손흥민 뛰는 MLS, 내년부터 추춘제 전환…유럽과 달력 맞춘다",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "손흥민 뛰는 MLS, 내년부터 추춘제 전환…유럽과 달력 맞춘다",
+              "link": "https://www.newsis.com/view/NISX20261204_0003895847",
+              "image": "https://img1.newsis.com/2026/10/15/NISI20261015_0002264277_web.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "손흥민 뛰는 MLS 내년부터 추춘제 전환…유럽 리그와 시계 맞춘다",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DYnQwdi1hNGJFVk1BUmJQNXVwNzN2NWJfaGZKMEpxb1dtM0hPWlE5LTFDaTNyR0tZUVZDcjFibDZ3dnN6Uzh3ZjczLTdQRzJqU2tNMTFfTWdmb1JsRkY0T3FOYXA0OWtibkQzdVl5YzJZbDIt0gFmQVVfeXFMUDV5ay1XQXVwVDBZdWk3VUt5djh0ai0za0pwd3RDUmxJV0ZOQWs1cDRxTWdCQUNRbm94OUZDRUxHMWVUWnVET1RDZEQtOXNzcWMyRVF6MVFDcDlNRVJQd293UzlIY0R3?oc=5",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135144439.1.jpg",
+              "url": "https://www.donga.com/news/Sports/article/all/20261204/135143875/1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "rule",
+    "title": "배우 전도연의 SNS에 사람들이 열광하는 이유, 사복 패션 꿀팁",
+    "tagline": "GQ Korea 최신 기사",
+    "description": "",
+    "items": [],
+    "tips": [],
+    "weather_tip": "",
+    "weather": {
+      "city": "서울",
+      "t_max": 9,
+      "t_min": 3,
+      "rain_pct": 100,
+      "sky": "비",
+      "display": "서울 3~9°C · 비 · 강수 100%"
+    },
+    "articles": [
+      {
+        "title": "배우 전도연의 SNS에 사람들이 열광하는 이유, 사복 패션 꿀팁",
+        "name": "GQ Korea",
+        "link": "https://www.gqkorea.co.kr/2026/12/04/%eb%b0%b0%ec%9a%b0-%ec%a0%84%eb%8f%84%ec%97%b0%ec%9d%98-sns%ec%97%90-%ec%82%ac%eb%9e%8c%eb%93%a4%ec%9d%b4-%ec%97%b4%ea%b4%91%ed%95%98%eb%8a%94-%ec%9d%b4%ec%9c%a0-%ec%82%ac%eb%b3%b5-%ed%8c%a8%ec%85%98/",
+        "image": "https://www.gqkorea.co.kr/wp_data/gq/2026/12/style_6b128d6ae5ca2-1440x1080.jpg",
+        "url": "https://www.gqkorea.co.kr/2026/12/04/%EB%B0%B0%EC%9A%B0-%EC%A0%84%EB%8F%84%EC%97%B0%EC%9D%98-sns%EC%97%90-%EC%82%AC%EB%9E%8C%EB%93%A4%EC%9D%B4-%EC%97%B4%EA%B4%91%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-%EC%82%AC%EB%B3%B5-%ED%8C%A8%EC%85%98/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "꿈꾸는 방향으로 자신 있게 나아가라.",
+    "author": "헨리 데이비드 소로",
+    "work": "월든"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 도전, 쥐가 열정 가득"
+      },
+      {
+        "animal": "소",
+        "text": "소의 힘으로 목표를 한층 높여"
+      },
+      {
+        "animal": "호랑이",
+        "text": "호랑이의 용기, 오늘도 빛나"
+      },
+      {
+        "animal": "토끼",
+        "text": "토끼처럼 부드럽게 일상에 스며"
+      },
+      {
+        "animal": "용",
+        "text": "용의 열정, 오늘은 성취가 기대"
+      },
+      {
+        "animal": "뱀",
+        "text": "뱀의 지혜, 계획을 세워라"
+      },
+      {
+        "animal": "말",
+        "text": "말처럼 빠른 발걸음이 오늘을 이끈다"
+      },
+      {
+        "animal": "양",
+        "text": "양의 온화함, 주변을 따뜻하게"
+      },
+      {
+        "animal": "원숭이",
+        "text": "원숭이처럼 창의적 아이디어 폭발"
+      },
+      {
+        "animal": "닭",
+        "text": "닭의 열정, 일과를 황금빛으로"
+      },
+      {
+        "animal": "개",
+        "text": "개처럼 충실히 목표를 향해 달려"
+      },
+      {
+        "animal": "돼지",
+        "text": "돼지의 풍부함, 오늘은 감사가 흐른다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
