@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-06",
+  "weekday": "일요일",
+  "vol": 54,
+  "generated_at": "2026-12-06T10:34:28+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5241.55,
+      "change": -276.72,
+      "change_pct": -5.01,
+      "direction": "down",
+      "display": "5,241.55",
+      "change_display": "▼ 5.01%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1322.7,
+      "change": 6.3,
+      "change_pct": 0.48,
+      "direction": "up",
+      "display": "1,322.7원",
+      "change_display": "▲ 0.48%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 60304000.0,
+      "change": 947000.0,
+      "change_pct": 1.6,
+      "direction": "up",
+      "display": "6,030만원",
+      "change_display": "▲ 1.60%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 10,
+    "t_min": 9,
+    "rain_pct": 100,
+    "sky": "이슬비",
+    "display": "서울 9~10°C · 이슬비 · 강수 100%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "드라마",
+      "headline": "문희경, 이호재 별세에 드라마 여운 남다",
+      "summary": "문희경이 이호재 별세 소식에 드라마 종료 후에도 여운이 남아있다고 말했다.",
+      "source": "뉴스엔",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPNTRtODNPaVpJWVFQRkZvMWpCOEEyRGlZVDJCcFpwR1hBY0pMSmdsSHlyN3lyWGJQNXk5TjE1aHNoMHFoV3FodHJzOU1UeXlVc1FVRHh1U2U1ZEpNSTJIeFljTXBpOXMtQXR2V2pMVzk1Z282c0xfZ0R3Yw?oc=5",
+      "original_title": "문희경, 드라마 종영 3개월만 비보‥故이호재 별세에 황망 “쩌렁쩌렁 목소리 그리워”",
+      "sources": [
+        {
+          "name": "뉴스엔",
+          "title": "문희경, 드라마 종영 3개월만 비보‥故이호재 별세에 황망 “쩌렁쩌렁 목소리 그리워”",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPNTRtODNPaVpJWVFQRkZvMWpCOEEyRGlZVDJCcFpwR1hBY0pMSmdsSHlyN3lyWGJQNXk5TjE1aHNoMHFoV3FodHJzOU1UeXlVc1FVRHh1U2U1ZEpNSTJIeFljTXBpOXMtQXR2V2pMVzk1Z282c0xfZ0R3Yw?oc=5",
+          "image": "https://photo.newsen.com/news_photo/2026/12/06/202612060957155710_1.jpg",
+          "url": "https://www.newsen.com/news_view.php?uid=202612060957155710&code=100100"
+        },
+        {
+          "name": "마이데일리",
+          "title": "문희경, 故이호재 비보에 황망 \"드라마 끝나고 여운이 가시지 않았는데…\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83ZllSblBQbVA0aTYzZFBvWEViX2VHbVI0MHVEU0tGbFFJZktCcHotaWcxTG0wUUpWNVExMnNSOVZtenNuazhSdmZIazYyb3V5c2xfWkQ0QmhWb3hDVEM1Qg?oc=5",
+          "image": "https://img.mydaily.co.kr/photos/2026/12/06/2026120609015651708_x.png",
+          "url": "https://mydaily.co.kr/page/view/2026120608494997689"
+        }
+      ]
+    },
+    {
+      "kicker": "연말정산",
+      "headline": "연말정산, 13월 급여와 세금 폭탄 조심",
+      "summary": "‘13월 급여’와 세금 폭탄을 대비해 연말정산을 꼭 챙겨야 한다는 안내가 퍼져.",
+      "source": "머니투데이",
+      "link": "https://www.mt.co.kr/economy/2026/12/05/2026120418491483076",
+      "original_title": "[TheTax] '13월의 월급'이냐 세금 폭탄이냐…연말정산 꼭 챙겨야 할 것들",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "title": "[TheTax] '13월의 월급'이냐 세금 폭탄이냐…연말정산 꼭 챙겨야 할 것들",
+          "link": "https://www.mt.co.kr/economy/2026/12/05/2026120418491483076",
+          "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120418491483076_1.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "축구",
+      "headline": "FIFA, 축구협회 독립성 강조·회장 선거 내년 상반기",
+      "summary": "FIFA가 축구협회 독립성을 강조하며 회장 선거를 내년 상반기에 진행할 것이라 밝혔다.",
+      "source": "KBS 뉴스",
+      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731035",
+      "original_title": "축구협회 독립성 강조한 FIFA…“회장 선거는 내년 상반기 이내”",
+      "sources": [
+        {
+          "name": "KBS 뉴스",
+          "title": "축구협회 독립성 강조한 FIFA…“회장 선거는 내년 상반기 이내”",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731035",
+          "image": "https://news.kbs.co.kr/data/news/2026/12/05/20261205_5fq39J.png"
+        },
+        {
+          "name": "서울경제",
+          "title": "‘독립성 원칙·국제대회 출전권’의 힘…FIFA가 대한축구협회 선거 개편에 목소리 낼 수 있는 이유",
+          "link": "https://www.sedaily.com/article/20122983",
+          "image": "https://wimg.sedaily.com/news/cms/2026/12/04/rcv.YNA.20261204.PYH2026120407360001300_Z1.jpg"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "FIFA-AFC 실사단 \"축구협회장 선거, 내년 상반기 중\"",
+          "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871229_37004.html",
+          "image": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/05/desk_20261205_202812_1_14_Large_u.jpg"
+        },
+        {
+          "name": "스포츠동아",
+          "title": "FIFA·AFC 실사단 방한, 축구협회 주도로 선거 재정비…내년 2분기 새 회장 선출 목표",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uVWZvRUtCbGwyWTZxcTY5T0oxQTdZSzMtWEx2LUNXb2FoLUJ4azVURjdTbW44S3VaODAwb1Z1b2otaVNZU2g4ZEw2dTNNbDF3VnQ4eVlXR3BXSUloOFpFc2F0Z1RkU1N1UzBKdUNqcTFHZw?oc=5",
+          "image": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/05/135148078.1.jpg",
+          "url": "https://sports.donga.com/sports/article/all/20261205/135148026/1"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "트럼프 외국 기업에 300% 관세 부과 경고",
+          "summary": "트럼프는 4일 레이건국방포럼에서 외국 기업이 미국에 공장을 짓지 않으면 최대 300% 관세를 부과하겠다고 경고했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261205/135147833/2",
+          "original_title": "트럼프 “美 공장 안 지으면 300% 관세”…한국도 언급",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "트럼프 “美 공장 안 지으면 300% 관세”…한국도 언급",
+              "link": "https://www.donga.com/news/Inter/article/all/20261205/135147833/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147826.3.jpg"
+            },
+            {
+              "name": "부산일보",
+              "title": "트럼프 \"美 공장 안지으면 관세 300% 부과\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MUzM2WEpJT1lfeU4tSFRiYmFIazlKbHU5VUt4MW9GcFl1VjMwZWN5UFg4NHZ1SVk0djVSTW5VT3RWd0lCQ0duNEkyWTB2N09NSG55ZEh0MWZqT1RRQXVRVzFWelNySjRoODgwTDZpU25CY1VW?oc=5",
+              "image": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/11/23/2026112317360975172_l.jpg",
+              "url": "https://www.busan.com/view/busan/view.php?code=2026120513252605670"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "프리미엄화·발건강 수요, 어린이 샌들 시장 2035년 성장 전망",
+          "summary": "프리미엄화와 발 건강 수요가 어린이 샌들 시장을 견인하고, 2035년까지 성장할 전망이다.",
+          "source": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSXJnTVhrNElYMTRNNkhzYll3c2xNOUF2MjF1ZERSeXpSeVZkdWJUOEE4eEdZaG5oekUtTEhESlhUd1d4blg4QWNtMUdjQmVzVklYZWhrT2VuVUhOREdUdkFrc0tZcHdqckNwVWJsMXZZckxORHFkcVBsTVdRdnd3Sml3anNxNGFiR2ROeXFtZnlIUUhGU1RaMUIyUFd2TjQzYWtiSFNQbm5UVUxsTVhTc3l0dHBHSHFuaHdjRFNqZEFFTnVtRHh2SQ?oc=5",
+          "original_title": "프리미엄화와 발 건강 수요가 이끄는 경량 어린이 샌들 시장, 2035년까지 성장 전망",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "IndexBox",
+              "title": "프리미엄화와 발 건강 수요가 이끄는 경량 어린이 샌들 시장, 2035년까지 성장 전망",
+              "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSXJnTVhrNElYMTRNNkhzYll3c2xNOUF2MjF1ZERSeXpSeVZkdWJUOEE4eEdZaG5oekUtTEhESlhUd1d4blg4QWNtMUdjQmVzVklYZWhrT2VuVUhOREdUdkFrc0tZcHdqckNwVWJsMXZZckxORHFkcVBsTVdRdnd3Sml3anNxNGFiR2ROeXFtZnlIUUhGU1RaMUIyUFd2TjQzYWtiSFNQbm5UVUxsTVhTc3l0dHBHSHFuaHdjRFNqZEFFTnVtRHh2SQ?oc=5",
+              "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2-localized/ko/lightweight-kids-sandals-market-forecast-to-2035-driven-by-premiumization-and-foot-health-demand-cb75570e0984568f.webp",
+              "url": "https://www.indexbox.io/ko/blog/lightweight-kids-sandals-market-forecast-to-2035-driven-by-premiumization-and-foot-health-demand/"
+            },
+            {
+              "name": "뉴스 및 통계",
+              "title": "경량 어린이 등산화 시장 2035년 전망: 프리미엄화와 아웃도어 수요가 성장 견인",
+              "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR3ZZMnBNZXFZV2xZcHhlQWdRazUwbnJzckRhTVYwc05Qc0JZM0YtV2V3QlgyYXc4dFN0elFKZjJqR29YY1VNVk5sQ2VlSE9neFZNWktoa3RnTDhEVlRGS3dXWThqaDRrazZubGZxRHhwbEdHZl83VE1seFBxTmFBMWRVaHJiT0YtelB5dWdnYndCY2hFYVA5S1pmTzhJbmNDS0tfZW50aUh0ajlrRnl1d3Z2X21PQ1dLYjF6ZWItd08tc1I2Z3hmN3dhYWVkVlFFOHYzM2tENl8yblpz?oc=5",
+              "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2-localized/ko/lightweight-kids-hiking-shoes-market-forecast-to-2035-driven-by-family-outdoor-participation-and-premiumization-fd465cb615bf745c.webp",
+              "url": "https://www.indexbox.io/ko/blog/lightweight-kids-hiking-shoes-market-forecast-to-2035-driven-by-family-outdoor-participation-and-premiumization/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "K-뷰티 스타트업, 해외 진출 지원 세미나 개최",
+          "summary": "기술보증기금 주최 세미나에서 K-뷰티 스타트업이 해외 진출 전략을 논의했다.",
+          "source": "라이센스뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBheHRPdGlJR3cxOF84SGEwMVVqekpaTWdrMWU5QVFRYThGZHBHMmgyMXdoX2poZGZQWnhOLTRNMXBaTDBHTmpEaFlFbHBqN0NPU1YzZ0xZc3gyRjVCZzU5MzU1Y002bmxlendr?oc=5",
+          "original_title": "기보, K-뷰티 스타트업 해외 진출 지원…글로벌 성장 전략 세미나 개최",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "라이센스뉴스",
+              "title": "기보, K-뷰티 스타트업 해외 진출 지원…글로벌 성장 전략 세미나 개최",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBheHRPdGlJR3cxOF84SGEwMVVqekpaTWdrMWU5QVFRYThGZHBHMmgyMXdoX2poZGZQWnhOLTRNMXBaTDBHTmpEaFlFbHBqN0NPU1YzZ0xZc3gyRjVCZzU5MzU1Y002bmxlendr?oc=5",
+              "image": "https://cdn.lcnews.co.kr/news/photo/202612/212612_216508_4155.jpg",
+              "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212612"
+            },
+            {
+              "name": "금융계",
+              "title": "기술보증기금, 'K-뷰티 스타트업 글로벌 성장 전략 세미나' 개최…VC와 1대1 상담",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sX2w1bTI5WVhhUmd1YVV5dnMwVUhWcG05MFlmeXBJenh3WDVfY0VzMmFGa2hIWXdvY1ctSU9KYnJDd2FORkphMTREMWlTUWxfUjRsMER4bmVqYnhTWHBGZTBkNEtDXzYwQzdj0gFrQVVfeXFMT2xfbDVtMjlZWGFSZ3VhVXl2czBVSFZwbTkwWWZ5cEl6eHdYNV9jRXMyYUZraEhZd29jVy1JT0pickN3YU5GSmExNEQxaVNRbF9SNGwwRHhuZWpieFNYcEZlMGQ0S0NfNjBDN2M?oc=5",
+              "url": "https://www.fn1966.com/news/articleViewAmp.html?idxno=44395"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "헤르페스바이러스, 만성질환 연관성 밝혀",
+          "summary": "단국대 이상헌 교수가 헤르페스바이러스와 만성질환의 연관성을 밝히며 면역 지도를 구축했다고 발표했다.",
+          "source": "중도일보",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KT1hUYzlYQ0U1LUl0MDFpeUtfczFzTmdwb1ZzTXJnNDgtWHBEcnp6MU44RWFiU2o2X29VMVA4WXB5QnFSRUw5WkUzUklyMnBVQWIyR2NpSy0tM0xqSDJsTGpDTDhLSmVTd19YSQ?oc=5",
+          "original_title": "단국대 이상헌 교수, 헤르페스바이러스와 만성질환 연관성 밝힌 '면역 지도' 구축",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "중도일보",
+              "title": "단국대 이상헌 교수, 헤르페스바이러스와 만성질환 연관성 밝힌 '면역 지도' 구축",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KT1hUYzlYQ0U1LUl0MDFpeUtfczFzTmdwb1ZzTXJnNDgtWHBEcnp6MU44RWFiU2o2X29VMVA4WXB5QnFSRUw5WkUzUklyMnBVQWIyR2NpSy0tM0xqSDJsTGpDTDhLSmVTd19YSQ?oc=5",
+              "image": "https://www.joongdo.co.kr/mnt/images/file/2026y/12m/06d/2026120601000386800015511.jpg",
+              "url": "https://www.joongdo.co.kr/web/view.php?key=20261206010001551"
+            }
+          ]
+        },
+        {
+          "headline": "대마초 흡연, 2A 발암군 분류",
+          "summary": "국제암연구소가 대마초 흡연을 발암 추정 2A군으로 분류했다고 발표했다.",
+          "source": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hNmY3bU9jSTR5V2g1cDNzWDRGOGF1M1Q0emxWaV9SaDVOWDJOcDZ2bXdOX2MzaHJZb2NsVmU3empreExMVGdhWUIwUXZFQWhwdjVwTTgwdlFiNXJoZER1Vzg5SWNuak01OTZiag?oc=5",
+          "original_title": "국제암연구소, 대마초 흡연 ‘발암 추정’ 2A군으로 분류",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "메디컬투데이",
+              "title": "국제암연구소, 대마초 흡연 ‘발암 추정’ 2A군으로 분류",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hNmY3bU9jSTR5V2g1cDNzWDRGOGF1M1Q0emxWaV9SaDVOWDJOcDZ2bXdOX2MzaHJZb2NsVmU3empreExMVGdhWUIwUXZFQWhwdjVwTTgwdlFiNXJoZER1Vzg5SWNuak01OTZiag?oc=5",
+              "image": "https://cdn.mdtoday.co.kr/news/photo/202612/629674_340103_456.jpg",
+              "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629674"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "대통령, 극좌·극우 사익 연합 비판",
+          "summary": "이재명 대통령이 5일 극좌·극우 선동이 사익 연합을 만들었다고 비판했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261205027651001",
+          "original_title": "李대통령 \"사욕을 가치로 포장…극좌·극우선동 사익 연합 심각\"(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "李대통령 \"사욕을 가치로 포장…극좌·극우선동 사익 연합 심각\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261205027651001",
+              "image": "https://img8.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120106810001300_P4.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/800/556/imgdb/original/2026/1205/20261205500331.webp",
+              "url": "https://www.hani.co.kr/arti/politics/bluehouse/1290656.html"
+            },
+            {
+              "name": "경향신문",
+              "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 만난 ‘사익연합’ 심각”",
+              "link": "https://www.khan.co.kr/article/202612051530001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/05/news-p.v1.20261202.129923dda1d44dc091584706c898543f_P1.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "민주당, 조희대 탄핵 반대 선언",
+          "summary": "더불어민주당이 5일 조희대 대법원장 탄핵에 반대하며 사법독립을 저버리는 정치를 비판했다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612051655001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "민주당 “내란 땐 침묵한 법원장들, 탄핵엔 단호히 반대···정치를 그만두라”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "민주당 “내란 땐 침묵한 법원장들, 탄핵엔 단호히 반대···정치를 그만두라”",
+              "link": "https://www.khan.co.kr/article/202612051655001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/05/news-p.v1.20261205.43611f6500814bce8de021e4f9c2811f_P1.png"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "“탄핵 기각되면 민주당 해산”…“내란 침묵한 법관들, 탄핵엔 반대”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZE1Dbkd3UUY4WEZmdXB2bDMzQnNfOXdhaFhRUWNEd1QxUERKSW5LempXQXZmTlgteEU1LXR0YU5UdE9TbDVsTW9CRnhQNUNld0FYSERta1RnV3M?oc=5",
+              "image": "https://news.kbs.co.kr/data/news/2026/12/05/20261205_EHFLTz.png",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8731004"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "마이크 왈츠 유엔대사, 백악관 대변인으로 1년만에 귀환(종합)",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261206_0003897328",
+          "original_title": "마이크 왈츠 유엔대사, 백악관 대변인으로 1년만에 귀환(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "마이크 왈츠 유엔대사, 백악관 대변인으로 1년만에 귀환(종합)",
+              "link": "https://www.newsis.com/view/NISX20261206_0003897328",
+              "image": "https://img1.newsis.com/2026/07/27/NISI20260727_0002196430_web.jpg"
+            },
+            {
+              "name": "VOA 한국어 홈페이지",
+              "title": "트럼프, 백악관 대변인에 마이클 왈츠 주유엔대사 지명",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45ZWFNYlNXR0FSQ2NZVG8xUURFbGk4eWpSSmJuNFl0RDEzWk9ZdmxhckVLUXFnYmpQTWhTVkgycU5UNDF3VHBxcDd0ZWFtQ1NL0gFTQVVfeXFMTjhIVW9qUVY3RDNCZHpTZzZKYTlLbkoydTh4SG54S19ZWXVkak1YNktWcXRrS0Jhd0tHNUlERTRkU21pV1lsR1c2X2dwYW54OURzWE0?oc=5",
+              "image": "https://gdb.voanews.com/d8f04eb0-5beb-4a0c-9927-eaad8b7cce8d_w1200_h630.jpg",
+              "url": "https://www.voakorea.com/a/8231545.html"
+            },
+            {
+              "name": "동아일보",
+              "title": "트럼프, 백악관 대변인에 ‘그린베레 특수부대’ 출신 왈츠 대사 지명",
+              "link": "https://www.donga.com/news/Inter/article/all/20261205/135147993/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147988.3.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "미군, 포트후드 총기 난사범 총살형 집행…81년 만",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879377",
+          "original_title": "미군, 포트후드 총기 난사범 총살형 집행…81년 만",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "미군, 포트후드 총기 난사범 총살형 집행…81년 만",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879377",
+              "image": "https://img.sbs.co.kr/newimg/news/20261206/202247437_1280.jpg"
+            },
+            {
+              "name": "VOA 한국어 홈페이지",
+              "title": "미군, 포트후드 총격범 니달 하산 총살형 집행",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MaEVLQ3RaY2tEeE5UbHlxR3daSW1xa1Y1Rk1nMDV1bTMxMUNsQ2s3NXF3WGk0SmVoaG9pczJSX0taSi1VSC1oS3E5VElxaGFL0gFTQVVfeXFMT0h5VGZIOXRRd2NZSlN1d24tWVhaMVBHN0Y3bGZYNGdXVXoxSFQtamJhMTJJamFVYjd5OUJDZlZDMF9vSGJDRV9MTnI3Nl9CYzQ1eUk?oc=5",
+              "image": "https://gdb.voanews.com/ee77df07-36b4-4909-aa8d-90cdc912b21e_w1200_h630.jpg",
+              "url": "https://www.voakorea.com/a/8231563.html"
+            },
+            {
+              "name": "뉴시스",
+              "title": "미군, 2009년 포트후드 총격범 하산 총살형 집행",
+              "link": "https://www.newsis.com/view/NISX20261206_0003897231",
+              "image": "https://img1.newsis.com/2026/10/07/NISI20261007_0001644540_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "대학생 AI 구독료 정부·대학이 부담…내년 3월 공동구독 지원",
+          "summary": "",
+          "source": "아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tMFl0d0RtRzlOTjlDc3hCdF8xRzczZTdpTm9VYk9WQ1hsVEQwN2I1LUhwSEQzVnYwcmk1bnZmQVpuR2tqZW1MUHhhME1JQWhvRWJkNDI1U2pJZmhsRnRfY0lCLTJXeTVjY1AzWVVn?oc=5",
+          "original_title": "대학생 AI 구독료 정부·대학이 부담…내년 3월 공동구독 지원",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "아시아투데이",
+              "title": "대학생 AI 구독료 정부·대학이 부담…내년 3월 공동구독 지원",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tMFl0d0RtRzlOTjlDc3hCdF8xRzczZTdpTm9VYk9WQ1hsVEQwN2I1LUhwSEQzVnYwcmk1bnZmQVpuR2tqZW1MUHhhME1JQWhvRWJkNDI1U2pJZmhsRnRfY0lCLTJXeTVjY1AzWVVn?oc=5",
+              "image": "https://img.asiatoday.co.kr/file/2026y/12m/06d/2026120601000409800021081.jpg",
+              "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002108"
+            },
+            {
+              "name": "한겨레",
+              "title": "내년 3월 새학기 대학생 AI 구독료, 정부·대학이 낸다",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yRnZYWjRiY1V1R000V2hkWkZONWM4UUtHZ1JkZ2k2VWVQMHF5ZGpTLXJGTjd3Y1IyRlFPY2xvLXhDRGRfeTJOZzdVdDFkTHd0T1d5ZGxHWFlaZHRsMGdfRVhRQUNQeWUzdVE?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/750/imgdb/original/2026/1204/20261204502398.webp",
+              "url": "https://www.hani.co.kr/arti/society/schooling/1290684.html"
+            },
+            {
+              "name": "미주중앙일보",
+              "title": "대학생 AI 구독료 정부가 지원…내년 3월부터 공동구독 사업 시행",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGZXRMY0Z4V0ZSbFlQVHh3c0xhSHFqRGdHdUxocm1laGZpYTFwWVY2bGNkSjg5RzVySG16RjhIZmNpY0FxVUM3c3owZkxjSkJXMk9VeTVYYVBWRmxtQVVqbnVR?oc=5",
+              "image": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/06/3a4202de-0c89-4e06-9858-4ba122e755f3.jpg",
+              "url": "https://www.koreadaily.com/article/20261205160047892"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "폭설, 개봉 18일 차 100만 관객 돌파",
+          "summary": "김윤석·구교환 주연 영화 '폭설'이 개봉 18일 차에 100만 관객을 돌파했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261205037700005",
+          "original_title": "김윤석·구교환 '폭설' 100만명 돌파…개봉 18일차 기록",
+          "coverage": 14,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "김윤석·구교환 '폭설' 100만명 돌파…개봉 18일차 기록",
+              "link": "https://www.yna.co.kr/view/AKR20261205037700005",
+              "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/05/AKR20261205037700005_01_i_P4.jpg"
+            },
+            {
+              "name": "아시아투데이",
+              "title": "[무비차트] ‘폭설’, 100만 관객 돌파하며 장기 흥행",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2ZnJMUDdBSDFhVTZGUlFZMm1Ba2dBOTJOUGlKaFctSnR6MVplU3N4ZlBLT1FtY2RvY2NRRmc3Q3RPREF6TUJycFlBTGZXaXRxYXdKczdpOGZObHFYRmsyR0RPbXdRblRYQy1Rai1R?oc=5",
+              "image": "https://img.asiatoday.co.kr/file/2026y/12m/06d/2026120601000402900020611.jpg",
+              "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002061"
+            },
+            {
+              "name": "위키트리",
+              "title": "제대로 통했다…극장가 1위 차지하더니 마침내 100만 관객 돌파한 '한국 영화'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdE05TFFneFVSbkpvSjQ3NFRGS0ZkRU42RS1BaW5qVlQ4U0psUUY4Q1FiUW5jUUdtWGRubXhtR2x5d0NmcDRPRGZmMmM1OXctYktiUlJB?oc=5",
+              "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/05/img_20261205160027_75be2dd8.jpg",
+              "url": "https://www.wikitree.co.kr/articles/1180634"
+            },
+            {
+              "name": "데일리안",
+              "title": "김윤석·구교환 '폭설', 개봉 18일째 100만 관객 돌파",
+              "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXhCU0w2bkFjY1FtQUM5ZnNTcWZjZnFnR2czdzdnMmpQV1M5OXdmVG9CdWx2cU44LWtKOEhrV2RLQ180dWtscGVpazNpRnJDVGthVmhuaUNiWmNheFp3T3FybjdheEpDWHJxNGdxcVc0RUliUGlLMFpSU3lOU2NabVJFdDFDZ1RxWndjc21rRHMtdGRhdnR3ZGVxUzF2WVBpcF9sQkkxUnkxTGc0VjhaRkNkaEUzdklmeHp1WUM2WWsxTlk0eEczajlRYWVRYWZxOEdjb0N6LWh1eW80ekxPSTZ0aDgxUzJIMjhha1UybWZyT0g2bEZYVA?oc=5",
+              "image": "https://cdnimage.dailian.co.kr/news/202612/news_1796457129608_1723597_m_1.jpg",
+              "url": "https://www.dailian.co.kr/news/view/1723597/%EA%B9%80%EC%9C%A4%EC%84%9D%EA%B5%AC%EA%B5%90%ED%99%98-%ED%8F%AD%EC%84%A4-%EA%B0%9C%EB%B4%89-18%EC%9D%BC%EC%A7%B8-10-2026"
+            },
+            {
+              "name": "شبكة تواصل الإخبارية",
+              "title": "영화 ‘폭설’ 100만 관객 돌파…개봉 18일 만",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoTm84MzhtWEYwUEh5bFVFSkZLMWk0NC1XQjNrV1hFNm5vUmlIRy1mNzVBRnRxY1Zoa2xtNHY3bFJzbzFrQ0pIa21rbUFUNUliTXZj?oc=5",
+              "url": "https://twaslnews1.twaslnews.com/8877877/"
+            }
+          ]
+        },
+        {
+          "headline": "이호재 원로 배우 별세",
+          "summary": "전역 연극·드라마·영화 무대를 지켜온 원로 배우 이호재가 85세에 별세했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Culture/article/all/20261206/135148530/1",
+          "original_title": "‘63년 현역’ 원로배우 이호재 별세…전날까지 무대 지켜",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "‘63년 현역’ 원로배우 이호재 별세…전날까지 무대 지켜",
+              "link": "https://www.donga.com/news/Culture/article/all/20261206/135148530/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135148772.1.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "생의 마지막까지 무대에 …원로배우 이호재 별세",
+              "link": "https://www.khan.co.kr/article/202612060317001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+              "image": "https://img.khan.co.kr/news/2026/12/06/news-p.v1.20261206.b41c87ee7471431e832e123c0eb3a641_P1.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
+              "link": "https://www.yna.co.kr/view/AKR20261205054452005",
+              "image": "https://img6.yna.co.kr/photo/yna/YH/2022/05/04/PYH2022050419320001300_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "별세 전날에도 무대 지킨 원로배우 이호재…향년 85세",
+              "link": "https://www.newsis.com/view/NISX20261206_0003897220",
+              "image": "https://img1.newsis.com/2026/12/06/NISI20261206_0002311722_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "대구FC, 이랜드 2-0 승리로 K리그1 승격",
+          "summary": "서울 목동종합운동장에서 열린 K리그2 2026 플레이오프에서 대구FC가 이랜드를 2-0으로 물리치며 1년 만에 K리그1에 승격했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879199",
+          "original_title": "대구, 1년 만에 1부 승격…이랜드 2대 0 완파",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "대구, 1년 만에 1부 승격…이랜드 2대 0 완파",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879199",
+              "image": "https://img.sbs.co.kr/newimg/news/20261205/202247390_1280.jpg"
+            },
+            {
+              "name": "경북일보",
+              "title": "대구FC, 서울 이랜드 2-0 완파…강등 1년 만에 K리그1 복귀",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54UGRWM3JSZHlNckFQMjJoSGtRbW0wTmdpUy1fekxjd0Z4czFObXpXTXVzdXNnV2k3eFpuVG00Z1MydFFQaEVCbjZFa0FYVk1iSnBSWDg0NnZNSWpkcVJVaTAxbDB4dWV5ZmpRY0FyWQ?oc=5",
+              "image": "https://cdn.kyongbuk.co.kr/news/photo/202612/4093177_833660_0621.jpg",
+              "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093177"
+            },
+            {
+              "name": "뉴시스",
+              "title": "대구, 강등 1년 만에 K리그1 승격…서울이랜드 2-0 완파(종합)",
+              "link": "https://www.newsis.com/view/NISX20261205_0003897093",
+              "image": "https://img1.newsis.com/2026/12/05/NISI20261205_0002311625_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "대구FC 강등 1년 만에 K리그1 승격 달성…이랜드 2-0 완파",
+              "link": "https://www.yna.co.kr/view/AKR20261205047600007",
+              "image": "https://img2.yna.co.kr/photo/yna/YH/2026/12/05/PYH2026120503000001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "하프코트",
+    "tagline": "짧은 길이, 긴 여운을 남기는 겨울 스타일",
+    "description": "하프코트는 전통적인 코트보다 짧은 길이로 편안함과 스타일을 동시에 제공한다. 최근 한소희가 선보인 패션에서 주목받으며, 실용성과 세련미를 동시에 추구하는 이 시즌의 핵심 트렌드다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "그레이 하프 코트",
+        "color": "그레이",
+        "hex": "#808080"
+      },
+      {
+        "category": "top",
+        "name": "화이트 오버사이즈 스웨터",
+        "color": "화이트",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bottom",
+        "name": "블랙 스키니 진",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "shoes",
+        "name": "브라운 가죽 부츠",
+        "color": "브라운",
+        "hex": "#8B4513"
+      },
+      {
+        "category": "bag",
+        "name": "카키 크로스백",
+        "color": "카키",
+        "hex": "#F0E68C"
+      },
+      {
+        "category": "hat",
+        "name": "네이비 베레트",
+        "color": "네이비",
+        "hex": "#000080"
+      }
+    ],
+    "tips": [
+      "하프코트와 오버사이즈 스웨터, 스키니 진을 매치해 캐주얼한 룩을 연출한다.",
+      "가죽 부츠와 크로스백을 더해 도시적인 감성을 강조한다.",
+      "베레트와 부츠를 착용해 시크한 겨울 패션을 완성한다."
+    ],
+    "weather_tip": "이슬비 속 하프코트와 가죽 부츠를 입고 따뜻하게",
+    "weather": {
+      "city": "서울",
+      "t_max": 10,
+      "t_min": 9,
+      "rain_pct": 100,
+      "sky": "이슬비",
+      "display": "서울 9~10°C · 이슬비 · 강수 100%"
+    },
+    "articles": [
+      {
+        "title": "올겨울 코트가 짧아진 이유는? 한소희도 선택한 '하프 코트'",
+        "name": "Harper's BAZAAR Korea",
+        "link": "https://www.harpersbazaar.co.kr/article/1914395",
+        "note": "한소희가 선택한 하프 코트가 겨울 코트 트렌드의 짧은 형태를 보여준다.",
+        "image": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/05/f093e6c9-4203-417c-852f-2809f77b9374.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "자기 자신을 믿는 것이 성공의 첫 번째 비결이다.",
+    "author": "랄프 왈도 에머슨",
+    "work": "성공"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 기회가 당신을 기다린다"
+      },
+      {
+        "animal": "소",
+        "text": "오늘은 달콤한 순간이 찾아온다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "용감한 발걸음이 길을 열어준다"
+      },
+      {
+        "animal": "토끼",
+        "text": "바람이 부는 곳에 웃음이 피어난다"
+      },
+      {
+        "animal": "용",
+        "text": "힘찬 에너지가 일상을 채워준다"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 오늘의 길을 비춘다"
+      },
+      {
+        "animal": "말",
+        "text": "마음이 자유로워지는 순간이 온다"
+      },
+      {
+        "animal": "양",
+        "text": "따뜻한 인연이 당신을 감싸네"
+      },
+      {
+        "animal": "원숭이",
+        "text": "재치가 빛나는 순간을 맞이하세요"
+      },
+      {
+        "animal": "닭",
+        "text": "새벽의 소리와 함께 희망을 노래해"
+      },
+      {
+        "animal": "개",
+        "text": "친절이 당신을 둘러싼다"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 가득한 하루가 펼쳐진다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
