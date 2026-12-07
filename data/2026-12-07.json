@@ -1,0 +1,691 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-07",
+  "weekday": "월요일",
+  "vol": 55,
+  "generated_at": "2026-12-07T10:48:55+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5196.9,
+      "change": -44.65,
+      "change_pct": -0.85,
+      "direction": "down",
+      "display": "5,196.90",
+      "change_display": "▼ 0.85%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1314.7,
+      "change": -1.7,
+      "change_pct": -0.13,
+      "direction": "down",
+      "display": "1,314.7원",
+      "change_display": "▼ 0.13%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 62870000.0,
+      "change": -638000.0,
+      "change_pct": -1.0,
+      "direction": "down",
+      "display": "6,287만원",
+      "change_display": "▼ 1.00%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 12,
+    "t_min": 8,
+    "rain_pct": 100,
+    "sky": "비",
+    "display": "서울 8~12°C · 비 · 강수 100%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "AI제한",
+      "headline": "오픈AI, AI 속도 제한 논의",
+      "summary": "오픈AI 사장 샘 올트먼은 AI 자기개발 속도 제한 방안을 논의 중이라고 밝혔다",
+      "source": "이코노미블록",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CWWMxcHp1Vl9McUs2OTZiMExHU19WVVhmMGloRUxEZEhfekVteFBnLVVTUWpIUUFPNEVPYThGMzk1dFVpZnI2NWZmaXY?oc=5",
+      "original_title": "오픈AI ‘샘 올트먼’ “AI 자기개발 속도 공동으로 제한하는 방안 마련 중”",
+      "sources": [
+        {
+          "name": "이코노미블록",
+          "title": "오픈AI ‘샘 올트먼’ “AI 자기개발 속도 공동으로 제한하는 방안 마련 중”",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CWWMxcHp1Vl9McUs2OTZiMExHU19WVVhmMGloRUxEZEhfekVteFBnLVVTUWpIUUFPNEVPYThGMzk1dFVpZnI2NWZmaXY?oc=5",
+          "image": "https://economybloc.com/wp-content/uploads/2026/11/person-sam-altman-117642-1200.webp",
+          "url": "https://economybloc.com/news/130160/"
+        }
+      ]
+    },
+    {
+      "kicker": "AI에이전트",
+      "headline": "기업, 피클 사용 중단",
+      "summary": "기업들은 AI 에이전트 피클 사용을 중단하고 제동을 걸었다",
+      "source": "KBC광주방송",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1d1Bfc0lFSHViVHFuTjM4eVFsZTZYNkJCa0daVHY1VndZbkJwT2hSUlNiSEN5UERLa21sYW1vcGhhWm01bmlycEpGT0JBOVBDS3d2RWtCc2FHckxVa3VOdQ?oc=5",
+      "original_title": "\"전화도 예약도 대신해 줍니다\"...AI '피클'에 기업들 잇단 제동",
+      "sources": [
+        {
+          "name": "KBC광주방송",
+          "title": "\"전화도 예약도 대신해 줍니다\"...AI '피클'에 기업들 잇단 제동",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1d1Bfc0lFSHViVHFuTjM4eVFsZTZYNkJCa0daVHY1VndZbkJwT2hSUlNiSEN5UERLa21sYW1vcGhhWm01bmlycEpGT0JBOVBDS3d2RWtCc2FHckxVa3VOdQ?oc=5",
+          "image": "https://www.ikbc.co.kr/data/kbc/image/2026/12/07/kbc202612070052.png",
+          "url": "https://www.ikbc.co.kr/article/view/kbc202612070025"
+        }
+      ]
+    },
+    {
+      "kicker": "학교안전",
+      "headline": "학교, 비상벨 설치 추진",
+      "summary": "학교에 비상벨 설치가 추진되며 스토킹범 차단에 중점을 둔다",
+      "source": "서울특별시 미디어재단 TBS",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONE8waGg3OF9pMTFjSWZYMFZRS3FIZU9zTGN5VEM4V1Rtbzh1YU9sZ3RZNVFrX1pjbERGbU9jSTc2OEhaQmtrTFY5akNkOWQtUzFxS1JUejhCWWxfZzd3UXlvWmJUMm9VSjhQM3JRcVI5QWlhNWVoWEU4a0MyM2VaQTNXNEQyNXJw?oc=5",
+      "original_title": "학교에 경찰출동 `비상벨` 설치…스토킹범도 적극 차단",
+      "sources": [
+        {
+          "name": "서울특별시 미디어재단 TBS",
+          "title": "학교에 경찰출동 `비상벨` 설치…스토킹범도 적극 차단",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONE8waGg3OF9pMTFjSWZYMFZRS3FIZU9zTGN5VEM4V1Rtbzh1YU9sZ3RZNVFrX1pjbERGbU9jSTc2OEhaQmtrTFY5akNkOWQtUzFxS1JUejhCWWxfZzd3UXlvWmJUMm9VSjhQM3JRcVI5QWlhNWVoWEU4a0MyM2VaQTNXNEQyNXJw?oc=5",
+          "url": "http://m.tbs.seoul.kr/news/newsView.do?typ_800=6&idx_800=3538938&seq_800=20531830"
+        },
+        {
+          "name": "조선일보",
+          "title": "경찰·교육부, 학교 내 긴급 경찰 출동 ‘비상벨’ 설치 추진",
+          "link": "https://www.chosun.com/national/incident/2026/12/07/F47SMEYLJ5AVNJUVRP4RR66AYU/",
+          "image": "https://www.chosun.com/resizer/v2/QG3S27SJUBIG5M2VUDP7DTVZ6Y.JPG?auth=b6e65162f9464a21a6428cb4ca55fba3130004cc7132488f05f199c4c7cc5252&width=1200&height=630&smart=true"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "LG에너지솔루션 사이버 공격으로 전 생산시설 가동 중단",
+          "summary": "LG에너지솔루션은 외부 사이버 공격으로 국내외 전 생산시설 가동을 중단했다. 재개 시점은 아직 정해지지 않았다.",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rdThPSllpYVdTYTRNcFQ2T1hDS2gzYjhxV3NCcGtiaEQ4OGdBOUdrNE1wY0NPMjZxOHd2SE5CUkpxemVXMk11bG9DYU9GTi1SZl9lVDNtNTUyVjVkT1lESnBfNUVkTllMZHdIeTFFMk_SAXRBVV95cUxPR1Z6ZHQtRmJkU1lPVmR5NWhoRkEzWThvVDJHTXlLVFhZTEFtZ25Cd3N2VzcxWVlUcGljMVUzNy02UnBuSXl6WjVvTFpLWVllMUNjVDRfZl9DYVBYeGdrbk85RWNBdmM4MU9BMkRpMUpRR04wMQ?oc=5",
+          "original_title": "LG에너지솔루션 \"글로벌 생산활동 중단…외부 사이버 공격 확인\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합인포맥스",
+              "title": "LG에너지솔루션 \"글로벌 생산활동 중단…외부 사이버 공격 확인\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rdThPSllpYVdTYTRNcFQ2T1hDS2gzYjhxV3NCcGtiaEQ4OGdBOUdrNE1wY0NPMjZxOHd2SE5CUkpxemVXMk11bG9DYU9GTi1SZl9lVDNtNTUyVjVkT1lESnBfNUVkTllMZHdIeTFFMk_SAXRBVV95cUxPR1Z6ZHQtRmJkU1lPVmR5NWhoRkEzWThvVDJHTXlLVFhZTEFtZ25Cd3N2VzcxWVlUcGljMVUzNy02UnBuSXl6WjVvTFpLWVllMUNjVDRfZl9DYVBYeGdrbk85RWNBdmM4MU9BMkRpMUpRR04wMQ?oc=5",
+              "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4448282_361759_62_v150.jpg",
+              "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448282"
+            }
+          ]
+        },
+        {
+          "headline": "한국경제 3.9% 성장 전망·반도체 제외 1.6%",
+          "summary": "한국경제연구원은 내년 한국 경제 성장률을 3.9%로 전망한다. 반도체 제외 시 성장률은 1.6%이다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261206026300003",
+          "original_title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
+              "link": "https://www.yna.co.kr/view/AKR20261206026300003",
+              "image": "https://img8.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111717380001300_P4.jpg"
+            },
+            {
+              "name": "연합인포맥스",
+              "title": "한국경제연구원 \"우리 경제 내년 3.9% 성장…반도체 빼면 1.6%\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tLVd0OWxBT2dxVlJyMUM3NVEwb0M4NDRpT3JPbm1QMy1IWDlsQmpXaWZBUTh5RTJsZ2VkWlgtRHVBZ2tZMkJQaGNJZDVZdzJ3MWg0OTNTRlNDT2J1aUNHSGJmbTRaRVdSWU4wcHhaWXA?oc=5",
+              "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448281"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "한섬, 일본 패션 브랜드 메종 미하라 야스히로 국내 독점 운영",
+          "summary": "",
+          "source": "로이슈",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLUXQxbWNrcnpPSmxZNzRKZ0lRUmNGSlVhS3JPT2o4YmFPbWRBRG16YjRWdVpqa1dPSzBEanZScW9hQWZrNmZiSUJOOWc2Y0hxU3FhT0x2TVRib1p3NTI0WU0xeUxTZDlaaUpZbmJkLW1FdUtPU1JuQl93?oc=5",
+          "original_title": "한섬, 일본 패션 브랜드 메종 미하라 야스히로 국내 독점 운영",
+          "coverage": 12,
+          "sources": [
+            {
+              "name": "로이슈",
+              "title": "한섬, 일본 패션 브랜드 메종 미하라 야스히로 국내 독점 운영",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLUXQxbWNrcnpPSmxZNzRKZ0lRUmNGSlVhS3JPT2o4YmFPbWRBRG16YjRWdVpqa1dPSzBEanZScW9hQWZrNmZiSUJOOWc2Y0hxU3FhT0x2TVRib1p3NTI0WU0xeUxTZDlaaUpZbmJkLW1FdUtPU1JuQl93?oc=5",
+              "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261207104424046980204ead079118023320059.jpg&nmt=12",
+              "url": "https://www.lawissue.co.kr/view.php?ud=202612071043583537204ead0791_12"
+            },
+            {
+              "name": "이뉴스투데이",
+              "title": "J패션 힘 싣는 한섬, ‘메종 미하라 야스히로’ 독점 계약",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rTkxDZC1VWFlvdE9xQWVyT0Jla2NWS2xCdFVOR0VYLXZQblQwYkFvSTJ4T1ZfcnpxTGFRdGd6a2pZRVdYRldSN3NjRVluMm92QXJqQ2ZSQWM2QTdPQjBVNDFveVcwMUtqZzdNNzYwcknSAXRBVV95cUxQRHgxV3lreWRaWWxrc294M0VZQjVzT296Ty0zejBkSXpPNjI3TmFBOHJfTGJBd2JwWVBwSjU2NTNseFRZWnlYV0dOU0FHQWNOQ1k0SDJwUnNMRXRUUGZ2dDdkU0JsLWhHVHhZNEpxckFrMkI4QQ?oc=5",
+              "image": "https://cdn.enewstoday.co.kr/news/thumbnail/202612/2501278_1349203_013_v150.jpg",
+              "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501278"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "한섬, 日 패션 브랜드 '메종 미하라 야스히로' 국내 독점 운영",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yVGdmaWgySVpfWjlidFNzckYzc0RuLWNmMFJzVDRMTS0zNDVfWGw4VDBSajFvZzlidkdWeHdlQ2Z0eTJWc1UyeFh1aDA2OHpmelVwMjdOa2xCcTjSAWBBVV95cUxOQzEzcFlFM0J0OEVoeExwVTVPSnl4QlJlS1o5U3RHbVN4d2pfX0g3cnpwVEQ5Tl8zNEs1cFI2a3NpMXhzb3pKMF91aVRQdS1Odk9sUlRrZU5MbzBHTDE3SGg?oc=5",
+              "image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207046000030_01_i_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261207046000030"
+            },
+            {
+              "name": "패션비즈",
+              "title": "한섬, 日 ‘메종미하라야스히로’ 독점 계약... 해외 패션 강화",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wX1EtT3pldVlRTEpBbF9ZSUNrY21RNEVIaGlqbFhOaWZsUUtLTXpaMEI4WFB3MVhEWHZCZkZ0bUdxTUo2S0dvQ0E1bGNMY0g3?oc=5",
+              "image": "https://www.fashionbiz.co.kr/images/articleImg/mainImg/1796604416320-%EB%A9%94%EC%A2%85%EB%AF%B8%ED%95%98%EB%9D%BC%EC%95%BC%EC%8A%A4%ED%9E%88%EB%A1%9C%20%EA%B3%84%EC%95%BD.jpg",
+              "url": "https://fashionbiz.co.kr/article/231639"
+            },
+            {
+              "name": "팝콘뉴스",
+              "title": "한섬, 日 디자이너 브랜드 ‘메종 미하라 야스히로’ 국내 독점 유통 계약",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLbDB5LUQ3Y3BtbTF0c3JKckk5U2NQeEYycVVPei04dmtvUDVaa1pjT2xXX200NjhyMW9Ma3VZMzhrVDdvTTlXYXdfcVRsM19xYnd3MS13SWZLekNmY2VhYlB0V0ZNSWJSdUYtNVE1ONIBckFVX3lxTE5LcERiZXNlM1BtTDJhUHNoalFXYmdNWC1GeENEU2doRVIzU1NHLXYwQS13UTNueDRUcVdXZ0xOUU9TSVhWQTB6eUNiYXQ5NGpDQkNCSTd6WDBUcl9XX1lyc2lONFlxNHZlYlIxVnY4aFJ1UQ?oc=5",
+              "image": "https://cdn.popcornnews.net/news/thumbnail/202612/143001_170083_4059_v150.jpg",
+              "url": "https://www.popcornnews.net/news/articleView.html?idxno=143001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "코스맥스 회장 금탑산업훈장 수훈",
+          "summary": "이경수 코스맥스 회장은 금탑산업훈장을 수훈하고, ODM 업계 최초로 3억불 수출의 탑을 동시에 수상했다.",
+          "source": "장업신문",
+          "link": "https://www.jangup.com/news/articleView.html?idxno=100713",
+          "original_title": "이경수 코스맥스 회장, 금탑산업훈장·3억불 수출의 탑 동시 석권",
+          "coverage": 12,
+          "sources": [
+            {
+              "name": "장업신문",
+              "title": "이경수 코스맥스 회장, 금탑산업훈장·3억불 수출의 탑 동시 석권",
+              "link": "https://www.jangup.com/news/articleView.html?idxno=100713",
+              "image": "https://www.jangup.com/news/thumbnail/202612/100713_72658_127_v150.jpg"
+            },
+            {
+              "name": "신아일보",
+              "title": "이경수 코스맥스 회장, 금탑산업훈장 수훈…K뷰티 세계화 공로",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0TTJMZjFUeVp1MmpOMmtJZkNMTTJkSmNoc09WNGRObWstX29ETXI2T1ZnMkFMcTk3aU5iVjNwaWhSVmtYUmV6alZMa3NCZ1JKRnZvSjJNX3Mwd013SWNfOFliTnFLU1o0N0w1dWlSQmU?oc=5",
+              "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5091977_2089172_5246.jpg",
+              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091977"
+            },
+            {
+              "name": "뉴스로드",
+              "title": "“K뷰티 성공 공식=코스맥스” 이경수 회장, 금탑산업훈장·3억불 수출의 탑 동시 수상",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wa1N1SlpWcENsMXdIQTlpb0RNcGNkdS1TbVdPS04tSHJSMDZsNjBKME1WaTdiQjN1MEpTa3pPR3FIcjUxNG9jYi0yLWlBQkppdzN3REJnSkNDYmlzUzFRLU5BaWJWQW9BLW01StIBb0FVX3lxTE9hdVhIUGNEcTJJR1hnbjhtZ2huYmkxeWtCcXZDcjVDVjZsVFYzcWtoWER0UzdyQURrbkhVTmxZM1ZOdGVIWC1BRENjZGN0aXJjd2ExVUhrM3R1VlhoSzFXOHo2amZGUXZVYVB5cGlVOA?oc=5",
+              "image": "https://cdn.newsroad.co.kr/news/thumbnail/202612/69011_93753_832_v150.jpg",
+              "url": "https://www.newsroad.co.kr/news/articleView.html?idxno=69011"
+            },
+            {
+              "name": "이투데이",
+              "title": "‘K뷰티 ODM 개척자’ 이경수 코스맥스 회장, 창업 34년 만에 금탑산업훈장",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mdjFXOWZ3N0dadFhQTV81UmVmeVFjekI3dEtmRHlrU0RqZFh3SjBlbW42bkpWdldlRE5KUHZuclYzWHlQbXRnNENCOVdfNXpNcjdKSA?oc=5",
+              "image": "https://img.etoday.co.kr/pto_db/2026/12/20261207092002_2429264_1200_800.jpg",
+              "url": "https://www.etoday.co.kr/news/view/2657529"
+            },
+            {
+              "name": "아이뉴스24",
+              "title": "이경수 코스맥스그룹 회장, 금탑산업훈장⋯K뷰티 세계화 공로",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zaHUxdHdJbVNiMDNPcEY3R1ZWYnp5TUYxZUNYT1FLRXE1aWRZU3BqWmhoSXk3WjN2MldMLXVPWVl5VWdsZ2hzU3RSTQ?oc=5",
+              "image": "https://image.inews24.com/v1/d3cf5e7e7268fa.jpg",
+              "url": "http://www.inews24.com/view/2034416"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "신라모노그램·설화수, 다낭 스파 패키지 선보여",
+          "summary": "신라모노그램이 설화수와 협업해 다낭에서 겨울 웰니스 스파 패키지를 선보였다",
+          "source": "남다른디테일",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9qX2xfampIVjJQUTE1ZDlWa3hoNG1mSEVBeUkyckFZSUpFS1RleTM1MWxpaXAwY05WREw1VXdkeV9yUQ?oc=5",
+          "original_title": "신라모노그램 다낭, 설화수와 손잡고 스파 패키지 선보여",
+          "coverage": 8,
+          "sources": [
+            {
+              "name": "남다른디테일",
+              "title": "신라모노그램 다낭, 설화수와 손잡고 스파 패키지 선보여",
+              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9qX2xfampIVjJQUTE1ZDlWa3hoNG1mSEVBeUkyckFZSUpFS1RleTM1MWxpaXAwY05WREw1VXdkeV9yUQ?oc=5",
+              "url": "https://namdi.co.kr/?p=30752"
+            },
+            {
+              "name": "캠페인 인사이트",
+              "title": "다낭서 즐기는 겨울 휴양···신라모노그램·설화수 웰니스 패키지",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IbEdfUy11T2dEdk1hbmduZW9qLWpKVzZsc0hVMHc0U3dQSEdXZXJoaHBLSzFULWJaQkxQeHhzdlhwaFlTNDRCTkVoV3RMNUhfYTZYUENFWndlcW5HbVJzdDRnaXEwcDJhX2Fqd0ptNXRnZ3Q1?oc=5",
+              "image": "https://cdn.campaigninsight.co.kr/news/photo/202612/7664_10153_4928.jpg",
+              "url": "https://www.campaigninsight.co.kr/news/articleView.html?idxno=7664"
+            },
+            {
+              "name": "인사이트",
+              "title": "추위 피해 떠나는 다낭서 ‘설화수 스파’까지... 신라모노그램, 겨울 웰니스 패키지 선봬",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5teWJka3IyQmdfODdlMl9VSFZrSnhidXQ0di1Fb0FYRWFHQ21wc3hPVFM4RUhpU01HZUR4N1NWbmR5U1NKLW51elV6ZV8xQQ?oc=5",
+              "image": "https://img.insight.co.kr/static/2026/12/07/1200/img_20261207095727_9d35v47b.jpg",
+              "url": "https://www.insight.co.kr/news/585057"
+            },
+            {
+              "name": "한국면세뉴스",
+              "title": "신라모노그램 다낭, K뷰티 접목한 웰니스 휴양상품…설화수와 협업",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZZjBjcGlvQ2MtTHRpekNRXzhLU2RyNm0xcmFiUERYaHBJeVJuZFhMaW1iakZvaXBLUjluUjUtc25sTVdILXkzMjRXbnlvNEptQTVXVkNkc3pSNDJVTHdjRWhWcXhNanZfSkE?oc=5",
+              "image": "https://www.kdfnews.com/news/thumbnail/202612/191884_246271_3156_v150.jpg",
+              "url": "https://www.kdfnews.com/news/articleView.html?idxno=191884"
+            },
+            {
+              "name": "뉴시스",
+              "title": "신라모노그램 다낭, 설화수와 스파 패키지 선봬…\"웰니스 휴양\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NS2F4ZXRzcmNmSmlRN3c4UTZPV05XT2QzOFdfdHM4dDBRcVB4eGNDeGc2QldyS3BpOFhIUGZYVkI4ODZkR3gwYkpHVVRKOHA2OG1WbmZBYW9oMGlJU2k5cdIBeEFVX3lxTFB6TGoyU1NQaGtFckJTNGZtclRQYkxBMGpHeXR0TmJQVTdZSXZXZE40RWFLd2VxZkhiR1pXZDVoWTlON0owZ1RESXN4S1g1aHJMRzVVcGsta3NkSTd3aTRlWU5HbWxMNlZrc2l3R3NYemgySlBYZkJqag?oc=5",
+              "image": "https://img1.newsis.com/2026/12/07/NISI20261207_0002312219_web.jpg",
+              "url": "https://www.newsis.com/view/NISX20261207_0003898024"
+            }
+          ]
+        },
+        {
+          "headline": "K-고혈압 관리 세계 최고 반열에 우뚝",
+          "summary": "한국의 고혈압 관리가 세계 최고 수준으로 평가되어 국제적 반열에 우뚝 서 있다",
+          "source": "www.mostonline.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5",
+          "original_title": "K-고혈압 관리, 세계 최고 반열에 우뚝",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "www.mostonline.co.kr",
+              "title": "K-고혈압 관리, 세계 최고 반열에 우뚝",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5",
+              "image": "https://cdn.mostonline.co.kr/news/photo/202612/100729_41418_5253.png",
+              "url": "https://www.mostonline.co.kr/news/articleView.html?idxno=100729"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "이재명 대통령 부부, 청와대 관저 입주",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879980",
+          "original_title": "이재명 대통령 부부, 청와대 관저 입주",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "이재명 대통령 부부, 청와대 관저 입주",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879980",
+              "image": "https://img.sbs.co.kr/newimg/news/20261206/202247546_1280.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "이 대통령 \"청와대 관저 입주 늦어져 송구‥일할 시간 확보해 기뻐\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGUzZNZFRwQ3FWVFFYWXFYWjNQbld2OWJnRkZzN3FTOWR5NmdQWDgxTjNZQ3ZMdVdmTTRNNzBPTmpiT1dEQlZGMWkyVTNRYlRWMUJabjlraVRza1FfSTJhcUV4aV9LUHRldGw0RFpFUnJTRTVkVGJZddIBeEFVX3lxTE5lZVNNMkt2WHZ1YXhHMDBGV2J4aGlRNHFIeHl1Zm9EOEg4OXVwZE9xeWFQWF9POEJZLWZLWmFHRkpUdVFFZlFXMmlrVHhqTnVYUU9FNFVzcXJrZUszTkRHeG1BVFBPS01WeUNFUUctN0V1cUE2TDJjdw?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/06/ljm_20261206_10.jpg",
+              "url": "https://imnews.imbc.com/news/2026/politics/article/6871322_36911.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "'靑 관저 입주' 李대통령 \"직주일치로 일할 시간 확보\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261206032451001",
+              "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120605550001300_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "장동혁, 구미 규탄집회에서 \"이 대통령이 내란\"…연일 강경발언",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879964",
+          "original_title": "장동혁, 구미 규탄집회에서 \"이 대통령이 내란\"…연일 강경발언",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "장동혁, 구미 규탄집회에서 \"이 대통령이 내란\"…연일 강경발언",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879964",
+              "image": "https://img.sbs.co.kr/newimg/news/20261206/202247503_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "국힘, 구미서 규탄대회…장동혁 \"李대통령이 내란\" 연일 강경발언",
+              "link": "https://www.yna.co.kr/view/AKR20261206036700001",
+              "image": "https://img2.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120605370005300_P4.jpg"
+            },
+            {
+              "name": "뉴스1",
+              "title": "구미 규탄대회서 발언하는 장동혁 대표",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHWkdQeEE5UFUxRTg5VVhFUEYyVWdDNm5OTkw4c0lmSGFoN3NLYVdQZFhDemVVQmZtLVF2R3d6SnF2Z3JlSmFPZXVmbw?oc=5",
+              "url": "https://www.news1.kr/photos/8249859"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "이스라엘 아이젠코트, 새 정부 선언",
+          "summary": "아이젠코트 야샤르당 대표가 새 정부를 구성했다고 발표하여 베냐민 네타냐후 총리의 실각을 확정했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261207/135152809/1",
+          "original_title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
+              "link": "https://www.donga.com/news/Inter/article/all/20261207/135152809/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/07/135152810.1.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "[속보] 이스라엘 아이젠코트, 연정 구성 성공…네타냐후 19년 집권 막 내리나",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHRlYxck5zS0lFb3BJRm1zTkk4X3F6bjVvQnNYSzlIc0FRRFMybTZJQmpNdVpNcUc0UU9YZng3cXVDcjdPUWE5c3kxVnlpRjFycklVUThDcVM5a2xwYkZOWEQ4X3RxMHB0Wlp2S2NpWQ?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/578/imgdb/original/2026/1207/20261207500060.webp",
+              "url": "https://www.hani.co.kr/arti/international/america/1290789.html"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "네타냐후 실각 초읽기…아랍계 지원 업은 아이젠코트 '소수정부' 선언",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880160",
+              "image": "https://img.sbs.co.kr/newimg/news/20261130/202245369_1280.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
+              "link": "https://www.newsis.com/view/NISX20261207_0003897782",
+              "image": "https://img1.newsis.com/2026/10/27/NISI20261027_0002275613_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보)",
+              "link": "https://www.yna.co.kr/view/AKR20261207003152079",
+              "image": "https://img9.yna.co.kr/photo/reuters/2026/12/07/PRU20261207108901009_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "후티, 사우디 리야드 랜드마크 타워와 홍해 발전소 공격",
+          "summary": "예멘 후티 반군이 사우디 리야드의 랜드마크 타워와 홍해 발전소를 드론으로 공격했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880646",
+          "original_title": "후티, 사우디 수도 '랜드마크'·홍해 발전소 공격",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "후티, 사우디 수도 '랜드마크'·홍해 발전소 공격",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880646",
+              "image": "https://img.sbs.co.kr/newimg/news/20261207/202247652_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "후티, 사우디 수도 랜드마크 타워·홍해 발전소 공격(종합2보)",
+              "link": "https://www.yna.co.kr/view/AKR20261207001252079",
+              "image": "https://img5.yna.co.kr/photo/ap/2023/01/06/PAP20230106007401009_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "사우디 수도 랜드마크 파이살리아 타워, 후티 드론에 피격",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UM0FXWExhNlk5Vno4OEZfUGpybXNOSk5lTWkyOFM5UGQ1OHU0MTliRUVVVVhhY1BNSnh0YTlvX1ZOZklkUktvWG5JOUIzbUNGVlNKWDYxTzZvcWx1ejQ1dHVUdm02djhhR181Z3M1dmg3V3BD0gF0QVVfeXFMT1lqWGpYV0ktcHFrTjVrb2NLLS1SUDhHcWhBUUl6RUpFZHJBN0pBZjdjYlJMeE1zbVd1OC1zdm1qV2xoT0Ytc0NGa3JTalNsTzBPOUdrNDl5ZkhJZURrN3JDUlUwWmloVDJNQ25ST2UwdEVBSms?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/07/s261207_0009.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/6871362_36925.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "LGU+, AWS 리인벤트서 AI 기술 성과 공개…개발·배포 시간 60% 이상 단축",
+          "summary": "",
+          "source": "스마트경제",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ca3hLYzdwNklqVnZXSUI0Z293UEZSd0FacWcwYnA0eWM5OUxDMV9iakkyRzRWMkhMM1NlSWFLbHBwTHg0Z0pvVWstQk8zQWwtS0hCaGNTN1hEcE1FVWhFZUsteVlkcHdyb3RoZkdPMS0?oc=5",
+          "original_title": "LGU+, AWS 리인벤트서 AI 기술 성과 공개…개발·배포 시간 60% 이상 단축",
+          "coverage": 23,
+          "sources": [
+            {
+              "name": "스마트경제",
+              "title": "LGU+, AWS 리인벤트서 AI 기술 성과 공개…개발·배포 시간 60% 이상 단축",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ca3hLYzdwNklqVnZXSUI0Z293UEZSd0FacWcwYnA0eWM5OUxDMV9iakkyRzRWMkhMM1NlSWFLbHBwTHg0Z0pvVWstQk8zQWwtS0hCaGNTN1hEcE1FVWhFZUsteVlkcHdyb3RoZkdPMS0?oc=5",
+              "image": "https://cdn.dailysmart.co.kr/news/photo/202612/133694_132990_124.jpg",
+              "url": "https://www.dailysmart.co.kr/news/articleView.html?idxno=133694"
+            },
+            {
+              "name": "나눔경제뉴스",
+              "title": "LG유플러스, AI 개발·배포 시간 60% 단축…AWS 리인벤트서 기술 성과 공개",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UbWhLX2x0ZElkMkJ5M1locVhNM0I4Z3dXdTk5SkJxUE56Vk1zRzBhVHhsd3JLU3djVFF4VndNMlE3WGZYTDhydzdSZ2RHTlpMU1FTRmxDMVE4dGcyTVkzMXBUM3NMRGFTVjI5cA?oc=5",
+              "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012195_67070_1034.jpg",
+              "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012195"
+            },
+            {
+              "name": "뉴스투데이",
+              "title": "LG유플러스, AWS 행사서 AI 개발·배포 효율화 성과 공개",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PaHpFZF9PeXBIMm01LXFzSV9fcXpWRlFPNzdIelptcVBfREhFd19VQ2E5OGVKcTFjeFBGYjFEQ3hPV05LUXY3UGRtY1dqWDFaenhvZUZCZml1QnNpZGc?oc=5",
+              "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/07/.cache/512/20261207500079.jpg",
+              "url": "https://www.news2day.co.kr/article/20261207500080"
+            },
+            {
+              "name": "IT조선",
+              "title": "LG유플러스, AI 개발·배포 통합해 시간 60% 단축",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DWHprTi0tNV8xUk5mX2RFVFhOWnZFaGgtRGZpMTNBT25PVEZ2M0ZrZVU3WGxiX0VyVEdEVV9QaTlvY1FtS3BKUXI2bHI3VTlvZFV6cDFRYmlmRFo3b0NkNGhabGw0OEU4Wm5XQVBSLXjSAXRBVV95cUxNM1JJdURYaXNFRnFEMlo4UklSSEFWdGdJM2dOSmVsa2xVZkJSSlg4SE5VbXMxbjE3UlktLVRUWmozNnM0VFJaT0k4ck9XcGpuOTlUcXJRbXhrTDRNZF9jTHdTUzRGdHZhM1lzazZsRDhnbjdKaQ?oc=5",
+              "image": "https://cdn.it.chosun.com/news/photo/202612/3000000002716_503088_441.jpg",
+              "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002716"
+            },
+            {
+              "name": "아이티비즈",
+              "title": "LG유플러스, AWS 리인벤트서 AI 개발·서비스 개선 사례 공개",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TU194WGxXczFFdXJUZ2EzVWJfNWtDNHZwcUxOcTNlSFJDWFdTYUdWbXc4OU43OXpzLTY3YTFaSjgxMjBTblBLQUlObmtKV0tlT09tVzUwelNCREdmOWV2ZGpRRW9fcjA?oc=5",
+              "image": "https://cdn.it-b.co.kr/news/photo/202612/91013_89453_136.jpg",
+              "url": "https://www.it-b.co.kr/news/articleView.html?idxno=91013"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스: 둠스데이 사전 예매 50만장 돌파",
+          "summary": "영화 '어벤져스: 둠스데이'가 개봉 전 사전 예매 50만장을 넘어 60억원을 기록했다.",
+          "source": "ER 이코노믹리뷰",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YRHp1ZWJDUlIzVkZla0k0dm5yd1libG0zcHhzeVA2VmV1X3BDRWhoa1U2RFFPdkhsWFRvQzI1dUdtNjNpb3pTdDhSTFM5d0x3Y2JSX243bXk1Y1NTdnBsd1kyTUZCZGtZMFVvcw?oc=5",
+          "original_title": "‘어벤져스: 둠스데이’ 예매 50만명·60억원 돌파…‘듄: 파트 3’의 2.6배 | 12월 7일 영화 예매순위",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "ER 이코노믹리뷰",
+              "title": "‘어벤져스: 둠스데이’ 예매 50만명·60억원 돌파…‘듄: 파트 3’의 2.6배 | 12월 7일 영화 예매순위",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YRHp1ZWJDUlIzVkZla0k0dm5yd1libG0zcHhzeVA2VmV1X3BDRWhoa1U2RFFPdkhsWFRvQzI1dUdtNjNpb3pTdDhSTFM5d0x3Y2JSX243bXk1Y1NTdnBsd1kyTUZCZGtZMFVvcw?oc=5",
+              "image": "https://cdn.econovill.com/news/thumbnail/202612/759765_738437_1153_v150.jpg",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=759765"
+            },
+            {
+              "name": "마이데일리",
+              "title": "`어벤져스: 둠스데이` 개봉 전부터 뜨겁다…사전 예매 50만장 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00bjJaS0pVdUdoQ0tFc1gwSmhJN3JHc2t5bS16UmZ6ek9qYzM1WGpuVm45cS1kTnhZaks2Z1NPd3lQbGFoNThFY29aalp2M1FiWTNxX190RVlrdTY3MXBlcQ?oc=5",
+              "image": "https://img.mydaily.co.kr/photos/2026/12/06/2026120621350985425_x.jpg",
+              "url": "https://mydaily.co.kr/page/view/2026120621295345591"
+            },
+            {
+              "name": "이투데이",
+              "title": "'어벤져스: 둠스데이', 최고 흥행작 되나⋯개봉 열흘 전 예매 50만 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfbWRxN2VxTU5jRnVMRXRKSEFBY1hzbmVVWlhCcEhMSEtwSUkxWjJqdWhIVXNkOTRfYzduWlZrR2NLWkp2MFhnSkgxWUM0VGphS1B6Vg?oc=5",
+              "image": "https://img.etoday.co.kr/pto_db/2026/12/20261206182935_2429077_1200_1719.jpg",
+              "url": "https://www.etoday.co.kr/news/view/2657383"
+            },
+            {
+              "name": "맥스무비",
+              "title": "[박스오피스] ‘어벤져스: 둠스데이’ 개봉 D-10 예매 50만장 돌파…역대급 인기",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BMGRmbHV0UFY1R2hKdGxRYkkzZ2NrOW84STJ4TzlqNjROUE1sV1B0d1N0LVFhdVVfYktUVFFleGdLcU5vaW1TLVh3Ums2MjdIRFQ1cDBRbjhLZ3BBX3Nzc21mY3RFVmtrRTJJ?oc=5",
+              "image": "https://cdn.maxmovie.com/news/photo/202612/503320_44792_178.jpeg",
+              "url": "https://www.maxmovie.com/news/articleView.html?idxno=503320"
+            },
+            {
+              "name": "헤럴드경제 미주판",
+              "title": "D-9 ‘어벤져스: 둠스데이’, 54만 명 예매…20만 명 ‘듄3’의 2.6배",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SMllHOHoyRkh1eDhWWnQyZktvc2ZzUFhuOEwwa21OVTQ0UHV2MXRLYXpzZnZuaXlSb1VtMVhWWDJPVzJlWkpkbi00WGlyRm5MSXFOYTgyOGlOTlV6dTlldg?oc=5",
+              "image": "https://static.heraldcorp.com/wbazic/biz/www/image/heraldsns.png",
+              "url": "https://www.heraldk.com/article/2026120616280322470"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "오현규, 후반 교체 2골 1도움",
+          "summary": "오현규가 후반에 투입돼 2골과 1도움을 기록해 베식타시가 6-2로 승리했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880241",
+          "original_title": "'후반 교체 출전' 오현규, 2골 1도움 폭발…베식타시 6:2 대승 견인",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'후반 교체 출전' 오현규, 2골 1도움 폭발…베식타시 6:2 대승 견인",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880241",
+              "image": "https://img.sbs.co.kr/newimg/news/20261207/202247565_1280.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "오현규, 후반전 교체 투입 후 ’2골 1도움’ 맹활약…베식타시 6-2 대승 견인",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kOGE4NEhmeE5DY2Frd280TWxWQVRKN2p3dXNHN0hGb19JUzBOX1JxS04zMmlHOEc2TG9zNFVFRjlvdTRnS0o1U3paRjVqd2czVkFBVTdUZF9YQjg4M19CTFVRZjRvbW8?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261207/AKR20261207092051EIY_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261207092051EIY"
+            },
+            {
+              "name": "뉴시스",
+              "title": "오현규, 후반 교체투입돼 2골 1도움…베식타시 6-2 대승",
+              "link": "https://www.newsis.com/view/NISX20261207_0003897805",
+              "image": "https://img1.newsis.com/2026/10/16/NISI20261016_0001667282_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "오현규, 후반 투입돼 2골 1도움 폭발…베식타시 6-2 대승 앞장",
+              "link": "https://www.yna.co.kr/view/AKR20261207000400007",
+              "image": "https://img2.yna.co.kr/photo/ap/2026/10/16/PAP20261016076501009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "rule",
+    "title": "구두에 양말을 신었을 뿐인데, 룩이 달라졌다",
+    "tagline": "Harper's BAZAAR Korea 최신 기사",
+    "description": "",
+    "items": [],
+    "tips": [],
+    "weather_tip": "",
+    "weather": {
+      "city": "서울",
+      "t_max": 12,
+      "t_min": 8,
+      "rain_pct": 100,
+      "sky": "비",
+      "display": "서울 8~12°C · 비 · 강수 100%"
+    },
+    "articles": [
+      {
+        "title": "구두에 양말을 신었을 뿐인데, 룩이 달라졌다",
+        "name": "Harper's BAZAAR Korea",
+        "link": "https://www.harpersbazaar.co.kr/article/1914342",
+        "image": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/06/95bc426d-3aff-4eba-96fa-e32b548db0b3.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "용기란 두려움이 없는 것이 아니라, 두려움을 다스리는 것이다.",
+    "author": "마크 트웨인",
+    "work": "얼간이 윌슨"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "오늘은 아이디어가 번쩍"
+      },
+      {
+        "animal": "소",
+        "text": "책 한 권이 당신을 기다린다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "활동량이 늘어날 하루"
+      },
+      {
+        "animal": "토끼",
+        "text": "웃음이 당신의 가방에 들어온다"
+      },
+      {
+        "animal": "용",
+        "text": "창의력이 폭발할 순간"
+      },
+      {
+        "animal": "뱀",
+        "text": "차분한 선택이 큰 보상을 가져온다"
+      },
+      {
+        "animal": "말",
+        "text": "마음이 푸른 여행이 시작된다"
+      },
+      {
+        "animal": "양",
+        "text": "친구와의 대화가 풍성해진다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "새로운 도전이 즐거움을 더한다"
+      },
+      {
+        "animal": "닭",
+        "text": "일이 순조롭게 진행되는 시기"
+      },
+      {
+        "animal": "개",
+        "text": "책임감이 당신을 빛나게 한다"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 작은 사각형 안에 담긴다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
