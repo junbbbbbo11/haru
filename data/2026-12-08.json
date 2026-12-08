@@ -1,0 +1,653 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-08",
+  "weekday": "화요일",
+  "vol": 56,
+  "generated_at": "2026-12-08T15:42:51+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5321.72,
+      "change": 97.78,
+      "change_pct": 1.87,
+      "direction": "up",
+      "display": "5,321.72",
+      "change_display": "▲ 1.87%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1320.1,
+      "change": 4.2,
+      "change_pct": 0.32,
+      "direction": "up",
+      "display": "1,320.1원",
+      "change_display": "▲ 0.32%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 64393000.0,
+      "change": 184000.0,
+      "change_pct": 0.29,
+      "direction": "up",
+      "display": "6,439만원",
+      "change_display": "▲ 0.29%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 8,
+    "t_min": 6,
+    "rain_pct": 100,
+    "sky": "비",
+    "display": "서울 6~8°C · 비 · 강수 100%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "주가민감",
+      "headline": "삼성생명 자본비율 공시, 주가 민감도 포함",
+      "summary": "삼성전자의 주가 20% 급등락 가정해 삼성생명이 자본비율을 공시했다.",
+      "source": "머니투데이",
+      "link": "https://www.mt.co.kr/finance/2026/12/08/2026120810452139525",
+      "original_title": "삼성전자 주가 20% 급등락 가정한 삼성생명 자본비율 공시한다",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "title": "삼성전자 주가 20% 급등락 가정한 삼성생명 자본비율 공시한다",
+          "link": "https://www.mt.co.kr/finance/2026/12/08/2026120810452139525",
+          "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120810452139525_1.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "K팝",
+      "headline": "뉴진스 해린·혜인 2인 체제 재개",
+      "summary": "뉴진스가 해린·혜인 2인 체제로 활동을 재개하고 내년 상반기 새 앨범을 발표할 예정이다.",
+      "source": "조선일보",
+      "link": "https://www.chosun.com/culture-life/culture_general/2026/12/08/JUH5MPEBXJEP7MCVGVBTPPN6MI/",
+      "original_title": "뉴진스, 해린·혜인 2인 체제로 활동 재개…\"내년 상반기 새 앨범\"",
+      "sources": [
+        {
+          "name": "조선일보",
+          "title": "뉴진스, 해린·혜인 2인 체제로 활동 재개…\"내년 상반기 새 앨범\"",
+          "link": "https://www.chosun.com/culture-life/culture_general/2026/12/08/JUH5MPEBXJEP7MCVGVBTPPN6MI/",
+          "image": "https://www.chosun.com/resizer/v2/GZQTEMRZMZSWCNZQGQYDAMJWHA.jpg?auth=def83ecfe5914f3dfe4d97a2824af8aece6dbedf77a4f01529bcd9ebbfa50503&width=720&height=378&smart=true"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733044",
+          "image": "https://news.kbs.co.kr/data/news/2026/12/08/20261208_tVp7Nq.png"
+        },
+        {
+          "name": "일간스포츠",
+          "title": "뉴진스, 2년만에 해린·혜인 2인조로 복귀…하니 솔로·민지 연기 ‘개별 활동’ 도모 [종합]",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VQ09iZG5FajI0Q3R6ZFpWNG9ZdXNsM0FQbXlMRWh6SVVkRVRjeHNlYjl6RWFyeGlVNldHZ19DVldMLU9NSmN0eDFKLUMzNnRsYXJmdGRkQ0RCY3c?oc=5",
+          "image": "https://isplus.com/data/isp/image/2026/12/08/isp20261208000234.800x.0.jpg",
+          "url": "https://isplus.com/article/view/isp202612080145"
+        }
+      ]
+    },
+    {
+      "kicker": "데이터유출",
+      "headline": "NHN페이코, 606만명 개인정보 유출",
+      "summary": "NHN페이코가 606만명의 개인정보가 유출된 사실을 확인하고 보안 조치를 시행했다.",
+      "source": "뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBycmpvYXM2U2dxZ2FpbktYamFMWkZiLS1NVFdKWVRqVTl0OGtMVTVya2FmaVl0X1ZvT0h0Y21lWmN4eDI4TDJxZkRrRndTalYtX0ZNdkpWQ1JTcktBaGc?oc=5",
+      "original_title": "NHN페이코, 606만명 개인정보 유출…클라우드 사고 여파",
+      "sources": [
+        {
+          "name": "뉴스투데이",
+          "title": "NHN페이코, 606만명 개인정보 유출…클라우드 사고 여파",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBycmpvYXM2U2dxZ2FpbktYamFMWkZiLS1NVFdKWVRqVTl0OGtMVTVya2FmaVl0X1ZvT0h0Y21lWmN4eDI4TDJxZkRrRndTalYtX0ZNdkpWQ1JTcktBaGc?oc=5",
+          "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/08/.cache/512/20261208500194.jpg",
+          "url": "https://www.news2day.co.kr/article/20261208500195"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "스페이스X·테슬라 합병, 전 세계 협상 중단",
+          "summary": "스페이스X와 테슬라의 합병 협상이 중단되었으며, 양사 간 가치 차이가 큰 장애물이 있다. WSJ는 협상 재개 가능성에 대해 회의적이다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261208123600009",
+          "original_title": "재추진 가능할까…테슬라·스페이스X 합병 '산 넘어 산'",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "재추진 가능할까…테슬라·스페이스X 합병 '산 넘어 산'",
+              "link": "https://www.yna.co.kr/view/AKR20261208123600009",
+              "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208123600009_03_i_P4.jpg"
+            },
+            {
+              "name": "한국경제",
+              "title": "테슬라·스페이스X 합병 무산에 주가 급락…기업가치 이견 못 좁혀",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTnB2MkEzb1RBcmNDT2R2TkxZUWxzd2xCMXBEOTFSZ1pNVGVaLXpXUHhvQUJITGd3VkZYUTlmaDBfNGtwUXdBOUd3VGRPN1B0YndKSHFhdlFUUQ?oc=5",
+              "image": "https://img.hankyung.com/photo/202612/ZA.46666486.1.jpg",
+              "url": "https://www.hankyung.com/article/2026120853347"
+            },
+            {
+              "name": "동아일보",
+              "title": "테슬라·스페이스X 합병 무산…기업가치 이견에 테슬라 주가 10% 급락",
+              "link": "https://www.donga.com/news/Inter/article/all/20261208/135159510/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135159186.3.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "엔비디아 급락, 삼성·SK하이닉스도 함께 하락, 코스피",
+          "summary": "엔비디아 주가 급락으로 코스피가 2%대 하락 출발했으며, 삼성전자와 SK하이닉스도 동반 약세를 보였다. 개인·기관 매수세가 일부 낙폭을 만회하였다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/stock/12228518",
+          "original_title": "엔비디아 급락에 삼전닉스도 ‘휘청’…코스피 장중 5100선 후퇴",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "엔비디아 급락에 삼전닉스도 ‘휘청’…코스피 장중 5100선 후퇴",
+              "link": "https://www.mk.co.kr/news/stock/12228518",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/08/news-p.v1.20261208.5c70b00afc7c45fc89fb28a73059c045_R.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "코닥어패럴, 일본 매출 5배 돌파",
+          "summary": "하이라이트브랜즈가 운영하는 코닥어패럴이 일본에서 1~11월 매출을 전년 대비 5배 이상 기록하고 시부야 파르코에 정규 매장을 열었다.",
+          "source": "한국섬유신문",
+          "link": "http://www.ktnews.com/news/articleView.html?idxno=150753",
+          "original_title": "코닥어패럴, 日 매출 5배 돌파…시부야 파르코 입점",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "한국섬유신문",
+              "title": "코닥어패럴, 日 매출 5배 돌파…시부야 파르코 입점",
+              "link": "http://www.ktnews.com/news/articleView.html?idxno=150753",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/150753_134714_5225_v150.jpg"
+            },
+            {
+              "name": "더스탁(The Stock)",
+              "title": "하이라이트브랜즈, 코닥어패럴 일본 도쿄 시부야 파르코 정규 매장 개점…현지 출점 확대",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vRDRXQ040ZDQxdWV6UUJMVXloTElObHhiSmZZd0w1TWstbXJQcnlQQ0U4cVNqLWdQMHNKRTk0Zm0wSUdkQ1FlV2d4NmJwV05PUnYyWmJoQVhnSno0R3BDQnl4REhNUXFCM1E?oc=5",
+              "image": "https://cdn.the-stock.kr/news/photo/202612/34030_35303_3447.png",
+              "url": "https://www.the-stock.kr/news/articleView.html?idxno=34030"
+            },
+            {
+              "name": "컨슈머타임스",
+              "title": "코닥어패럴, 일본 진출 1년 반 만에 매출 5배…파르코 입점",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IRGx2dnZMdEpkRWljQUZqWVdvSjB3TjU0cWFwcEQ1dV9NVU5kamFyeDZvQXpsQ0VUUUM1alhfcWJuTHVId1l0bmVJNzZ1WjFmN0lReG04VVA3LUR1YTBPNTd3UlZoSWdHN3c?oc=5",
+              "image": "https://www.cstimes.com/news/photo/202612/731017_652914_2540.jpg",
+              "url": "https://www.cstimes.com/news/articleView.html?idxno=731017"
+            },
+            {
+              "name": "패션비즈",
+              "title": "코닥어패럴, 日 시부야 파르코 정규 매장 오픈... 일본 확장 가속화",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYWGtSa25UWk12empkbzhOUTJzRnNtRWllYjR5cWw2V3JjUl9MdHNkN2swWW1XX0xWeXB5SE9oZDFFWUl5SWx6R3daY0hKcnY4?oc=5",
+              "image": "https://www.fashionbiz.co.kr/images/articleImg/mainImg/1796695298364-[%EC%9D%B4%EB%AF%B8%EC%A7%801]%20%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%B8%8C%EB%9E%9C%EC%A6%88,%20%EC%BD%94%EB%8B%A5%EC%96%B4%ED%8C%A8%EB%9F%B4%20%E6%97%A5%20%EC%8B%9C%EB%B6%80%EC%95%BC%20%ED%8C%8C%EB%A5%B4%EC%BD%94%20%EC%A0%95%EA%B7%9C%20%EB%A7%A4%EC%9E%A5%20%EC%98%A4%ED%94%88.jpg",
+              "url": "https://fashionbiz.co.kr/article/231686"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "[K-뷰티/유통] 메디큐브, 외국인 약국 쇼핑 수요 급증에 전국 100여 곳으로 유통망 확대",
+          "summary": "",
+          "source": "굿모닝베트남미디어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04YTdid0FkZUVfdUFMbVdRWHJ5Zk1nWGxhaGx1X2NyWk1mQ0p4SDM1OXBJeHlRWkttMWJOYnBIMGFyZjRucFlrT0FjbWE1MXRBNURYZm9XT0FTZ3FyYlk4SzFWUi1Ka1pSNkFQa2psaW8?oc=5",
+          "original_title": "[K-뷰티/유통] 메디큐브, 외국인 약국 쇼핑 수요 급증에 전국 100여 곳으로 유통망 확대",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "굿모닝베트남미디어",
+              "title": "[K-뷰티/유통] 메디큐브, 외국인 약국 쇼핑 수요 급증에 전국 100여 곳으로 유통망 확대",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04YTdid0FkZUVfdUFMbVdRWHJ5Zk1nWGxhaGx1X2NyWk1mQ0p4SDM1OXBJeHlRWkttMWJOYnBIMGFyZjRucFlrT0FjbWE1MXRBNURYZm9XT0FTZ3FyYlk4SzFWUi1Ka1pSNkFQa2psaW8?oc=5",
+              "image": "https://www.goodmorningvietnam.co.kr/data/photos/20261250/art_17967075365372_c83b97.jpg",
+              "url": "https://www.goodmorningvietnam.co.kr/news/article.html?no=85047"
+            },
+            {
+              "name": "코스인코리아닷컴",
+              "title": "에이피알, 메디큐브 국내 약국 유통망 100여 곳 확대 추진·외국인 K뷰티 수요 공략",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uQjJ2aW53YjlnQURETHJaUDhNMkVMVzBCMjFxUlBrMWlJbXFHRG5yTklSaVBvUmpSYXdvdXU4bU51eGpacUNOMEl1UWJrZEJUVGNrYjFoN1NrS25DdHVwREp2UQ?oc=5",
+              "image": "https://www.cosinkorea.com/data/photos/20261250/art_17967045892987_f3a380.jpg",
+              "url": "https://www.cosinkorea.com/news/article.html?no=58895"
+            },
+            {
+              "name": "오늘경제",
+              "title": "에이피알 메디큐브, 국내 약국 유통망 확대로 K뷰티 소비 접점 다각화",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rRjdnMnZpWkFqcXFLa3FTcDhMOWhoR3VJanlqSnlva2k0YnRBUnNObGYzamE0ZWRmSV9wREpVc2lhZVl1VHp6U01iWjBSVlByeERLcnRZdnJXdHVnYmdYNS1UU1lqazhhMmdGODBPdUNRUG8?oc=5",
+              "image": "https://cdn.startuptoday.co.kr/news/photo/202612/821201_620076_1237.jpg",
+              "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821201"
+            },
+            {
+              "name": "아시아투데이",
+              "title": "에이피알 메디큐브, 국내 약국 유통망 확대…K뷰티 소비 접점 넓힌다",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjRVF3LW9Mc0M3dThMTmk2VjNCbWNjZVNMbi1hQVUzdmtFcC1KaHF2YzRxUGdMR2I1MUJBX0llUjBmcmtIc054ZFRPUzBqcHIzTE00ZVV5aTNZdHUwOVpRUmk1ZkJmWjNOQkFTY2hR?oc=5",
+              "image": "https://img.asiatoday.co.kr/file/2026y/12m/08d/2026120801000571200029071.jpg",
+              "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002907"
+            },
+            {
+              "name": "핀포인트뉴스",
+              "title": "에이피알, 메디큐브 약국 유통망 확대…화장품·뷰티 디바이스 판매",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yVXdqZ1hpUlZ5MGVhbFFnSHZrM3N6c2xfdWI0RXpNWURPWGhDdlJGUVlsOVROZnVlMnFzTkFqUU11dEwyMzZnMlRlWHJtR2dOMlBqUnJ5RzVxaXpKb1V1dnN2cERlUFNicHZENmZ3aEZfbHPSAXdBVV95cUxPS1RZVkZXTTNoT0VXNGZEZXRKdmI2UEZJYlA4amI1QWlsTGpIYUNveUFXNXRVd0ZTUWdTUTZkT3F4TXI1cnRQc2NfYzM5Um43Rm5zYnZxMk5JRHQ4YXNkNENSamdXbUE0RzdsbzhyaDNqdGpiRmpQcw?oc=5",
+              "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/511906_496267_1112_v150.jpg",
+              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511906"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "강원특별자치도, 대한민국 웰니스 브랜드 대상 선정",
+          "summary": "",
+          "source": "웹이코노미",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10ZEdmblBwOUZsMDhGak5KV2dfcFRESHZaMnJENUhjczRxdzl6X29KeU5jeHNOdTJWV1RPcVhfMDdhRW94WUJhTlVsQkp3TU15SzRnaUNOY2UtUjhQS3BKVmlkS2hmeHB0UlFWS0R1QVpiZw?oc=5",
+          "original_title": "강원특별자치도, 대한민국 웰니스 브랜드 대상 선정",
+          "coverage": 11,
+          "sources": [
+            {
+              "name": "웹이코노미",
+              "title": "강원특별자치도, 대한민국 웰니스 브랜드 대상 선정",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10ZEdmblBwOUZsMDhGak5KV2dfcFRESHZaMnJENUhjczRxdzl6X29KeU5jeHNOdTJWV1RPcVhfMDdhRW94WUJhTlVsQkp3TU15SzRnaUNOY2UtUjhQS3BKVmlkS2hmeHB0UlFWS0R1QVpiZw?oc=5",
+              "image": "https://cdn.webeconomy.co.kr/news/photo/202612/2407671_1219498_2353.jpg",
+              "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407671"
+            },
+            {
+              "name": "프레시안",
+              "title": "제2회 2026 대한민국 웰니스 브랜드 대상…지자체 유일",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wMEtGVU42LXJUV1RJdmJlLWxnRlNleFg5Q29GRGdQQlBDWDhPUEwzazNzYmdEcHZGekVkYm5WOGRsMDNTR0UtQXd6cmxvRkpYZXBWaG1GbThCdG1DQkFoaGRMUkZCQjg0eTNj?oc=5",
+              "image": "https://cdn.pressian.com/_resources/10/2026/12/08/2026120811402068961_x.jpg",
+              "url": "https://www.pressian.com/pages/articles/2026120811411615496"
+            },
+            {
+              "name": "스포츠서울",
+              "title": "식탁에서 시작하는 인간과 자연의 연결…로막시모, 제2회대한민국 웰니스 브랜드 대상 수상",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93VTNraWpCaER4QzJZYVRSel9ZRzlob213Y0VZN1FSZjE1TUx0UXdxQmtmUmpNQUM2eTFDREtzSDVJOXBsOFVsejYwUU9WdDRfS2RLcjZHN3Y?oc=5",
+              "image": "https://file.sportsseoul.com/news/cms/2026/12/08/news-p.v1.20261208.c5d17db386614915ba7deb9f54b49dd3_T1.jpg",
+              "url": "https://www.sportsseoul.com/news/read/1655156"
+            },
+            {
+              "name": "강릉넷TV",
+              "title": "강원도, 2026 대한민국 웰니스 브랜드 대상 지자체 유일 본상",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BaGVDVGkwQ2EyT2FkTE9oWGxDSXpZMm9QMjA3OGQxWWdZekgtY2VUM05rMU1odk1ZLTc1djVTYTdLYjhJU1AtdEp0Q2VOME0xanhJQ0pySllXUTk5VDVWY0NHTzNDbTNHVUE?oc=5",
+              "image": "https://cdn.gnnettv.co.kr/news/photo/202612/5738_7311_341.jpg",
+              "url": "https://www.gnnettv.co.kr/news/articleView.html?idxno=5738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "민주당, 조희대 탄핵안 의총 생중계",
+          "summary": "더불어민주당은 8일 국회 의총에서 조희대 대법원장 탄핵안을 생중계했다. 소추 사유는 국민이 판단한다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882303",
+          "original_title": "민주당, 의총 '조희대 탄핵안 보고' 생중계…\"소추 사유 국민이 판단\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "민주당, 의총 '조희대 탄핵안 보고' 생중계…\"소추 사유 국민이 판단\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882303",
+              "image": "https://img.sbs.co.kr/newimg/news/20261208/202248045_1280.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "[속보] 민주당, ‘조희대 탄핵안 보고’ 의총 생중계한다…“소추사유 국민이 판단”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DTmQxOUhqUHRBaEM2bk9Zc1ZSX2p5dk1SSlJtX3hCbXJYbllkMVlwQ2R2WFZ1UWs1WndoQTZSZUwtSjFVNnRUYzlRWjM3Vk9YYWxWQzdNMkFLZw?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/08/news-p.v1.20261208.e14736ddcea647509b12261b8d9f9392_P1.jpeg",
+              "url": "https://www.khan.co.kr/article/202612081002001"
+            }
+          ]
+        },
+        {
+          "headline": "선관위특검, 보안보고서 허위 작성 의혹 압수수색",
+          "summary": "중앙선거관리위원회가 보안 관련 보고서를 허위로 작성한 혐의가 포착돼 선관위 특검팀이 압수수색을 실시했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261208088100004",
+          "original_title": "선관위특검, '보안보고서 허위 작성 의혹' 중앙선관위 압수수색",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "선관위특검, '보안보고서 허위 작성 의혹' 중앙선관위 압수수색",
+              "link": "https://www.yna.co.kr/view/AKR20261208088100004",
+              "image": "https://img4.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120812080001300_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "'보안관리 보고서 허위 작성' 의혹 중앙선관위 추가 압수수색",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OdWtvN2dqOXdHSDRSN3hwQlRmSWIzOUpEXzdwdVlHOUVOSjFTWWg5TjJKR3hZLTVNYXpnREpmdHNqZlVqSW5pa19qUmZseXVKZDI2aE9PNHlIMVRVcXlQeVFWNzh1SERoN1F3R1dWZDY4N1M5WVVj0gF3QVVfeXFMTVJpUzVYekVFSl9KTjNhOTBhM25tcU5JbUtMQTZVOVl6ZnpPanV2dnZhTnpiWjZsZFlsT0NEdld0aVc5MEhqaG0zVFNBZVFRMGp3em9SeExiQ3N6RTVsUVRheXhTd1IxNFVTZ2trRGk0YTlZQWUtY2s?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/08/jse_20261208_28.jpg",
+              "url": "https://imnews.imbc.com/news/2026/society/article/6871762_36918.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "다카이치, 포브스 선정 세계에서 가장 영향력 있는 여성 1위",
+          "summary": "다카이치 사나에 일본 총리가 포브스가 선정한 세계에서 가장 영향력 있는 여성 1위에 올랐다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261208/135161157/1",
+          "original_title": "다카이치, 포브스 선정 ‘세계에서 가장 영향력 있는 여성’ 1위",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "다카이치, 포브스 선정 ‘세계에서 가장 영향력 있는 여성’ 1위",
+              "link": "https://www.donga.com/news/Inter/article/all/20261208/135161157/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135161158.1.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "다카이치, 포브스 선정 ‘세계에서 가장 영향력 있는 여성’ 1위",
+              "link": "https://www.newsis.com/view/NISX20261208_0003899951",
+              "image": "https://img1.newsis.com/2026/11/19/NISI20261119_0001762234_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "다카이치, 포브스 선정 '가장 영향력 있는 여성' 1위",
+              "link": "https://www.yna.co.kr/view/AKR20261208085900073",
+              "image": "https://img6.yna.co.kr/photo/cms/2026/11/07/12/PCM20261107000012990_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "KT·엔비디아, 6G 핵심 기술 공동 개발",
+          "summary": "KT가 엔비디아와 협력해 6G 핵심 기술을 개발한다. 마이크로 AI 엣지, 시맨틱 통신, AI-RAN이 포함된다.",
+          "source": "ZDNet Korea",
+          "link": "https://zdnet.co.kr/view/?no=20261208103503",
+          "original_title": "KT, 엔비디아와 AI 기반 6G 핵심 기술 공동 개발",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "ZDNet Korea",
+              "title": "KT, 엔비디아와 AI 기반 6G 핵심 기술 공동 개발",
+              "link": "https://zdnet.co.kr/view/?no=20261208103503",
+              "image": "https://image.zdnet.co.kr/2026/12/08/449f4ec3fddca35677937671c377eb3e.jpg"
+            },
+            {
+              "name": "서울경제TV",
+              "title": "KT, 엔비디아와 피지컬 AI 겨냥한 6G 기술개발 맞손",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TWTY1dmh3a05nR0pFRWlMclFsTUpTM2VtUGF2MURrZFBJczF0STRaRXBNZG1FajdvYmNWTWVTQ2dYM0lTQWluNk1HM2ttNktiX3BWeFF2SDgwZWRNMkp0M29pRE0?oc=5",
+              "image": "https://www.sentv.co.kr/data/sentv/image/2026/12/08/sentv20261208000108.jpg",
+              "url": "https://www.sentv.co.kr/article/view/sentv202612080131"
+            }
+          ]
+        },
+        {
+          "headline": "우리은행, AI 통합 거버넌스 가동",
+          "summary": "우리은행이 AI 서비스 전 주기를 관리하는 통합 시스템을 구축했다. AI 기본법과 금융 가이드라인을 반영했다.",
+          "source": "전자신문",
+          "link": "https://www.etnews.com/20261208000086",
+          "original_title": "우리은행, '통합 AI 거버넌스' 가동",
+          "coverage": 16,
+          "sources": [
+            {
+              "name": "전자신문",
+              "title": "우리은행, '통합 AI 거버넌스' 가동",
+              "link": "https://www.etnews.com/20261208000086",
+              "image": "https://img.etnews.com/news/article/2025/12/30/news-p.v1.20251230.cd5e1157566641f087bb08b7f8d5ddf3_P1.jpg"
+            },
+            {
+              "name": "경제타임스",
+              "title": "우리은행, AI 서비스 全과정 위험관리 시스템 구축",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Wd09iS1kyVHhnQW8tY3FvRVgyN0xzSFhBdFNxckoxcDIwaHJsdFBVbVdHekh0elg1d2doZGdVYUllbm1KOXJEVGRvOUV2cGFDWWVr?oc=5",
+              "image": "https://www.ket.kr/data/photos/20261250/art_17967102475541_1349b7.jpg",
+              "url": "https://ket.kr/news/article.html?no=42641"
+            },
+            {
+              "name": "KPI뉴스",
+              "title": "우리은행, AI 서비스 위험 한 곳서 관리…내부통제 강화",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uT3MwMG43aUdjS3l3cWZNeFBHR2duZHVQUUJ6cVdGMmpPRnpjQ2YzYS02aTVMR29pMm9FMnFvd3NLSmRWWjVmQThKdmYxMkFQNkZV0gFTQVVfeXFMT25PczAwbjdpR2NLeXdxZk14UEdHZ25kdVBRQnpxV0Yyak9GemNDZjNhLTZpNUxHb2kyb0UycW93c0tKZFZaNWZBOEp2ZjEyQVA2RlU?oc=5",
+              "url": "https://m.kpinews.kr/amp/1065578324075460"
+            },
+            {
+              "name": "메트로신문",
+              "title": "우리은행, ‘통합 AI거버넌스 시스템’ 구축",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ual9NcDFTZFd1aDhjcGhUR0VVbGx2a2g0Q21qNEhuX1VzX0FWNWZoSTNwdzFaQVhQcHQ1bDd4N2NLSmtteHdPaS1RQzBxdVlLM3J4MFRDd1BaRWQyaFdoSg?oc=5",
+              "url": "https://www.metroseoul.co.kr/article/20261208500419"
+            },
+            {
+              "name": "브릿지경제",
+              "title": "우리은행, 통합 AI 거버넌스 구축…서비스 위험관리 강화",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yUmhVMzNWLUdLSUMtbXE4S3E1VzNIOHZ1LXB2VW5XV0dPNlV1eVl6dUgtSk1RVGRvM193dXh4WmhqVnNsd09UUk0xeTQwT3hpVm14Q2ZaQVc5Zw?oc=5",
+              "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/08/.cache/512/20261208500499.jpg?v=20261208155837",
+              "url": "https://www.viva100.com/article/20261208500502"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "양혜규, JFK공항에 만화경 설치",
+          "summary": "현대미술가 양혜규(55)의 '만화경 항해자'가 뉴욕 JFK 국제공항 6층 출국장에 영구 설치되었다는 사실을 확인했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/People/article/all/20261208/135158931/2",
+          "original_title": "양혜규 작품, 뉴욕 JFK공항에 영구 설치",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "양혜규 작품, 뉴욕 JFK공항에 영구 설치",
+              "link": "https://www.donga.com/news/People/article/all/20261208/135158931/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135158930.3.jpg"
+            },
+            {
+              "name": "자유일보",
+              "title": "뉴욕 JFK공항에 뜬 양혜규의 별…블라인드 192개로 빚은 만화경",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GZVpzQW1YTEVZbXRkNkp6X29mdVZKZDFBY1ZUMF9Zc3EyZDJhY2xnMjZJcEZiSy0ycUVYTWZGd2szNFRPYUpvYVFSc0x0Q3lwdXVFOGpaay1HYUVBSE5oUEt3U0VIWEsxdG9B0gFvQVVfeXFMTVVXdU5ab0tMSVRKdHZ6eVM2bVo4WWpfSVhSSjVMZTktSXBESENLZmdEM1ltTTVJT0tBWlJickwtQTkxWThqTG91a0J6OUZkbmcyS0dZS2EzWTIwdDRjOTl6VDE4RmZ2T3QtOWg4SVd3?oc=5",
+              "image": "https://cdn.jayupress.com/news/photo/202612/57772_75044_3007.jpg",
+              "url": "https://www.jayupress.com/news/articleView.html?idxno=57772"
+            },
+            {
+              "name": "뉴시스",
+              "title": "블라인드 192개·방울 8만개…양혜규 작품 뉴욕 JFK공항 영구 설치",
+              "link": "https://www.newsis.com/view/NISX20261207_0003899157",
+              "image": "https://img1.newsis.com/2026/12/07/NISI20261207_0002313037_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "박인비 세계 골프 명예의 전당 입회",
+          "summary": "2016 리우 올림픽 금메달을 획득한 박인비가 세계 골프 명예의 전당에 입회했다",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882890",
+          "original_title": "'골든 커리어 그랜드슬램' 박인비, 세계 골프 '명예의 전당' 입회",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'골든 커리어 그랜드슬램' 박인비, 세계 골프 '명예의 전당' 입회",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882890",
+              "image": "https://img.sbs.co.kr/newimg/news/20261208/202248106_1280.jpg"
+            },
+            {
+              "name": "KBC광주방송",
+              "title": "'골프 여제' 박인비, 세계 골프 명예의 전당 입성…박세리 이어 한국인 두 번째",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TYXN5SWNEdUFhNTUzVU9LTDhwYmJjQWJfVWZaT2hyeWstOFI1d01malhYcTdFQ1dIOWZuV3BDVkRzYWx3bG5QZzlWU2FtaDRLMXJXa201bk5XMDRqQ3drd053?oc=5",
+              "image": "https://www.ikbc.co.kr/data/kbc/image/2026/12/08/kbc202612080060.jpg",
+              "url": "https://news.ikbc.co.kr/article/view/kbc202612080031"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "'골든 커리어 그랜드슬램' 박인비, 세계 골프 명예의 전당 입회",
+              "link": "https://www.yna.co.kr/view/AKR20261208095400007",
+              "image": "https://img5.yna.co.kr/photo/yna/YH/2023/11/30/PYH2023113013660001300_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "박인비, 세계 골프 명예의 전당 헌액…한국 선수로는 박세리 이어 두 번째",
+              "link": "https://www.newsis.com/view/NISX20261208_0003899739",
+              "image": "https://img1.newsis.com/2026/12/08/NISI20261208_0002313419_web.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "안세영 BWF 올해의 선수 4연패",
+          "summary": "배드민턴 선수 안세영이 세계배드민턴연맹에서 올해의 여자 선수로 4연속으로 선정됐다",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261208_0003899562",
+          "original_title": "배드민턴 '퀸' 안세영, BWF 선정 '올해의 선수' 최초 4연패",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "배드민턴 '퀸' 안세영, BWF 선정 '올해의 선수' 최초 4연패",
+              "link": "https://www.newsis.com/view/NISX20261208_0003899562",
+              "image": "https://img1.newsis.com/2026/11/08/NISI20261108_0021524413_web.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "안세영, 배드민턴 사상 첫 ‘올해의 선수’ 4연패",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kS1d6VWNGMDZoU0xDWGk4VkQ1RDNmbEVfSDZtUFZlUmxwUnBOeFZLRUlSNXRxTXBITS1UT3VpMWR1RGViX2R1cUtaeUlqaDZEeENNb0N4aWhzb3JHWGNQaFhNWUpGREVYczFDeEtZaw?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/741/442/imgdb/original/2026/1208/20261208501066.webp",
+              "url": "https://www.hani.co.kr/arti/sports/sports_general/1290991.html"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "안세영, BWF 선정 '올해의 선수'…'사상 최초' 4연패",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881885",
+              "image": "https://img.sbs.co.kr/newimg/news/20261208/202247998_1280.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "rule",
+    "title": "평범한 니트도 근사해지는 가장 쉬운 방법, 긴 목걸이",
+    "tagline": "Harper's BAZAAR Korea 최신 기사",
+    "description": "",
+    "items": [],
+    "tips": [],
+    "weather_tip": "",
+    "weather": {
+      "city": "서울",
+      "t_max": 8,
+      "t_min": 6,
+      "rain_pct": 100,
+      "sky": "비",
+      "display": "서울 6~8°C · 비 · 강수 100%"
+    },
+    "articles": [
+      {
+        "title": "평범한 니트도 근사해지는 가장 쉬운 방법, 긴 목걸이",
+        "name": "Harper's BAZAAR Korea",
+        "link": "https://www.harpersbazaar.co.kr/article/1914501",
+        "image": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/08/510d42cb-5436-4a49-9789-0431db1796f7.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "나를 죽이지 못하는 것은 나를 더 강하게 만든다.",
+    "author": "니체",
+    "work": "우상의 황혼"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "아이디어가 폭발"
+      },
+      {
+        "animal": "소",
+        "text": "집안의 따뜻함이 느껴진다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전이 활력을 부여한다"
+      },
+      {
+        "animal": "토끼",
+        "text": "상상력이 솟구친다"
+      },
+      {
+        "animal": "용",
+        "text": "새로운 기회가 찾아온다"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 깊어지는 시기"
+      },
+      {
+        "animal": "말",
+        "text": "여행의 즐거움이 쏟아진다"
+      },
+      {
+        "animal": "양",
+        "text": "협력이 빛나는 순간"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머 감각이 최고조에 달한다"
+      },
+      {
+        "animal": "닭",
+        "text": "일과가 순조롭게 이어진다"
+      },
+      {
+        "animal": "개",
+        "text": "친구와의 우정이 깊어진다"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 풍부하게 흐른다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
