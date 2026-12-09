@@ -1,0 +1,742 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-09",
+  "weekday": "수요일",
+  "vol": 57,
+  "generated_at": "2026-12-09T13:39:08+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5264.8,
+      "change": -63.61,
+      "change_pct": -1.19,
+      "direction": "down",
+      "display": "5,264.80",
+      "change_display": "▼ 1.19%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1318.5,
+      "change": 6.8,
+      "change_pct": 0.52,
+      "direction": "up",
+      "display": "1,318.5원",
+      "change_display": "▲ 0.52%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 63943000.0,
+      "change": 152000.0,
+      "change_pct": 0.24,
+      "direction": "up",
+      "display": "6,394만원",
+      "change_display": "▲ 0.24%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 7,
+    "t_min": 4,
+    "rain_pct": 100,
+    "sky": "이슬비",
+    "display": "서울 4~7°C · 이슬비 · 강수 100%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "가족",
+      "headline": "박수홍, 2살 딸 재이의 뜻밖 행동에 눈물",
+      "summary": "박수홍은 어린이집에 보내지 않고 가정 보육 중 2살 딸 재이의 뜻밖 행동에 눈물을 흘렸다",
+      "source": "스포츠조선",
+      "link": "https://www.sportschosun.com/entertainment/2026-12-08/202612080100051950003897",
+      "original_title": "박수홍, 어린이집 안보내고 '가정보육'하더니…2살 딸 재이 뜻밖 행동에 울컥",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "title": "박수홍, 어린이집 안보내고 '가정보육'하더니…2살 딸 재이 뜻밖 행동에 울컥",
+          "link": "https://www.sportschosun.com/entertainment/2026-12-08/202612080100051950003897",
+          "image": "https://www.sportschosun.com/article/html/2026/12/08/2026120801000519500038971.jpg"
+        },
+        {
+          "name": "일간스포츠",
+          "title": "박수홍, 가정 보육 중 눈가 촉촉…2살 딸 재이가 보인 뜻밖의 행동",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVjVFcmpuZkwxeTdkdVpIdUtRbWd4SXlTRVVPYUhBYXFoU3hDbndBa29oWEJwajV3a3Y1QWc4RXZmYWVKd2RkU0g3YTJlc1ItYzNxVUVzUmkwZ3M?oc=5",
+          "image": "https://isplus.com/data/isp/image/2026/12/09/isp20261209000013.800x.0.png",
+          "url": "https://isplus.com/article/view/isp202612090010"
+        }
+      ]
+    },
+    {
+      "kicker": "방산",
+      "headline": "KF-21 보라매, 8개월 만에 양산 6호기",
+      "summary": "KAI는 8개월 만에 KF-21 보라매 6호기를 양산해 거침없는 비상을 기록했다",
+      "source": "리뷰타임스",
+      "link": "https://www.reviewtimes.co.kr/news/articleView.html?idxno=13667",
+      "original_title": "[방산 칼럼] 8개월 만에 양산 6호기…KF-21 보라매의 거침없는 비상",
+      "sources": [
+        {
+          "name": "리뷰타임스",
+          "title": "[방산 칼럼] 8개월 만에 양산 6호기…KF-21 보라매의 거침없는 비상",
+          "link": "https://www.reviewtimes.co.kr/news/articleView.html?idxno=13667",
+          "image": "https://cdn.reviewtimes.co.kr/news/photo/202612/13667_83899_5644.png"
+        },
+        {
+          "name": "글로벌이코노믹",
+          "title": "KAI KF-21 보라매, 세계 최고 4.5세대 전투기 10종에 올랐다…2030년 100대 양산으로 수출 정조준",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmpBd0xsaU1vRDF4ZGpIMGNmcUlveFYya3JKVW1YTWlqSkFMZTI0XzhjVkdYRUxDU09QeFdPVWNuX29Za2pGRWw3NjlpSVk3ZzNVVzBSS1lfQ0h3ZE1KX0UxWXM4YW5mZ2lCMjhMRTZ4LUNrVktMWnBhZDNqRC1KRkJR?oc=5",
+          "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026100315163102824ea14faf6f5175197343.jpg",
+          "url": "https://www.g-enews.com/article/World/2026/12/202612090720326130fbbec65dfb_1"
+        }
+      ]
+    },
+    {
+      "kicker": "주식",
+      "headline": "주식 -79% 모델, 전문가 직격",
+      "summary": "주식 시장에서 -79% 모델에 대해 전문가가 직격한 의견이 보도되었다",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612098055H",
+      "original_title": "\"10년 묵혀두면 오르겠죠?\"…'주식 -79%' 모델에 전문가 '직격'",
+      "sources": [
+        {
+          "name": "한국경제",
+          "title": "\"10년 묵혀두면 오르겠죠?\"…'주식 -79%' 모델에 전문가 '직격'",
+          "link": "https://www.hankyung.com/article/202612098055H",
+          "image": "https://img.hankyung.com/photo/202612/01.46682613.1.jpg"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "전세사기 피해 472건 추가 인정",
+          "summary": "정부가 전세사기 피해 472건을 추가로 인정해 누적 피해자 수가 4만2511건이 되었다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261209/135167725/1",
+          "original_title": "전세사기 피해 472건 추가 인정…누적 4만2511건",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "전세사기 피해 472건 추가 인정…누적 4만2511건",
+              "link": "https://www.donga.com/news/Economy/article/all/20261209/135167725/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/09/135167726.1.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "전세사기 피해자 472건 추가 인정…누적 4만2천511건",
+              "link": "https://www.yna.co.kr/view/AKR20261209053200003",
+              "image": "https://img6.yna.co.kr/photo/yna/YH/2025/07/06/PYH2025070604210001300_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "전세사기 피해 472건 추가 인정…누적 4만2511건",
+              "link": "https://www.newsis.com/view/NISX20261209_0003901249",
+              "image": "https://img1.newsis.com/2019/09/03/NISI20190903_0015556079_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "무신사, 상하이 팝업 3만5000명 방문",
+          "summary": "무신사는 산업통상부·코트라와 협력해 상하이 팝업스토어에서 3만5000명을 끌어들였으며, 15개 국내 브랜드 중 7개가 중국 오프라인 시장에 처음 진출했다.",
+          "source": "한국섬유신문",
+          "link": "http://www.ktnews.com/news/articleView.html?idxno=150781",
+          "original_title": "무신사, K패션 중국 판로 넓혔다…상하이 팝업 3.5만명 방문",
+          "coverage": 9,
+          "sources": [
+            {
+              "name": "한국섬유신문",
+              "title": "무신사, K패션 중국 판로 넓혔다…상하이 팝업 3.5만명 방문",
+              "link": "http://www.ktnews.com/news/articleView.html?idxno=150781",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/150781_134769_453_v150.jpg"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "title": "무신사, 상하이 팝업에 3만5000명 방문…K패션 중국 진출 지원",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42aEMxaTJxWHVYTTMxR2M4bG01Q2NUYXNKak9BSVIwZFB1U2dMbEFvbmJPV2NoOGlFZkgtU0VEVk1ZTTdaSlItRDJYWUVreWs4LUhNaDdCdE5nQQ?oc=5",
+              "image": "https://image.fnnews.com/resource/media/image/2026/12/09/202612090825221386_e.jpg",
+              "url": "https://www.fnnews.com/news/202612090858208120"
+            },
+            {
+              "name": "로이슈",
+              "title": "무신사, 중국 상하이 팝업에 3만5000명 방문…K패션 현지 진출 지원",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MNHE4NG1YdHpaQ0Qyc2dFZXQ5N3VpT0NjdVAwUFUyd245cjY2SDBJbmo3Q3huNEVnTFVzVldKajUwXzRRWmNsci1icU12WENPV01KQlJrX0U4ZUF5MFh0eTlXLVZUaVFkRzZBM0dzZ0Q3QzE1bDhvNQ?oc=5",
+              "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261209103702098930204ead079118023320059.jpg&nmt=12",
+              "url": "https://www.lawissue.co.kr/view.php?ud=20261209103625263204ead0791_12"
+            },
+            {
+              "name": "뉴시스",
+              "title": "무신사, 상하이 팝업 3만5000명 방문…K패션 中 오프라인 공략",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UdjdMTktKTXRuWWp2R3l1NjhRaWR0Y3lJZ3J3N043bnZkZkk5LWxGVXdGQWJ5bm9SNVpaakZIejFlVVJJOVNFVTFfTGZDUy1wQ0NJOEpqOVlGZnBuMFUtaNIBeEFVX3lxTFBoT1UtLXJPRjlMdDh2UmZFbmM1b3RUSW5XU0Zsd05vYTRtU1RJNlZXVU4yb1ZwWm03Z2htcE42OUY2ZThUeUNROTdGbGdud3hPTERUZDNYYU53OG41RjhDUnktRDN0SF9SMTlHYWVMdjlkWWp2eVB1YQ?oc=5",
+              "image": "https://img1.newsis.com/2026/12/09/NISI20261209_0002314349_web.jpg",
+              "url": "https://www.newsis.com/view/NISX20261209_0003901192"
+            },
+            {
+              "name": "K-VIBE",
+              "title": "무신사, 중국 상하이 팝업에 3만5천명 방문…K패션 진출 지원",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Y2ZNa3p4bHJabTVEa00ySGwwbTUzS0ZsRzJiaW5mVFZYdHBybUZfVzdYMXNVa2h3NURrQUJOM2Q4SEFmbG9GVGU3anpjUHZvczZ1NkxJZktpMm_SAVZBVV95cUxNRHJ5bk9EdWtLMXc1Y3FtUVFCY3Q4bjBpSGJwWFdXeHlRYTFsUmdlemctNnJCN2x5TUFEV1VpLXV0cGFfcEszVHlxWGZJNXQ0MTMxeXZaZw?oc=5",
+              "image": "https://korean-vibe.com/news/data/20261209/yna1065624916314226_602_h2.jpg",
+              "url": "https://korean-vibe.com/article/179543176771401"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "Qoo10 메가 뷰티 어워즈 2026, K-뷰티 3회 연속 정상",
+          "summary": "Qoo10 일본 메가 뷰티 어워즈 2026에서 K-뷰티가 3회 연속 정상으로 입상했다",
+          "source": "장업신문",
+          "link": "https://www.jangup.com/news/articleView.html?idxno=100756",
+          "original_title": "이베이재팬, ‘큐텐재팬 메가 뷰티 어워즈’ K뷰티 강세…3연속 정상",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "장업신문",
+              "title": "이베이재팬, ‘큐텐재팬 메가 뷰티 어워즈’ K뷰티 강세…3연속 정상",
+              "link": "https://www.jangup.com/news/articleView.html?idxno=100756",
+              "image": "https://www.jangup.com/news/thumbnail/202612/100756_72704_5952_v150.jpg"
+            },
+            {
+              "name": "물류신문",
+              "title": "K뷰티, 일본 ‘큐텐재팬 메가 뷰티 어워즈 2026’ 3회 연속 정상",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqZnBJLWZ6ckZHQnpEMnBiRlJ4UkhwUkRob1VTa2JZNDlDYUYzcUN5a1F1R3lwSE9ybFdRQ3pNc2ZYWVR2dy1CT1VvLUFIVmFLTWpZNzdZczFXSzh1NjRQVUVlRmpQUlJEbUZR?oc=5",
+              "image": "https://cdn.klnews.co.kr/news/thumbnail/202612/323937_67782_2516_v150.jpg",
+              "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323937"
+            },
+            {
+              "name": "지디넷코리아",
+              "title": "이베이재팬, '메가 뷰티 어워즈' 개최…K-뷰티 3회 연속 정상",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41Nnc2anJUbXZBN3ZMaWR1SGpxR0hOV05kRnF0RnZQX1lwUWQ0WFlKbHU1OXZHemI1eEp4bFlVdGZtS014eUVNTE9hUXdpZFE0M1lRc1Vn?oc=5",
+              "image": "https://image.zdnet.co.kr/2026/12/09/8a98220a065442b13d33817f49bd39c4.jpg",
+              "url": "https://zdnet.co.kr/view/?no=20261209093015"
+            },
+            {
+              "name": "직썰",
+              "title": "이베이재팬, ‘큐텐재팬 메가 뷰티 어워즈 2026’ 개최…K뷰티, 3회 연속 석권",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wV09EcFptM2xFd3djdDllRXgzcm90UEJDZHNmWDZpemI2bHhRTENQUGRqUHpEMXlSN2t2dnlfLUJsRjByZmpjTmRiVWZpUy12NGhkMmFkRUJob3pHSGg5NjJPNE5zU1Ja0gFsQVVfeXFMUHJ0dmliNUo2UzdWZTM4cXZ1SUY0a216QkZnZGZadExTSGNLWnR4RGg5dXU4OXVIZTBXOVlQRVA5VDBEUkl3OWg1dzVDVUxUQ1drcGNINzc2cnI2TGFOVTl5YWlUQ1o1VXZLTUt0?oc=5",
+              "image": "https://cdn.ziksir.com/news/thumbnail/202612/156315_175508_3836_v150.jpg",
+              "url": "https://www.ziksir.com/news/articleView.html?idxno=156315"
+            },
+            {
+              "name": "뉴스1",
+              "title": "이베이재팬, '메가 뷰티 어워즈' 개최…K뷰티 3회 연속 대상",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zR21mSEpjT0g0VzNzQjU1VzM0Zk80UURtZEdtUzA4UEl0T3RpQ2l6aVZYRW02N29Vc0hvcUdFUlBxTURNR1dtLXJqcXFUTHRYOUJGbm8wOXpsbm95eHY4?oc=5",
+              "url": "https://www.news1.kr/industry/distribution/6380635"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "보령시, 유공자 16명 표창 '웰니스 토크콘서트'... 500여 명 참석",
+          "summary": "",
+          "source": "뉴스워커",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CTWFHTlJ6NnRqcU80WTlKUmFpUmZpTTM3akZpZVh0b1VkYlM2b0h4TVlmbUtTYm1oUUlOS3lWT2N6TnI5YU1rbW5yRDV5WjNpa2FlSVl3ekFCcGM5dUx2aFhfQXJmQmlNV2V5UkJMQlPSAXRBVV95cUxQV3JXSWhwT0licVBEbVdqelkyS1FFZHVlcGItZnl2NHBGLXdpYTNMaGRoMDE0amVQbFlhQWtILVpYQkhTYlNtTHA1ejdfUVZvU1JILUxXODl5UlVzZXdSSGhldEk0MlBYLWdQdGtGRFBiRy0yaQ?oc=5",
+          "original_title": "보령시, 유공자 16명 표창 '웰니스 토크콘서트'... 500여 명 참석",
+          "coverage": 8,
+          "sources": [
+            {
+              "name": "뉴스워커",
+              "title": "보령시, 유공자 16명 표창 '웰니스 토크콘서트'... 500여 명 참석",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CTWFHTlJ6NnRqcU80WTlKUmFpUmZpTTM3akZpZVh0b1VkYlM2b0h4TVlmbUtTYm1oUUlOS3lWT2N6TnI5YU1rbW5yRDV5WjNpa2FlSVl3ekFCcGM5dUx2aFhfQXJmQmlNV2V5UkJMQlPSAXRBVV95cUxQV3JXSWhwT0licVBEbVdqelkyS1FFZHVlcGItZnl2NHBGLXdpYTNMaGRoMDE0amVQbFlhQWtILVpYQkhTYlNtTHA1ejdfUVZvU1JILUxXODl5UlVzZXdSSGhldEk0MlBYLWdQdGtGRFBiRy0yaQ?oc=5",
+              "image": "https://cdn.newsworker.co.kr/news/photo/202612/518667_525526_3556.jpg",
+              "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518667"
+            },
+            {
+              "name": "신아일보",
+              "title": "보령시, 사회복지 종사자 500여명과 웰니스 토크콘서트",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yQWRJOFhCXzZXUUpzNWtkN0wyZE40VmM4d3ZNUElLZXU2a1V6Q0xsVW9UaDlxakpVSUdxekVReExHNUVOb0dPWTU5eXRtRzNmcFdiZTU3MWVnODc0Y3AzaGI4Nk9Yc0FDeDFzcm81WmQ?oc=5",
+              "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5093099_2090229_5451.jpg",
+              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093099"
+            },
+            {
+              "name": "충남일보",
+              "title": "보령시, 사회복지 종사자 위한 ‘복지공동체 웰니스 토크콘서트’ 성료",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5LU1nRUM3U0h4aGNtajNyRk9sb2dib0RSWk1FUzgwd281QjJUWDM0STRNTUFTV09GMnVjR2c4NGNLQVlpOFhwSWhrOW93bksyX01vRFgyYkNvLVRrdzdQU3QzTHhvSzdPblFDS3pvWkgtUQ?oc=5",
+              "image": "https://cdn.chungnamilbo.co.kr/news/thumbnail/202612/925769_503750_5526_v150.jpg",
+              "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925769"
+            },
+            {
+              "name": "뉴시스",
+              "title": "[보령소식]'사회복지사 격려·위로'…웰니스토크콘서트 등",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9majgzQmpJSjdXUXQwVWtLR09RQTVjMzdJcWdqSlVZU3FSX3I5SDltSlZydVloX3ppd0xtRE0zcW5LQTZYQ3lwY1lwaGpTWjFOLWJzV1FoYWQ5R09iWDZ5RNIBeEFVX3lxTE5tejhQeGtnckFpSVJnZ2RrMUttcGZMOUJOUjBEejlsbGZMWmpHd3R2Y1duX0xsUFRoOUJiZHRWczN6OXBzVkg1Qk9zcUpMd3VjaXcyUWEwdV81TVlLbDJtVjRPMjlqdTFVQXVHMnFiMVlTc2ZYTWEtVA?oc=5",
+              "image": "https://img1.newsis.com/2026/12/09/NISI20261209_0002314629_web.jpg",
+              "url": "https://www.newsis.com/view/NISX20261209_0003901584"
+            },
+            {
+              "name": "중도일보",
+              "title": "보령시, 복지 종사자 위한 웰니스 토크콘서트 개최",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBUUlVQ1BqaXhaeW52SElwRjdEZ1lRVF9uOVVGMDY3MXFzU0ZtZHBVN3dIV21abm9MeDVGakFhSEhPek85TnktZ0pBUHJqTUt2ZEJFcHZKUGZ0MGdxTGUzNFRXMk0?oc=5",
+              "image": "https://www.joongdo.co.kr/mnt/images/file/2026y/12m/09d/2026120901000739300031291.jpg",
+              "url": "https://m.joongdo.co.kr/view.php?key=20261209010003129"
+            }
+          ]
+        },
+        {
+          "headline": "강원도, 대한민국 대표 웰니스 관광지 위상 입증…지자체 유일 대상",
+          "summary": "",
+          "source": "강원신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hbGc1dEdKUTktcU5pRFk0NDFDYmhiTmxIMWJPbGVSOF9rZmJfc3lBRkxUMWozcDN0SC1Tdm1TQy1PN2d5R0MtSEFlSG1PVDNjRnhwYjVrWGc3RlVWNEZJeGp6VTZHRnlw?oc=5",
+          "original_title": "강원도, 대한민국 대표 웰니스 관광지 위상 입증…지자체 유일 대상",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "강원신문",
+              "title": "강원도, 대한민국 대표 웰니스 관광지 위상 입증…지자체 유일 대상",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hbGc1dEdKUTktcU5pRFk0NDFDYmhiTmxIMWJPbGVSOF9rZmJfc3lBRkxUMWozcDN0SC1Tdm1TQy1PN2d5R0MtSEFlSG1PVDNjRnhwYjVrWGc3RlVWNEZJeGp6VTZHRnlw?oc=5",
+              "image": "https://cdn.gwnews.org/news/photo/202612/273407_292126_4138.jpg",
+              "url": "https://www.gwnews.org/news/articleView.html?idxno=273407"
+            },
+            {
+              "name": "서울일보",
+              "title": "강원, 대한민국 웰니스 브랜드 대상 수상",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tdTUzeGhIeHc4TGQxdmVicjg4YVotUXYtbWNGYlktbDRaaHZBQmVSV3RWeFdrOGxiQTJZNFJqXzA5YzRKbERTRHdhczRMaDk0TjUyNFN0bmJnRzJaZFZsVHk3WVFsSzBBSDkw0gFvQVVfeXFMT0pRZTRBWnZrakExejg4cG5NSUVDSGplODFpbTc0eUN1XzZmOTNuQ2Q2UU5tYXYyeFd0bC1uYk9BWUZTc3lGbTNQNUxBNjFRa0pUVHoyaFU2bk9fREV1M1Q2YkhCVTJYa2p0MFVJNnc4?oc=5",
+              "image": "https://cdn.seoulilbo.com/news/thumbnail/202612/870309_625076_4217_v150.jpg",
+              "url": "http://www.seoulilbo.com/news/articleView.html?idxno=870309"
+            },
+            {
+              "name": "BBS뉴스",
+              "title": "강원특별자치도, 대한민국 웰니스 브랜드 대상 지자체 부문 본상",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qblc2b0RuT2MwdmVLVnYwZTlZNkhwcEdIaFRDaC00eDZrTGVlQTFhM2lnZzJUUjVaeHloZmpZT0NhSHZVcTdNclVHMjEwRW9aekJjWEhsQndrVEV6enhXVTMtODh2U0hrR0pB?oc=5",
+              "image": "https://cdn.news.bbsi.co.kr/news/thumbnail/202612/4123489_791755_472_v150.jpg",
+              "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123489"
+            },
+            {
+              "name": "헤럴드경제",
+              "title": "강원특별자치도, 지자체로는 유일하게 웰니스 대상 수상",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vRnV4cGc2My1ScjBEWklwSUZjeFRpZnRGZnktYjRPNGFYcnY5R0Ewcy1SdkdXSlh4RDY4aEFqbW0xZFhaN0NPWWdzZUxBckJmdjBPdkNmOA?oc=5",
+              "image": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.5fd5ffd549144d57ba17d1c8f775ae56_P1.jpg",
+              "url": "https://mbiz.heraldcorp.com/article/10962820"
+            },
+            {
+              "name": "프레시안",
+              "title": "제2회 2026 대한민국 웰니스 브랜드 대상…지자체 유일",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wMEtGVU42LXJUV1RJdmJlLWxnRlNleFg5Q29GRGdQQlBDWDhPUEwzazNzYmdEcHZGekVkYm5WOGRsMDNTR0UtQXd6cmxvRkpYZXBWaG1GbThCdG1DQkFoaGRMUkZCQjg0eTNj?oc=5",
+              "image": "https://cdn.pressian.com/_resources/10/2026/12/08/2026120811402068961_x.jpg",
+              "url": "https://www.pressian.com/pages/articles/2026120811411615496"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "한준호 행안장관 임명 반대 53.9%",
+          "summary": "한준호 행정안전부 장관 후보자 임명에 반대 의견이 찬성의 2배를 넘는다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261209081700001",
+          "original_title": "한준호 임명 반대 53.9%·찬성 24.5%…與 지지층은 찬성 많아[KSOI]",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "한준호 임명 반대 53.9%·찬성 24.5%…與 지지층은 찬성 많아[KSOI]",
+              "link": "https://www.yna.co.kr/view/AKR20261209081700001",
+              "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120810250001300_P4.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "한준호 행안장관 임명 반대 53.9%, 찬성 24.5% [KSOI]",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55TTJUUEpOOTludkoxQ2paUnBCTTNoS0ZLbGQyUDI1OGNpT25GUEJqZUl4bHl5UFpVUzRPRlJZRjQ2eWx4U1hRTlpMclgyY1gyVkdFVjB0ODJHQWIwSUxEM0tYWXhodzRlaWc?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/810/484/imgdb/child/2026/1209/17967807440305_20261209500943.webp",
+              "url": "https://www.hani.co.kr/arti/politics/assembly/1291157.html"
+            }
+          ]
+        },
+        {
+          "headline": "한준호 고액후원 채용 의혹",
+          "summary": "한준호 장관 후보자, 청문회 전 고액후원자 보좌진 채용 의혹이 제기됐다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612091109001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "한준호, 이번엔 ‘직접 고액후원’한 보좌진 채용 의혹…국민의힘 “청문회 전 사퇴하라”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "한준호, 이번엔 ‘직접 고액후원’한 보좌진 채용 의혹…국민의힘 “청문회 전 사퇴하라”",
+              "link": "https://www.khan.co.kr/article/202612091109001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/09/rcv.YNA.20261208.PYH2026120810260001300_P1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "아프간 보복공격, 파키스탄 군인 24명 사상",
+          "summary": "아프간이 파키스탄 공습에 보복해 24명의 파키스탄 군인이 사상했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261209052300104",
+          "original_title": "파키스탄 공습받은 아프간, 보복 공격…\"군인 24명 사상\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "파키스탄 공습받은 아프간, 보복 공격…\"군인 24명 사상\"",
+              "link": "https://www.yna.co.kr/view/AKR20261209052300104",
+              "image": "https://img0.yna.co.kr/photo/etc/epa/2026/12/09/PEP20261209016501009_P4.jpg"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "파키스탄 공습받은 아프간, 보복 공격 감행…“군인 24명 사상”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTlhuWGMwMGM0c0g3TS1SXzlSWHVPZHhUYkM1XzJtNEJQMkhPcjN3V0s1VW93MkozU1hCeTNnQm1WeVRfMnI2ZHp3MllibHBvY1daMGJkRjdpVjg?oc=5",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8733946"
+            }
+          ]
+        },
+        {
+          "headline": "중국, 극초음속 미사일 장착 전투기 과시",
+          "summary": "중국 광둥성 주하이에서 극초음속 미사일 장착 전투기를 과시했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261209066500009",
+          "original_title": "中, 극초음속 미사일 탑재 전투기 과시…\"범용 장비 될 것\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "中, 극초음속 미사일 탑재 전투기 과시…\"범용 장비 될 것\"",
+              "link": "https://www.yna.co.kr/view/AKR20261209066500009",
+              "image": "https://img1.yna.co.kr/photo/etc/xi/2026/12/09/PXI20261209004401009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "삼성전자, SKT·KT와 산업 현장 '피지컬 AI' 실증",
+          "summary": "",
+          "source": "ZDNet Korea",
+          "link": "https://zdnet.co.kr/view/?no=20261209084837",
+          "original_title": "삼성전자, SKT·KT와 산업 현장 '피지컬 AI' 실증",
+          "coverage": 8,
+          "sources": [
+            {
+              "name": "ZDNet Korea",
+              "title": "삼성전자, SKT·KT와 산업 현장 '피지컬 AI' 실증",
+              "link": "https://zdnet.co.kr/view/?no=20261209084837",
+              "image": "https://image.zdnet.co.kr/2026/12/09/ba57b7aabf6dc43d313c1e0e8569b5a7.jpg"
+            },
+            {
+              "name": "지디넷코리아",
+              "title": "삼성전자, SKT·KT와 산업 현장 '피지컬 AI' 실증",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aQTh6aGtBaEEteUh3ZjZRbzV5cWlDajR1cEp0eDhNTWJZaXd0MEdGZC1VUWx3WDBfVWFzbGljYmFmMC1BTUtQaFEza1FhS05tc0hORWFn?oc=5",
+              "image": "https://image.zdnet.co.kr/2026/12/09/ba57b7aabf6dc43d313c1e0e8569b5a7.jpg",
+              "url": "https://zdnet.co.kr/view/?no=20261209084837"
+            },
+            {
+              "name": "기호일보",
+              "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RU3BtOWdEcUMxXzROVXZBT1VPQWlIT2M1dm1iS1pJQUw0cF9qcjNJUTlWak1fTVFtdVBxRnduU29wZl82WGFmR0VaXzM3MllsVTlyXzd3OFFwb1dvMThtbzAzVm05TmU4UFdDdmpwQQ?oc=5",
+              "image": "https://cdn.kihoilbo.co.kr/news/photo/202612/3043569_588450_3012.jpg",
+              "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043569"
+            },
+            {
+              "name": "한국NGO신문",
+              "title": "삼성전자, 산업 현장 피지컬 AI 서비스 실증 성공",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VRmg3RVhNak5jWmhXYWFscWxiUUxrZ1dsSE1Ga05xVnpnaGdJLWxPc3JyRkYxMV9fOThrNnpwSGMyazF6VTJaSTQzN2tkaWtOdFp0LWVaQWZzZk02NzNVSDV2Mi10djhK?oc=5",
+              "image": "https://cdn.ngonews.kr/news/photo/202612/245525_251098_08.jpg",
+              "url": "https://www.ngonews.kr/news/articleView.html?idxno=245525"
+            },
+            {
+              "name": "아시아투데이",
+              "title": "삼성전자, SKT·KT와 손잡고 산업현장서 피지컬 AI 실증",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SeXp1TTdSWXhmWFcybHdEX0Vfcl9pVGllM19sLW0wQkdITUVZTm45MGRaY1ZvY1ZJMktSSHJzUmtCdDN4Wi1nbFFxa1dwaFUtZFlJaVRQS09SdEFNZDJsTjg1Vk1xQmR1ZVh3anln?oc=5",
+              "image": "https://img.asiatoday.co.kr/file/2026y/12m/09d/2026120901000671700034341.jpg",
+              "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003434"
+            }
+          ]
+        },
+        {
+          "headline": "우리은행, ‘통합 AI 거버넌스’ 구축…위험관리 체계 일원화",
+          "summary": "",
+          "source": "더퍼블릭",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGWW15OXpCOWpYY3E1djBVNk9rRFdoSWdsUWc0NV9xV1VEV01PT2dVX0ZYUm15VWktbk1LZndIWFRTN05razQ1djZSWnJfZ3BQMWlHMDFOU3FUWUEwem1iRnQtQXZaZzhxQUJKOFZ5Y9IBb0FVX3lxTFBGWW15OXpCOWpYY3E1djBVNk9rRFdoSWdsUWc0NV9xV1VEV01PT2dVX0ZYUm15VWktbk1LZndIWFRTN05razQ1djZSWnJfZ3BQMWlHMDFOU3FUWUEwem1iRnQtQXZaZzhxQUJKOFZ5Yw?oc=5",
+          "original_title": "우리은행, ‘통합 AI 거버넌스’ 구축…위험관리 체계 일원화",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "더퍼블릭",
+              "title": "우리은행, ‘통합 AI 거버넌스’ 구축…위험관리 체계 일원화",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGWW15OXpCOWpYY3E1djBVNk9rRFdoSWdsUWc0NV9xV1VEV01PT2dVX0ZYUm15VWktbk1LZndIWFRTN05razQ1djZSWnJfZ3BQMWlHMDFOU3FUWUEwem1iRnQtQXZaZzhxQUJKOFZ5Y9IBb0FVX3lxTFBGWW15OXpCOWpYY3E1djBVNk9rRFdoSWdsUWc0NV9xV1VEV01PT2dVX0ZYUm15VWktbk1LZndIWFRTN05razQ1djZSWnJfZ3BQMWlHMDFOU3FUWUEwem1iRnQtQXZaZzhxQUJKOFZ5Yw?oc=5",
+              "url": "https://www.thepublic.kr/news/articleViewAmp.html?idxno=330583"
+            },
+            {
+              "name": "팝콘뉴스",
+              "title": "우리은행, AI 서비스 위험관리 일원화…통합 거버넌스 구축",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrLUlZdW92a29ERjczdG42d3V2ZG1OTjFmVVlMNDktSWZMUFNzOWd4dFpQaUhWUmd3WXI0VXkxME5ERFJaY0lrbWhnS0dPUlRMRTA3UHFNSE9uSkFwd1FzalVEX1VNWTRCb19QNkdjb9IBckFVX3lxTE1ueGZMeF9NZFktZ2tsY0x1eXREX0pQYkdoeVRtX0ZHSkF3cTE0aGhTQldhUzIxSVZ5ZmpJQWZwQXAza2ZxSlB5OWlIMFREOHpPSXcwN2RnSzhSQnBCN21rSlBMMWZ3a2N4QmtRMUlnVXJQUQ?oc=5",
+              "image": "https://cdn.popcornnews.net/news/thumbnail/202612/143285_170438_1323_v150.jpg",
+              "url": "https://www.popcornnews.net/news/articleView.html?idxno=143285"
+            },
+            {
+              "name": "비즈니스포스트",
+              "title": "우리은행 '통합 AI 거버넌스 시스템' 구축, AI 서비스 위험관리 체계 일원화",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UZWtqVTZZZ1EwbTZPdFdTc2pQa2tETENkSmxoZ2FKYmVVYXQwRlJNeTh3Yi1UbnI0Tld1SkJDYk5xelprcEt2dzE2TmJfXzVoWXZxSWNBV2ZRZy16YmVmLUhVQ255QktuZVZ5UXduNFQyTGc?oc=5",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453990"
+            },
+            {
+              "name": "경제타임스",
+              "title": "우리은행, AI 서비스 全과정 위험관리 시스템 구축",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Wd09iS1kyVHhnQW8tY3FvRVgyN0xzSFhBdFNxckoxcDIwaHJsdFBVbVdHekh0elg1d2doZGdVYUllbm1KOXJEVGRvOUV2cGFDWWVr?oc=5",
+              "image": "https://www.ket.kr/data/photos/20261250/art_17967102475541_1349b7.jpg",
+              "url": "https://ket.kr/news/article.html?no=42641"
+            },
+            {
+              "name": "KPI뉴스",
+              "title": "우리은행, AI 서비스 위험 한 곳서 관리…내부통제 강화",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kX2dTUTR2d1pBNXV1TVB2dEZUenhsWWdVQ2tDSVpRMEFMTm8tcGFHUm1YQ3FiSUFOZDZGUXhfR1hvOHViUllTOVNHd1hjU1VLTFIwaG8zNlB5UGFW0gFTQVVfeXFMT25PczAwbjdpR2NLeXdxZk14UEdHZ25kdVBRQnpxV0Yyak9GemNDZjNhLTZpNUxHb2kyb0UycW93c0tKZFZaNWZBOEp2ZjEyQVA2RlU?oc=5",
+              "image": "https://kpinews.kr/data/upi/image/2026/12/08/p1065578324075460_192_thum.png",
+              "url": "https://www.kpinews.kr/newsView/1065578324075460"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "‘어벤져스: 둠스데이’ 개봉 일주일 전 예매율 77%",
+          "summary": "영화 ‘어벤져스: 둠스데이’가 개봉을 일주일 앞두고 예매율 77%를 기록했다. 예매량은 75만 장을 넘어섰다.",
+          "source": "SPOTV NEWS",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83cUVaRnlYak5LZ1liRExNd0dyNjAyTlZEX2tpUk5pU05jeGtuNzV0T0R6eTBLRzM3VHYxTHBJUTdISlEtTFZMXzg1UXBxUUJKR2tuNTJONTZlR2tIbG5XSTNLWUh4cGdjMDZYUXF4YU4?oc=5",
+          "original_title": "개봉 D-7 '어벤져스:둠스데이', 예매율 77%…극장가 점령 예고",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SPOTV NEWS",
+              "title": "개봉 D-7 '어벤져스:둠스데이', 예매율 77%…극장가 점령 예고",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83cUVaRnlYak5LZ1liRExNd0dyNjAyTlZEX2tpUk5pU05jeGtuNzV0T0R6eTBLRzM3VHYxTHBJUTdISlEtTFZMXzg1UXBxUUJKR2tuNTJONTZlR2tIbG5XSTNLWUh4cGdjMDZYUXF4YU4?oc=5",
+              "image": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1024419_2052045_4749.jpg",
+              "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024419"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "'어벤져스: 둠스데이', 개봉 일주일 전 예매 75만…예매율 1위",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vbWhINWtvYWR3MEQ4T1BrMUZHWXhGb2RSaENjcGpFcmhJQnNhelAzNzRLbTZFNXRiNVdyRkNLRFJzM3A4bEJpaHNfRllSVXpDaUUtc0xrdUszQXU5?oc=5",
+              "image": "https://img.newspim.com/news/2026/11/30/2611301553328790_162_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261209000422"
+            },
+            {
+              "name": "SBS연예뉴스",
+              "title": "개봉 D-7 '어벤져스: 둠스데이', 예매량 75만 장 돌파…'인피니티 워' 2배 속도",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qLXEwTzVISHBXYlNtNi0wVW1SRG9pX2M3SjFnV1B0QTNxMGRRaVNXVnNqTGNpcGVSNmpOdjJVUFYtaWxWRlhXT0tvNWU0SEN3YmRtaG5zUzRwdU9IVk1LMmd6dlUycjNpNHFISTF30gFsQVVfeXFMTWxlMTdMazU1MXY1NnF2a3FIa2xod01Qd1VWcFN3OGZJZ0JWUldkaTh2OEVZZkltUGg1ODRDdEplSU5ocVRLRGxGLUEtb1VJelBnSjVQWkxXV0I5VEdzMjdZSFF5WTVOY0dpdXFS?oc=5",
+              "image": "https://img.sbs.co.kr/newsnet/etv/upload/2026/11/27/30001102352_16v9.jpg",
+              "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010325697"
+            },
+            {
+              "name": "맥스무비",
+              "title": "[박스오피스] ‘어벤져스: 둠스데이’ 예매 75만 장 돌파…천만 기대 UP",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6ZThUa2tHOEthQVhGcmtYalZKZnJMRC1oQzlqUnFseVBKMGd0ZWVHelFidGdFcjhoMHdyZVVKNjVPMTZHUy1MdXdVdHU1RkJKYVpfWVI5OUEyQ2NBVXBEVV9YcVZ3bFB3MjBJ?oc=5",
+              "image": "https://cdn.maxmovie.com/news/photo/202612/503362_44872_1351.jpeg",
+              "url": "https://www.maxmovie.com/news/articleView.html?idxno=503362"
+            },
+            {
+              "name": "스포츠동아",
+              "title": "개봉 D-8 ‘어벤져스: 둠스데이’, 예매 70만 장 돌파",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90enBuOXJjOGxiU1NpTXhoR2RzMHlvbnlvQVc4V0J2blQwMm5KWmpWZnVkOWZ0d3h6UHZtT0Q5bHNQZHc4THRtMlVQcXdMVDZaVG0tZzlHNVlhVWxMa00wSnYyeEl3OGNhSVRfMldn?oc=5",
+              "image": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/08/135165187.1.jpg",
+              "url": "https://sports.donga.com/ent/article/all/20261208/135165189/1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "여자 축구, 2026년 FIFA 랭킹 20위로 마무리…3계단 하락",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261209_0003901506",
+          "original_title": "여자 축구, 2026년 FIFA 랭킹 20위로 마무리…3계단 하락",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "여자 축구, 2026년 FIFA 랭킹 20위로 마무리…3계단 하락",
+              "link": "https://www.newsis.com/view/NISX20261209_0003901506",
+              "image": "https://img1.newsis.com/2026/09/21/NISI20260921_0021449037_web.jpg"
+            },
+            {
+              "name": "머니투데이",
+              "title": "'中에 다시 밀렸다' 한국 여자축구, FIFA 랭킹 20위 '3계단 하락'... 벨기에전 패배 영향",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yODZpLUtXcFlzaFpmS2FmR2tiYXE1YnZUbVM5SVFlOFZLY1R6ZGFWMVB2Z1ktdVhnWlFURFZhSkFYSjg3X2EyVHVsZy1SNUVCVU9fOGdaMGdNQVZfRkVQWDVCdUZ6c05rWGfSAW9BVV95cUxPekdLZEUyOVItX0tkRDVKSTdmcVV3R09fVGJySDRlMFZDZXhSckFmdlMwNEJLMldOWTJpRkV5clpBQURPdUpDZUJiUXo3Um9PY2syRHZ4OWExbDE0dktoRjN0V0wyelpoVDhFLWVlMjQ?oc=5",
+              "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=800,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026120911241814440_1.jpg",
+              "url": "https://www.mt.co.kr/sports/2026/12/09/2026120911241814440"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "한국 여자축구, 2026년 FIFA 랭킹 20위로 마감",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884389",
+              "image": "https://img.sbs.co.kr/newimg/news/20261209/202248428_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "한국 여자축구, FIFA 랭킹 20위로 2026년 마감…3계단 하락",
+              "link": "https://www.yna.co.kr/view/AKR20261209049200007",
+              "image": "https://img6.yna.co.kr/photo/yna/YH/2026/09/14/PYH2026091423880001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "미디스커트",
+    "tagline": "겨울에도 가볍고 우아하게",
+    "description": "미디스커트는 무릎 아래부터 종아리까지 오는 길이의 스커트다. 미니와 맥시 사이의 선택지로 주목받으며, 컬러와 소재, 프린트로 개성을 더할 수 있다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "차콜 울 코트",
+        "color": "차콜",
+        "hex": "#3F4144"
+      },
+      {
+        "category": "top",
+        "name": "아이보리 니트 스웨터",
+        "color": "아이보리",
+        "hex": "#F2EBDD"
+      },
+      {
+        "category": "bottom",
+        "name": "버건디 프린트 미디스커트",
+        "color": "버건디",
+        "hex": "#722F3D"
+      },
+      {
+        "category": "shoes",
+        "name": "블랙 가죽 앵클부츠",
+        "color": "블랙",
+        "hex": "#202020"
+      },
+      {
+        "category": "scarf",
+        "name": "그레이 울 스카프",
+        "color": "그레이",
+        "hex": "#858585"
+      }
+    ],
+    "tips": [
+      "스커트에 시선이 모이도록 상의는 단색으로 간결하게 맞춘다.",
+      "허리선이 드러나게 상의를 넣어 입고 코트는 열어 둔다.",
+      "차가운 날에는 불투명한 타이츠와 앵클부츠를 함께 신는다."
+    ],
+    "weather_tip": "이슬비와 추위에 대비해 미디스커트에 타이츠를 더하고 긴 코트를 걸친다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 7,
+      "t_min": 4,
+      "rain_pct": 100,
+      "sky": "이슬비",
+      "display": "서울 4~7°C · 이슬비 · 강수 100%"
+    },
+    "articles": [
+      {
+        "title": "미디스커트, 나이 들어 보일까 걱정이라면",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/09/%ec%96%b4%eb%94%98%ea%b0%80-%eb%b9%84%eb%b2%94%ed%95%9c-%eb%af%b8%eb%94%94%ec%8a%a4%ec%bb%a4%ed%8a%b8%eb%a5%bc-%ec%9e%a5%eb%a7%8c%ed%95%98%ec%84%b8%ec%9a%94/",
+        "note": "미디 길이의 스커트에 색과 소재, 프린트로 변화를 주는 스타일을 소개한다.",
+        "image": "https://www.wkorea.com/wp_data/w/2026/12/style_6b17fadb7cdf4-scaled-1920x1080.jpg?x=1920&y=1533&ver=1.2.19",
+        "url": "https://www.wkorea.com/2026/12/09/%EC%96%B4%EB%94%98%EA%B0%80-%EB%B9%84%EB%B2%94%ED%95%9C-%EB%AF%B8%EB%94%94%EC%8A%A4%EC%BB%A4%ED%8A%B8%EB%A5%BC-%EC%9E%A5%EB%A7%8C%ED%95%98%EC%84%B8%EC%9A%94/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "멀리서 벗이 찾아오니 또한 즐겁지 아니한가.",
+    "author": "공자",
+    "work": "논어"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "오늘은 짧은 회의에서 아이디어가 빛난다"
+      },
+      {
+        "animal": "소",
+        "text": "금요일부터 주말까지 일의 물결을 타고"
+      },
+      {
+        "animal": "호랑이",
+        "text": "새로운 프로젝트에 용기와 열정이 뿌려진다"
+      },
+      {
+        "animal": "토끼",
+        "text": "친구와의 대화가 웃음으로 가득할 것"
+      },
+      {
+        "animal": "용",
+        "text": "창의력이 폭발해 아이디어가 넘친다"
+      },
+      {
+        "animal": "뱀",
+        "text": "계획이 정리되면 성과가 눈에 띈다"
+      },
+      {
+        "animal": "말",
+        "text": "여행 계획이 흥미진진한 순간을 선물한다"
+      },
+      {
+        "animal": "양",
+        "text": "가족과 함께하는 시간이 따뜻함을 더한다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "새로운 도전이 스스로를 성장시키는 기회"
+      },
+      {
+        "animal": "닭",
+        "text": "아침 일찍 일어나면 하루가 밝아온다"
+      },
+      {
+        "animal": "개",
+        "text": "친절한 행동이 주변을 밝히는 작은 불빛이 된다"
+      },
+      {
+        "animal": "돼지",
+        "text": "맛있는 음식이 기분을 채워주는 파티가 될 것"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
