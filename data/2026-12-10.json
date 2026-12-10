@@ -1,0 +1,730 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-10",
+  "weekday": "목요일",
+  "vol": 58,
+  "generated_at": "2026-12-10T17:47:29+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5351.09,
+      "change": 90.21,
+      "change_pct": 1.71,
+      "direction": "up",
+      "display": "5,351.09",
+      "change_display": "▲ 1.71%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1321.3,
+      "change": 4.1,
+      "change_pct": 0.31,
+      "direction": "up",
+      "display": "1,321.3원",
+      "change_display": "▲ 0.31%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 64476000.0,
+      "change": -3597000.0,
+      "change_pct": -5.28,
+      "direction": "down",
+      "display": "6,448만원",
+      "change_display": "▼ 5.28%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 5,
+    "t_min": 2,
+    "rain_pct": 100,
+    "sky": "비",
+    "display": "서울 2~5°C · 비 · 강수 100%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "데이터보안",
+      "headline": "롯데온, 714만명 개인정보 유출",
+      "summary": "롯데온이 회원 714만명의 개인정보가 유출된 사실을 홈페이지와 문자로 공지했다.",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261210140000030",
+      "original_title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지",
+          "link": "https://www.yna.co.kr/view/AKR20261210140000030",
+          "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210140000030_01_i_P4.jpg"
+        },
+        {
+          "name": "Investing.com 한국어",
+          "title": "롯데온마저…해킹에 회원 714만명 정보 털렸다 By EBN",
+          "link": "https://kr.investing.com/news/stock-market-news/article-2205747"
+        },
+        {
+          "name": "이코노미스트",
+          "title": "'714만명' 현관 비번·환불계좌 털렸다…롯데온, 개인정보 유출 '발칵'",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZZ2x1dEs5QjljS0ZScTZwRHB3YkJVNW4wamxBQXJqdGlPM211Z1JqU3Y3NmQtZG01eUpBb2dWT3ZKcVlEemZtcUVkV014eDlqYlhwNUZZcVFpcjI1REFETDln?oc=5",
+          "image": "https://economist.co.kr/data/ecn/image/2026/12/10/ecn20261210000080.800x.0.jpg",
+          "url": "https://economist.co.kr/article/view/ecn202612100053"
+        }
+      ]
+    },
+    {
+      "kicker": "정치",
+      "headline": "김민석, 국민의힘 해산 주장",
+      "summary": "김민석이 국민의힘이 민생법안에 목매고 있다며 자진 해산을 주장했다.",
+      "source": "MBC 뉴스",
+      "link": "https://imnews.imbc.com/news/2026/politics/article/6872447_36911.html",
+      "original_title": "김민석 \"국민의힘, 민생법안 볼모 잡아‥차라리 자진 해산해야\"",
+      "sources": [
+        {
+          "name": "MBC 뉴스",
+          "title": "김민석 \"국민의힘, 민생법안 볼모 잡아‥차라리 자진 해산해야\"",
+          "link": "https://imnews.imbc.com/news/2026/politics/article/6872447_36911.html",
+          "image": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/10/lyj_261210_25.jpg"
+        },
+        {
+          "name": "비즈니스포스트",
+          "title": "[10일 오!정말] 민주당 김민석 \"국힘은 차라리 자진 해산해야\"",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44bDUyeXBJSFlURkFtUkNJclVrWlZDV243aDUwMUZrRGVkWHlsMlNXUkZOMDlNWTk0a1QzOFVrRUR1RHJSWlFYVEI4clNKM21CUXhZRE1Yd3ZkYmlaOENMU25oWjd3LWxvZEVJXzJWR011dlE?oc=5",
+          "image": "https://www.businesspost.co.kr/news/photo/202612/20261210171118_296570.png",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454223"
+        }
+      ]
+    },
+    {
+      "kicker": "야구",
+      "headline": "김광현, 구자욱 환영 선언",
+      "summary": "SSG 김광현이 구자욱의 입단을 환영하며 적응을 돕겠다고 밝혔다.",
+      "source": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiN2ZXSTNXaDE1M2I5dlMzVGloSW56S3ByZnUyQ0o4RnJqdWJFbHBPQzVGOVdhamlJaDF6NzZXdmVBMjI5cTgwdFo2aw?oc=5",
+      "original_title": "김광현 구자욱 입단 환영…“적응 적극 돕겠다”",
+      "sources": [
+        {
+          "name": "재경일보",
+          "title": "김광현 구자욱 입단 환영…“적응 적극 돕겠다”",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiN2ZXSTNXaDE1M2I5dlMzVGloSW56S3ByZnUyQ0o4RnJqdWJFbHBPQzVGOVdhamlJaDF6NzZXdmVBMjI5cTgwdFo2aw?oc=5",
+          "url": "https://news.jkn.co.kr/post/1156611"
+        },
+        {
+          "name": "뉴시스",
+          "title": "구자욱 영입 반긴 SSG 김광현 \"구단 투자 고마워…성적으로 보답할 때\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ta05BUVJ6VGNFSWRNTFBpd3RySTl3WW9lZVlORzA0eW9zT0hVV3ZvNUdWQlN0WXRpVTRKcnJiQlZWNXpEWFdrME8xcXB3ejlQMFpwUWROZWctZWtvekpaNdIBeEFVX3lxTE9ZOWlkQ00tYjdERDE4end0RERNWWhMRHFVM0hIM2dObGYxSVRaM01TUlh1LUI2XzhaSEd4NWtyWUZnT1JfcTR2QUtVUjBScHJibE53ZmZPamV4OE5KQVJPVVJKM3lwWTVEbExXdnF4S185MjhuYWVlNg?oc=5",
+          "image": "https://img1.newsis.com/2026/12/10/NISI20261210_0002316292_web.jpg",
+          "url": "https://www.newsis.com/view/NISX20261210_0003903941"
+        },
+        {
+          "name": "스포츠동아",
+          "title": "“너무 무서웠죠 뭐” “상대 안 해서 좋네요” SSG 구자욱을 격하게 환영한 김광현·노경은 등 투수들",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTb2tEeVFSN2VaR1FYanRidDZYYWVvdm1kN3ROMFp4azU1ak1MZEhqa2ZYeThWbkhJQ0lKZU1XclA3a3NZMWpqNnFxV1J4S3IzakxjQ21GVEppSzRLN0lFWmhuMEVxdlA1RjZMMTJvamFxUQ?oc=5",
+          "image": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/10/135177399.1.jpg",
+          "url": "https://sports.donga.com/sports/article/all/20261210/135177359/1"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "AMRO, 한국 성장률 4% 상향",
+          "summary": "AMRO가 내년 한국 성장률을 4%로 상향 조정했다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12231288",
+          "original_title": "AMRO, 내년 한국 성장률 두달만에 2.7%→4% 상향",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "AMRO, 내년 한국 성장률 두달만에 2.7%→4% 상향",
+              "link": "https://www.mk.co.kr/news/economy/12231288",
+              "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "AMRO, 내년 한국 성장률 4.0%로 상향…\"반도체 수요 강세 유지\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261210126351002",
+              "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121016770001300_P4.jpg"
+            },
+            {
+              "name": "연합인포맥스",
+              "title": "AMRO, 내년 韓성장률 전망치 2.7→4.0%…\"6개월 전보다 증시 하방위험 줄어\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zalMzMzJIbUVIWkpPaGJMdlJpaWNSWnhSczE5b0xYVDBFXy1vNFBWcjlKLWRJM0ZvRllrZlRhMjZmSzU1YVlUMGMxQWZqUDZyRmM5Wm5iWGduQjJwOElwVkk3cS10ei1KQmtHRE9MYTU?oc=5",
+              "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4449001_362785_212_v150.jpg",
+              "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449001"
+            }
+          ]
+        },
+        {
+          "headline": "정부, 민간택지 미분양 주택 100% 매입",
+          "summary": "정부가 민간택지 미분양 주택을 최대 기준가격 100%에 매입했다.",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xMlg3NVVLeENyNmttYm1zWGpJNHF1TGZTSjJ4VUw4ZTVYZ3pwbTQ5NFZrb2ZiT0lKLWRKWV80R1ltYVozU2RTWGVtUkhxSGhRdG5GYWh5TWtQVjVUQW1BbmZOcmN1amtiMDhuX1NhOEVHbUQ50gF0QVVfeXFMT0p5VzVNTFpJTWl2cVRlb3NBNVhlVWI0SDluMzRsQlRyV3pPZFpUOGFCa0hENVVVcldmZ1VaNlA3dk4ybkYxZEVwNDZwZ0p1T005dG1GbDZaSTBXVFM5TDFYb3J3T1I4bW44Yl85cVVmU3B1Tkw?oc=5",
+          "original_title": "정부, 민간택지 미분양 주택 최대 기준가격 100%에 매입",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "MBC 뉴스",
+              "title": "정부, 민간택지 미분양 주택 최대 기준가격 100%에 매입",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xMlg3NVVLeENyNmttYm1zWGpJNHF1TGZTSjJ4VUw4ZTVYZ3pwbTQ5NFZrb2ZiT0lKLWRKWV80R1ltYVozU2RTWGVtUkhxSGhRdG5GYWh5TWtQVjVUQW1BbmZOcmN1amtiMDhuX1NhOEVHbUQ50gF0QVVfeXFMT0p5VzVNTFpJTWl2cVRlb3NBNVhlVWI0SDluMzRsQlRyV3pPZFpUOGFCa0hENVVVcldmZ1VaNlA3dk4ybkYxZEVwNDZwZ0p1T005dG1GbDZaSTBXVFM5TDFYb3J3T1I4bW44Yl85cVVmU3B1Tkw?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/10/hm_20261210_14.jpg",
+              "url": "https://imnews.imbc.com/news/2026/econo/article/6872451_36932.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "중랑, 패션봉제산업 브랜드 육성·해외 판로 개척",
+          "summary": "",
+          "source": "서울일보",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vTWhDRVh2Q2NXOFFNMHZCYTFIMFdMS3VEandUc0k3NE9uTDcwVlJLamY1b2w2RU9Yb1RiTFU4dDRfbnlJZzk3SlFqTWxWaHY5SlJndEk1enVoN2RFUWJrbHRzWi1wcUJULWZ5ZtIBb0FVX3lxTFBpT1FvaXQtZ1h4SzZnSlN3aHBSRkFNV2xKVi0tdjgzNzA0Unhza2VKeVYzVVdLVFMwc3BZS2lacTBlOTZxX21WTW4wSlpTdXo4UF91TnFkSE5vdVdfU2VJX1ZoZzJGVHZEeEM2cVZQQQ?oc=5",
+          "original_title": "중랑, 패션봉제산업 브랜드 육성·해외 판로 개척",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "서울일보",
+              "title": "중랑, 패션봉제산업 브랜드 육성·해외 판로 개척",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vTWhDRVh2Q2NXOFFNMHZCYTFIMFdMS3VEandUc0k3NE9uTDcwVlJLamY1b2w2RU9Yb1RiTFU4dDRfbnlJZzk3SlFqTWxWaHY5SlJndEk1enVoN2RFUWJrbHRzWi1wcUJULWZ5ZtIBb0FVX3lxTFBpT1FvaXQtZ1h4SzZnSlN3aHBSRkFNV2xKVi0tdjgzNzA0Unhza2VKeVYzVVdLVFMwc3BZS2lacTBlOTZxX21WTW4wSlpTdXo4UF91TnFkSE5vdVdfU2VJX1ZoZzJGVHZEeEM2cVZQQQ?oc=5",
+              "image": "https://cdn.seoulilbo.com/news/thumbnail/202612/870930_625720_4457_v150.jpg",
+              "url": "https://www.seoulilbo.com/news/articleView.html?idxno=870930"
+            },
+            {
+              "name": "서울동북신문",
+              "title": "중랑구, 패션봉제산업 '브랜드 육성·판로 개척' 지원",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jUDg3R2xsT01FTXMtSmdQMEd4QzBnX2tlWFNrcXVCeXBGeVo2Zm9leThCc1pHdTE5eXNBV3JKQkVLMXFXUjlDcFU4dnpOM2dnNE1CQjFPV3B5LWVJdHgyWG9JUmZJa000VFFTaw?oc=5",
+              "image": "https://cdn.dongbuknews.com/news/thumbnail/202612/7800_9069_259_v150.jpg",
+              "url": "https://www.dongbuknews.com/news/articleView.html?idxno=7800"
+            },
+            {
+              "name": "잡포스트",
+              "title": "중랑구, 패션봉제산업 자체 브랜드 육성…일본 시장 진출 지원",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LR3haODB4Y0k4S21GdFBzSGNLQUZrTHdXc3ZaR2tiWWpLaU51dUU3cWtSQ0xzUlJxOWl0VklhQXhETHZtZHR3WElOYTI1N2tGT0JXZENYYnlLRnUycnFycG9VRmxGQk12ZlFWYm93Q3dRd9IBckFVX3lxTE1LR3haODB4Y0k4S21GdFBzSGNLQUZrTHdXc3ZaR2tiWWpLaU51dUU3cWtSQ0xzUlJxOWl0VklhQXhETHZtZHR3WElOYTI1N2tGT0JXZENYYnlLRnUycnFycG9VRmxGQk12ZlFWYm93Q3dRdw?oc=5",
+              "image": "https://cdn.job-post.co.kr/news/photo/202612/244350_348959_5443.png",
+              "url": "https://www.job-post.co.kr/news/articleViewAmp.html?idxno=244350"
+            },
+            {
+              "name": "국제뉴스",
+              "title": "중랑구, 패션봉제 기업 브랜드·해외 판로 지원…도쿄 수주회 참가",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RX00xNDJ5ZElaT0ZoS3VfSF9LN21VcnZxQXZJNnNaejh1eVc1WWt1NmZFdTdLclR5cjhLWDBqOUhZWDBham55V0c1V25FOFQtUnp5bzlYMWp5RF9haVFqSTlIcnRTYXlSY1FkN0h3?oc=5",
+              "image": "https://cdn.gukjenews.com/news/photo/202612/3777597_3964055_4146.png",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3777597"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "K뷰티, 큐텐재팬 어워즈 44개 부문 석권",
+          "summary": "큐텐재팬 메가 뷰티 어워즈 2026에서 K-뷰티가 62개 부문 중 44개를 수상하며 3회 연속 정상이다.",
+          "source": "장업신문",
+          "link": "https://www.jangup.com/news/articleView.html?idxno=100756",
+          "original_title": "이베이재팬, ‘큐텐재팬 메가 뷰티 어워즈’ K뷰티 강세…3연속 정상",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "장업신문",
+              "title": "이베이재팬, ‘큐텐재팬 메가 뷰티 어워즈’ K뷰티 강세…3연속 정상",
+              "link": "https://www.jangup.com/news/articleView.html?idxno=100756",
+              "image": "https://www.jangup.com/news/thumbnail/202612/100756_72704_5952_v150.jpg"
+            },
+            {
+              "name": "베이비뉴스",
+              "title": "[뷰티트렌드] K뷰티, 큐텐재팬 메가 뷰티 어워즈 3회 연속 정상…62개 부문 중 44개 석권 外",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5eksyS3NfQm1ZNG1uREgyN2VnRTZZakRWMnQ1SzBraGZHWXYxek1jRk41YTVzNmtMZ0xWYUhvSExQMlVVeURGTWRfMGpPWGNKYlNXOFIxV3pmZkl4c3BuQkgwSVFJXy11LWNjdw?oc=5",
+              "image": "https://www.ibabynews.com/img/og/158068_934d4f9e.jpg",
+              "url": "https://www.ibabynews.com/news/articleView.html?idxno=158068"
+            },
+            {
+              "name": "한국섬유신문",
+              "title": "큐텐재팬 뷰티 어워즈, K뷰티 44개 부문 석권",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03bGF4TzFTTlZzTGt4N2thYXhTQ284NHdDMkpMalA4OVVHWTZyRWZ0ZUdxVWFra1FENllndlJOeTBBN2NyRWJZOTNBX3R4VjFMQ0NfVm9qQ1poSnROUHRpcnJsa0l6aHBD?oc=5",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/150831_134869_2750_v150.jpg",
+              "url": "https://www.ktnews.com/news/articleView.html?idxno=150831"
+            },
+            {
+              "name": "더구루",
+              "title": "K뷰티, 큐텐재팬 어워즈 3회 연속 '대상'…62개 부문 중 44개 석권",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tdjZTQUtBVjFLMGFiT2FjUGlHMk1MRkNMZWdMTDlpTEtIaU8wcUp0RkRoa1E4UGs4YU11RWplTU9Zd0J1eTlKSkdSaTlXRGdXc1RmemhjTE12X1paN1E?oc=5",
+              "image": "https://www.theguru.co.kr/data/photos/20261250/art_17968687723324_be5526.jpg",
+              "url": "https://theguru.co.kr/news/article.html?no=110892"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "한화손해보험 여성 웰니스 브랜드 수상",
+          "summary": "한화손해보험이 여성 웰니스 브랜드를 통해 국내외 디자인·광고상 5관왕을 수상했다.",
+          "source": "소비자가 만드는 신문",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84MWlLM1JkTnVseUpnUmhzeFRaN0xiUG1EME1CSk16WlBkTWVFQXdzbnpnRlg4ZFVVaGlfM2hPbEQ1ZWRYME5ZYU9aalMxVzJPakw3MTh2bTVSSTBnUVRKbnBvN1dveHg3Wmk2N01HZExTUlE?oc=5",
+          "original_title": "한화손해보험, 여성 웰니스 브랜드 활동으로 국내외 디자인·광고상 5관왕",
+          "coverage": 14,
+          "sources": [
+            {
+              "name": "소비자가 만드는 신문",
+              "title": "한화손해보험, 여성 웰니스 브랜드 활동으로 국내외 디자인·광고상 5관왕",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84MWlLM1JkTnVseUpnUmhzeFRaN0xiUG1EME1CSk16WlBkTWVFQXdzbnpnRlg4ZFVVaGlfM2hPbEQ1ZWRYME5ZYU9aalMxVzJPakw3MTh2bTVSSTBnUVRKbnBvN1dveHg3Wmk2N01HZExTUlE?oc=5",
+              "image": "https://www.consumernews.co.kr/news/thumbnail/202612/770255_322519_910_v150.jpg",
+              "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770255"
+            },
+            {
+              "name": "데일리바이트",
+              "title": "한화손보, 여성 웰니스 브랜드로 국내외 수상 행진",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc2lnQmpnRUxIMVZ3YVpMQ3VDRmVxVGhGU3Z4V0pyZ1pDLW82SWU3U1BjLW1jaDI3b2t2ZUdKR3FPVnYzUWk1RU1tX1k3ZGlDX2FjVWJBQ1pUT19WanpjcGJZeDNTLU5CUXRoYS0wMDVSM0dVUWpvdXI1eUZQZUlNTlRjSm9SMFBpZUhnSDBTNWlCdHJYVWc?oc=5",
+              "url": "https://www.mydailybyte.com/littlebit/news/1f8cde03-b85e-4581-9432-e31c79aa52a8?iscd=000370"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "한화손보, '여성 웰니스' 브랜드 전략 결실…디자인·광고 분야 잇단 수상",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rc2VBcVQyX0FHRU1taDd0bmxIWlIxYTlENWhRYmJmcWFzNUROZUZjYTZjQmNiWjU4d2VOdy1YX083RUV1T2lGdTE3Yl8wU0xCb3k2TjZ4V2RWTFpu?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/10/2612101551003110_817_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261210001078"
+            },
+            {
+              "name": "파이낸셜포스트",
+              "title": "한화손보, '여성 웰니스' 브랜드 활동으로 국내외 시상식 5관왕",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUbXhBdWY4OEdwNGo0enptWUZ5Y2pGaHdEQzJoWm54UUFmZTg5eUlqX0NkN0JmTzNJSERpTjdPdjM4WVZUR1gwNFlHeDFPS2V6ZmM5cWxfcU9VS19VYzNmRWV3N2JuUVFzV1o1RjlFTFYtbUo1?oc=5",
+              "image": "https://cdn.financialpost.co.kr/news/photo/202612/306150_412588_278.jpg",
+              "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306150"
+            },
+            {
+              "name": "서울타임즈뉴스",
+              "title": "한화손해보험, 여성 웰니스 디자인·광고 국내외 시상식서 잇단 수상",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JcUtwZGIzSFlCUFlmamhzRzlyZGp6eWFBY3J4S0kwbVY4THVWTHJERUkyZVhmb3J3T3c2ckpnUFFiN2VxTzVSTnN2d0Y5RmxhRWtUZENXRHdBRkVXNUVmRF92ZmJSSER0bVpv?oc=5",
+              "image": "https://www.seoultimes.news/data/photos/20261250/art_17968639539689_baf4e1.jpg",
+              "url": "https://www.seoultimes.news/news/article.html?no=2000103329"
+            }
+          ]
+        },
+        {
+          "headline": "신세계백화점 청담 웰니스 매장 150만 방문",
+          "summary": "신세계백화점 하우스오브신세계 청담이 개점 1년 만에 150만 명을 방문했다.",
+          "source": "비즈니스포스트",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2WGJvblhfOGdFT0RRNDFXM091NnRLbnVJZkpGRmZmcHpPdDV4c0pSekxZbnRzYWduM1UxYXluSDQ5WjNmU1V2SzhBLXcyZGs4UXJFTXJqNWV3Ry1jTEkySkJobUszOUdtYUhVaEE0RFcxMGc?oc=5",
+          "original_title": "신세계백화점 웰니스 매장 하우스오브신세계 청담, 개점 1년 만에 150만 명 방문",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "비즈니스포스트",
+              "title": "신세계백화점 웰니스 매장 하우스오브신세계 청담, 개점 1년 만에 150만 명 방문",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2WGJvblhfOGdFT0RRNDFXM091NnRLbnVJZkpGRmZmcHpPdDV4c0pSekxZbnRzYWduM1UxYXluSDQ5WjNmU1V2SzhBLXcyZGs4UXJFTXJqNWV3Ry1jTEkySkJobUszOUdtYUhVaEE0RFcxMGc?oc=5",
+              "image": "https://www.businesspost.co.kr/news/photo/202612/20261210112743_52561.jpg",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454165"
+            },
+            {
+              "name": "신아일보",
+              "title": "\"3040 '웰니스' 통했다\"…신세계百 청담, 1년 새 150만명 발길",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoUFNWby0tV2xTOUhwb2VGTjVwME5OTUVkakZrbnFlejhzQm1OX0EyNkVucjhxUXhJNXZoSVRZUG14Y2JBSUFKWlBXN2J4eEUxMlFVN29taXZDVVhmM2Nlbzlsc2hWYklKT2VpRkJVeWw?oc=5",
+              "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5093508_2090637_2625.jpg",
+              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093508"
+            },
+            {
+              "name": "서울경제",
+              "title": "‘웰니스’ 통했다…하우스오브신세계 청담, 오픈 1년 만에 150만 명 발길",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9obEVBQmtiSU1OWEdEbjU0dUlPMXVRRnpCaS0wREp1Ukp6QVNIdXA1enNGejhITkpfS005YzJyRHVaWHBoMFluTHljbmlxY0p0Z2fSAVNBVV95cUxPUEowakNaU2RnMTdQOVdOUWhYQmcwNDQ5bHp5RjJFd2oxYWJkcXJsUjRkSXRzWWk5Sm01d0UyLTNBQ0NxN2IwQ01TVVhRZnNldGJaQQ?oc=5",
+              "image": "https://wimg.sedaily.com/news/cms/2026/12/10/news-p.v1.20261210.dd8d877c41c7408ea3a6e50e98f074ff_P1.jpg",
+              "url": "https://www.sedaily.com/article/20125053"
+            },
+            {
+              "name": "뉴스투데이",
+              "title": "하우스오브신세계청담, 3040 ‘웰니스 성지’ 됐다…개점 1년 만에 150만명 방문",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04TTdKSk9JRjg1TWdEdjNOR19iODV1RkRuRkdQUktLUnNBMDY3OWpkZnFRWTFSWlN2TUh1YU12cHR0QU5Pc1N2bmJmOVk0UWN4QnRJTTNRRHVrMkFBc3c?oc=5",
+              "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/10/.cache/512/20261210500097.jpg",
+              "url": "https://www.news2day.co.kr/article/20261210500098"
+            },
+            {
+              "name": "브릿지경제",
+              "title": "신세계 ‘하우스오브신세계 청담’, 3040 웰니스 소비 거점 됐다… 1년간 150만명 방문",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzOV9kV2VGeHk0RnRkcC1ZNlExb0JpVFdmVXp3aThYRGRybXhiblNZdm5TOHd2OE9xbnhMNDRoYkJ0T3A1a2luTDFndWtRazI0QzlrUEpXWlRJUQ?oc=5",
+              "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/09/.cache/512/20261209501102.jpg?v=20261210175120",
+              "url": "https://www.viva100.com/article/20261209501112"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "특검, 경기 광주선관위 직원 개표상황표 위조 혐의 구속기소",
+          "summary": "이태한 특검 팀이 개표상황표를 위조하고 은폐한 혐의로 광주 선거관리위원회 직원을 구속상태로 재판에 넘겼다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612101704001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "특검, ‘개표상황표 위조’ 광주선관위 직원 첫 구속기소",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "특검, ‘개표상황표 위조’ 광주선관위 직원 첫 구속기소",
+              "link": "https://www.khan.co.kr/article/202612101704001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/10/news-p.v1.20261014.c595d0ddb28b4806bb3b2d3c28e984cb_P1.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "선관위특검, '개표상황표 위조' 경기 광주선관위 직원 구속기소",
+              "link": "https://www.yna.co.kr/view/AKR20261210165900004",
+              "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120812100001300_P4.jpg"
+            },
+            {
+              "name": "YTN",
+              "title": "[속보] 선관위 특검, '개표상황표 위조' 선관위 직원 구속기소",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DR2hmQUlWS1d4Mk5hS3NuMkZpTWxIdXFJb2xGOFdUOTd5MmdBY1F0Rk1YeDdDTzBEQnYxdnotUTEzbkxJVVNPRmFlYTFvMXdQXzVrTWRTSXV5ZUlSemYwa1h3dGxISmwxMm83NE1vcw?oc=5",
+              "image": "https://image.ytn.co.kr/general/jpg/2026/1210/202612101627461876_t.jpg",
+              "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612101627461876_005.html"
+            }
+          ]
+        },
+        {
+          "headline": "수원중수청, BBQ 후원 경기 티켓 수수 의혹 간부 직무배제",
+          "summary": "수원시 정수청이 BBQ 후원 경기 티켓 수수 의혹이 제기돼 관련 간부를 직무배제 조치하였다.",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CX3ZYdWJDTlVOVW41VlhvV05hX09lV1hibVl1ZG00V29xTjN1ZTB6alB0MnFlZm9YSEstMXZRWUhGenJDb2NKVGY2RjRqU1BqUEYzdXBiNVphZkNPVmFzYTA1alFvWEp5VjVVcWhMdjlDNzQyNXFN0gF3QVVfeXFMTmxSRV95MmUzdUJCVkQ2ajBmZVQtMnBDQ0xLcFRUamtISXpHNDY4cFN3SXZsZWUxekQ4NXUyTHZLMkl2OW93ZnhSQjZmaDdMODhLelJjTVFSb043bkl4cUlxOXlkTmdsRUFaYV9SVWJvc2g5eUxqY2M?oc=5",
+          "original_title": "수원중수청, 'BBQ 후원 경기 티켓 수수 의혹' 간부 직무배제",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "MBC 뉴스",
+              "title": "수원중수청, 'BBQ 후원 경기 티켓 수수 의혹' 간부 직무배제",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CX3ZYdWJDTlVOVW41VlhvV05hX09lV1hibVl1ZG00V29xTjN1ZTB6alB0MnFlZm9YSEstMXZRWUhGenJDb2NKVGY2RjRqU1BqUEYzdXBiNVphZkNPVmFzYTA1alFvWEp5VjVVcWhMdjlDNzQyNXFN0gF3QVVfeXFMTmxSRV95MmUzdUJCVkQ2ajBmZVQtMnBDQ0xLcFRUamtISXpHNDY4cFN3SXZsZWUxekQ4NXUyTHZLMkl2OW93ZnhSQjZmaDdMODhLelJjTVFSb043bkl4cUlxOXlkTmdsRUFaYV9SVWJvc2g5eUxqY2M?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/10/ms_20261210_20.jpg",
+              "url": "https://imnews.imbc.com/news/2026/society/article/6872422_36918.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "북한, 탄도미사일 가능 물체 발사",
+          "summary": "일본 방위성은 북한이 10일에 탄도미사일 가능성이 있는 물체를 발사했다고 발표했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887318",
+          "original_title": "일 방위성 \"북, 탄도미사일 가능성 물체 발사…이미 낙하한 듯\"",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "일 방위성 \"북, 탄도미사일 가능성 물체 발사…이미 낙하한 듯\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887318",
+              "image": "https://img.sbs.co.kr/newimg/news/20261209/202248571_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "日방위성 \"北, 탄도미사일 가능성 물체 발사…이미 낙하한 듯\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261210162551073",
+              "image": "https://img8.yna.co.kr/photo/cms/2016/07/25/01/C0A8CA3D000001561FB90D790000BAA7_P4.jpeg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "日방위성 \"북한, 탄도미사일 추정 발사체 발사\"(2보)",
+              "link": "https://www.newsis.com/view/NISX20261210_0003904128",
+              "image": "https://img1.newsis.com/2026/10/03/NISI20261003_0001634519_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "방미통위, AI 선택권 논의",
+          "summary": "방미통위가 AI 서비스 이용자의 선택권 보장을 위해 법·제도 개선을 논의한다.",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=681020",
+          "original_title": "\"AI 서비스도 이용자가 선택\"…방미통위, 법·제도 개선 논의",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "블로터",
+              "title": "\"AI 서비스도 이용자가 선택\"…방미통위, 법·제도 개선 논의",
+              "link": "https://www.bloter.net/news/articleView.html?idxno=681020",
+              "image": "https://cdn.bloter.net/news/thumbnail/202612/681020_296572_293_v150.jpg"
+            },
+            {
+              "name": "아이뉴스24",
+              "title": "방미통위, AI서비스 이용자 선택권 제도 개선 논의",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fOXdFc0VNVjVhVGdsR01DVWg1ekROeGc4NEVTTkVTZzJ0eWJjendaSHNkT0NGVU5nYXlfZnQ3RW9jdVJuWF9KMGhibw?oc=5",
+              "image": "https://image.inews24.com/v1/b01010a309cfc0.jpg",
+              "url": "http://www.inews24.com/view/2036105"
+            },
+            {
+              "name": "데일리안",
+              "title": "방미통위, AI 서비스 이용자 선택권 강화 위한 법제도 개선 논의",
+              "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNejBSSFJ4ajljb3Mta1AxclhTVXNybE1SMzdmWlNyX2tYcjFJbWg4SHNBdFBXNUs5Y0pJbk9KT1dKd1BSM2hDSjZUNWN0NHl6dy1CbHF6Nllkam9rNDRSQ2wwMENBWTdNQnM3QWxveUhyLTZQTzRSTDExOXBFQ2RwSkUwTERtUzV5a2h0TTU2bHFNdVlKdmVxOHgxWjl4WkZyczAxaFBuZThha2ZGVzgzY196VHpyVmdmcE82TkV1SUdkTU1HOG95ZnlUa1pEeTBucG9zbWJOWExab3dTRDF5bjd6R1pwVGNyVWVHYmZLZHU2YTNrTlk1OS1lVkRiNTJTTWc?oc=5",
+              "image": "https://cdnimage.dailian.co.kr/news/202612/news_1796885082711_1725820_m_1.jpg",
+              "url": "https://www.dailian.co.kr/news/view/1725820/%EB%B0%A9%EB%AF%B8%ED%86%B5%EC%9C%84-AI-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%B4%EC%9A%A9%EC%9E%90-%EC%84%A0%ED%83%9D%EA%B6%8C-2026"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "방미통위, AI 서비스 이용자 선택권 보장 제도 개선 논의",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDUHRFQjdCdmxYcWV3SVUtdXlraTFtWldfcnJPc3FCWlNxMmJwNmpwc0JOZGlHaFI4V2k4M0VuQ3dMRXA0Y3BDX2JvSENmRmZXYkpTWnc0N2ZWTWPSAWBBVV95cUxPTXR2TndraEs5NHlKOHZDVDBOMGRiVUhSajFTN0NzZnFCaHVWLThvc0pnd2oxRXh5eHFPQVFhZVNLS1BVT3dFQkhuTU5hWFV5eVJDX1B3YTRFbzR0R09hQTE?oc=5",
+              "image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210143900017_01_i_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261210143900017"
+            },
+            {
+              "name": "전자신문",
+              "title": "방미통위, 'AI 서비스 이용자 선택권' 제도 개선 논의",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lMXJQaUg1VGt0dWtsbVEwWFRKVE1LZDdaX2tWekdZNS1zekQ2dzFPRFduRkhEUkp6Mm0zUFM3Z2RRT2VBVkxRMlBrN3M5Zw?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.315f86dea7904f4283c5ca386074544f_P1.jpg",
+              "url": "https://www.etnews.com/20261210000415"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스 둠스데이 사전 예매량 84만 장 돌파",
+          "summary": "어벤져스: 둠스데이의 개봉 전 사전 예매량이 84만 장을 돌파해 영화계 기록을 경신했다. 이는 올해 최고 사전 예매량을 기록하며 스파이더맨 시리즈를 넘어선 성과다",
+          "source": "디컬쳐",
+          "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE94MWxEd0ttY2podVQtS1NhcmVDdjVhU1BpVkNnaWVKd1ozNXVGQkdRWnhKUXhOSElTMUFBZW9B?oc=5",
+          "original_title": "영화 ‘어벤져스: 둠스데이’ 개봉 전 85만 명 모아",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "디컬쳐",
+              "title": "영화 ‘어벤져스: 둠스데이’ 개봉 전 85만 명 모아",
+              "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE94MWxEd0ttY2podVQtS1NhcmVDdjVhU1BpVkNnaWVKd1ozNXVGQkdRWnhKUXhOSElTMUFBZW9B?oc=5",
+              "image": "https://www.dculture.news/data/dculture_news/mainimages/202612/2026121040195022.png",
+              "url": "http://dculture.news/7058"
+            },
+            {
+              "name": "iMBC 연예",
+              "title": "'어벤져스: 둠스데이' 사전 예매량 80만 장 돌파…개봉 전부터 흥행 돌풍",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BN25LdnBadzlKSGtTRmEyV2VKbGZNXzB4WFpNVE1wSzFmQkdtVmFYOGlzQ2dielRRQTVYSl9CaG85MDlXbkZUVTlIME9JOFNhMm50VQ?oc=5",
+              "image": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/10/e6b59fc4-8b33-407c-a21f-bea6f2d4e56c.jpg",
+              "url": "https://enews.imbc.com/News/ViewAmp/527681"
+            },
+            {
+              "name": "스포츠월드",
+              "title": "‘어벤져스: 둠스데이’, 사전 예매량 84만장…올해 최고 ‘스파이더맨’ 넘는다",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JbU9BalJ4UUZUOXpWVGNjWU1FOW1jME5Oa28zT2NjNnY5SS10Vm5RX0NkUkk5aEE3NS1xTmZGMjhNZTBFZkVhSU0zMzZFMHZQeG1MQ1hKb0pGajh3QnBNRm5B?oc=5",
+              "image": "https://www.sportsworldi.com/content/image/2026/12/10/20261210503013.jpg",
+              "url": "https://www.sportsworldi.com/newsView/20261210503014"
+            },
+            {
+              "name": "미디어펜",
+              "title": "예매 일주일 만에 100만 장 목전 '어벤져스: 둠스데이'",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5eE9HbXNLRlFIWTgwdjFySlBfTF9pNkROaW9NbUZ5SDYwTU5WWDY0bmJtekdZc1RHQXpCUEtRTzFMVHFXVGVMU1pUMXNleVc1MU5ULdIBWEFVX3lxTE9MZGxuRUVZcFFIY2dpSUZISHpsNlJLa2ZRYzFPelAtNzRpVFFpVS1MYnctUnh0V2pmd2h4cGtuWjREcHNBTHFtWVlrUVRXcnhkaThyaC1xUVA?oc=5",
+              "image": "https://image.mediapen.com/news/202612/news_1143660_1796815072_m.jpg",
+              "url": "https://www.mediapen.com/news/view/1143660"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "남자배구 OK저축은행, 2연패 탈출…5세트 접전 끝 삼성화재 꺾어",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885963",
+          "original_title": "남자배구 OK저축은행, 2연패 탈출…5세트 접전 끝 삼성화재 꺾어",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "남자배구 OK저축은행, 2연패 탈출…5세트 접전 끝 삼성화재 꺾어",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885963",
+              "image": "https://img.sbs.co.kr/newimg/news/20261210/202248772_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "OK저축은행, 3경기 내리 5세트 혈투서 삼성화재에 대역전승",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZlE3WE9uNldfVWl4VDY0R3kyQ1VrZWlBaDFZU19yWEJua3E1dkx4cjduejNsa2hQdWNnZUdaUjVzVDdBSW45R21JMUFyeTVtcVd6YXQtelpPMGfSAWBBVV95cUxQRkNLUlhzdG1MaDJjSU96bEVZd183cGJ2Vm9JYjZ2WnlrN2dNVW9qZElyVEd0emlybFFONkFDbjk5clVYTDNmRnVEWnFUSlF6eVB4c1RpMVJmT0hyQUN5aGk?oc=5",
+              "image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209184800007_02_i_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261209184800007"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'러셀 38점' OK저축은행, 삼성화재에 대역전승…SOOP은 정관장 격파(종합)",
+              "link": "https://www.newsis.com/view/NISX20261209_0003902673",
+              "image": "https://img1.newsis.com/2026/12/09/NISI20261209_0002315468_web.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "출국 앞둔 최정도 달려왔다…웃음 가득했던 SSG 구자욱 입단식",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261210127300007",
+          "original_title": "출국 앞둔 최정도 달려왔다…웃음 가득했던 SSG 구자욱 입단식",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "출국 앞둔 최정도 달려왔다…웃음 가득했던 SSG 구자욱 입단식",
+              "link": "https://www.yna.co.kr/view/AKR20261210127300007",
+              "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121014090006500_P4.jpg"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "출국 앞둔 최정도 달려왔다…웃음 가득했던 SSG 구자욱 입단식",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4N3lrV2dkajJEWWlhNFhWMVVYN3FOMzRadkRXMnZOZGVlTUljY2NwOFBLV3pSOUJpNjhHYVRHSmZsUjI0eGtNZHBQcmFJWmJXOVRHMjJxWDEwU09LaUxhZ3QzbkJvZw?oc=5",
+              "image": "https://news.kbs.co.kr/data/news/2026/12/10/20261210_aB950f.jpg",
+              "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735350"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "어그 부츠",
+    "tagline": "겨울을 따뜻하게 감싸는 클래식 부츠",
+    "description": "어그 부츠는 앵클 부츠와 롱 부츠의 중간 길이로, 클래식한 디자인과 실용성을 겸비한 스타일이다. 최근 패션계에서 재조명되며 다양한 코디에 활용된다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "블랙 코트",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "top",
+        "name": "그레이 니트",
+        "color": "그레이",
+        "hex": "#808080"
+      },
+      {
+        "category": "bottom",
+        "name": "네이비 스커트",
+        "color": "네이비",
+        "hex": "#000080"
+      },
+      {
+        "category": "shoes",
+        "name": "다크블루 어그 부츠",
+        "color": "다크블루",
+        "hex": "#00008B"
+      },
+      {
+        "category": "bag",
+        "name": "브라운 가죽 백",
+        "color": "브라운",
+        "hex": "#8B4513"
+      }
+    ],
+    "tips": [
+      "어그 부츠를 하이웨이스트 스커트와 매치하면 발 길이 강조된다.",
+      "어그 부츠와 스카프를 함께 착용해 겨울 분위기를 완성한다.",
+      "롱코트와 어그 부츠를 입어 따뜻함을 유지한다."
+    ],
+    "weather_tip": "비와 강수 100%인 오늘, 방수 처리된 어그 부츠를 착용해 발을 보호한다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 5,
+      "t_min": 2,
+      "rain_pct": 100,
+      "sky": "비",
+      "display": "서울 2~5°C · 비 · 강수 100%"
+    },
+    "articles": [
+      {
+        "title": "어김없이 돌아온 어그 부츠, 올해는 이렇게 신습니다",
+        "name": "VOGUE Korea",
+        "link": "https://www.vogue.co.kr/2026/12/10/%ec%96%b4%ea%b9%80%ec%97%86%ec%9d%b4-%eb%8f%8c%ec%95%84%ec%98%a8-%ec%96%b4%ea%b7%b8-%eb%b6%80%ec%b8%a0-%ec%98%ac%ed%95%b4%eb%8a%94-%ec%9d%b4%eb%a0%87%ea%b2%8c-%ec%8b%a0%ec%8a%b5%eb%8b%88%eb%8b%a4/",
+        "note": "어그 부츠가 추운 날씨에 클래식하게 자리 잡는다.",
+        "image": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b1a17bb726a4-1920x1080.jpg?x=1600&y=1319&ver=1.1.93",
+        "url": "https://www.vogue.co.kr/2026/12/10/%EC%96%B4%EA%B9%80%EC%97%86%EC%9D%B4-%EB%8F%8C%EC%95%84%EC%98%A8-%EC%96%B4%EA%B7%B8-%EB%B6%80%EC%B8%A0-%EC%98%AC%ED%95%B4%EB%8A%94-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%8B%A0%EC%8A%B5%EB%8B%88%EB%8B%A4/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "배우고 때때로 익히면 또한 기쁘지 아니한가.",
+    "author": "공자",
+    "work": "논어"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "아이디어가 활짝 피어납니다"
+      },
+      {
+        "animal": "소",
+        "text": "친구와의 대화가 즐거운 하루가 될 것"
+      },
+      {
+        "animal": "호랑이",
+        "text": "새로운 도전을 시도하면 만족감이 쏟아질 것"
+      },
+      {
+        "animal": "토끼",
+        "text": "운이 부드럽게 흐르며 기분이 상쾌하다"
+      },
+      {
+        "animal": "용",
+        "text": "열정이 불타오르며 목표가 명확해진다"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜로운 선택이 앞으로 나아가게 해줄 것"
+      },
+      {
+        "animal": "말",
+        "text": "활동량이 늘어나 에너지가 넘친다"
+      },
+      {
+        "animal": "양",
+        "text": "사랑이 따뜻하게 스며들어 온기 느껴진다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "창의력이 폭발해 멋진 아이디어가 나올 것"
+      },
+      {
+        "animal": "닭",
+        "text": "일이 순조롭게 진행돼 만족감이 쌓인다"
+      },
+      {
+        "animal": "개",
+        "text": "친구와의 소통이 즐거워 신나는 하루"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 풍성해지며 마음이 편안해진다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
