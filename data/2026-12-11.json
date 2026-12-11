@@ -1,0 +1,704 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-11",
+  "weekday": "금요일",
+  "vol": 59,
+  "generated_at": "2026-12-11T19:03:20+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36,
+      "direction": "down",
+      "display": "5,064.32",
+      "change_display": "▼ 5.36%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1324.3,
+      "change": 7.2,
+      "change_pct": 0.55,
+      "direction": "up",
+      "display": "1,324.3원",
+      "change_display": "▲ 0.55%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 63630000.0,
+      "change": -22000.0,
+      "change_pct": -0.03,
+      "direction": "down",
+      "display": "6,363만원",
+      "change_display": "▼ 0.03%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 7,
+    "t_min": 1,
+    "rain_pct": 80,
+    "sky": "구름 조금",
+    "display": "서울 1~7°C · 구름 조금 · 강수 80%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "테니스",
+      "headline": "안세영 왕즈이 충격패",
+      "summary": "왕즈이가 안세영을 이겨 방어타이틀을 놓쳤다.",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261211157100007",
+      "original_title": "\"어떻게 당신을 이깁니까?\" 해법 물은 왕즈이, 안세영 또 잡았다",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "\"어떻게 당신을 이깁니까?\" 해법 물은 왕즈이, 안세영 또 잡았다",
+          "link": "https://www.yna.co.kr/view/AKR20261211157100007",
+          "image": "https://img1.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121114270001300_P4.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "반도체",
+      "headline": "SK하이닉스 8.12% 하락",
+      "summary": "SK하이닉스가 8.12% 하락하며 주가 급락했다.",
+      "source": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1eF90VkZlS0xPY2p1MEhVVVpoOF9BdWJJM0dPVTBPLXhhSlBKXy1xcERMV1hoR3gwVV83V1NLR3FxZDlLSWwyRS1EQQ?oc=5",
+      "original_title": "[마감분석] SK하이닉스 8.12% 하락…116만 5천 원 마감",
+      "sources": [
+        {
+          "name": "재경일보",
+          "title": "[마감분석] SK하이닉스 8.12% 하락…116만 5천 원 마감",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1eF90VkZlS0xPY2p1MEhVVVpoOF9BdWJJM0dPVTBPLXhhSlBKXy1xcERMV1hoR3gwVV83V1NLR3FxZDlLSWwyRS1EQQ?oc=5",
+          "url": "https://news.jkn.co.kr/post/1158952"
+        }
+      ]
+    },
+    {
+      "kicker": "안전",
+      "headline": "서울경찰청 스토킹 지원센터 구축",
+      "summary": "서울경찰청이 스토킹 피해자를 위한 원스톱 지원센터를 구축했다.",
+      "source": "뉴시스",
+      "link": "https://www.newsis.com/view/NISX20261211_0003905884",
+      "original_title": "서울경찰청, '스토킹 원스톱 지원센터' 핫라인 구축",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "서울경찰청, '스토킹 원스톱 지원센터' 핫라인 구축",
+          "link": "https://www.newsis.com/view/NISX20261211_0003905884",
+          "image": "https://img1.newsis.com/2026/12/11/NISI20261211_0002317528_web.jpg"
+        },
+        {
+          "name": "SBS 뉴스",
+          "title": "서울시여성가족재단·서울경찰청, 디지털 성범죄·스토킹·교제폭력 피해자 지원 확대",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EUVJGQldEVE1qcVdnbVpFd0ZqeGhjZU1NNi10THJ4bHVBSW1JQlJVUjdpdEV1N2ROUElMZUNsT1ltZnZ3ci1WTzlrMEgxcDFQdUVRNmJRNmxPREU0MWhjNHlGOEFHc3dRSlE?oc=5",
+          "image": "https://img.sbs.co.kr/newimg/news/20261211/202249341_1280.jpg",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889351"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "휘발유·경유 최고가격 60원 인하",
+          "summary": "정부가 13차 석유 최고가격을 리터당 60원 인하해 휘발유 1724원, 경유 1713원으로 조정했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261211/135184713/1",
+          "original_title": "석유 최고가격 60원 인하…휘발유 1724원·경유 1713원",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "석유 최고가격 60원 인하…휘발유 1724원·경유 1713원",
+              "link": "https://www.donga.com/news/Economy/article/all/20261211/135184713/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135186057.1.jpg"
+            },
+            {
+              "name": "산업통상부",
+              "title": "(참고자료)13차 최고가격, 리터당 60원 인하",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5dXhPY1NHRk90U29vbGd3THlJcGxvWWdUajZVVnJyNVExaU1UWXZaTXJrdHR5SW1WQV9LN0VOUVRtQk56NVQ2S01kS1RDRXZ2WWp6TGZydEpHRU1ia3hyY1ZaWVJGMWFXVm1JNzdR?oc=5",
+              "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172532/view"
+            },
+            {
+              "name": "뉴시스",
+              "title": "13차 석유 최고가격 60원씩 인하…5개월여 만에 조정(종합)",
+              "link": "https://www.newsis.com/view/NISX20261211_0003905645",
+              "image": "https://img1.newsis.com/2026/12/10/NISI20261210_0021563483_web.jpg"
+            },
+            {
+              "name": "매일경제",
+              "title": "석유가격 반년만에 60원 인하…휘발유 1724원, 경유 1713원",
+              "link": "https://www.mk.co.kr/news/economy/12232284",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/11/news-p.v1.20261211.14f3693c7a80415297b647ca4b8fc0b8_R.png"
+            }
+          ]
+        },
+        {
+          "headline": "12월 1~10일 수출액 377억 달러 역대 최고",
+          "summary": "이달 1~10일 수출액이 377억 달러로 역대 최고를 기록했고, 반도체 수출이 전년 대비 244% 급증해 무역수지 흑자액이 역대 최대치를 경신했다. 대형 전자·반도체 업체들의 수출 호조가 주도했다. 전 세계 수요 특히",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12231702",
+          "original_title": "[속보] 12월 1∼10일 수출 377억달러, 83.4% 늘어…일평균 83.4%↑",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "[속보] 12월 1∼10일 수출 377억달러, 83.4% 늘어…일평균 83.4%↑",
+              "link": "https://www.mk.co.kr/news/economy/12231702",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/11/news-p.v1.20261126.db10d19271af4d1ba0a301102984ee12_R.png"
+            },
+            {
+              "name": "조선일보",
+              "title": "12월 1~10일 수출 377억불 또 ‘역대 최대’...반도체 243% 증가",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeHhOeGJyRXp2aHlmYTFiZGpkdjVaM2FacWt5WDBxVkYwdHFtMks0S1RELS04Tm1IS3ZEbmRxbzVxamk2cUFIU0laamNob0hQbFpzZU9DOFE0Qnd2UUdnNXNOd2cxTnVkeHdRR2pVQVlYRzQzT3E5alF6ZVJMRnV2MlhVcGZYQ2U1V3lyanh3?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/HBRGEOBTGMYDCZRUHAYDEN3CGI.jpg?auth=57100d89f0cb70e31a34a112ce6369be92081b7ffb3781e5ccf58ce04af3bdbd&width=849&height=445&smart=true",
+              "url": "https://www.chosun.com/economy/economy_general/2026/12/11/TWXA6CA5Y5CB5BRQ3TKKC644ZA/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "롯데면세점 지미추 매장 오픈",
+          "summary": "롯데면세점 월드타워점에 지미추 매장이 오픈해 패션 브랜드 다각화 강화.",
+          "source": "ER 이코노믹리뷰",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91eTFGaWluSnFRVlptZEtQRXBIcGFHY0pjMmc5VVJ6M3dsTnQtbmhWd3ZLNE4yU19mYjdFSGR1SHdzbnhxQmM5Q08yRE9PTTFMQjF3S0pmT3JlamFWSWJVbVlESFU0ZG1GOEhrXw?oc=5",
+          "original_title": "롯데免, 韓 시내면세점 최대 규모 ‘지미추’ 매장 오픈",
+          "coverage": 23,
+          "sources": [
+            {
+              "name": "ER 이코노믹리뷰",
+              "title": "롯데免, 韓 시내면세점 최대 규모 ‘지미추’ 매장 오픈",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91eTFGaWluSnFRVlptZEtQRXBIcGFHY0pjMmc5VVJ6M3dsTnQtbmhWd3ZLNE4yU19mYjdFSGR1SHdzbnhxQmM5Q08yRE9PTTFMQjF3S0pmT3JlamFWSWJVbVlESFU0ZG1GOEhrXw?oc=5",
+              "image": "https://cdn.econovill.com/news/thumbnail/202612/760570_739429_4226_v150.jpg",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=760570"
+            },
+            {
+              "name": "CNB뉴스",
+              "title": "롯데면세점, 월드타워점에 ‘지미추’ 매장 오픈…\"패션 브랜드 다각화\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80eDNwX2lIRWxrUmNNYmF1ZVM4TzZsaXc4Wmp0Wkd4cTlac2JoZktfQjFncDlFNTNERlZaSWJqRlREdGJ2dmxyTTBQY2xkUWJNVjRjeW9SV2wzVTV5RmJjRmVESUtKdTFLU2xN?oc=5",
+              "image": "https://cdn.cnbnews.com/news/photo/202612/1027742_530954_207.jpg",
+              "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027742"
+            },
+            {
+              "name": "신아일보",
+              "title": "롯데면세점, 월드타워점 패션 경쟁력 강화…'지미추' 입점",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EMHJmbjE4MFhQY2dKVzFOUktNcnpyR0hJc1JrbExCTTBiY1hJWnJhZ3Q5MkhSRjZPVThmcTY3ZS0zRDRtT1pCdE9iQmZheDhxM2FyWmRKTlY0SW8yQVdGbHQteTFyNjV3TUNmb1pzcnY?oc=5",
+              "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5094063_2091181_4941.jpg",
+              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094063"
+            },
+            {
+              "name": "비즈월드",
+              "title": "롯데면세점, '지미추 최대 규모 매장' 월드타워점서 공개…럭셔리·컨템포러리 고객 공략",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VNzdSVXZpVFFOVll3eDBJbWNFNmlaZTV1UXdhb09tVjRRbFpZci1lV1lFRzY2VHh0QktYWGduN3M0aVBkdXpkTERXeGZiTERkQy1fS0ZuUFc3M19QYUc4LTcwRXlwck5FSkE?oc=5",
+              "image": "https://cdn.bizwnews.com/news/thumbnail/202612/154937_172949_726_v150.jpg",
+              "url": "http://www.bizwnews.com/news/articleView.html?idxno=154937"
+            },
+            {
+              "name": "일간대한뉴스",
+              "title": "롯데免, 월드타워점에 국내 시내면세점 최대 규모 ‘지미추’ 매장 오픈",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XeU9xQzJRR0VGT1RDNERIOFZxREd6bGstSllvajBCWFhabXRTVmxMLVVBblJtMHgtNy02UnladEZHQ3d4M2M3dGRFdnBPc3Y3S3k1UDRJaWFiTVdPREpDQXdtaG9heE0?oc=5",
+              "url": "http://www.dhns.co.kr/news/articleView.html?idxno=390736"
+            }
+          ]
+        },
+        {
+          "headline": "벤틀리·피칸테 협업 컨티넨탈 GT 스피드 공개",
+          "summary": "벤틀리모터스가 영국 패션 브랜드 피칸테와 협업해 컨티넨탈 GT 스피드 컨버터블을 공개했다.",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUFNvWlhyaGkwMVY5QXhVYTk2a0IxUWpJTFQ4NnhXdWN1d2ZwVzBGZFB6RWo5bkMwUnNyTnFtLW9Bc21LWnl6RmtBYkx3UE52eXNxQzRsb2xza1hEa1pHajY0dmF5UFdGOWNfNkF6SEhBd3gxSDRrTEg2SE0xNW1rWHZjZzI?oc=5",
+          "original_title": "벤틀리모터스, 영국 패션 브랜드 피칸테와 협업한 '컨티넨탈 GT 스피드 컨버터블' 공개",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "글로벌이코노믹",
+              "title": "벤틀리모터스, 영국 패션 브랜드 피칸테와 협업한 '컨티넨탈 GT 스피드 컨버터블' 공개",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUFNvWlhyaGkwMVY5QXhVYTk2a0IxUWpJTFQ4NnhXdWN1d2ZwVzBGZFB6RWo5bkMwUnNyTnFtLW9Bc21LWnl6RmtBYkx3UE52eXNxQzRsb2xza1hEa1pHajY0dmF5UFdGOWNfNkF6SEhBd3gxSDRrTEg2SE0xNW1rWHZjZzI?oc=5",
+              "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=202612111712370534131a5c2dd38218237203104.jpg",
+              "url": "https://www.g-enews.com/article/Economy/2026/12/20261211165440243831a5c2dd38_1"
+            },
+            {
+              "name": "글로벌경제신문",
+              "title": "벤틀리모터스, 피칸테와 협업 의류에서 맞춤형 자동차로 확대",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yNlJBbzZjUXRQYXdnNnlTNHlOZjVsNVhjSHdMMWhqN2FkN01BcjFYbXVIblVLaEhqc3pjVEdfNnR3azNUa1FlTDI2Wk56TnJ1a1YwMDE5SF80TFlRaE1ET1E0MEw1eERrcUhNdHQ5NTPSAXBBVV95cUxOMjZSQW82Y1F0UGF3ZzZ5UzR5TmY1bDVYY0h3TDFoajdhZDdNQXIxWG11SG5VS2hIanN6Y1RHXzZ0d2szVGtRZUwyNlpOek5ydWtWMDAxOUhfNExZUWhNRE9RNDBMNXhEa3FITXR0OTUz?oc=5",
+              "image": "https://cdn.getnews.co.kr/news/photo/202612/890429_550060_4428.png",
+              "url": "https://www.getnews.co.kr/news/articleViewAmp.html?idxno=890429"
+            },
+            {
+              "name": "서울경제TV",
+              "title": "벤틀리, 英 피칸테 디자인 입힌 컨티넨탈 GT 스피드 컨버터블 공개",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80WHpJMDBYeTNWRGJoV0RKb05pblRCVUluRHkzOE02aklGTjlFSnNRc1FuLXpYdG1yS21Kd0ZhS3NTS1ZZRDdGTVhwcmJ4RURQaGhoSFd5eDhOd1pBSHJac0lRd24?oc=5",
+              "image": "https://www.sentv.co.kr/data/sentv/image/2026/12/11/sentv20261211000087.jpg",
+              "url": "https://www.sentv.co.kr/article/view/sentv202612110087"
+            },
+            {
+              "name": "지피코리아",
+              "title": "벤틀리, 英 패션 브랜드 피칸테와 협업…세상에 단 한 대뿐인 컨티넨탈 GT",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lYU5Bc3V5WFljdUtla1pjR09FZTZ1bE02LW1XRjlES3JQbmxZTVR2MUh5TXluVmp5a2ZYRUNxeDZUemJmUGxGZmFfNjVJWWx4Z2g5X0R5YWdHYW1YUC1MeGtkdXdZZjRWMHfSAW5BVV95cUxNVGhyYU8zcXczRWUwM2M3UGkydnA2NGFIbHh2ZG02WHltVjF0UFdzUkFUbzVMaGRMSV9oM2tvLVI5d3l2MHZmeUJjVTgyOHEtS0VPcGZQQU54TGVIQ1lwQzZvR3J0cFI1ZFVzYV8xZw?oc=5",
+              "image": "https://cdn.gpkorea.com/news/photo/202612/149534_318191_497.jpg",
+              "url": "https://www.gpkorea.com/news/articleView.html?idxno=149534"
+            },
+            {
+              "name": "핀포인트뉴스",
+              "title": "벤틀리, 영국 패션 브랜드 피칸테와 두 번째 협업",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5STDVQLUNQamNSczd5aHZPbkxRcnlLeG9ESG93RUp1cHEwUnBaSUkwdnl5QTlMTFRGQXlFZFZTZ0k2WVhCU0otcTA1Y0hZeVVsb1lOMEF1cklVY2gwUHpaUjZ2aGxHR2Jfb200ZVhULUhPXzFya3JR0gF3QVVfeXFMTlJMNVAtQ1BqY1JzN3lodk9uTFFyeUt4b0RIb3dFSnVwcTBScFpJSTB2eXlBOUxMVEZBeUVkVlNnSTZZWEJTSi1xMDVjSFl5VWxvWU4wQXVySVVjaDBQelpSNnZobEdHYl9vbTRlWFQtSE9fMXJrclE?oc=5",
+              "url": "https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=513252"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "로레알, 11년 연속 CDP AAA 등급 획득",
+          "summary": "로레알 그룹이 탄소정보공개프로젝트(CDP)에서 11년 연속 AAA 등급을 획득했다.",
+          "source": "뷰티경제",
+          "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313341",
+          "original_title": "로레알, CDP 환경평가 11년 연속 AAA 등급 획득",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "뷰티경제",
+              "title": "로레알, CDP 환경평가 11년 연속 AAA 등급 획득",
+              "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313341",
+              "image": "https://cdn.thebk.co.kr/news/photo/202612/313341_83780_1516.jpg"
+            },
+            {
+              "name": "장업신문",
+              "title": "로레알 그룹, CDP 환경평가에서 세계 유일 11년 연속 AAA 등급 획득",
+              "link": "https://www.jangup.com/news/articleView.html?idxno=100774",
+              "image": "https://www.jangup.com/news/thumbnail/202612/100774_72722_2857_v150.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "곡성 돌실나이·줄다리기 K‑웰니스 관광",
+          "summary": "곡성 석곡면에서 돌실나이와 줄다리기를 결합해 K‑웰니스 관광 콘텐츠를 개발한다.",
+          "source": "선데이뉴스신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1weU9zU1NpYmVIbndPN2g3QkJzS010LWg2ZjdXX1YyVUhKUTQtYWc1NWp1bkhIalVwZTFvODZLZkRiM01lT1pLX0pURXJ2anphNlQzc2I1SG4ycFE?oc=5",
+          "original_title": "삼베와 줄다리기가 만나다…곡성 석곡면, K-웰니스 관광 콘텐츠 개발",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "선데이뉴스신문",
+              "title": "삼베와 줄다리기가 만나다…곡성 석곡면, K-웰니스 관광 콘텐츠 개발",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1weU9zU1NpYmVIbndPN2g3QkJzS010LWg2ZjdXX1YyVUhKUTQtYWc1NWp1bkhIalVwZTFvODZLZkRiM01lT1pLX0pURXJ2anphNlQzc2I1SG4ycFE?oc=5",
+              "url": "http://newssunday.co.kr/news/view.php?no=257349"
+            },
+            {
+              "name": "서울경제TV",
+              "title": "곡성 석곡면, 돌실나이·줄다리기 결합한 웰니스 관광 추진",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GWGFBaldDSi14dmxaQm4zODVBbHkxZS1ZOVFOS1hzcm1mcUZ2NXoyYWxnVlRpb0pOZVJpVGJ4OV9ickNsNjhsQ1BlQnVGTjg4QlYzM18wMzNRZ0J2MTVmUjNRY0Y?oc=5",
+              "image": "https://www.sentv.co.kr/data/sentv/image/2026/12/11/sentv20261211000104.jpeg",
+              "url": "https://www.sentv.co.kr/article/view/sentv202612110105"
+            },
+            {
+              "name": "전남투데이",
+              "title": "곡성 석곡면, 돌실나이·유네스코 줄다리기 결합해 K-웰니스 관광 육성",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ITGhFaUZxZXlLa24xd1o1Wl82UEpMazJnS1h4TTR3aXVxdWc5R2JkRTNmS3NWckc1bVVjaTlfTjB5VDhRbnlpTmhmRnJCNERUTE5GdE03UlhEdVdBeDRBUDdJQQ?oc=5",
+              "image": "https://www.jntoday.co.kr/data/photos/20261250/art_17969565347309_dc48d6.jpg",
+              "url": "https://www.jntoday.co.kr/news/article.html?no=326633"
+            },
+            {
+              "name": "투데이광주전남",
+              "title": "곡성 석곡면, 돌실나이·줄다리기 결합...\"K-웰니스 관광 개발 나선다\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GQ3N5YWhweUtWNnhDanZYMktySGRGWmM5MU9zbnVNU2pIcDk4WmV3bVB2WEduSFRCbzl5cVgtY2R6Y3BPSUtlOWhjM2sxeGx1c3JmQXotNXkwU0EwYUpYQmlldEppdWUzemxfb3d1Ykk?oc=5",
+              "image": "https://cdn.todaygwangju.com/news/photo/202612/331885_332677_3008.jpg",
+              "url": "https://www.todaygwangju.com/news/articleView.html?idxno=331885"
+            },
+            {
+              "name": "웹이코노미",
+              "title": "곡성군 석곡면, 전통문화와 웰니스 결합한 관광 콘텐츠 개발",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53RjlaRzJLOG9aaEN1aGRveXpPdkhLT245TDY3aVpMenNXY3V4enp3M1FrUGxWUmF3UUVIejUzbHVHazRTa09DeFVfMzhGeVp5WDdfXzEtc1VMeVhrUXNtQ3NtWTJjVHZWWU1DZmdCRVdqUQ?oc=5",
+              "image": "https://cdn.webeconomy.co.kr/news/photo/202612/2412429_1224346_2354.jpg",
+              "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2412429"
+            }
+          ]
+        },
+        {
+          "headline": "‘하루 4.5분’ 치매 위험 50% 증가",
+          "summary": "연구에 따르면 하루 4.5분만 앉아 있으면 치매 위험이 50% 증가한다.",
+          "source": "하이닥",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5",
+          "original_title": "‘하루 4.5분’에 치매 위험 50% 뚝… 연구로 밝혀진 비밀",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "하이닥",
+              "title": "‘하루 4.5분’에 치매 위험 50% 뚝… 연구로 밝혀진 비밀",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5",
+              "image": "https://cdn.news.hidoc.co.kr/news/thumbnail/202612/71314_94612_2450_v150.jpg",
+              "url": "https://news.hidoc.co.kr/news/articleView.html?idxno=71314"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "대법원, 이상민 전 장관 내란사건 상고심 생중계 결정",
+          "summary": "이상민 전 행정안전부 장관의 내란 중요임무 종사 혐의 상고심이 TV 생중계된다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261211160300004",
+          "original_title": "대법, 14일 이상민 前장관 내란사건 상고심 생중계",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "대법, 14일 이상민 前장관 내란사건 상고심 생중계",
+              "link": "https://www.yna.co.kr/view/AKR20261211160300004",
+              "image": "https://img0.yna.co.kr/photo/cms/2026/01/12/03/PCM20260112000003990_P4.jpg"
+            },
+            {
+              "name": "YTN",
+              "title": "[속보] 대법, 이상민 '내란중요임무종사' 선고 생중계 결정",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10WHJ2Rmo1T0piWmRxUTZiZWxHa19Qd2lSTTFGT29SSnNmaVBLRWNJYlJ5NVduY3hldEJPYWtGcDNzZllneEhxZzR3MlJmUEstOGJlZGtNUFlSQzUzYkFkQlA5Z0o4ZDVEN0VLdUtsSQ?oc=5",
+              "image": "https://image.ytn.co.kr/general/jpg/2026/1211/202612111721324219_t.jpg",
+              "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612111721324219_005.html"
+            }
+          ]
+        },
+        {
+          "headline": "헌재, 조희대 대법원장 탄핵심판 개시",
+          "summary": "조희대 대법원장은 10일 대국민 입장을 발표하고 헌법재판소는 11일 주심 재판관을 지정해 답변서 제출을 요구했다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612111704001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "‘2026헌나1’ 조희대 탄핵심판 개시…주심 재판관 지정, 답변서 제출 요구",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "‘2026헌나1’ 조희대 탄핵심판 개시…주심 재판관 지정, 답변서 제출 요구",
+              "link": "https://www.khan.co.kr/article/202612111704001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20261211.a7ddcc00378246cfb50a759bfe130dd4_P1.jpeg"
+            },
+            {
+              "name": "한겨레",
+              "title": "헌재, ‘2026헌나1’ 조희대 탄핵심판 개시",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1eWtaa2NEVE94MEFPazNrazhQbk5FMVFhSF95MUJ6NFluekZLMVlHVjd4Z3c1MWROMFRNRU9LQUxKa3hUcG9aTU9ZcGYwUmw1T0kyVWkwdVBramxXdXNVNWlqZlFFbTBiMXo4eWYxdmt1QQ?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/800/583/imgdb/original/2026/1210/20261210503729.webp",
+              "url": "https://www.hani.co.kr/arti/society/society_general/1291598.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "시진핑, 미국 마이애미서 트럼프와 회담",
+          "summary": "시진핑 주석은 13일부터 16일까지 마이애미에서 미국 마이애미 G20 정상회담에 참석해 트럼프 대통령과 네 번째 만남을 가졌다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261211_0003905867",
+          "original_title": "[마이애미 G20 D-3] 시진핑, 13∼16일 방미…트럼프와 4번째 회담",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "[마이애미 G20 D-3] 시진핑, 13∼16일 방미…트럼프와 4번째 회담",
+              "link": "https://www.newsis.com/view/NISX20261211_0003905867",
+              "image": "https://img1.newsis.com/2026/11/19/NISI20261119_0001762111_web.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "시진핑, 13∼16일 미국 방문…G20서 트럼프와 회담",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889151",
+              "image": "https://img.sbs.co.kr/newimg/news/20261104/202237900_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "시진핑, 13∼16일 미국 방문…美마이애미 G20서 트럼프와 회담",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15SzlMUDlWLXFjZEcwQy1JZ2V5V3N6V1ZpRGNhcjBVUEYzM1FHN1BuRWp1cDF6bnRickNwMVdzdWkyODRjQml0dm9TVi1wNFl6LVBYNE0wQ0txRXfSAWBBVV95cUxNWHZ0XzYzQkZfbGRtYUppaVQ2VDdrbGZuRy11TDBoU2lsOGcxeWJ5ajNWYmoxWEFZc3RoZTR1SnFhU1lqcVFTRzlJUVl1djE3ejloMkN5SkZjTDMtQnI3UUk?oc=5",
+              "image": "https://img0.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910400001300_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261211137900083"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "네이버, AI 에이전트 ‘버드’ 이달 출시",
+          "summary": "네이버가 개인형 인공지능 에이전트 ‘버드’를 정식 출시한다. 이르면 다음 주에 서비스 시작한다.",
+          "source": "전자신문",
+          "link": "https://www.etnews.com/20261211000326",
+          "original_title": "네이버 AI 에이전트 이름은 '버드'…이르면 다음 주 출격",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "전자신문",
+              "title": "네이버 AI 에이전트 이름은 '버드'…이르면 다음 주 출격",
+              "link": "https://www.etnews.com/20261211000326",
+              "image": "https://img.etnews.com/news/article/2026/06/17/news-p.v1.20260617.4a821368f7044b54a772d273117c832a_P1.jpg"
+            },
+            {
+              "name": "비즈니스포스트",
+              "title": "네이버 개인용 AI 에이전트 이름은 '버드', 이르면 다음주 서비스",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qSHZtRUJ2YWtnd0ZMUTFaR0k4eGN2anpZeERtSFZNZGNFVXNjWnVLM2NUZGNzam5QWk52c0Z3RGlrNU1VdkV1dGV6ZXVIZER1dUFheGFmcHZDVV9tMXpOeGlSWTJKNHF5VDQwLUl5YlBzUU0?oc=5",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454335"
+            },
+            {
+              "name": "산경투데이",
+              "title": "네이버, 개인용 AI 에이전트 ‘버드’ 이달 출시 추진…쇼핑·예약 통합",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wTTdzQzdzTHNqSjZkeFJfTkxNejE2eDdDM1hoLXlBQUlSYnhFMjdmbWtnSmtDWDJDUXkxSTZvaE93VXp0N3lEQUtBMmQ2UzB6WVRiSngzbThLc1V0ODc3RzMxdGxTanBUMjY2MEtyRnnSAXRBVV95cUxPSGVXVFNYUE02OGxKOFVqLXIxVkVYTkZkTWotUmxTUkJXeFh3ZzNIeXA5am1LOEp0RUNLQUZMMTdfOFpJVE4yN2x0eC1SaHQ3Nkw5VHVGTnZIM2R5cDZXaVVJNXc1bWtOd0VvbFNNSUo1QVpBSQ?oc=5",
+              "image": "https://cdn.sankyungtoday.com/news/photo/202612/64745_30670_4349.jpg",
+              "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=64745"
+            },
+            {
+              "name": "조선일보",
+              "title": "[단독] 네이버, AI 에이전트 ‘버드’ 다음 주 출시한다",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWExNGxNel83X1ZmUEdOT3ZDOXF1VVVDcXhIbTdnYlEzd3ZrNGQ1WWIyTUxXMjlvbFRESkUtYTRCR1JNVENjMkE0enhuaUtaV2tBUEVZbzZkeXZmQTVJa3VFWGktaXJ2MjNfWE8xQnplRE9EcE9WQkliSW1zSVFuUG9wbw?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/HAYDONLFG5RDKNTGGMYWMOBRME.jpg?auth=502ce9c66c061363f454e8a4870f99651b6e5976e09369f4ac73a13579680c93&width=720&height=378&smart=true",
+              "url": "https://www.chosun.com/economy/tech_it/2026/12/11/TIHUFCEZAJBF5LT7TCRRUKWK4M/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스 둠스데이 사전 예매 94만 장 돌파",
+          "summary": "개봉 5일 전 예매 94만 장을 돌파해 올해 최다 사전 예매 기록을 세웠다.",
+          "source": "브레이크뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LTGo2VjZuNGM0VkRxY2JqeW9vZGdkVVFTVGRVM0ZjSHNHRjBBTGJUQ2N4YXNDNWpqcEVZWUpEWWpUVng3RFVmSg?oc=5",
+          "original_title": "‘어벤져스: 둠스데이’, 올해 개봉 전 최다 예매 신기록..‘에이지 오브 울트론’도 넘었다",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "브레이크뉴스",
+              "title": "‘어벤져스: 둠스데이’, 올해 개봉 전 최다 예매 신기록..‘에이지 오브 울트론’도 넘었다",
+              "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LTGo2VjZuNGM0VkRxY2JqeW9vZGdkVVFTVGRVM0ZjSHNHRjBBTGJUQ2N4YXNDNWpqcEVZWUpEWWpUVng3RFVmSg?oc=5",
+              "image": "https://www.breaknews.com/data/breaknews_com/bigimg/2026121149543238.jpg",
+              "url": "https://www.breaknews.com/1259167"
+            },
+            {
+              "name": "매일경제",
+              "title": "개봉 5일 전인데 벌써 96만장…‘어벤져스: 둠스데이’, 올해 예매 신기록",
+              "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ua1NwVnoza2ptZzdCMWloanozYlNWLVVuLUtSRXR5Ulk2NHEtenR0aE5oeEFDUUR6d1V3dTJKejUtSzJNZWc?oc=5",
+              "image": "https://static.mk.co.kr/facebook_mknews.jpg",
+              "url": "https://m.mk.co.kr/amp/12231882"
+            },
+            {
+              "name": "SWTV",
+              "title": "′어벤져스: 둠스데이′ 사전 예매 94만 장 돌파…올해 개봉 전 영화 최다 예매 신기록",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkenYtam9CWkdQNHFHYW4ycTUyMEV2SU1VazdFLUxYTGlvSVNNXzNWX3hiU0FpSVFiTk81OFlONDFqWENib1ZseVNoZVJoMGdLSkE0dGFuNllIMVcxSDRtenoyMDZWQnNXM1ZaZ3dn0gFrQVVfeXFMUERDa205REk0VXVCX0QtbHJDbUhOT0FEVFAxNDRtZS1oTzdzMXQyVnRHLVdHekRFeGlxMThXUGEwdmFCQmNzMTdCalZlQTI0aU1rdEQ5Y1U1dlFPdDF2TmR1TkxPcDZMZ3paSGs?oc=5",
+              "image": "https://swtvnews.com/news/data/20261211/p1065588445130455_266_thum.jpg",
+              "url": "https://swtvnews.com/news/newsview.php?ncode=1065588445130455"
+            },
+            {
+              "name": "JTBC",
+              "title": "예매량 100만장 육박 ‘어벤져스:둠스데이’ 올해 최고 신기록",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84VXItdTRZVHVaNXBXRG1aZjJQM0FoUzdJMmljMS1DTF82cmUxaVU0OWFjS1FKTUl6ZS1GMk56bHhFbWZxOG0yM2JPMF9VajJhaGpkYQ?oc=5",
+              "image": "https://photo.jtbc.co.kr/news/jam_photo/202612/11/fc59d170-d8b0-4462-9a72-bc4103db887f.jpg",
+              "url": "https://news.jtbc.co.kr/article/NB12332532"
+            },
+            {
+              "name": "iMBC 연예",
+              "title": "'어벤져스: 둠스데이' 올해 개봉 전 최다 예매 신기록…루소 형제 스포 방지 당부",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tam4wQzlrajdKZFZ0THQ3d2tCYlRLOFlVNUhDbWhIY2RaQURfVXdJbl9SR1Y4Qkt4dGQ3eDJMUmdwSy03VXUzMU84eTRvaWVkdzFwVw?oc=5",
+              "image": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/11/24b0385d-0395-45dc-a2dd-13ba0698b74b.jpg",
+              "url": "https://enews.imbc.com/News/ViewAmp/527813"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "삼성, SSG와 FA 계약한 구자욱 보상 선수로 투수 박시후 지명",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889406",
+          "original_title": "삼성, SSG와 FA 계약한 구자욱 보상 선수로 투수 박시후 지명",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "삼성, SSG와 FA 계약한 구자욱 보상 선수로 투수 박시후 지명",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889406",
+              "image": "https://img.sbs.co.kr/newimg/news/20261211/202249343_1280.jpg"
+            },
+            {
+              "name": "YTN",
+              "title": "삼성, 구자욱 보상 선수로 왼팔 투수 박시후 지명",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sVmY5MTlvSk9LNlVGRk9EUHhfZ01YVG9PNGVWY2xUVzd2VFlYX05FUHdWSFlXQkc3QXpJU1d0RkJPWGVuV213eWNZeFhvdXQ1eXl4bENWY3QwUzNYaWc?oc=5",
+              "url": "https://www.ytn.co.kr/_ln/0107_202612111849207675"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "삼성, SSG와 FA 계약한 구자욱 보상 선수로 박시후 지명",
+              "link": "https://www.yna.co.kr/view/AKR20261211167700007",
+              "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211167700007_01_i_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "구자욱 떠나보낸 삼성, 보상선수로 왼손 투수 박시후 선택",
+              "link": "https://www.newsis.com/view/NISX20261211_0003906057",
+              "image": "https://img1.newsis.com/2026/06/09/NISI20260609_0021314249_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "페니 레인 코트",
+    "tagline": "비 오는 겨울, 실용적이면서도 스타일리시",
+    "description": "페니 레인 코트는 짧은 길이와 풍성한 퍼 트리밍이 특징인 트렌디한 아우터다. 비 오는 겨울에 실용적이면서도 스타일리시한 선택으로 주목받는다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "네이비 페니 레인 코트",
+        "color": "네이비",
+        "hex": "#000080"
+      },
+      {
+        "category": "shoes",
+        "name": "블랙 레더 부츠",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "bag",
+        "name": "카키 토트백",
+        "color": "카키",
+        "hex": "#8B814C"
+      },
+      {
+        "category": "hat",
+        "name": "버건디 버킷햇",
+        "color": "버건디",
+        "hex": "#800020"
+      },
+      {
+        "category": "scarf",
+        "name": "카키 스카프",
+        "color": "카키",
+        "hex": "#8B814C"
+      }
+    ],
+    "tips": [
+      "레이어링으로 가벼운 니트와 함께 매치하면 따뜻함을 더한다",
+      "부츠와 조합하면 발목 부위까지 보호가 된다",
+      "우산을 함께 사용해 비를 완벽 차단"
+    ],
+    "weather_tip": "비가 많이 오는 오늘, 페니 레인 코트와 우산을 매치해 따뜻하게",
+    "weather": {
+      "city": "서울",
+      "t_max": 7,
+      "t_min": 1,
+      "rain_pct": 80,
+      "sky": "구름 조금",
+      "display": "서울 1~7°C · 구름 조금 · 강수 80%"
+    },
+    "articles": [
+      {
+        "title": "페니 레인 코트는 짧을수록 더 귀엽습니다",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/11/%ed%8e%98%eb%8b%88-%eb%a0%88%ec%9d%b8-%ec%bd%94%ed%8a%b8%eb%8a%94-%ec%a7%a7%ec%9d%84%ec%88%98%eb%a1%9d-%eb%8d%94-%ea%b7%80%ec%97%bd%ec%8a%b5%eb%8b%88%eb%8b%a4/",
+        "note": "짧은 페니 레인 코트가 재등장하며 풍성한 퍼 트리밍이 인상적이다",
+        "image": "https://www.wkorea.com/wp_data/w/2026/12/style_6b1b977fe3e57-scaled-1920x1080.jpg?x=1919&y=1766&ver=1.2.19",
+        "url": "https://www.wkorea.com/2026/12/11/%ED%8E%98%EB%8B%88-%EB%A0%88%EC%9D%B8-%EC%BD%94%ED%8A%B8%EB%8A%94-%EC%A7%A7%EC%9D%84%EC%88%98%EB%A1%9D-%EB%8D%94-%EA%B7%80%EC%97%BD%EC%8A%B5%EB%8B%88%EB%8B%A4/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "아는 것을 안다 하고, 모르는 것을 모른다 하는 것. 그것이 아는 것이다.",
+    "author": "공자",
+    "work": "논어"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 아이디어가 빛을 선물한다"
+      },
+      {
+        "animal": "소",
+        "text": "친구와의 대화가 풍성해진다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "오늘은 감성의 파워가 넘쳐난다"
+      },
+      {
+        "animal": "토끼",
+        "text": "웃음이 끊이지 않는 하루가 될 것"
+      },
+      {
+        "animal": "용",
+        "text": "창의력이 폭발하는 순간이 찾아온다"
+      },
+      {
+        "animal": "뱀",
+        "text": "집안의 분위기가 부드럽게 흐른다"
+      },
+      {
+        "animal": "말",
+        "text": "새로운 여정이 기대되는 순간"
+      },
+      {
+        "animal": "양",
+        "text": "다정함이 주변을 따뜻하게 감싸준다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머 감각이 빛나는 순간이 찾아온다"
+      },
+      {
+        "animal": "닭",
+        "text": "집중이 잘 되어 일이 순조롭게 진행된다"
+      },
+      {
+        "animal": "개",
+        "text": "친절한 행동이 사람들에게 환영받는다"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 가득한 하루가 기대된다"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
