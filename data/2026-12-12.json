@@ -1,0 +1,690 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-12",
+  "weekday": "토요일",
+  "vol": 60,
+  "generated_at": "2026-12-12T19:28:50+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36,
+      "direction": "down",
+      "display": "5,064.32",
+      "change_display": "▼ 5.36%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1323.7,
+      "change": -2.2,
+      "change_pct": -0.17,
+      "direction": "down",
+      "display": "1,323.7원",
+      "change_display": "▼ 0.17%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 64492000.0,
+      "change": 776000.0,
+      "change_pct": 1.22,
+      "direction": "up",
+      "display": "6,449만원",
+      "change_display": "▲ 1.22%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 5,
+    "t_min": -2,
+    "rain_pct": 0,
+    "sky": "구름 조금",
+    "display": "서울 -2~5°C · 구름 조금 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "가족",
+      "headline": "박현호, 딸 혈관종 고백",
+      "summary": "박현호는 딸 서원이가 태어날 때부터 혈관종을 앓고 있다고 고백했다.",
+      "source": "뉴시스",
+      "link": "https://www.newsis.com/view/NISX20261212_0003906379",
+      "original_title": "박현호 고백 \"딸 서원이, 태어날 때부터 혈관종 있었다\"",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "박현호 고백 \"딸 서원이, 태어날 때부터 혈관종 있었다\"",
+          "link": "https://www.newsis.com/view/NISX20261212_0003906379",
+          "image": "https://img1.newsis.com/2026/12/12/NISI20261212_0002317923_web.jpg"
+        },
+        {
+          "name": "Chosunbiz",
+          "title": "'은가은♥' 박현호, 母와 육아 문제 갈등? \"서원이 태어날 때부터 혈관종 있어\"",
+          "link": "https://biz.chosun.com/entertainment/tv/2026/12/12/ME4DAY3EMEYGMYJXG5RWKNBTMQ/",
+          "image": "https://biz.chosun.com/resizer/v2/ME2TIYRVG43DOYRZGRSDOYLBGQ.jpg?auth=a69adab456d1638f14bf6e92dc2155cc74078feb0262096f61c5b691de9a6930&width=900&height=472&smart=true"
+        },
+        {
+          "name": "스포츠동아",
+          "title": "박현호♥은가은, 딸 혈관종에 남모를 마음고생…“태어날 때부터 있었다”",
+          "link": "https://sports.donga.com/ent/article/all/20261212/135187826/1",
+          "image": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/12/135187827.1.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "AI게임",
+      "headline": "넥슨, 메이플스토리 AI 기능 ‘휙’ 시범",
+      "summary": "넥슨이 메이플스토리 월드에서 코딩 없이 게임을 만들 수 있는 AI 기능 ‘휙’을 국내 시범 서비스로 출시했다.",
+      "source": "지디넷코리아",
+      "link": "https://zdnet.co.kr/view/?no=20261211162141",
+      "original_title": "넥슨 ‘메이플스토리 월드’, AI 창작 기능 ‘휙’ 국내 시범 서비스",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "title": "넥슨 ‘메이플스토리 월드’, AI 창작 기능 ‘휙’ 국내 시범 서비스",
+          "link": "https://zdnet.co.kr/view/?no=20261211162141",
+          "image": "https://image.zdnet.co.kr/2026/12/11/162106b72dc0f5c0627208ef1e00dae8.jpg"
+        },
+        {
+          "name": "매일경제 마켓",
+          "title": "넥슨, 코딩 없이 게임 만드는 AI 창작 기능 '휙' 출시",
+          "link": "https://stock.mk.co.kr/news/view/1215879",
+          "image": "https://stock.mk.co.kr/photos/20261211/AKR20261211136200017_01_i_P4.jpg"
+        },
+        {
+          "name": "쿠키뉴스",
+          "title": "넥슨, ‘메이플스토리 월드’ AI 창작 기능 ‘휙’ 시범 서비스 오픈 [쿠키 게임]",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93RFhTQnlIaGRvVkdKeW16bHN6Yi1Hc3NaNUR0Zks0THJFZDlTWHpMeXhnY01ZSS05OWFhNG9qcHUyTjg3ZnlYMWtGUlBRd0ItaEZjeTJISHFkWmVCdktUckdScw?oc=5",
+          "url": "https://www.kukinews.com/article/view/kuk202612120016"
+        },
+        {
+          "name": "게임뷰",
+          "title": "[현장] 넥슨 '메이플스토리', 자유 전직·350레벨·오버워치 협업 공개",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yTTB6U2xTSUk4cHBSY3IxWVVLNzBxS01rSEx1cV9pakdxLWh0RWRNaGNPOERmc0tXMG85aFVlbFU1N0xmSlZ1MzhNRnA2VlR2cTF1MzZ0NG91cFF6WThLckw0TlpzZjdvbmc?oc=5",
+          "image": "https://cdn.gamevu.co.kr/news/photo/202612/63157_107824_2857.jpg",
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63157"
+        },
+        {
+          "name": "제민일보",
+          "title": "넥슨 ‘휙’ 국내 시험 운영…메이플스토리 월드에서 AI로 게임·웹툰 만든다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUWFlSNDdlWmRVQnNHUDdhc0M0OHo4ZVY3WjVKaHlsLXFsYlQ1UC1IS2ROWXJ4TFBUY0lCN0E5YVd0SU40OWttTUk3dlVVLWF4NG9pa01fbjJzbVJlOGtVWkVoejc0QQ?oc=5",
+          "image": "https://cdn.jemin.com/news/thumbnail/202612/851412_439021_856_v150.jpg",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=851412"
+        }
+      ]
+    },
+    {
+      "kicker": "개인정보",
+      "headline": "풀무원, 57만명 개인정보 유출",
+      "summary": "풀무원은 57만 명의 고객 개인정보가 유출돼 공동현관 비밀번호까지 털렸다고 밝혔다.",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261212033451030",
+      "original_title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261212033451030",
+          "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212033451030_04_i_P4.jpg"
+        },
+        {
+          "name": "연합인포맥스",
+          "title": "풀무원, 고객 57만명 정보유출…공동현관 비번까지 털렸다",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449300",
+          "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4449300_363171_32_v150.jpg"
+        },
+        {
+          "name": "채널A",
+          "title": "풀무원 고객 57만 명 개인정보 유출",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CV3hOWE1sSDFKME5pdXMwVk1YeGUxX0NSREYxdHNLTHc2V1hEdjk1OWdQTFJWbnlEOFFZQ0htNDJGajQxTnVVOFFNTTRRMUVNLTZFX2J4U3dNT0o3alHSAWNBVV95cUxNT0N0S2V6dGJSLW1aWFR1bDJQN3V2eWxKN2RvZnc5VWZVQS1OZ1Z3RHowTk5VVTNCU1J3TmF2QjA3eUc0YTM4T2s0U2l3WG9FOFEzYzlhLU45eDJ6U2J0VzE1Y3c?oc=5",
+          "url": "https://ichannela.com/news/detail/000000564251.do"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "미국 야간거래 첫주 53조원",
+          "summary": "미국 야간거래 첫 주 거래대금이 403억1000만 달러(53조2000억원)로, 반도체·레버리지 ETF에 집중됐다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/stock/12232543",
+          "original_title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
+              "link": "https://www.mk.co.kr/news/stock/12232543",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/12/news-p.v1.20261212.5755f290266b436484cd77f21ff1bdcb_R.jpeg"
+            },
+            {
+              "name": "조선일보",
+              "title": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXVlRkxSU29yTS13Z1R6Qm5UWlgwUTVRWVFyVHhWTzl4c1Z3ZWRWc1RhTm9FZlU2U2k2ZWlWYkZ1cXVHMnl0bUhsNnVCb3JiY1JVSEpBengyT012amY5TVkyYUppSU00eHFNOHN4aFVFcXo2Wkh0THFNSEVXYmhFZmFWbkphalp3STM3S01B?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/GZSDMNRRGU2DSZRZGUYTKY3CGE.jpg?auth=936b1fa87ae4c3d97aca78682e8ffff88d59ec8e4834b62cf60222c270e3aed1&width=1200&height=630&smart=true",
+              "url": "https://www.chosun.com/economy/economy_general/2026/12/12/5Z7XBWW4T5GVDI2VDQDPST2C4Y/"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "美 야간거래 첫주 53조원…반도체·레버리지 ETF 쏠림",
+              "link": "https://www.yna.co.kr/view/AKR20261212023500009",
+              "image": "https://img0.yna.co.kr/photo/reuters/2026/12/12/PRU20261212016801009_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "시카고 연은 총재, 연준 대응 지연 지적",
+          "summary": "시카고 연방준비은행 총재가 연준이 인플레이션 대응을 늦춘 가능성을 시사하며 공격적 긴축이 필요하다고 말했다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261212_0003906202",
+          "original_title": "시카고 연은 총재 \"연준, 물가 대응 늦었을 수도…더 공격적 긴축\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "시카고 연은 총재 \"연준, 물가 대응 늦었을 수도…더 공격적 긴축\"",
+              "link": "https://www.newsis.com/view/NISX20261212_0003906202",
+              "image": "https://img1.newsis.com/2026/02/27/NISI20260227_0002071811_web.jpg"
+            },
+            {
+              "name": "연합인포맥스",
+              "title": "시카고 연은 총재 \"연준 대응 늦었을 가능성…인플레, 수요 과열로 전환\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lNmxoYkxxWXNIZjg3RHpaenBkZ245a3hMNlFJVUl5T29GWW5IVHdCMTRxZjFvemlUdlZyZ3J1OHcxZkdJMjlqQWtIb2phMTk4YlZiVm9IN0E1QUNiekVCTTBlWExoVnR5VnFRaWV1YU0?oc=5",
+              "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4449268_363138_254_v150.jpg",
+              "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449268"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "하이브 산토스 브라보스, 내년 라틴아메리카·유럽 팬코서트 투어 개최",
+          "summary": "",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWUo3b1dLM2t5LTl1ODBfYnlLSkwwdkdacnBvbTdvdm5SUV92eENGdURyOHdYSzFvMDFFc2RHWjJpd1RoaGgyaWc0eHhWMG1WVlN5OE9vbldRbmNndUFOdWdfR0tLdTdhdVAxVHh3R1JtTFRlUkd6T2Itd1ZENFBVTjFIcDRyaWxGS2VIUFdvaTJscDDSAacBQVVfeXFMT3JIOFRxZzVHZkc2MXlTX21HNlo1aVlPb3haT1lJdmZBcmtoSEVJYTQ5aHgtUXJvNjJweTlDc0RpNlI1UEhFRS1FSHUtdzI3aVhmRHBOLS1sdEJ0algycThsWGJVZjR4TzJWSEZCQnVvVU93bVpxaWM0X0sxeXRxSExUX3g0RlRNZXNXczN2Y0NIT1lKQlVrQU1EVnFLY3B3WThpbHFHZ3M?oc=5",
+          "original_title": "하이브 산토스 브라보스, 내년 라틴아메리카·유럽 팬코서트 투어 개최",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "Chosunbiz",
+              "title": "하이브 산토스 브라보스, 내년 라틴아메리카·유럽 팬코서트 투어 개최",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWUo3b1dLM2t5LTl1ODBfYnlLSkwwdkdacnBvbTdvdm5SUV92eENGdURyOHdYSzFvMDFFc2RHWjJpd1RoaGgyaWc0eHhWMG1WVlN5OE9vbldRbmNndUFOdWdfR0tLdTdhdVAxVHh3R1JtTFRlUkd6T2Itd1ZENFBVTjFIcDRyaWxGS2VIUFdvaTJscDDSAacBQVVfeXFMT3JIOFRxZzVHZkc2MXlTX21HNlo1aVlPb3haT1lJdmZBcmtoSEVJYTQ5aHgtUXJvNjJweTlDc0RpNlI1UEhFRS1FSHUtdzI3aVhmRHBOLS1sdEJ0algycThsWGJVZjR4TzJWSEZCQnVvVU93bVpxaWM0X0sxeXRxSExUX3g0RlRNZXNXczN2Y0NIT1lKQlVrQU1EVnFLY3B3WThpbHFHZ3M?oc=5",
+              "image": "https://biz.chosun.com/resizer/v2/GY2TAYRYGMYTOM3EHFQTEYJXGY.png?auth=ac2db2a344f054f113fc0bdd01b41824d5e13fba79477041af6756719bce6ab3&width=572&height=300&smart=true",
+              "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/12/G4YGKYRRGAYWMZDFG4YTKNJTMM/"
+            },
+            {
+              "name": "전자신문",
+              "title": "의미 있는 발걸음…산토스 브라보스, 라틴아메리카·유럽 팬콘 투어",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TN1ozMDE5Ylc1R0RMbUVLWDJYTlNWU2RvVmRfRERTemhpNHNPV3B3NW1Da2oyN1MySUU4R2o4V1JWUUtNWTR5dXh3NmpiZw?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/12/article_12102437639574.jpg",
+              "url": "https://www.etnews.com/20261212000023"
+            },
+            {
+              "name": "스포츠월드",
+              "title": "산토스 브라보스, 내년 5월 중남미·유럽 8개 도시서 투어",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YbjBlWndFZE5BOUJrZlc1b3Z2b0hYbVE4ZmRUSkJxRTBwTjJ1anZiSE9nLUh5enRxbzRrVHZGUmNDQ005Z0IxRm1ITWdPUzZURmdRTUluN1QtcExRU3JubEln?oc=5",
+              "image": "https://www.sportsworldi.com/content/image/2026/12/12/20261212503583.jpg",
+              "url": "https://www.sportsworldi.com/newsView/20261212502917"
+            },
+            {
+              "name": "bnt뉴스",
+              "title": "산토스 브라보스, 내년 팬콘서트 투어",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IZ2ltX1BuOWZNNEhWWDNQLUdlREIwR2wxajR0R0FpalNqTnp0NlM5RklTd2t6VkR3bnZJNldzVXJDbHczVlliTW01XzN1aXJJZExRNmN1TnUyX3VOOGNnd2w2c2I?oc=5",
+              "url": "https://www.bntnews.co.kr/article/view/bnt202612120076"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "경성대 화장품학과, 케이엠지와 뷰티기기·화장품 공동연구 나선다",
+          "summary": "",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CcHNSSkJoc0o5X1liV0RMLXFDVWIxd2cwZ3RIZERfQ2dtUF80bDFpejcyLUNYQ1F4dE1NUEVoM1pHSmlTZUdrMHo4WQ?oc=5",
+          "original_title": "경성대 화장품학과, 케이엠지와 뷰티기기·화장품 공동연구 나선다",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "아이뉴스24",
+              "title": "경성대 화장품학과, 케이엠지와 뷰티기기·화장품 공동연구 나선다",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CcHNSSkJoc0o5X1liV0RMLXFDVWIxd2cwZ3RIZERfQ2dtUF80bDFpejcyLUNYQ1F4dE1NUEVoM1pHSmlTZUdrMHo4WQ?oc=5",
+              "image": "https://image.inews24.com/v1/115f16fc83852f.jpg",
+              "url": "http://www.inews24.com/view/2036642"
+            },
+            {
+              "name": "중도일보",
+              "title": "경성대·케이엠지, 뷰티기기·기능성 화장품 공동 개발 추진",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jU3BvUnU1Y3dDd2xWYzZOODhXb1BsUXhfeGZwYllMdmN1YTBrY3c4bGRCbHNleGgzMkhrZTJYUmFhTENYMlYtSDFKWlc4eFZYZVdJY201MUxMWVJ0THVhcm9xSQ?oc=5",
+              "image": "https://www.joongdo.co.kr/mnt/images/file/2026y/12m/11d/2026121101000952400041511.jpg",
+              "url": "http://m.joongdo.co.kr/view.php?key=20261211010004151"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "하루 2분 운동으로 치매 위험 28% 감소",
+          "summary": "‘이것’만 하면 치매 위험이 28% 줄어든다고 매일신문이 보도했다.",
+          "source": "매일신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SanNPZmcwVm1CYjZ1eW9tYTVQNnFqYVhfMzZwY1lYNThLb0JPNVJfYTNLUmtEdmx1TUhmYnR4Vnh4RjNpR0N6ZjZuTUhadkk4ZG5iZ3k5THp4RGZhMk5LRkRB?oc=5",
+          "original_title": "운동 안해도 된다? 하루 2분만 `이것`하면 치매 위험 28% `뚝` [매일비타민]",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일신문",
+              "title": "운동 안해도 된다? 하루 2분만 `이것`하면 치매 위험 28% `뚝` [매일비타민]",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SanNPZmcwVm1CYjZ1eW9tYTVQNnFqYVhfMzZwY1lYNThLb0JPNVJfYTNLUmtEdmx1TUhmYnR4Vnh4RjNpR0N6ZjZuTUhadkk4ZG5iZ3k5THp4RGZhMk5LRkRB?oc=5",
+              "image": "https://www.imaeil.com/photos/2026/12/11/2026121112503138088_l.jpg",
+              "url": "https://www.imaeil.com/page/view/2026121112503694207"
+            }
+          ]
+        },
+        {
+          "headline": "청력 저하가 치매 위험 1위 요인",
+          "summary": "동아일보가 이어폰 사용 시 청력 저하가 치매 위험을 가장 크게 높인다고 보도했다.",
+          "source": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5",
+          "original_title": "치매 위험 요인 1위는 ‘청력 저하’…이어폰 즐겨 쓴다면 주의해야",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "치매 위험 요인 1위는 ‘청력 저하’…이어폰 즐겨 쓴다면 주의해야",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135188416.1.jpg",
+              "url": "https://www.donga.com/news/Society/article/all/20261212/135188415/1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "경찰, ‘3명 사상’ 약수역 운전자 구속영장 신청",
+          "summary": "",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Society/article/all/20261212/135188456/1",
+          "original_title": "경찰, ‘3명 사상’ 약수역 운전자 구속영장 신청",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "경찰, ‘3명 사상’ 약수역 운전자 구속영장 신청",
+              "link": "https://www.donga.com/news/Society/article/all/20261212/135188456/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135188457.1.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "약수역 사거리서 속도 높이며 인도 돌진, 보행자 2명 숨지게 한 60대 운전자···경찰, 구속영장 신청",
+              "link": "https://www.khan.co.kr/article/202612121802001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/12/rcv.YNA.20261211.PYH2026121117620001300_P1.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "'약수역사거리 2명 사망' 사고 낸 60대 남성에 구속영장",
+              "link": "https://www.yna.co.kr/view/AKR20261212042000004",
+              "image": "https://img0.yna.co.kr/photo/cms/2025/07/25/57/PCM20250725000057990_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "경찰, '3명 사상' 약수역 돌진사고 운전자 구속영장 신청",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NVGtTcm55MFcyMHRQenFiSjdPVjJMOXpYdGxVYzlQN292VFJkVThvRzA3XzFua2NSY2p3M00zRzBHSVN0d0YtVDN0WFdqNkItdDhsbWd1SzJReWdTcTN1NFFlMkh0UFZHZ1pRNVA1Qmlhc3pUOFhnRtIBeEFVX3lxTE1tMm43VkdSVFNvdXVsby1kNUYzTENOVm1EZlo3Ui1RZDF1UVlkaFYtZmR0dmpxSWJnMGVERUE4MHdvc2RsUkI1SGVFX2MzZzk2YWFVeGQ0WDRWcmtLQ0FkMzIxOHJCLWd3Q3pIUGhRLUpHVDNMLU5Hdg?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/12/ZThrK25u/tmddk307_20261212_174140_3b82aa8e.jpg",
+              "url": "https://imnews.imbc.com/news/2026/society/article/10000092_36918.html"
+            }
+          ]
+        },
+        {
+          "headline": "서영교 등 법사위 범여권 의원, 중국 출장 취소…조희대 탄핵심판 대비",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890022",
+          "original_title": "서영교 등 법사위 범여권 의원, 중국 출장 취소…조희대 탄핵심판 대비",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "서영교 등 법사위 범여권 의원, 중국 출장 취소…조희대 탄핵심판 대비",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890022",
+              "image": "https://img.sbs.co.kr/newimg/news/20261212/202249531_1280.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "법사위 범여권 의원, 다음 주 중국 출장 취소‥탄핵심판 대비",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TeFVpNEg1LW5CQWw2Y08tbTN5YnNkcHhZMFJtRERIU1Z4MmhBQ09kRm9GMXczdnl4QklacjhMTmU3RmJJR05qUkFmb2UwOFZoZmNhOVZxSXFPSGFDYjFBV0habnlJYXRyU0hPOTNNVFNqTHEwaE1pMlB30gF6QVVfeXFMTzVQMG1BRmEwalZCdDcwem42M1BLVjdCaUZzV3pubk0tbng1YlNrVEJIUzRDS01BaVA4WWhzUnYwOENpeERjXzVnTlZia0F1ZjBfTEVHWktpYnJ2ZkljV0RkUXAzSGdxdlZCUFNCRFlWckpsRnJGcHlLQ1E?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/12/dKZqrGjd/jm003l_20261212_183312_2c2b46a2.jpg",
+              "url": "https://imnews.imbc.com/news/2026/politics/article/10000093_36911.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "법사위 범여권 의원, 내주 중국가려다 취소…曺탄핵심판 대비",
+              "link": "https://www.yna.co.kr/view/AKR20261212042600001",
+              "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024860001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "'오랑우탄 인형 엄마' 꼭 안고…아기 원숭이 '펀치' 하늘나라로",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889922",
+          "original_title": "'오랑우탄 인형 엄마' 꼭 안고…아기 원숭이 '펀치' 하늘나라로",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'오랑우탄 인형 엄마' 꼭 안고…아기 원숭이 '펀치' 하늘나라로",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889922",
+              "image": "https://img.sbs.co.kr/newimg/news/20261212/202249511_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "'오랑우탄 인형 엄마' 의지하던 日아기원숭이 '펀치' 하늘나라로",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zRG5KaDdQcG45VDNTelNWWkdxQmxsQmc5Skh5cVRsMjBEcTFjWTBURmN5d2ZsNDdxdUpPNGJWendPNGQ3LTZrSk5aWWliNTM4OFRoZDB3QnUyWUXSAWBBVV95cUxOVjFZamRjQ0xaQ3pjb2t0QnJDNFBJQ3ZvNmdiUlRiUkczN2NRQ213MGhiZGVpUENmTldGVExzNFFwUjFkME9zNktNS09IWkhGRlowYTNkaVJDa1RnZHJ1NjE?oc=5",
+              "image": "https://img4.yna.co.kr/photo/etc/af/2026/12/11/PAF20261211231701009_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261212034300073"
+            }
+          ]
+        },
+        {
+          "headline": "일본, 내년부터 5년간 방위비 66.3조 엔…법인세 증세 검토",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889967",
+          "original_title": "일본, 내년부터 5년간 방위비 66.3조 엔…법인세 증세 검토",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "일본, 내년부터 5년간 방위비 66.3조 엔…법인세 증세 검토",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889967",
+              "image": "https://img.sbs.co.kr/newimg/news/20261203/202246644_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "日, 2027년부터 5년간 방위비 66.3조엔…법인세 증세 검토(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ec2VrRGJoRUxzcFVHdUl5QklDeGFxdkFSbm1XZHY2ZXg2RFU5YVNfWEJodDZPQ0I3MGx3M1EwV0VSOE9OLW1CUDF6a2g1dU9CZ1kyYWZQdV9oeWs?oc=5",
+              "image": "https://img0.yna.co.kr/photo/etc/af/2026/11/19/PAF20261119134701009_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261212027151073"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "오픈AI, GPT-6.3 아스트라 공개…설계부터 영상 분석까지",
+          "summary": "",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=681197",
+          "original_title": "오픈AI, GPT-6.3 아스트라 공개…설계부터 영상 분석까지",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "블로터",
+              "title": "오픈AI, GPT-6.3 아스트라 공개…설계부터 영상 분석까지",
+              "link": "https://www.bloter.net/news/articleView.html?idxno=681197",
+              "image": "https://cdn.bloter.net/news/thumbnail/202612/681197_296781_403_v150.jpg"
+            },
+            {
+              "name": "ZDNet Korea",
+              "title": "오픈AI, 'GPT-6.3 아스트라' 공개…코딩·전문 업무 평가서 1위",
+              "link": "https://zdnet.co.kr/view/?no=20261212095645",
+              "image": "https://image.zdnet.co.kr/2026/12/12/09c532e71821bd81c5ade960277d57aa.png"
+            },
+            {
+              "name": "전자신문",
+              "title": "오픈AI, 24시간 작업·영상 이해하는 'GPT-6.3 아스트라' 공개",
+              "link": "https://www.etnews.com/20261212000014"
+            },
+            {
+              "name": "이데일리",
+              "title": "오픈AI, 24시간 혼자 일하는 ‘GPT-6.3’ 출시…챗GPT 사용량 3배",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV3A5SWkwZjhncXQxMGt1bHp6cmpiRWYzeHB4dlRBLUlkN2xwZWl3VlRFYlFkang5bVpQcFdfSzdaZWJnbHdyTm9WN2dmNmkzMFFuWEI2dXBncDJKWkNIRkQ3Z3JtTnZhcVp4UWVQcmRJcmluR1ZTWjJKX0FaTTlRag?oc=5",
+              "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121200220.jpg",
+              "url": "https://www.edaily.co.kr/News/Read?newsId=01741686645677864&mediaCodeNo=257"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스: 둠스데이 사전 예매 100만장 돌파",
+          "summary": "영화 '어벤져스: 둠스데이'가 개봉 전 사전 예매 100만장을 넘어 올해 최고 기록을 세웠다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261212020400005",
+          "original_title": "'어벤져스: 둠스데이', 사전 예매 100만장 돌파…올해 최다",
+          "coverage": 24,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "'어벤져스: 둠스데이', 사전 예매 100만장 돌파…올해 최다",
+              "link": "https://www.yna.co.kr/view/AKR20261212020400005",
+              "image": "https://img6.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120820180001300_P4.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "‘어벤져스: 둠스데이’ 예매 100만장 돌파…올해 최고 기록",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zbGhaa3NoQ0xqN3h5blZYTk43T0QwQS1YT2VGQmtzSG9Gdjd1NFhpalgzR0JkMjZfeDNhc1plakE2WjBZLUUtVlBmczZacjluMEdacVhfbkZCZVQ5QkV5OUN1Ny0?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/720/imgdb/child/2026/1212/53_17970409155191_20261212500198.webp",
+              "url": "https://www.hani.co.kr/arti/culture/movie/1291704.html"
+            },
+            {
+              "name": "마이데일리",
+              "title": "아직 개봉 안한 `어벤져스: 둠스데이`, 사전 예매만 100만장 넘었다 [MD박스오피스]",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16VHFJY05zYlhwMGpNNjAtbFFROC01VElVbGZqVzF4bnQyeDdRbkNxT05KdXBCSGVhSHpEMmtmV0hhMTZTbF9lZGw5dkJtNVVBMWoxeERhaWZRN3lIcmVZRg?oc=5",
+              "image": "https://img.mydaily.co.kr/photos/2026/12/12/2026121216573380637_x.jpg",
+              "url": "https://mydaily.co.kr/page/view/2026121216521997681"
+            },
+            {
+              "name": "제민일보",
+              "title": "‘어벤져스: 둠스데이’ 개봉 전 예매 103만 장…‘듄: 파트 3’와 16일 격돌",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MS0pkTzdRMWlKenI4MWtMNHVETXhZYW9MelRNU2x2eWUydTVJU21OakVVQzlsX2t2NV83bl96U0M4RDg0YVNSa3I4VGFkeFVvVU1IMWNvS2RKaGZDY1VMby0tR3ptdw?oc=5",
+              "image": "https://cdn.jemin.com/news/thumbnail/202612/851395_439004_2558_v150.jpg",
+              "url": "http://www.jemin.com/news/articleView.html?idxno=851395"
+            },
+            {
+              "name": "지피코리아",
+              "title": "‘어벤져스: 둠스데이’ 사전 예매 103만 연말 극장가 흥행 돌풍",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14QUlJMkdhLTUyb1k0S1lHaTNmSDN3NE84RHRsQmRreDNNOC1Obml0a182MnlCVTVNSVV2U2JTRE5rc3BWQ29qNmJobk5UYTZNdHhHS2M5TG1tWktHMWlNUk5RNVZWVE1lM2YtQ3JB0gFuQVVfeXFMTXhBSUkyR2EtNTJvWTRLWUdpM2ZIM3c0TzhEdGxCZGt4M004LU5uaXRrXzYyeUJVNU1JVXZTYlNETmtzcFZDb2o2YmhuTlRhNk10eEdLYzlMbW1aS0cxaU1STlE1VlZUTWUzZi1DckE?oc=5",
+              "url": "https://www.gpkorea.com/news/articleViewAmp.html?idxno=149572"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "정관장, 소노 꺾고 3연승…단독 선두 질주",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890063",
+          "original_title": "정관장, 소노 꺾고 3연승…단독 선두 질주",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "정관장, 소노 꺾고 3연승…단독 선두 질주",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890063",
+              "image": "https://img.sbs.co.kr/newimg/news/20261212/202249537_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "프로농구 선두 정관장, 소노 꺾고 3연승…5명 두 자릿수 득점(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261212039251007",
+              "image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212039251007_01_i_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'한승희 19점' 정관장, 3연승·단독 선두 수성…2위 삼성 3연패 수렁(종합)",
+              "link": "https://www.newsis.com/view/NISX20261212_0003906431",
+              "image": "https://img1.newsis.com/2026/12/12/NISI20261212_0002317976_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "벨벳룩",
+    "tagline": "부드러운 광택이 겨울을 빛낸다",
+    "description": "벨벳 소재가 주는 부드럽고 반짝이는 광택이 겨울 패션을 돋보이게 한다. 12월 파티와 일상에서도 눈에 띄는 스타일이다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "다크 퍼플 벨벳 코트",
+        "color": "다크 퍼플",
+        "hex": "#4B0082"
+      },
+      {
+        "category": "top",
+        "name": "퍼플 벨벳 블라우스",
+        "color": "퍼플",
+        "hex": "#800080"
+      },
+      {
+        "category": "dress",
+        "name": "다크 퍼플 벨벳 드레스",
+        "color": "다크 퍼플",
+        "hex": "#4B0082"
+      },
+      {
+        "category": "shoes",
+        "name": "블랙 벨벳 부츠",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "bag",
+        "name": "다크 퍼플 벨벳 클러치",
+        "color": "다크 퍼플",
+        "hex": "#4B0082"
+      }
+    ],
+    "tips": [
+      "벨벳 드레스를 가죽 부츠와 매치하면 단정한 룩이 완성된다",
+      "벨벳 코트를 무채색 니트와 조합해 차분한 분위기를 연출한다",
+      "벨벳 블라우스를 검정 스커트와 매치하면 포멀한 분위기를 만든다"
+    ],
+    "weather_tip": "벨벳 코트에 가벼운 니트 레이어링으로 보온과 스타일을 동시에 챙길 수 있다",
+    "weather": {
+      "city": "서울",
+      "t_max": 5,
+      "t_min": -2,
+      "rain_pct": 0,
+      "sky": "구름 조금",
+      "display": "서울 -2~5°C · 구름 조금 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "12월의 드레스를 찾는다면, 이것부터 확인하세요",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/12/12%ec%9b%94%ec%9d%98-%eb%93%9c%eb%a0%88%ec%8a%a4%eb%a5%bc-%ec%b0%be%eb%8a%94%eb%8b%a4%eb%a9%b4-%ec%9d%b4%ea%b2%83%eb%b6%80%ed%84%b0-%ed%99%95%ec%9d%b8%ed%95%98%ec%84%b8%ec%9a%94/",
+        "note": "벨벳 소재의 부드럽고 반짝이는 드레스가 겨울 파티에 적합하며, 은은한 광택이 특징이다",
+        "url": "https://www.wkorea.com/2026/12/12/12%EC%9B%94%EC%9D%98-%EB%93%9C%EB%A0%88%EC%8A%A4%EB%A5%BC-%EC%B0%BE%EB%8A%94%EB%8B%A4%EB%A9%B4-%EC%9D%B4%EA%B2%83%EB%B6%80%ED%84%B0-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "세 사람이 길을 가면 그중에 반드시 나의 스승이 있다.",
+    "author": "공자",
+    "work": "논어"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 기회가 찾아온다"
+      },
+      {
+        "animal": "소",
+        "text": "지속적인 노력에 보상이 따른다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전이 승리로 이어질 기운"
+      },
+      {
+        "animal": "토끼",
+        "text": "행복한 순간이 연속된다"
+      },
+      {
+        "animal": "용",
+        "text": "창의력이 빛을 발할 시간"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 길을 열어준다"
+      },
+      {
+        "animal": "말",
+        "text": "자유로운 발걸음이 인사한다"
+      },
+      {
+        "animal": "양",
+        "text": "따뜻한 관계가 깊어진다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머가 분위기를 밝힌다"
+      },
+      {
+        "animal": "닭",
+        "text": "새벽의 시작이 활력을 준다"
+      },
+      {
+        "animal": "개",
+        "text": "충성심이 보상을 가져온다"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 풍성해질 준비가 됐다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
