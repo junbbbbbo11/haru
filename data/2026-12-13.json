@@ -1,0 +1,724 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-13",
+  "weekday": "일요일",
+  "vol": 61,
+  "generated_at": "2026-12-13T17:26:51+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36,
+      "direction": "down",
+      "display": "5,064.32",
+      "change_display": "▼ 5.36%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1323.7,
+      "change": -2.2,
+      "change_pct": -0.17,
+      "direction": "down",
+      "display": "1,323.7원",
+      "change_display": "▼ 0.17%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 65442000.0,
+      "change": 1053000.0,
+      "change_pct": 1.64,
+      "direction": "up",
+      "display": "6,544만원",
+      "change_display": "▲ 1.64%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 6,
+    "t_min": 0,
+    "rain_pct": 51,
+    "sky": "이슬비",
+    "display": "서울 0~6°C · 이슬비 · 강수 51%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "아파트사건",
+      "headline": "광주 아파트서 흉기 난동, 여성 2명 사망",
+      "summary": "전남광주 아파트에서 흉기 난동이 발생해 여성 2명이 사망했다.",
+      "source": "광주드림",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2RFJCeW5UVmlsU2FWNTRNQk1YUFVLUUxRdEhIeW1yQ0RCTVQwQmUyQTBoeU5iOEtfOXVkVHBkaG9RSHl2S0dzazNNUDdpeEdQV3BzVUtzenFSQm9LZmR0VU90RE0xcU1OWlE?oc=5",
+      "original_title": "전남광주 아파트서 흉기 난동…여성 2명 사망",
+      "sources": [
+        {
+          "name": "광주드림",
+          "title": "전남광주 아파트서 흉기 난동…여성 2명 사망",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2RFJCeW5UVmlsU2FWNTRNQk1YUFVLUUxRdEhIeW1yQ0RCTVQwQmUyQTBoeU5iOEtfOXVkVHBkaG9RSHl2S0dzazNNUDdpeEdQV3BzVUtzenFSQm9LZmR0VU90RE0xcU1OWlE?oc=5",
+          "image": "https://cdn.gjdream.com/news/photo/202612/675103_292739_1045.jpg",
+          "url": "https://www.gjdream.com/news/articleView.html?idxno=675103"
+        }
+      ]
+    },
+    {
+      "kicker": "유가",
+      "headline": "네타냐후 퇴진에 국제유가 4개월만 최저",
+      "summary": "네타냐후 정권이 퇴진하면서 국제유가가 4개월 만에 최저 수준에 이르렀다.",
+      "source": "동아일보",
+      "link": "https://www.donga.com/news/Economy/article/all/20261213/135189994/1",
+      "original_title": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감",
+      "sources": [
+        {
+          "name": "동아일보",
+          "title": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감",
+          "link": "https://www.donga.com/news/Economy/article/all/20261213/135189994/1",
+          "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135190822.1.jpg"
+        },
+        {
+          "name": "한겨레",
+          "title": "국제유가 4개월 만에 최저…주식시장 반전 트리거 될까",
+          "link": "https://www.hani.co.kr/arti/economy/finance/1291776.html",
+          "image": "https://flexible.img.hani.co.kr/flexible/normal/800/534/imgdb/original/2026/1213/20261213501326.webp"
+        }
+      ]
+    },
+    {
+      "kicker": "올림피아드",
+      "headline": "한국 13세 과학올림피아드 세계 1위",
+      "summary": "13세 한국 소년이 과학올림피아드에서 세계 1위를 차지했다.",
+      "source": "한겨레",
+      "link": "https://www.hani.co.kr/arti/society/schooling/1291775.html",
+      "original_title": "‘최연소’ 한국 13살 과학올림피아드 세계 1위…“AI에 답 안 물어, 그 대신”",
+      "sources": [
+        {
+          "name": "한겨레",
+          "title": "‘최연소’ 한국 13살 과학올림피아드 세계 1위…“AI에 답 안 물어, 그 대신”",
+          "link": "https://www.hani.co.kr/arti/society/schooling/1291775.html",
+          "image": "https://flexible.img.hani.co.kr/flexible/normal/550/505/imgdb/child/2026/1213/17971473215299_20261213501318.webp"
+        },
+        {
+          "name": "천지일보",
+          "title": "올림피아드 ‘세계 1위’ 오른 13세 김주하… “AI보단 스스로 생각”",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3457080",
+          "image": "https://cdn.newscj.com/news/thumbnail/202612/3457080_3587716_5010_v150.jpg"
+        },
+        {
+          "name": "경기일보",
+          "title": "‘과학올림피아드 세계 1위’ 13세 한국 소년, AI에 정답 대신 ‘이것’ 물었다",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnZnNNYkV0NGp2QWJ3Q09QanNCSnB5OHJqbWJUU0lGOGp1QTZBRmpTVDlEODhtMEJmMlJVWWRUZDlkdzd2ajlMeEZ6V1dmSmZqNmRvU1pZNERwWm8?oc=5",
+          "image": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/13/.cache/512/20261213580338.jpg",
+          "url": "https://www.kyeonggi.com/article/20261213580337"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "이원주, 구글 본사 데이터 사이언티스트로 입사",
+          "summary": "이재용 삼성전자 회장의 장녀 이원주(22)가 미국 캘리포니아 주 마운틴뷰 구글 본사에 데이터 사이언티스트로 근무를 시작했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261213/135190154/1",
+          "original_title": "이재용 장녀 이원주, 구글 입사…데이터 사이언티스트로 근무",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "이재용 장녀 이원주, 구글 입사…데이터 사이언티스트로 근무",
+              "link": "https://www.donga.com/news/Economy/article/all/20261213/135190154/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135190133.1.jpg"
+            },
+            {
+              "name": "연합인포맥스",
+              "title": "이재용 장녀 이원주, 美 구글 본사 입사…데이터 사이언티스트로 근무",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01S0QzTWVjUzQtQllCRUl3TVdLc2ZsRHN6RDZwNThVT0VxM3laVUNySlBEdFowZmJBS1pjYllBWjlzaFJldk16MjhMWlJrclE2Z1JZSmtqMHNWLW5PaERGTHBRSUNWVGluV3lrWkFFMF8?oc=5",
+              "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4449317_363195_112_v150.jpg",
+              "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449317"
+            }
+          ]
+        },
+        {
+          "headline": "택배 재배송비 사칭 스미싱, 270만원 피해",
+          "summary": "택배 재배송비 4천원을 사칭해 270만원을 결제하도록 유도한 스미싱이 금감원에 의해 소비자경보로 전달되었다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261212039900002",
+          "original_title": "택배비 4천원 내려다 270만원 결제…금감원 스미싱 주의보",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "택배비 4천원 내려다 270만원 결제…금감원 스미싱 주의보",
+              "link": "https://www.yna.co.kr/view/AKR20261212039900002",
+              "image": "https://img4.yna.co.kr/photo/cms/2026/09/09/17/PCM20260909000017990_P4.jpg"
+            },
+            {
+              "name": "조선일보",
+              "title": "택배 배송비 4000원 냈는데 270만원 결제…금감원, 택배·범칙금 사칭 스미싱에 소비자경보",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSFpqalB2Z3d0VHlIRlp0MXBoSkFzVnRudk5Fa0dwWG9kRTZCRnV3Q0o2UDBNU1B3TDY4UTVYRnRzVWtzMEgyUTJ4SFZmMnNFQWJZWnc1Z2NqbGE3YVVKRXJLMUdxN01kUTRXNHgtSU1vV3E2QXlYZFViTERhb2txS0h6VVR3WXZldlVHcnhR?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/NG4UOTGAZBDVLFTORYEQR35X3M.png?auth=385a13126bd600dde20d464ecb9e58a9b2ea4121551942c200a69c36a6b93c55&width=480&height=252&smart=true",
+              "url": "https://www.chosun.com/economy/economy_general/2026/12/13/GR73NZFNQJA37L5SW6QU7K5GGA/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "신세계百, 크리스마스 선물 수요 공략",
+          "summary": "신세계百이 크리스마스 선물 시장을 공략하며 취향별 추천과 이색 팝업을 개최했다.",
+          "source": "서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MbnRCSGtENDB0cElZU3ZnemdKYjFTNnZvZVFjYllfc2hkWlNha2N2VzFRMXZfd1p0WXU3cmZFQVRocm9uUGs0VFRtVEpnWDMyZmfSAVNBVV95cUxNZkNHb1E4UG14ZE5ic1VSYkoyZGxtVWhQb2t1SlVwbVJLSVNHX3BlWHhqY0dZY2pqc0Zadk9BazFGN2s4ZURZcjA3S0hCeHBFQWVsbw?oc=5",
+          "original_title": "신세계百, 크리스마스 행사 개최…연말 선물 시장 공략",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "서울경제",
+              "title": "신세계百, 크리스마스 행사 개최…연말 선물 시장 공략",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MbnRCSGtENDB0cElZU3ZnemdKYjFTNnZvZVFjYllfc2hkWlNha2N2VzFRMXZfd1p0WXU3cmZFQVRocm9uUGs0VFRtVEpnWDMyZmfSAVNBVV95cUxNZkNHb1E4UG14ZE5ic1VSYkoyZGxtVWhQb2t1SlVwbVJLSVNHX3BlWHhqY0dZY2pqc0Zadk9BazFGN2s4ZURZcjA3S0hCeHBFQWVsbw?oc=5",
+              "image": "https://wimg.sedaily.com/news/cms/2026/12/13/news-p.v1.20261213.2e2254f8be074d48a1ddfd39bd77e367_P1.jpg",
+              "url": "https://www.sedaily.com/article/20125964"
+            },
+            {
+              "name": "팝콘뉴스",
+              "title": "신세계百, 크리스마스 선물 수요 공략...취향별 추천부터 이색 팝업까지",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFa1Zmc096TDdWRDBHdHBuclhZVmpzWllFRzdfTjYwMVNWZjFQT2RwenlwdGVrSnFiNE8yRWhla1NpNGZCcnlQVzk1d0EwU0NFYmtVNk9DY3lpMjVCU0JkSE5WVGtoMFlLQml5NVRYRHdaUdIBckFVX3lxTFBFa1Zmc096TDdWRDBHdHBuclhZVmpzWllFRzdfTjYwMVNWZjFQT2RwenlwdGVrSnFiNE8yRWhla1NpNGZCcnlQVzk1d0EwU0NFYmtVNk9DY3lpMjVCU0JkSE5WVGtoMFlLQml5NVRYRHdaUQ?oc=5",
+              "url": "http://www.popcornnews.net/news/articleViewAmp.html?idxno=143842"
+            },
+            {
+              "name": "뉴시스",
+              "title": "신세계百, 명품부터 완구까지 크리스마스 선물 수요 정조준",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DMDY2N0ZxaVAzaTJFWDNDb2YwUFVva011WE4tR0lwTU9RTU9BdGd0ZUhabjBXMGFjQmt3bUdVZjQyNjFLYnd0b09DZzNFR1ZjYzNuV0tlMEpTZ2M4TDRvZNIBeEFVX3lxTE1RZ1ZhRVYzRGZCZU5fbkdCNTNpUFNqN1loZl9kTlU0cF9xbkZYZW1hRXVCQ2loWXdrZnl2Ul9UWXhWR1pOSFIzN0lVM2trNjBmN2dMTDZKYXZmd3pGR1FPdXRqeWpNT2hZNGxnM3VvU0ZHNEdtbVR5cw?oc=5",
+              "image": "https://img1.newsis.com/2026/12/11/NISI20261211_0002317586_web.jpg",
+              "url": "https://www.newsis.com/view/NISX20261211_0003905952"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "현대홈쇼핑, 태국서 K뷰티 59억원 수출 상담",
+          "summary": "현대홈쇼핑이 태국에서 K뷰티 페스타를 개최해 59억원 규모의 수출 상담을 진행했다. 이는 K뷰티 시장 확대를 가속화하는 조치다.",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxTk1rMG83Y2UtMVZKbS1CY2dmN3k3QmJPbFkzaXViOWc3ZTZtMWRWQWd0S0FNYS03RFNiUF9BX3AyZnpqenR1RDRUZw?oc=5",
+          "original_title": "현대홈쇼핑, 몽골 이어 태국서 K뷰티 행사…59억원 수출 상담",
+          "coverage": 26,
+          "sources": [
+            {
+              "name": "아이뉴스24",
+              "title": "현대홈쇼핑, 몽골 이어 태국서 K뷰티 행사…59억원 수출 상담",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxTk1rMG83Y2UtMVZKbS1CY2dmN3k3QmJPbFkzaXViOWc3ZTZtMWRWQWd0S0FNYS03RFNiUF9BX3AyZnpqenR1RDRUZw?oc=5",
+              "image": "https://image.inews24.com/v1/78d2b36f0b4e66.jpg",
+              "url": "http://www.inews24.com/view/2036783"
+            },
+            {
+              "name": "브레이크뉴스",
+              "title": "현대홈쇼핑, 태국서 연 'K뷰티 페스타' 성료..442만달러 수출 상담",
+              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBFY1djWlpVWXJ4ZFRubVVpZk5lR2tEVWMtTk5MWVJZOEpQbkNoeHFGc3ZaMmZPTm1SMkRBRVRrQnRKQQ?oc=5",
+              "image": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/2026121302201935.jpg",
+              "url": "http://breaknews.com/1259485"
+            },
+            {
+              "name": "더팩트",
+              "title": "현대홈쇼핑, 태국서 K뷰티 행사…442만달러 수출 상담",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aRlpDTnB4dkM5a0RCOXREalZNTlJrWmtPcnZkOVVfZDlMX3NjRXZLNGhvMUlUMGhGdDQ1Wm1ialRJbDR4Z3Vqa29iUEpQWE42N3BnaWl0MVB3QdIBVEFVX3lxTE5teTF6RlYxWTVabU43V0ZKSWZZaWYzeVc4SXFoTndia0VTeEJvaXFoX2JpbkxWTEJvWEhnc1hUNW5raEF1UldKU2lJTFl5bW0tYVhZMw?oc=5",
+              "image": "https://img.tf.co.kr/article/home/2026/12/13/202650341797143689.jpg",
+              "url": "https://news.tf.co.kr/read/economy/2400424.htm"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "현대홈쇼핑, 태국 방콕서 K뷰티 행사 개최",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhVTJ0bzE3aXFEdjliT09RSWJIN0lPYlFvLWJDY3V6dk5VMHE2SnNPWEQyWDAyOUlsSVllQWxoLUs0VkY2V0R2SG14cUtlTWl0UVJLa1NkZnp0MXMx?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/13/2612131539080560_t1.jpg",
+              "url": "https://www.newspim.com/news/view/20261213000089"
+            },
+            {
+              "name": "신아일보",
+              "title": "현대홈쇼핑, 태국 K뷰티 행사 성료…59억 수출 상담 성과",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xNENwTVVsVmUwazN1a3B6RXRQbGEwMXRYWEYxR2dvQ2xSY3A1UlgtMXEzbGtqNzBVQ0VJSHh5X3RhOFYwZ004N0Rlc0xKY3JKbHg3bDVxTU9hRkdnbHhiUnNwMGNYVVMtTHVmd1JVZVk?oc=5",
+              "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5094530_2091634_2921.jpg",
+              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094530"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "그랜드 조선 제주, 예비 부모·신생아 패키지 출시",
+          "summary": "그랜드 조선 제주는 예비 부모와 신생아 가족을 위한 객실 패키지를 출시했다.",
+          "source": "뉴스탭",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PWXA3S0V0NDIwRFFlODVDT1llLXBxZTY4b2xxUmZ1Q2ZkWTJ2eVp6LVE2RlExZWU5Z2xTY0RsZ2Y1UTBCSVRaenFiRjlydVNuUS01cFZ2ZzU5S3NyWUl4VkpQaW5JV0pMV1BVYw?oc=5",
+          "original_title": "그랜드 조선 제주, 유팡과 손잡고 예비 부모·신생아 가족 위한 객실 패키지 출시",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴스탭",
+              "title": "그랜드 조선 제주, 유팡과 손잡고 예비 부모·신생아 가족 위한 객실 패키지 출시",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PWXA3S0V0NDIwRFFlODVDT1llLXBxZTY4b2xxUmZ1Q2ZkWTJ2eVp6LVE2RlExZWU5Z2xTY0RsZ2Y1UTBCSVRaenFiRjlydVNuUS01cFZ2ZzU5S3NyWUl4VkpQaW5JV0pMV1BVYw?oc=5",
+              "image": "https://cdn.newstap.co.kr/news/photo/202612/339858_451779_3353.jpg",
+              "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339858"
+            },
+            {
+              "name": "머니투데이",
+              "title": "그랜드 조선 제주, 예비 부모·신생아 가족 위한 객실 패키지 출시",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxQmdNWVlDOGlkV0ZkdXJiaV9fcFg0VGFJUjluU2NiV0RlMVBQcTBFSGtwTmhYdm1iMDlqZGhYTzNTLTBsWUh4MGpvTkstX2p0a2Z4eHdMa3Q5N2NybXlfLXo2UkxyMnZlYnRr0gFwQVVfeXFMT2ZHdWhJMi12a25wTG1obm12RDVKYnh4Z2tkNHZWenN5SURpQVZnQTVWblY0N3EwX0JBbTA0Y0xuS01JeS1KWFlnUm56b2lsRUJUZ3g0Q21KNWlWc29CSUlUdVVEVEk3WldzcDFJOGxTdw?oc=5",
+              "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121310524437597_1.jpg",
+              "url": "https://www.mt.co.kr/culture/2026/12/13/2026121310524437597"
+            },
+            {
+              "name": "뉴스1",
+              "title": "그랜드 조선 제주, 예비 부모·신생아 가족 위한 패키지 출시",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpbWIxU1pMMlIwMW52dVhjd3RsbG5pOTJGelZMVG9uanlUR21TcHdjUXNrZUNERXgwZTZMTGZvLU5jQ2NqejJCWnJPQTVITG81M2hjVmJwY1NCWnZSdDhJ?oc=5",
+              "url": "https://www.news1.kr/industry/distribution/6384974"
+            },
+            {
+              "name": "ER 이코노믹리뷰",
+              "title": "조선호텔, 제주서 예비 부모·신생아 동반 가족 ‘웰니스 패키지’ 운영",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zTVIzNjd6NWlvY2UzNVk0SFVCTFFFUFQxeWZ5a3pZRXhYeklLVmN5VjBKWUJMc0tEdWVHb1VQOFdWOVZBRnVCWk1CYTRtWjU2cDJ5TzNDaFl0SXZKVGtDVUxEaUVpQkp2d3BvRg?oc=5",
+              "image": "https://cdn.econovill.com/news/thumbnail/202612/760607_739515_3251_v150.jpg",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=760607"
+            },
+            {
+              "name": "전자신문",
+              "title": "그랜드 조선 제주, 예비·초보 부모 겨냥 '유팡' 협업 객실 패키지 출시",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uZWtWMkN3R2VvN2tfbnM3VXl3ZkhHcWd1OTB4elJ4clJGSTBPQ0FkWjlBTFJzNV9TTGJlZ3Y5WldUZXhaMnIwaHNCZm8zUQ?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/13/news-p.v1.20261213.798a5abf2ddf46a2971cbc393f95aad6_P1.jpeg",
+              "url": "https://www.etnews.com/20261213000011"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "조희대 대법원장 탄핵 소추안 통과",
+          "summary": "국회에서 조희대 대법원장 탄핵소추안이 가결돼 대학가와 전국 대학가에서 시국선언과 거리집회가 이어지고 있다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612131541001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "“조희대 탄핵 규탄” 대학 시국선언 지도까지 등장···일부 학교는 거리 집회 나선다",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "“조희대 탄핵 규탄” 대학 시국선언 지도까지 등장···일부 학교는 거리 집회 나선다",
+              "link": "https://www.khan.co.kr/article/202612131541001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/13/news-p.v1.20261213.2b628d880833461f9f7448fae898c794_P1.jpeg"
+            },
+            {
+              "name": "한겨레",
+              "title": "조희대 탄핵에 ‘대학 시국선언 지도’ 등장…사흘새 87곳서 선언문",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ITjdONDBxbjhPRWtESXVpNFNpWHBIOGVacTFyTURnVE5xaTluYXRGcEM0eDVVSzJkN2wzRHFSZUV1Z01LcmZnUFEzV2dpdDREdE82aXZmcGNOdk05dVI5NE5aOExTaFNST1Jvbk11Vk1fZw?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/800/588/imgdb/original/2026/1213/20261213500703.webp",
+              "url": "https://www.hani.co.kr/arti/society/society_general/1291747.html"
+            }
+          ]
+        },
+        {
+          "headline": "서울 약수역 사고 2명 사망 60대 운전자 구속",
+          "summary": "60대 남성 운전자가 약수역사거리에서 급가속 사고를 일으켜 보행자 3명을 치었고 2명이 사망해 구속 전 피의자 심문에 출석하고 있다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612131637001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "[속보]보행자 2명 사망 약수역사거리 사고 운전자 구속···“도주 우려”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "[속보]보행자 2명 사망 약수역사거리 사고 운전자 구속···“도주 우려”",
+              "link": "https://www.khan.co.kr/article/202612131637001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/13/rcv.YNA.20261213.PYH2026121305050001300_P1.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "'3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261213031951004",
+              "image": "https://img1.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121305100001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "[영상] 세르비아 폭발물공장 연쇄 폭발…11명 사망·1천700여명 부상",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261213035400704",
+          "original_title": "[영상] 세르비아 폭발물공장 연쇄 폭발…11명 사망·1천700여명 부상",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "[영상] 세르비아 폭발물공장 연쇄 폭발…11명 사망·1천700여명 부상",
+              "link": "https://www.yna.co.kr/view/AKR20261213035400704",
+              "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213035400704_01_i_P4.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "세르비아 폭발 11명 사망, 1772명 부상…사보타주 가능성 포함해 조사",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yZU1tSDQ3WjhySjhpOUtjQm01cjZmS3Vwd1dfZS1wQWp1dGNBSGYyR0V3NklrMVZMdjExN3Z0dk9vdm43MlpyeFJMblZ2MFJsUHZ2QzlEdmd3dw?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/13/news-p.v1.20261213.9f68dfa375f24957a8f8a449db73f71f_P1.jpg",
+              "url": "https://www.khan.co.kr/article/202612131430001"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "세르비아 공장 폭발 11명 사망·1600명 부상…\"사보타주도 의심\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890121",
+              "image": "https://img.sbs.co.kr/newimg/news/20261213/202249576_1280.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "세르비아 폭약 공장 폭발 1300여명 부상…소방관 등 최소 7명 사망",
+              "link": "https://www.donga.com/news/Inter/article/all/20261212/135188548/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135188549.1.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261213021951009",
+          "original_title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261213021951009",
+              "image": "https://img5.yna.co.kr/photo/reuters/2026/12/12/PRU20261212029101009_P4.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "‘트럼프 골프장’서 G20 정상회의 개막…의제·참석자도 트럼프 ‘입맛대로’",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92MHd3b2RhUlZyaktrUEYta0xCZmFDRlBPblNIV2lfMHVsRVNxNTdYWWhVeDFTczRWWktFcjUwUkZHNGN5SWFZYWpHNTBwd0hNTEdtRElaeGZaU3dhcGRHcXpCcTRWRFZfVDB6ZHVnWQ?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/750/500/imgdb/original/2026/1213/20261213501122.webp",
+              "url": "https://www.hani.co.kr/arti/international/america/1291767.html"
+            },
+            {
+              "name": "뉴시스",
+              "title": "[속보] 시진핑, G20 정상회의 참석 위해 미국으로 출발",
+              "link": "https://www.newsis.com/view/NISX20261213_0003906744",
+              "image": "https://img1.newsis.com/2026/12/12/NISI20261212_0002317962_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "모두의 AI 15일 출시",
+          "summary": "전 국민이 이용할 전자 인공지능 서비스 ‘모두의 AI’가 15일 출시된다.",
+          "source": "ZDNet Korea",
+          "link": "https://zdnet.co.kr/view/?no=20261213154751",
+          "original_title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
+          "coverage": 17,
+          "sources": [
+            {
+              "name": "ZDNet Korea",
+              "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
+              "link": "https://zdnet.co.kr/view/?no=20261213154751",
+              "image": "https://image.zdnet.co.kr/2026/12/11/c9eba5f4e4cedb1b06b74af57b197e1d.jpg"
+            },
+            {
+              "name": "지디넷코리아",
+              "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Gak5rREk5d0tPMm1sMDlBbzROVFZUZVRGdDh0b3FEbTFObERLS0ZnZUNSU3k5TEw4RVZIaUpfSmlzWjE3M0dBU01jVmtJWHJBSDRObjBB?oc=5",
+              "image": "https://image.zdnet.co.kr/2026/12/11/c9eba5f4e4cedb1b06b74af57b197e1d.jpg",
+              "url": "https://zdnet.co.kr/view/?no=20261213154751"
+            },
+            {
+              "name": "월요신문",
+              "title": "전 국민 무료 '모두의 AI' 15일 출시…李 대통령 \"우리 모두의 아이, 함께 잘 키워가자\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyQlI3ektuRk5tNEtncmJBVTJtVG9sSm92VnplX1RBcklHWUNfSWFLYWl6dHRYd3JnMEYwUjRPNklCeFZ3elRmN0J6VEtqOHRTNEhROEIxUzRwQ3JsX0lRZmEzb2had3RZb0E?oc=5",
+              "image": "https://cdn.wolyo.co.kr/news/photo/202612/322046_232072_3041.jpg",
+              "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322046"
+            },
+            {
+              "name": "KBC광주방송",
+              "title": "이 대통령, '모두의 AI’출시..\"우리 모두의 아이, 함께 키워가자”",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ET3FOWFNkeEUyeXJQZEdEVlZkT1hCU0RCSElaS0tHaU9GWkVacnV4NjlRYVN4ZEpkSUdBV1RYdU9yT0tTdjZPRmtwOVFUQWFSUnhtMVpPS0dNV2Y5TTkyUw?oc=5",
+              "image": "https://www.ikbc.co.kr/data/kbc/image/2026/12/12/kbc202612120061.jpg",
+              "url": "https://www.ikbc.co.kr/article/view/kbc202612120048"
+            },
+            {
+              "name": "경향신문",
+              "title": "이 대통령 “‘모두의 AI’는 우리 모두의 아이, 함께 잘 키워가자”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0NocDR3UFVZbGh6WFhRY00yWmo4SzhOZExDOU5VSlM5clNrRmkzc3JNdkgtT2lEbFFiSlFZSThMZFFLN3UzQWk5dDcwUWhwNUxHTjlnalgyQQ?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/12/news-p.v1.20261208.7c2e5ef2668b410fabda557be1f8cdc7_P1.jpg",
+              "url": "https://www.khan.co.kr/article/202612122101001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스:둠스데이 사전 예매량 113만 장 돌파",
+          "summary": "영화 ‘어벤져스:둠스데이’가 사전 예매 113만 장을 돌파해 한국 상업영화 톱3에 진입했다.",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yY0lRMFdFUGJ2MGxTWlo3SGhvRy1lSEdXeGVKcHNpNksxNkdub3JUNDVqZFI2SnVCU1NfTlIySUZXUkZubi1pWnNCSk5uME14RkMwMS1aWFVyQdIBWEFVX3lxTE9OanJFQ0RZVFBmRmI2TGlLMDlTMW1SaEdyRXlTdGRnSjRtU3FHZGlqb19fb1hPSXJ4aXREWDZhdkwtVTd1ekVFbmkxS2dMaVFwdFA0N0VDbGg?oc=5",
+          "original_title": "어벤져스:둠스데이 中극장가 구세주...사전예매 400억 돌파",
+          "coverage": 13,
+          "sources": [
+            {
+              "name": "아주경제",
+              "title": "어벤져스:둠스데이 中극장가 구세주...사전예매 400억 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yY0lRMFdFUGJ2MGxTWlo3SGhvRy1lSEdXeGVKcHNpNksxNkdub3JUNDVqZFI2SnVCU1NfTlIySUZXUkZubi1pWnNCSk5uME14RkMwMS1aWFVyQdIBWEFVX3lxTE9OanJFQ0RZVFBmRmI2TGlLMDlTMW1SaEdyRXlTdGRnSjRtU3FHZGlqb19fb1hPSXJ4aXREWDZhdkwtVTd1ekVFbmkxS2dMaVFwdFA0N0VDbGg?oc=5",
+              "image": "https://image.ajunews.com/content/image/2026/12/13/20261213165548737065.jpg",
+              "url": "https://www.ajunews.com/view/20261213164812316"
+            },
+            {
+              "name": "bnt뉴스",
+              "title": "'어벤져스 둠스데이' 사전 예매량 113만 장 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zcGdUNHBoa21RZzJ4c2xFM1FNbHU2REZRbFZTY1dDd1FWZW1yS1NKNG4zRFVKdnE5blZveXdtcHo4VE95M3FDUkgxRnRVTk1kdHUyZG9Cb2xjTk1rZ1NrU05ZNnY?oc=5",
+              "url": "https://www.bntnews.co.kr/article/view/bnt202612130057"
+            },
+            {
+              "name": "한국연예스포츠신문",
+              "title": "'어벤져스: 둠스데이', 예매량 113만장 돌파…역대 흥행 기대작 3위",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1bUZLTF9zNjRPWkpaZkhjZmpXZFRnOWx0a2ctaU05c1VQOTlWT2VKZ3c3TUVCTm55Uy1aRWdHY0R6Vk0xUm9hRVE1VGItZ3d2WkhzQnZPNDI0NE1YNWZpUnowVU1ON1NnNlE?oc=5",
+              "image": "https://cdn.koreaes.com/news/photo/202612/mn_407675_20261213145952_1.jpg",
+              "url": "https://www.koreaes.com/news/articleView.html?idxno=407675"
+            },
+            {
+              "name": "국제뉴스",
+              "title": "'어벤져스: 둠스데이' 예매 113만장…역대 사전 예매량 TOP3",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBROUIwZ2JIbG0tN2hrRWxXS2ZxYUJrN051X1otV3VnaUhPd0ZBTWpkZDhrYjFQalNKdEY4NWw4OS1RMlpoOUZKYWlyMTdPZk00OTVIWUVtdmUtYzA5RkZkNVFyakt2aW02Vm5OZlRn?oc=5",
+              "image": "https://cdn.gukjenews.com/news/photo/202612/3780459_3967387_3623.jpg",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780459"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "호날두, 1천골 목표 11골 차",
+          "summary": "크리스티아누 호날두가 개인 통산 1천골을 목표로 11골 차에 다가섰다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890611",
+          "original_title": "'1골 1도움' 호날두, 개인 통산 989호골…1천골까지 11골 남았다",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'1골 1도움' 호날두, 개인 통산 989호골…1천골까지 11골 남았다",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890611",
+              "image": "https://img.sbs.co.kr/newimg/news/20261213/202249633_1280.jpg"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "‘1골 1도움 맹활약’ 호날두, 통산 989호 골…1,000골까지 -11",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04VlBnZlQ5cWRMQ0hDM3FtQ094UDJzWTZVekFPaUptYWNDMkZZZHdGUkNocmEtZTlsdXZyRzMwUFc2XzJZUGUwVXNKSmdzaEVWVE9tRGJpOS12Nkk?oc=5",
+              "image": "https://news.kbs.co.kr/data/news/2026/12/13/20261213_GkO7iu.png",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8737340"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'메시 라이벌' 호날두, 통산 989호골 작렬…1000골까지 '-11'",
+              "link": "https://www.newsis.com/view/NISX20261213_0003906728",
+              "image": "https://img1.newsis.com/2026/11/30/NISI20261130_0001787791_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "'1골 1도움' 호날두, 개인 통산 989호골…1천골까지 11골 남았다",
+              "link": "https://www.yna.co.kr/view/AKR20261213022600007",
+              "image": "https://img6.yna.co.kr/photo/etc/af/2026/12/13/PAF20261213069401009_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "김도영, 6년차 최고 연봉 8억",
+          "summary": "KIA 타이거즈 내야수 김도영이 8억원 연봉에 6년차 최고 연봉 계약을 체결했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890609",
+          "original_title": "KIA 김도영, 연봉 8억 원 계약…이정후 넘어 6년 차 최고액",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "KIA 김도영, 연봉 8억 원 계약…이정후 넘어 6년 차 최고액",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890609",
+              "image": "https://img.sbs.co.kr/newimg/news/20261213/202249632_1280.jpg"
+            },
+            {
+              "name": "경기일보",
+              "title": "‘8억원짜리 6년 차’…KIA 김도영, 이정후 넘어 KBO 6년 차 역대 최고액 기록",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCVTl0MVdLbjBNZE9CNDBBRVRhSzRGa0pCUHY3TGhpMmFPTms2Y1lOQnRRQ3lHSFJYbEUyRFZad1pRMmJMYkpmQzlTbnhXYVVGNHZMNDlBRHlIZ1k?oc=5",
+              "image": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/13/.cache/512/20261213580200.jpg",
+              "url": "https://www.kyeonggi.com/article/20261213580199"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "KIA 김도영, 연봉 8억원 계약…이정후 넘어 6년 차 최고액",
+              "link": "https://www.yna.co.kr/view/AKR20261213032900007",
+              "image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213032900007_01_i_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "KIA 김도영, 연봉 8억원에 도장…이정후 넘어 6년 차 최고액",
+              "link": "https://www.newsis.com/view/NISX20261213_0003906794",
+              "image": "https://img1.newsis.com/2026/12/13/NISI20261213_0002318247_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "카멜 코트",
+    "tagline": "겨울 룩의 정석",
+    "description": "카멜 코트는 따뜻함과 세련됨을 동시에 제공하는 겨울 아우터이다. 색상과 소재가 자연스럽게 어우러져 다양한 룩에 활용된다. 최근에도 꾸준히 인기를 얻고 있다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "카멜 코트",
+        "color": "카멜",
+        "hex": "#C19A6B"
+      },
+      {
+        "category": "top",
+        "name": "카키 니트",
+        "color": "카키",
+        "hex": "#C3B091"
+      },
+      {
+        "category": "bottom",
+        "name": "카키 치노 팬츠",
+        "color": "카키",
+        "hex": "#C3B091"
+      },
+      {
+        "category": "shoes",
+        "name": "카키 레더 부츠",
+        "color": "카키",
+        "hex": "#C3B091"
+      },
+      {
+        "category": "bag",
+        "name": "카키 토트백",
+        "color": "카키",
+        "hex": "#C3B091"
+      }
+    ],
+    "tips": [
+      "카멜 코트에 무거운 스웨터와 연한 바지를 매치해 겨울 무게감 조절한다",
+      "카멜 색을 포인트로 사용해 심플한 블랙 티와 매치하면 세련된다",
+      "카멜 코트를 레이어링해 베이지 셔츠와 레더 부츠로 격차를 줄인다"
+    ],
+    "weather_tip": "이슬비와 0~6°C의 오늘, 방수 기능이 있는 카키 부츠와 카멜 코트로 젖은 길에서도 따뜻함을 유지한다",
+    "weather": {
+      "city": "서울",
+      "t_max": 6,
+      "t_min": 0,
+      "rain_pct": 51,
+      "sky": "이슬비",
+      "display": "서울 0~6°C · 이슬비 · 강수 51%"
+    },
+    "articles": [
+      {
+        "title": "유행하는 코트는 많지만 결국 ‘이 코트’를 찾게 되더군요",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/13/%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%ec%bd%94%ed%8a%b8%eb%8a%94-%eb%a7%8e%ec%a7%80%eb%a7%8c-%ea%b2%b0%ea%b5%ad-%ec%9d%b4-%ec%bd%94%ed%8a%b8%eb%a5%bc-%ec%b0%be%ea%b2%8c-%eb%90%98%eb%8d%94%ea%b5%b0/",
+        "note": "겨울마다 유행하지만 촌스러움을 피할 수 있는 카멜 코트가 인기를 끌고 있다",
+        "image": "https://www.wkorea.com/wp_data/w/2026/12/style_6b1c9e9c1ec69-scaled-1920x1080.jpg?x=2335&y=1500&ver=1.2.19",
+        "url": "https://www.wkorea.com/2026/12/13/%EC%9C%A0%ED%96%89%ED%95%98%EB%8A%94-%EC%BD%94%ED%8A%B8%EB%8A%94-%EB%A7%8E%EC%A7%80%EB%A7%8C-%EA%B2%B0%EA%B5%AD-%EC%9D%B4-%EC%BD%94%ED%8A%B8%EB%A5%BC-%EC%B0%BE%EA%B2%8C-%EB%90%98%EB%8D%94%EA%B5%B0/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "지나침은 미치지 못함과 같다.",
+    "author": "공자",
+    "work": "논어"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "오늘은 작은 기회가 큰 웃음으로 이어진다."
+      },
+      {
+        "animal": "소",
+        "text": "힘찬 발걸음이 새로운 시작을 알린다."
+      },
+      {
+        "animal": "호랑이",
+        "text": "대담한 선택이 오늘의 스포트라이트다."
+      },
+      {
+        "animal": "토끼",
+        "text": "순식간에 즐거움이 도착, 놓치지 마세요."
+      },
+      {
+        "animal": "용",
+        "text": "마음속 불꽃이 창의력을 불러일으킨다."
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜로운 판단이 오늘을 빛나게 한다."
+      },
+      {
+        "animal": "말",
+        "text": "활력 넘치는 하루, 에너지를 끌어올리세요."
+      },
+      {
+        "animal": "양",
+        "text": "따뜻한 인연이 오늘을 포근하게 감싼다."
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머 감각이 사무실을 웃음으로 가득 채워."
+      },
+      {
+        "animal": "닭",
+        "text": "새벽이 밝아오면 기회가 깃들어 온다."
+      },
+      {
+        "animal": "개",
+        "text": "충실한 마음이 오늘의 행운을 끌어당긴다."
+      },
+      {
+        "animal": "돼지",
+        "text": "달콤한 일과가 마음을 사로잡는다."
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
