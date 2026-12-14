@@ -1,0 +1,731 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-14",
+  "weekday": "월요일",
+  "vol": 62,
+  "generated_at": "2026-12-14T17:58:00+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32,
+      "direction": "up",
+      "display": "5,131.24",
+      "change_display": "▲ 1.32%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1324.7,
+      "change": -1.2,
+      "change_pct": -0.09,
+      "direction": "down",
+      "display": "1,324.7원",
+      "change_display": "▼ 0.09%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 63344000.0,
+      "change": -927000.0,
+      "change_pct": -1.44,
+      "direction": "down",
+      "display": "6,334만원",
+      "change_display": "▼ 1.44%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 7,
+    "t_min": 3,
+    "rain_pct": 57,
+    "sky": "흐림",
+    "display": "서울 3~7°C · 흐림 · 강수 57%"
+  },
+  "cover_stories": [
+    {
+      "keyword": "우지원",
+      "headline": "‘첫째 딸 미코’ 우지원, 둘째 딸은 한예종 무용원 합격",
+      "summary": "",
+      "source": "동아일보",
+      "link": "https://www.donga.com/news/Culture/article/all/20261214/135195931/2",
+      "sources": [
+        {
+          "name": "동아일보",
+          "title": "‘첫째 딸 미코’ 우지원, 둘째 딸은 한예종 무용원 합격",
+          "link": "https://www.donga.com/news/Culture/article/all/20261214/135195931/2",
+          "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135196278.1.jpg"
+        },
+        {
+          "name": "뉴시스",
+          "title": "우지원, 둘째 딸 한예종 합격…12년 무용 외길 결실",
+          "link": "https://www.newsis.com/view/NISX20261214_0003907818",
+          "image": "https://img1.newsis.com/2026/12/14/NISI20261214_0002318902_web.jpg"
+        },
+        {
+          "name": "Chosunbiz",
+          "title": "우지원, 자식농사 또 대박..첫째 '미코 眞' 이어 둘째 '한예종' 합격",
+          "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/14/G44GEYRXG5SWMYJUGJQTCZTFGY/",
+          "image": "https://biz.chosun.com/resizer/v2/GA2DCYRVMY3DQNBTMQ3WIODGHA.jpg?auth=6378e3a466e455797654703a299be7a819202d872497d08aee68e841c39e0aeb&width=650&height=341&smart=true"
+        },
+        {
+          "name": "세계일보",
+          "title": "우지원, 두 딸 연이은 경사…첫째는 미스코리아 진·둘째는 한예종 합격",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ29nY0dxSTR1a2h2MUNFMFdsQlZwT3k2Y1YtV0tISTNVRXFtN3Z5bjdUdjJYSjNlWkhZcHhrdW5WcXdYemJ1M2Y0bUJpalEwT1ltbkFYdHBFRDdqZXdRM3BjNnlYX3pocnow?oc=5",
+          "image": "https://www.segye.com/content/image/2026/12/14/20261214515743.jpg",
+          "url": "https://www.segye.com/newsView/20261214515894?OutUrl=google"
+        },
+        {
+          "name": "마이데일리",
+          "title": "우지원, 두 딸 올해 나란히 경사 …미코眞→한예종 합격 \"아빠 딸로 태어나줘서 고마워\"",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iSjhIYzZSbV9TazJQbXZ3SE1BWTNfSXliS1FYMFdmbENiT01hcXBXamFvbWl3R2hiZnQ0NXlYUlhGZFBZaTAzQkZjaHozR1FvWlBUdjJRQjJ1aGEwSkswcVhfZ3dyQQ?oc=5",
+          "image": "https://img.mydaily.co.kr/photos/2026/12/14/2026121415145359680_x.png",
+          "url": "https://www.mydaily.co.kr/page/view/2026121415154236460"
+        }
+      ]
+    },
+    {
+      "keyword": "배치표",
+      "headline": "[단독][2027수능 실채점배치표] 서울중등, 서울대 의학 413점 '최고'.. 연대 의예 411점, 가톨릭대/성대 의예 410점 순",
+      "summary": "",
+      "source": "베리타스알파",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55TFUxYjRfOGpGTkI2c1J5V1VKekFqcXoweFVvN3RQdnF4d0QwMjJfNS1pRXBQLXNsTjFidFNhVy1FU0tCdEE1MmlXYk5hSXVpMl9HNHNyRWc2SVRPQW92QmYyYVVFU24wZ29RRg?oc=5",
+      "sources": [
+        {
+          "name": "베리타스알파",
+          "title": "[단독][2027수능 실채점배치표] 서울중등, 서울대 의학 413점 '최고'.. 연대 의예 411점, 가톨릭대/성대 의예 410점 순",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55TFUxYjRfOGpGTkI2c1J5V1VKekFqcXoweFVvN3RQdnF4d0QwMjJfNS1pRXBQLXNsTjFidFNhVy1FU0tCdEE1MmlXYk5hSXVpMl9HNHNyRWc2SVRPQW92QmYyYVVFU24wZ29RRg?oc=5",
+          "image": "https://cdn.veritas-a.com/news/thumbnail/202612/642896_557159_5829_v150.jpg",
+          "url": "https://www.veritas-a.com/news/articleView.html?idxno=642896"
+        }
+      ]
+    },
+    {
+      "keyword": "조영수",
+      "headline": "6년만에 돌아온 조영수 마스터 \"사연보다 무대가 중요...욕 먹을 각오로 지적했다\"",
+      "summary": "",
+      "source": "조선일보",
+      "link": "https://www.chosun.com/culture-life/culture_general/2026/12/14/CGKLXLJ6JRG5RM7BNLIBB6XSCM/",
+      "sources": [
+        {
+          "name": "조선일보",
+          "title": "6년만에 돌아온 조영수 마스터 \"사연보다 무대가 중요...욕 먹을 각오로 지적했다\"",
+          "link": "https://www.chosun.com/culture-life/culture_general/2026/12/14/CGKLXLJ6JRG5RM7BNLIBB6XSCM/",
+          "image": "https://www.chosun.com/resizer/v2/J5KGCZEIVNBCZNIZUR37RLU4SU.jpg?auth=ce9279fba13b0950846c9115197d00f871fb34ad47357022d7d39eb8aa3d64c8&width=1200&height=630&focal=3609,1035"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "신혼부부 연소득 8천만원 돌파",
+          "summary": "지난해 신혼부부 수가 2015년 이후 처음으로 증가세를 보였으며, 갓 결혼한 부부의 연평균 소득이 역대 최초로 8천만원을 넘어섰다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12233887",
+          "original_title": "10년만에 늘어난 신혼 … 연소득은 8천만원 돌파",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "10년만에 늘어난 신혼 … 연소득은 8천만원 돌파",
+              "link": "https://www.mk.co.kr/news/economy/12233887",
+              "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+            },
+            {
+              "name": "조선일보",
+              "title": "10년 만에 늘어난 신혼부부...유주택 45.2%·대출 중앙값 1억9300만원 ‘역대 최고’",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSGV1QUxwZk0yMThCN0tBbjNtSWwxMVdOVmg2ZnVLVzB0bTZPVG16Q2Y3WVF5S1d5TEMtYnRyT2Flcjh2RVlzRUY1dFlTOVlXb3BIbGFTQXZEOWRwQUg1Ui10WnFmNnBja3lwMGFBR3VId0VJOUhZbFB5VXZ5ZURsY1EwMFZVSzhSNUw0V0NB?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/HFTGKN3EG5SWGMTEGA4DMODFGI.jpg?auth=64ca68dd8af9673683833266ed8f78ac7ce1f652029c729dedf092f8029a1e7c&width=1200&height=630&smart=true",
+              "url": "https://www.chosun.com/economy/economy_general/2026/12/14/7WK5I27DSBCPFF2PIK3UM6IJ24/"
+            },
+            {
+              "name": "뉴시스",
+              "title": "신혼부부 2.1%↑, 10년 만에 반등…45%는 주택 소유",
+              "link": "https://www.newsis.com/view/NISX20261214_0003907562",
+              "image": "https://img1.newsis.com/2026/12/14/NISI20261214_0002318760_web.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "AI 거품 터지면 1.7조 손실",
+          "summary": "AI에 대한 막대한 투자가 거품으로 꺼지면 한국과 대만이 1.7조 달러의 손실을 입을 수 있다는 시나리오가 제시되었다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261214136400009",
+          "original_title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만에 최대 피해\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만에 최대 피해\"",
+              "link": "https://www.yna.co.kr/view/AKR20261214136400009",
+              "image": "https://img1.yna.co.kr/photo/etc/gt/2025/11/19/PGT20251119004201009_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "블룸버그 \"AI 거품 터지면 1.7조 달러 손실‥한국·대만 최대 피해\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NLWVaYXZzR3NwWktqYzFuQm12c1Z1aC1wY0JKQnhQTkU5bkpYOW9sLXNRN2hIaVFqN3pSY2lkTzI1OV8wano5QzlXM0sxVENPOGNIZHIzNzNNamJkY0gzYnU4RXRMd0VNTFZScVBGblphUDA2SkHSAXZBVV95cUxQWl9OYlYzYzMtcWlSV3FsZ0tzWFJldFh0aWl4ZnVUajJPTXFQQnY0SFJtRG9GdmV1STZ6UExQdXRMMkV0cnMzUklteC1tNzVRMVg0UzJFZHpWTDBHQzY0akV6eTJITTJfR0k5QkVXUjl3Q3RidTBR?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/14/hyemi131_20261214_164151_b9eaaf78.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/10000427_36925.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "2026 패션비즈 베스트 브랜드 발표",
+          "summary": "쿠에른이 슈즈 부문 1위를 차지하고, 드로우핏은 컨템 캐주얼, 포터리는 남성복 국내 컨템 부문에서 각각 1위를 기록했다.",
+          "source": "슈즈 1위 '쿠에른'",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qWmRkT0c2SGVkZG5UR1BpWHJjNzBVbnlSNmtBcVdCSU12dmRQRnFGWWFxTU9DU25wS05qNGFHOEVKZmtYMlVYMVluWU5QSUNG?oc=5",
+          "original_title": "2026 패션비즈 베스트 브랜드",
+          "coverage": 8,
+          "sources": [
+            {
+              "name": "슈즈 1위 '쿠에른'",
+              "title": "2026 패션비즈 베스트 브랜드",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qWmRkT0c2SGVkZG5UR1BpWHJjNzBVbnlSNmtBcVdCSU12dmRQRnFGWWFxTU9DU25wS05qNGFHOEVKZmtYMlVYMVluWU5QSUNG?oc=5",
+              "image": "https://www.fashionbiz.co.kr/images/articleImg/mainImg/1796983646603-A_CUEREN_%EA%B8%B0%EC%82%AC%EC%82%BD%EC%9E%85_%EC%9D%B4%EB%AF%B8%EC%A7%80_IMG.jpg",
+              "url": "https://fashionbiz.co.kr/article/231819"
+            },
+            {
+              "name": "패션비즈",
+              "title": "2026 패션비즈 베스트 브랜드 - 컨템 캐주얼 1위 '드로우핏'",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jdlVQWmpzZVNMSjk1by1BUGhNUzd5dS1PbEVJMkRocGsyMzNOR0Q0WHQ0SjJUTWticDdTOHkyeHRadGpBdmJOb0YwZjBNcUpW?oc=5",
+              "image": "https://www.fashionbiz.co.kr/images/articleImg/mainImg/1796981203566-%EB%93%9C%EB%A1%9C%EC%9A%B0%ED%95%8F%20(1).jpg",
+              "url": "https://fashionbiz.co.kr/article/231810"
+            },
+            {
+              "name": "아동복 1위 '블루독베이비'",
+              "title": "2026 패션비즈 베스트 브랜드",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ua2pyMVhSeVVLWXFUQnJXbEl1cHlla3RHU2FLcGVlR0FzaTNHcmhoTDFfSjA1NVRVSmlJR2IxZnlTUHl6NHNDQ1NfYUxfbGNB?oc=5",
+              "image": "https://www.fashionbiz.co.kr/images/articleImg/mainImg/1796982615082-%EB%B8%94%EB%A3%A8%EB%8F%85%EB%B2%A0%EC%9D%B4%EB%B9%84%2012%EC%9B%94%20%EA%B4%91%EA%B3%A0.jpg",
+              "url": "https://fashionbiz.co.kr/article/231816"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "신세계몰, 2026 뷰티 어워즈 공개",
+          "summary": "신세계몰은 2026 뷰티 어워즈를 공개하고, 20일까지 인기 화장품을 할인 판매한다.",
+          "source": "세계일보",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MSkw2VFZkSEYtMVl5X0JVN25EWnM3RlFYemFla1lfLXNQUXJKY0Z0QVJFbnpKOTk5M3RzXzh1SDdMa0Jwbm1DZk0xU29zV0pSeGRiWNIBVEFVX3lxTE9MSkw2VFZkSEYtMVl5X0JVN25EWnM3RlFYemFla1lfLXNQUXJKY0Z0QVJFbnpKOTk5M3RzXzh1SDdMa0Jwbm1DZk0xU29zV0pSeGRiWA?oc=5",
+          "original_title": "올해 신세계몰 인기 화장품은…‘2026 뷰티 어워즈’ 공개",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "세계일보",
+              "title": "올해 신세계몰 인기 화장품은…‘2026 뷰티 어워즈’ 공개",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MSkw2VFZkSEYtMVl5X0JVN25EWnM3RlFYemFla1lfLXNQUXJKY0Z0QVJFbnpKOTk5M3RzXzh1SDdMa0Jwbm1DZk0xU29zV0pSeGRiWNIBVEFVX3lxTE9MSkw2VFZkSEYtMVl5X0JVN25EWnM3RlFYemFla1lfLXNQUXJKY0Z0QVJFbnpKOTk5M3RzXzh1SDdMa0Jwbm1DZk0xU29zV0pSeGRiWA?oc=5",
+              "url": "https://m.segye.com/ampView/20261214507135"
+            },
+            {
+              "name": "비즈니스포스트",
+              "title": "신세계몰 '2026 뷰티 어워즈' 공개, 20일까지 인기 화장품 할인 판매",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTE9taV9XbEZYUm9WbzlkMjR6ankybE9jN25DQmR2aUpVdU41bWx1MnJmTGNvUnRXSlE1UXhCX2xkTWg4SFF0WndqNHVWbVg3cVJ0V3pZeUxCVDRjek9lOG5kVm5MS1ZYemdUZlg5dVNJS1E?oc=5",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454392"
+            },
+            {
+              "name": "팍스경제TV",
+              "title": "신세계몰, 올해 화장품 판매 데이터 기반 ‘뷰티 어워즈’ 공개",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwVXktdFIwTWJYRkpaY1VTZVVkd0djUm5YcVhXWlJWTy1QV3lXdWpvM3B0amdKTUVBZzJoZnFEck4xSGVRdFZsZEZnNzJNdmRNMTNwc1pXR2djcWM2LXdhcTlnRW5Db3c?oc=5",
+              "image": "https://www.paxetv.com/news/thumbnail/202612/289321_265008_754_v150.jpg",
+              "url": "http://www.paxetv.com/news/articleView.html?idxno=289321"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "신세계몰, 올해 인기 화장품 공개…20일까지 뷰티 세일",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02Wm14cVNhSFd4RldaNmxqLXNzaUJXNVB5bVlUa05GM3JWeVA4bGROYUllTGFDVE1HTXlLRkdmT2FPdWxZTXV1MXA3dkFlcmlubVJpQXJjNGNvZjV3?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/14/2612140815148420_t1.jpg",
+              "url": "https://www.newspim.com/news/view/20261214000061"
+            },
+            {
+              "name": "브릿지경제",
+              "title": "신세계몰, 올해 인기 화장품 한자리에… ‘2026 뷰티 어워즈’ 공개",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HakNpTnZ4WWZ2SVpwQzhmTXhFRmlBVFRHTnF5dlVma19nUXc1UmZIeVFRZmV0Z1VVLU9BVWhGRUpQRjU5M3d0Y21DRU5VOWNMR0RVQkwtWnBaQQ?oc=5",
+              "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/14/.cache/512/20261214500034.jpg?v=20261214180117",
+              "url": "https://www.viva100.com/article/20261214500036"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "한국관광공사·카자흐스탄, 의료·웰니스 관광 협약 체결",
+          "summary": "한국관광공사와 카자흐스탄 에너지산업협회가 방한 의료·웰니스 관광 활성화를 위해 협약을 체결했다.",
+          "source": "바끄로뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oUVZCd241NXFjelEtT1dsVGZoY1MwRlJXdGNqSjA2dk1aM0NGbEM1ckthc21KYWRYT2JySHNodHIzbDVObU1jRy1WYlJNaHpOeHJkcGtBUHRNUzdtVi0ycTVBU25IQkk?oc=5",
+          "original_title": "한국관광공사, 카자흐스탄 에너지산업 협회와 방한 의료·웰니스관광 활성화 나선다",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "바끄로뉴스",
+              "title": "한국관광공사, 카자흐스탄 에너지산업 협회와 방한 의료·웰니스관광 활성화 나선다",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oUVZCd241NXFjelEtT1dsVGZoY1MwRlJXdGNqSjA2dk1aM0NGbEM1ckthc21KYWRYT2JySHNodHIzbDVObU1jRy1WYlJNaHpOeHJkcGtBUHRNUzdtVi0ycTVBU25IQkk?oc=5",
+              "image": "https://cdn.baccro.com/news/photo/202612/68155_117359_4543.jpg",
+              "url": "https://www.baccro.com/news/articleView.html?idxno=68155"
+            },
+            {
+              "name": "S저널",
+              "title": "한국관광공사, 카자흐 의료·웰니스 관광 활성화 박차",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwenRKQU9vS2dzQzMyRVpHYjh0anEzRV9OcjhKeEF6X1NSYkFfQ1ZUZEdHdmpwek5fRlA2ZWJwVWtHVHZuWE03ejZXTlhlX0JOaHJyZi1jMkZMTFp1TXpEcl81QjQ3V1pEaDZnMldR?oc=5",
+              "image": "https://cdn.s-journal.co.kr/news/photo/202612/46309_57671_267.jpg",
+              "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46309"
+            },
+            {
+              "name": "퍼블릭뉴스통신",
+              "title": "한국관광공사, 카자흐스탄 에너지산업협회와 의료·웰니스관광 협약",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNkRZRXZEUHFwdFd0OFVPQ05RQXdSVTk3U2lISUtneXlROHFBd3ltb2x4UkU2bmVYSGhfaV9ZbmljSWVFd2NOQldoc1JFaWxRUXUtaW8xNzRTN1ZqNjk2UExWSnAzQTl0M0E?oc=5",
+              "image": "https://cdn.ttlnews.com/news/photo/202612/3172046_814678_515.jpg",
+              "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172046"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "관광공사, 카자흐스탄 에너지기업 임직원 의료관광 유치 나서",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFXzBTcExHbV9GcUxMM0NqdC0yRXVzR2ZtZzZibE0tcE9wWTVIekZQX3F4Tm40d09UUnBTbDlrTHBDWGNSWGdhMUVmZmJQekRsMTBWWHBlanE2aUXSAWBBVV95cUxQRmlCWGgzU3pOVVRsWlhhSzZLb0ZhdDdwd2N4enQ2alFVRVpuRi1iT3RzSldYS0FPR1hzNDFKZjJiZ1A1ZEs0WW10UFFrZUVwVzRmWDdaT294cWdnc2NmUGM?oc=5",
+              "image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214041400030_01_i_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261214041400030"
+            },
+            {
+              "name": "디스커버리뉴스(DISCOVERYNEWS)",
+              "title": "한국관광공사, 카자흐스탄 에너지산업협회와 방한 의료·웰니스 관광 협력 추진",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JSFROakM0ckM2azRNb2l5MnN0cTZoN21kMk9LTzEwS29PbTlsaEQ5THA1WXpMdXBYS1BzR1RUamFkWW1DVUdHVlpNYmgxR1ZrS19BRlVpcUhzYWhmMFlVRmd1ckxIN081OVJnUkg3cHplZw?oc=5",
+              "image": "https://cdn.discoverynews.kr/news/thumbnail/202612/1109614_1154926_2442_v150.jpg",
+              "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1109614"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "이재명 대통령, 한준호 행안부 장관 임명 재가",
+          "summary": "청와대가 발표한 이재명 대통령의 한준호 행안부 장관 임명 재가를 확인했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891948",
+          "original_title": "이 대통령, 한준호 행안부 장관 임명안 재가",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "이 대통령, 한준호 행안부 장관 임명안 재가",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891948",
+              "image": "https://img.sbs.co.kr/newimg/news/20261213/202249665_1280.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "이 대통령, 한준호 행안부 장관 임명 강행···레임덕 위기 속 ‘마이웨이’ 인사",
+              "link": "https://www.khan.co.kr/article/202612141601011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/14/news-p.v1.20261214.c059d276ab154da4be7223f322a209d6_P1.jpeg"
+            }
+          ]
+        },
+        {
+          "headline": "이재명 대통령, 미국 동포간담회에서 ‘대한민국이 든든한 뒷배’ 선언",
+          "summary": "마이애미에서 열린 동포간담회에서 이재명 대통령이 대한민국이 미국 동포들의 든든한 뒷배가 될 것이라고 말했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891474",
+          "original_title": "이 대통령, 미국 동포들에 \"대한민국이 여러분의 든든한 뒷배 될 것\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "이 대통령, 미국 동포들에 \"대한민국이 여러분의 든든한 뒷배 될 것\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891474",
+              "image": "https://img.sbs.co.kr/newimg/news/20261214/202249822_1280.jpg"
+            },
+            {
+              "name": "대한민국 정책브리핑",
+              "title": "이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\"",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BZVJRVFZaY2l6c3ZDclMtaThBWC1Gd1hlekktRDBGRTI4VHd3WHRhRnctWkVwU0JYaktvQ01RU1RkaFI0WVRfbjZfdElQS04tdmRuWF9YeFhtWlltMnZpZDZNSDdXM1VlOERSVg?oc=5",
+              "image": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/14/37536fe538d8cbce3b947d8c17d8326c.jpg",
+              "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977921"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "간쑤성 지진 사망자 61명으로 증가",
+          "summary": "중국 서북부 간쑤성에서 규모 5.8 지진이 발생해 사망자가 61명, 부상자가 121명으로 보고되었다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261214_0003908132",
+          "original_title": "中간쑤성 5.8 지진 사망자 61명으로 늘어…121명 부상(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "中간쑤성 5.8 지진 사망자 61명으로 늘어…121명 부상(종합)",
+              "link": "https://www.newsis.com/view/NISX20261214_0003908132",
+              "image": "https://img1.newsis.com/2026/12/14/NISI20261214_0021567559_web.jpg"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "中 간쑤성 5.8도 지진 사망자 61명으로 늘어, 눈 속 긴급 구조",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5UHJmR2dJNFF5YXphQXpiNWhLclZSTld4NVhIUzVLZzZDaFp2RWxjcjNGRkY4OFZVWmx5NEoteUk0UWN4T3hYUTY5UC0tOE9JalkxMGlLVHJOcWpW?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/14/2612141545216250_t1.jpg",
+              "url": "https://www.newspim.com/news/view/20261214001061"
+            }
+          ]
+        },
+        {
+          "headline": "세르비아 폭약공장 대형 폭발 1800명 부상",
+          "summary": "세르비아 폭약공장에서 12일 대형 폭발이 발생해 최소 13명이 사망하고 약 1800명이 부상했다. 세르비아 당국은 사보타주 가능성을 염두에 두고 원인 조사를 진행 중이다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261214/135192542/2",
+          "original_title": "세르비아 폭약공장서 대형 폭발 1800명 사상… “러 파괴공작 의심”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "세르비아 폭약공장서 대형 폭발 1800명 사상… “러 파괴공작 의심”",
+              "link": "https://www.donga.com/news/Inter/article/all/20261214/135192542/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135191327.3.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "모두의 AI 15일 출시 전 국민 AI 서비스 시작",
+          "summary": "SK텔레콤·KT·카카오가 국산 AI 모델 기반 무료 대국민 서비스 ‘모두의 AI’를 15일에 공식 출시했다.",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=681297",
+          "original_title": "[모두의 AI] SKT·KT·카카오의 '무료 AI' 15일 첫선",
+          "coverage": 13,
+          "sources": [
+            {
+              "name": "블로터",
+              "title": "[모두의 AI] SKT·KT·카카오의 '무료 AI' 15일 첫선",
+              "link": "https://www.bloter.net/news/articleView.html?idxno=681297",
+              "image": "https://cdn.bloter.net/news/thumbnail/202612/681297_296892_5730_v150.jpg"
+            },
+            {
+              "name": "CEO스코어데일리",
+              "title": "SKT·KT·카카오, ‘모두의 AI’ 15일 출격…‘3사 3색’ 서비스 맞대결",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsYUNJRjJVTk1LRmZPNWhnMlJyaUwyU1EteG0tT0E3M0JZa0RYMGxwaGJyZmJEbnphNXJyNEhDbW5YQV85XzFPUWhsTktuUmVyM1Q1SEItWEJodC1qWUFQSUVPVlhQTkY4?oc=5",
+              "image": "https://m.ceoscoredaily.com/2026/12/14/2026121416545829362_l.png",
+              "url": "https://m.ceoscoredaily.com/page/view/2026121416573460805"
+            },
+            {
+              "name": "BBS",
+              "title": "모두의 AI, 15일부터 전 국민 서비스 시작",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Ca1NhMnNCNUdFdjI1b3IwM3BYWkFRb1dVMThRU0ZuZUNreHFNdTNoMDZTNXRFNEt1MWMwY01zSWp4QkZIdnhwQWlYaWtPemxjZWN0Z1RmaU9JdFZGT0FPc1JBM2ZZeHhVSk9R?oc=5",
+              "image": "https://cdn.news.bbsi.co.kr/news/thumbnail/202612/4124712_793717_4553_v150.jpg",
+              "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124712"
+            },
+            {
+              "name": "매일일보",
+              "title": "‘모두의 AI’ 15일 정식 출시… 대국민 AI 서비스 3종 공개",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RbnJGejMxTGkyWS1DVU9yS2xIb1hQUkM5YUxpZDdmcFpHRWxJNkFDUlVFTmxSOVJUSG1iUi1ZR2xSdnktN0NOaVI5aW5jOVN2MUlLU2k2NmI5djQ3XzM3Yk8yejg?oc=5",
+              "image": "https://cdn.m-i.kr/news/photo/202612/2030873_2032003_2423.jpg",
+              "url": "https://www.m-i.kr/news/articleView.html?idxno=2030873"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "전국민 무료 AI 서비스 '모두의 AI' 공개‥내일 정식 출시",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XaXJ6RG04SEp2LVBVcm9OSW1qS2tKYm5FZkl6WWxFTDc1bmFydkUwbHR6R01Gb2tKNHk3dWtpclZLLTZFMkl3TG95bGlGWXBDVURWa1RsSkZJSy1TYmdfWHNqalRodzlsSk5YSDZGLTB1X0RDQmfSAXZBVV95cUxQYllrQTdNZXg1NDctTTQxaGp2RkF4bWdnRUxYT0VCU3hVUjFZbnVtcDBqZ1g5aHNKX01FdmdlYl9qUkhMRFBDazdLbWw1UXRaWU40cG03UC1LcVRsbElPTl9LQXIwaVNYRHNKZjZWSWZhd3BhOFpR?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/14/hyemi131_20261214_163012_e0a4504b.jpg",
+              "url": "https://imnews.imbc.com/news/2026/econo/article/10000426_36932.html"
+            }
+          ]
+        },
+        {
+          "headline": "11월 ICT 수출 778.9억 달러 역대 최대 기록",
+          "summary": "한국의 ICT 수출이 11월에 778.9억 달러를 기록하며 역대 최대치를 기록했다.",
+          "source": "비즈니스포스트",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13aE4zM1F3VDduc0daZDg3dldjSG0zLWxKeDAwUVRuaUd6ZGdHeXc3ZnhjVkxWdDVZX2JXRGRxNzRDTFc2ZzVPZ1ZDNlFCLUxJNnJCbU5naEpzNjg4TjdLaC1aR1l4S24yU2dNVHlTbWZ0aGs?oc=5",
+          "original_title": "11월 ICT 수출 778억9천만 달러로 역대 최대, 반도체 수출 비중 첫 50% 돌파",
+          "coverage": 12,
+          "sources": [
+            {
+              "name": "비즈니스포스트",
+              "title": "11월 ICT 수출 778억9천만 달러로 역대 최대, 반도체 수출 비중 첫 50% 돌파",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13aE4zM1F3VDduc0daZDg3dldjSG0zLWxKeDAwUVRuaUd6ZGdHeXc3ZnhjVkxWdDVZX2JXRGRxNzRDTFc2ZzVPZ1ZDNlFCLUxJNnJCbU5naEpzNjg4TjdLaC1aR1l4S24yU2dNVHlTbWZ0aGs?oc=5",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454438"
+            },
+            {
+              "name": "데일리경제",
+              "title": "11월 ICT 수출 778.9억 달러, 무역수지 550.3억 달러 흑자..반도체 수출 성장 주도",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1reERnT0xyNlhQOTFQcTM5ejhtZzhYR2xhMEc2TGdicktCU2lsUnRsTG1fVE1abUZfX19oaEpVLTFrVjZPYWpjRkhoNlRZMTF4OUFIN3hiNHBCZ01OcjVQTmZadjNtdmZqOWQ5OQ?oc=5",
+              "image": "https://cdn.kdpress.co.kr/news/photo/202612/210339_135857_5126.png",
+              "url": "https://www.kdpress.co.kr/news/articleView.html?idxno=210339"
+            },
+            {
+              "name": "신아일보",
+              "title": "11월 ICT 수출, 779억달러·역대 최대…반도체만 630억달러",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DN0VyOXZQcExmYW81aE5kbUE5V0lkdTRuSVJWNU1Lei1aWUZLeV85QVhfaDlOVWotTl9VVlp2a25FVEt0QzFDV0RkcE1aRC1MX3hmaFdZbGllU3JkZVBrN0FKbko0NlF6VFdOVFczeFg?oc=5",
+              "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5094608_2091705_1532.png",
+              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094608"
+            },
+            {
+              "name": "더파워",
+              "title": "반도체 수출, 사상 첫 전체 수출 절반 돌파…11월 ICT 수출 역대 최대",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnV2RGSkY1S0pqTTlDY052QS1GTVhHbUVLSno2Z0lNT1RjTHRyUzBwNzZYSlVueGJiX2ZFcFJBS3c5ZVVQRFVJS1R3ODJVeldnelZteFBhZWppZ2RJSTRUS1czRGNFT0w0RWpxVWQ3UGhIZmdNWElFVVdsS0ZoZw?oc=5",
+              "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261214132301005220de3f0aa1be2208661207.jpg&nmt=7",
+              "url": "https://www.thepowernews.co.kr/view.php?ud=202612141322229658de3f0aa1be_7"
+            },
+            {
+              "name": "M이코노미뉴스",
+              "title": "반도체, 사상 첫 한국 수출 절반 돌파...11월 ICT 수출 779억달러 ‘역대 최대’",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SbWYzb0YwVnQ4TmlYVnhremlDeVRHV3RDVXdpNEdTM3gyMnpUZUF6REFIbDJEaXhKQmVUQ2hOaHVUSURjb0d2Q1lIN2JuY0FBU041UFNCVWNvdEd0Y0pURzNIODI3VGs?oc=5",
+              "image": "https://www.m-economynews.com/data/photos/20261251/art_17972159289172_190326.jpg",
+              "url": "https://www.m-economynews.com/news/article.html?no=74371"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "마동석, 범죄도시5 2027년 개봉 확정",
+          "summary": "마동석이 범죄도시5에서 새로운 빌런 김재영과 맞붙으며 2027년 개봉이 확정됐다.",
+          "source": "뷰티트래블뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQzgtbTRPczA4R01VamR3WUpGbVkwVWpKSGNvcTMxSHotNERJSDd5aHM5bkdaOXg5UHNZMGVENE5VVEZLQ0NBLWpLNGZMTTNodVdCNDVPZ1N0cHZjZ1Vud3p6eHNFTkpKVTJPSzZsMFEwUnY0UEdRTFhPa3NsUTJVd0tRd2d4T0tV?oc=5",
+          "original_title": "‘범죄도시5’ 2027년 개봉 확정…마동석, 새로운 빌런 김재영과 맞붙는다",
+          "coverage": 12,
+          "sources": [
+            {
+              "name": "뷰티트래블뉴스",
+              "title": "‘범죄도시5’ 2027년 개봉 확정…마동석, 새로운 빌런 김재영과 맞붙는다",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQzgtbTRPczA4R01VamR3WUpGbVkwVWpKSGNvcTMxSHotNERJSDd5aHM5bkdaOXg5UHNZMGVENE5VVEZLQ0NBLWpLNGZMTTNodVdCNDVPZ1N0cHZjZ1Vud3p6eHNFTkpKVTJPSzZsMFEwUnY0UEdRTFhPa3NsUTJVd0tRd2d4T0tV?oc=5",
+              "url": "https://www.beautytravelnews.com/news/view.html?section=155&category=160&no=13133"
+            },
+            {
+              "name": "콜뉴스24",
+              "title": "마동석 '범죄도시5' 2027년 개봉…광수대 팀장 된 마석도",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzTm1haFlvYzk2QWg0WUpQNlVRQTcyV19mS2xaenY1dmhLa0lwV29qYVpWazhRTHNZaWV3ZExhdEtUWHd1WHpGYVkwdVJVelhjYmZ1Y3VnVm54OFg3bGRtalRtV2g4ckZPYXlXVA?oc=5",
+              "image": "https://cdn.callnews.co.kr/news/photo/202612/66441_68351_3140.jpg",
+              "url": "https://www.callnews.co.kr/news/articleView.html?idxno=66441"
+            },
+            {
+              "name": "이투데이",
+              "title": "마동석 '범죄도시5', 2027년 개봉 확정…김재영과 맞대결",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80UW5lQU5OanhPcW1JWVdUVlF5Mndva0FwVjVFOUhqNmlvbjJ0YW9hUEgxdlJBb3c3NldsUXBxcGJ0cm9RS0hEN2NrWk8zVWVjaVdyQVFiUnNfdlktS1BRMklseVFEcllVcDI3Z2ZR?oc=5",
+              "image": "https://img.etoday.co.kr/pto_db/2026/12/20261214133153_2433063_1101_1100.jpg",
+              "url": "https://www.etoday.co.kr/news/view/2660507?trc=right_hot_news"
+            },
+            {
+              "name": "조선일보",
+              "title": "재정비된 '범죄도시5', 3년 만인 2027년 개봉 확정",
+              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUFg2R005MUdkN3RxZktBbEhic1BsS3VGWWMxS0kwaldXY1JPRDJMTEJBM3BmMTRWOFQyWDJ5blpSbnpjdVNhamVIQlZrU2FTVmNMSkY1djljMDBNNllrX0Q4U2hVSWx5bFYzaWVEbTFYT2RLTV9pdkhGSk1uZG5WRXJOMlVDSWJHSlE?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/GU2WENLEMM2GMYRZGBRTMZJUG4.jpg?auth=bf1bee32c4cf57f486e33319736a99b2a293de54bb428594f1b7f9e02a31a8ae&width=700&height=367&smart=true",
+              "url": "https://www.chosun.com/entertainments/movie/2026/12/14/MQ3WEZLBGJSDSMJZMU2GCZBTHA/"
+            },
+            {
+              "name": "전남일보|진일보",
+              "title": "'범죄도시5' 내년 개봉…마동석, 새 악역 김재영과 맞대결",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnU1NBVXFGV2hDSm51b2lYMHQ0c2xqeHB4cXNGVkhkNWpuelV2UTQza0IzUERZTUJObkJaU1Ywbk9yMC1JYk5fRk5nd19ybUlLUzV1RGhMOVhxNWRRTDBNZVQza1gtbmtTd1pRangwZw?oc=5",
+              "image": "https://cdn.jnilbo.com/news/photo/202612/90000093026_631706_2156.jpg",
+              "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000093026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "김민수, 레인저스 리그컵 우승 주도",
+          "summary": "김민수는 리그컵 결승에서 1골 1도움을 기록하며 레인저스가 첫 우승컵을 들어 올렸다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261214_0003907240",
+          "original_title": "레인저스 김민수, 리그컵 결승서 1골 1도움…입단 첫 우승 쾌거",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "레인저스 김민수, 리그컵 결승서 1골 1도움…입단 첫 우승 쾌거",
+              "link": "https://www.newsis.com/view/NISX20261214_0003907240",
+              "image": "https://img1.newsis.com/2026/12/14/NISI20261214_0002318557_web.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "김민수 1골 1도움…레인저스, 하이버니언 꺾고 리그컵 우승",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891215",
+              "image": "https://img.sbs.co.kr/newimg/news/20261214/202249791_1280.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "김민수 1골 1도움…레인저스, 스코틀랜드 리그컵 우승",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jdThXNi1LNVJhYXVwRGZBM1F6Yl9ScUoxekxQZ2d0MEFDV2FBZ1ZIbnprS0xNX2RpWmlJc2VPcmlXeUVVRTdTQk9ZSG5rdjNwcWV6VTNYc2U3Q0hsNTluNEk2SEs?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/600/796/imgdb/original/2026/1214/20261214500374.webp",
+              "url": "https://www.hani.co.kr/arti/sports/soccer/1291851.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "김민수 1골 1도움…레인저스, 하이버니언 3-1 꺾고 리그컵 우승",
+              "link": "https://www.yna.co.kr/view/AKR20261214023400007",
+              "image": "https://img0.yna.co.kr/photo/reuters/2026/12/14/PRU20261214057901009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "쿼이어트 럭셔리",
+    "tagline": "소박함 속에 숨은 고급스러움",
+    "description": "쿼이어트 럭셔리는 단순하면서도 품격 있는 룩을 지향한다. 미니멀한 실루엣에 고급 소재를 매치해 차분한 분위기를 연출한다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "네이비 타탄 코트",
+        "color": "네이비",
+        "hex": "#000080"
+      },
+      {
+        "category": "top",
+        "name": "그레이 니트 스웨터",
+        "color": "그레이",
+        "hex": "#808080"
+      },
+      {
+        "category": "bottom",
+        "name": "블랙 슬림 팬츠",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "shoes",
+        "name": "브라운 레더 부츠",
+        "color": "브라운",
+        "hex": "#8B4513"
+      },
+      {
+        "category": "bag",
+        "name": "다크 그레이 가죽 토트",
+        "color": "다크 그레이",
+        "hex": "#2F4F4F"
+      },
+      {
+        "category": "hat",
+        "name": "카키 페도라",
+        "color": "카키",
+        "hex": "#F0E68C"
+      }
+    ],
+    "tips": [
+      "레이어링을 통해 온도를 조절한다.",
+      "고급 소재를 한두 점만 매치해 시크함을 유지한다.",
+      "간결한 액세서리로 포인트를 주어 무게를 덜게 한다."
+    ],
+    "weather_tip": "구름 낀 날, 따뜻한 레이어드에 방수 부츠를 매치해 보온과 스타일을 동시에 챙긴다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 7,
+      "t_min": 3,
+      "rain_pct": 57,
+      "sky": "흐림",
+      "display": "서울 3~7°C · 흐림 · 강수 57%"
+    },
+    "articles": [
+      {
+        "title": "단정하지만 평범하지 않은 고현정의 하객 룩",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/14/%eb%8b%a8%ec%a0%95%ed%95%98%ec%a7%80%eb%a7%8c-%ed%8f%89%eb%b2%94%ed%95%98%ec%a7%80-%ec%95%8a%ec%9d%80-%ea%b3%a0%ed%98%84%ec%a0%95%ec%9d%98-%ed%95%98%ea%b0%9d-%eb%a3%a9/",
+        "note": "고현정이 선보인 단정하고도 평범하지 않은 하객 룩을 소개한다.",
+        "image": "https://www.wkorea.com/wp_data/w/2026/12/style_6b1f823bc126b-scaled-1920x1080.jpg?x=1919&y=2349&ver=1.2.19",
+        "url": "https://www.wkorea.com/2026/12/14/%EB%8B%A8%EC%A0%95%ED%95%98%EC%A7%80%EB%A7%8C-%ED%8F%89%EB%B2%94%ED%95%98%EC%A7%80-%EC%95%8A%EC%9D%80-%EA%B3%A0%ED%98%84%EC%A0%95%EC%9D%98-%ED%95%98%EA%B0%9D-%EB%A3%A9/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "군자는 어울리되 같아지지 않는다.",
+    "author": "공자",
+    "work": "논어"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 아이디어가 활짝 피어납니다"
+      },
+      {
+        "animal": "소",
+        "text": "금융 거래에 작은 승리 기대"
+      },
+      {
+        "animal": "호랑이",
+        "text": "팀워크로 마무리하면 기분 좋음"
+      },
+      {
+        "animal": "토끼",
+        "text": "새벽 달빛이 집중력을 돕는다"
+      },
+      {
+        "animal": "용",
+        "text": "창의적 아이디어가 활력 넘침"
+      },
+      {
+        "animal": "뱀",
+        "text": "조용한 대화가 뜻 깊어짐"
+      },
+      {
+        "animal": "말",
+        "text": "길을 가는 중에도 웃음이 흐른다"
+      },
+      {
+        "animal": "양",
+        "text": "협업이 새로운 시너지를 창출"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머가 분위기를 밝게 바꾼다"
+      },
+      {
+        "animal": "닭",
+        "text": "일정이 정리되면 성취감 상승"
+      },
+      {
+        "animal": "개",
+        "text": "친구와의 대화가 에너지를 충전"
+      },
+      {
+        "animal": "돼지",
+        "text": "자연과 조화로운 하루를 즐겨라"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
