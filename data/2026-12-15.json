@@ -1,0 +1,708 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-15",
+  "weekday": "화요일",
+  "vol": 63,
+  "generated_at": "2026-12-15T23:57:14+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5010.04,
+      "change": -121.2,
+      "change_pct": -2.36,
+      "direction": "down",
+      "display": "5,010.04",
+      "change_display": "▼ 2.36%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1339.6,
+      "change": 16.3,
+      "change_pct": 1.23,
+      "direction": "up",
+      "display": "1,339.6원",
+      "change_display": "▲ 1.23%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 61046000.0,
+      "change": -677000.0,
+      "change_pct": -1.1,
+      "direction": "down",
+      "display": "6,105만원",
+      "change_display": "▼ 1.10%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 8,
+    "t_min": 4,
+    "rain_pct": 8,
+    "sky": "흐림",
+    "display": "서울 4~8°C · 흐림 · 강수 8%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "테슬라",
+      "headline": "테슬라, 유럽에서 FSD 출시 문턱 넘어",
+      "summary": "테슬라가 유럽에서 자율주행 FSD를 출시하기 위한 문턱을 넘어섰다.",
+      "source": "마켓인",
+      "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04621526645678848",
+      "original_title": "테슬라, 유럽서 주행보조 시스템 출시 문턱 넘어…개장전↑",
+      "sources": [
+        {
+          "name": "마켓인",
+          "title": "테슬라, 유럽서 주행보조 시스템 출시 문턱 넘어…개장전↑",
+          "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04621526645678848",
+          "image": "https://marketin.edaily.co.kr/_next/static/media/marketin02_thumb_400x226.c6833b9d.png"
+        }
+      ]
+    },
+    {
+      "kicker": "세무",
+      "headline": "세금 체납자 914명 강제 징수, 현금 5000만원 숨김",
+      "summary": "국세청이 체납자 914명을 추적해 세탁 바구니에 숨긴 5000만원을 강제징수했다.",
+      "source": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBOFg2WTFwekdyNkg2dnRpbERQWjFCalJPcVhDUXZ3M0p6QXR0LU1xcDVmY2NhZThxTlB2Q1BkMmtkMnB5ZnNNbVVfYw?oc=5",
+      "original_title": "세탁 바구니에 숨긴 현금 5000만원…국세청, 체납자 914명 강제징수…",
+      "sources": [
+        {
+          "name": "재경일보",
+          "title": "세탁 바구니에 숨긴 현금 5000만원…국세청, 체납자 914명 강제징수…",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBOFg2WTFwekdyNkg2dnRpbERQWjFCalJPcVhDUXZ3M0p6QXR0LU1xcDVmY2NhZThxTlB2Q1BkMmtkMnB5ZnNNbVVfYw?oc=5",
+          "url": "https://news.jkn.co.kr/post/1168199"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "빨래 바구니엔 현금, 옷방엔 억대 명품‥고액체납자 914명 추적",
+          "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000808_37004.html",
+          "image": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/15/desk_20261215_201910_1_16_Large.jpg"
+        },
+        {
+          "name": "세계일보",
+          "title": "세탁 바구니에 현금 5000만원 은닉하고, 개문도 거부…국세청, 고액체납자 914명 집중 추적",
+          "link": "https://www.segye.com/newsView/20261215507831",
+          "image": "https://www.segye.com/content/image/2026/12/15/20261215508989.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "정치",
+      "headline": "문재인 전 대통령 뇌물 혐의 국민참여재판 취소",
+      "summary": "법원이 문재인 전 대통령에 대한 뇌물 혐의 국민참여재판을 취소했다.",
+      "source": "MBC 뉴스",
+      "link": "https://imnews.imbc.com/news/2026/society/article/10000709_36918.html",
+      "original_title": "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소‥이상직 신청 철회",
+      "sources": [
+        {
+          "name": "MBC 뉴스",
+          "title": "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소‥이상직 신청 철회",
+          "link": "https://imnews.imbc.com/news/2026/society/article/10000709_36918.html",
+          "image": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/15/tmddk307_20261215_160357_472ab188.jpg"
+        },
+        {
+          "name": "JTBC",
+          "title": "문재인 전 대통령 ‘뇌물 혐의’ 일반재판으로…법원 \"배심원 공정한 판단에 어려움\"",
+          "link": "https://news.jtbc.co.kr/article/NB12333089",
+          "image": "https://thumb.jtbc.co.kr/photo/r600x0/etc/2026/12/15/20261215185940741001.jpg"
+        },
+        {
+          "name": "이투데이",
+          "title": "‘뇌물 혐의’ 文 국민참여재판 취소…법원 “배심원 판단 어려울 수도”",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15MmRweUtMSnQydmJnbVhld3RLVW9fYjd3LURtZzFZOGozVkREUllwNkJ3TmtkTnZQUTNjR1ppMzgwWHAtVEpFMXRSa3V0RVQ5aEliZg?oc=5",
+          "image": "https://img.etoday.co.kr/pto_db/2026/09/20260918153251_2390411_1200_902.jpg",
+          "url": "https://www.etoday.co.kr/news/view/2661318"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "이명희 한남동 자택, 표준주택 공시가 12년째 1위…보유세 48% 늘 듯(종합)",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261215_0003909894",
+          "original_title": "이명희 한남동 자택, 표준주택 공시가 12년째 1위…보유세 48% 늘 듯(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "이명희 한남동 자택, 표준주택 공시가 12년째 1위…보유세 48% 늘 듯(종합)",
+              "link": "https://www.newsis.com/view/NISX20261215_0003909894",
+              "image": "https://img1.newsis.com/2021/12/22/NISI20211222_0018276934_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "이명희 한남동자택 327억원…초고가 단독주택 보유세 48%↑ 전망(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OT1Q4enZNY0QtWUo5MFlaMW8xOFhfNy1GcGtjZVhpWlNWcW43dklGNm1kNDdDMDRLUTdMVzdrWDFBM2pMZDBPcVBLQ2I5Y3BjdlBzS1ZBTHVyVHfSAWBBVV95cUxPZ1pvSFM0TXF3YnZCcTFEMGE2bU5CRUZUazRsUjNSYk1kY0JNREViSnhzSDJYbkRaTEJjNnlWLU5UcGs5bVpWSEhxWk9GbU85cldqQkU4Ym9LcENBaWQzdWE?oc=5",
+              "image": "https://img1.yna.co.kr/photo/yna/YH/2024/12/18/PYH2024121812380001300_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261215087751003"
+            }
+          ]
+        },
+        {
+          "headline": "‘남의 집’ 사는 체납자 찾아 명품 10억 압류",
+          "summary": "",
+          "source": "경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1U1gzQm1WeHRmaDhtSFJ5SG1jUmF1QTRQa2pJOEhaUVlxWXlhdkZYMFlCaFQxVzYxWXNMV01uSjc4aUdLd0NheTFEemVPSEhWRlAzZ0JVNkZid9IBX0FVX3lxTFBlVWJJd3l0SENjbWMyQ3pGS3ZxSW1ocDhUTG1yb2RzclctNGpjV3RXQXVfYXU4NkM5LTJWN05FaTBrS09KclZTanp5TVpXTzI2VFIxSDZYa29vamZzb2M4?oc=5",
+          "original_title": "‘남의 집’ 사는 체납자 찾아 명품 10억 압류",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "‘남의 집’ 사는 체납자 찾아 명품 10억 압류",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1U1gzQm1WeHRmaDhtSFJ5SG1jUmF1QTRQa2pJOEhaUVlxWXlhdkZYMFlCaFQxVzYxWXNMV01uSjc4aUdLd0NheTFEemVPSEhWRlAzZ0JVNkZid9IBX0FVX3lxTFBlVWJJd3l0SENjbWMyQ3pGS3ZxSW1ocDhUTG1yb2RzclctNGpjV3RXQXVfYXU4NkM5LTJWN05FaTBrS09KclZTanp5TVpXTzI2VFIxSDZYa29vamZzb2M4?oc=5",
+              "image": "https://img.khan.co.kr/spko/company/Khan_CI_180212.jpg",
+              "url": "https://www.khan.co.kr/article/202612152027015"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "노스페이스, ‘대한민국 100대 브랜드’ 패션 부문 1위",
+          "summary": "",
+          "source": "한국섬유신문",
+          "link": "http://www.ktnews.com/news/articleView.html?idxno=150921",
+          "original_title": "노스페이스, ‘대한민국 100대 브랜드’ 패션 부문 1위",
+          "coverage": 16,
+          "sources": [
+            {
+              "name": "한국섬유신문",
+              "title": "노스페이스, ‘대한민국 100대 브랜드’ 패션 부문 1위",
+              "link": "http://www.ktnews.com/news/articleView.html?idxno=150921",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/150921_135061_37_v150.jpg"
+            },
+            {
+              "name": "비즈월드",
+              "title": "노스페이스, \"대한민국 100대 브랜드서 ‘14년 연속 패션 1위’로 브랜드 위상 증명\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mb1M4ZXM3TUpJbk53bTctZUJJNWpwbldxZ0gwX013NVpZaXJxdXN1SVZjQ2xoZFJpSlhfUWJJU0R0dllxMU5pb1VKUEtYdURnUFRGOUhydXp3NzRIbXRicF9OZzN5d2czbVE?oc=5",
+              "image": "https://cdn.bizwnews.com/news/thumbnail/202612/155203_173318_316_v150.jpg",
+              "url": "http://www.bizwnews.com/news/articleView.html?idxno=155203"
+            },
+            {
+              "name": "이투데이",
+              "title": "‘14년 연속’ 노스페이스, 패션 브랜드 가치 1위",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mLU4tTnQxSm40RzdnUkdGQXZZbDM1dGhQM1M5Z0w4S1gxRkdEdW8xLVM2M2thcVhIM0s2WU83MGo3OG5GSVZxSTRIekljcXN0a2J5cQ?oc=5",
+              "image": "https://img.etoday.co.kr/pto_db/2026/12/20261215155944_2433940_1199_799.JPEG",
+              "url": "https://www.etoday.co.kr/news/view/2661223"
+            },
+            {
+              "name": "로이슈",
+              "title": "노스페이스, 2026 대한민국 100대 브랜드 패션 부문 14년 연속 1위",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zWmhRNnVWRzRHNkJrR2JKUWVMZEdCQlFBNkNyTkVaTDhxQWFyMHFWMlJtWFVwVlJ0dDN4WW1SSDVGOUFqNTF3c0tkVnBvdllEdFF0blAybmRHaEVsWkgzNWt1bmc2Smc4ejIxY2tHbzRCS0Q4cXh6dmNR?oc=5",
+              "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261215163706009440204ead079118310995223.jpg&nmt=12",
+              "url": "https://www.lawissue.co.kr/view.php?ud=202612151636467456204ead0791_12"
+            },
+            {
+              "name": "뉴스워커",
+              "title": "[뉴스워커_영원아웃도어] 눕시부터 경량패딩까지…노스페이스, 14년 연속 패션 브랜드 1위",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxenExRzczMk9FR2pqTzV1SzhKT1NuZ0dka1RFU1VUV0JlNU45SllCUmotTk1sZnpudkNjYzdoTWQ0SHhsVmFBOV9ZUGlGZVZhN08tOUxQQWpCVUxoay1mSHFac0dfWi10OGZyN2s3V0_SAXRBVV95cUxOdjE0RU0zbURJZ1pkd0hIQ0hZWHFzV2hKRFVzQmVGb0ZOS190ZnFheXAtazk2c19NM0otbU5oeGo3bmwtY25uN3RfUThlYWRjVzQ1ZlR0SWxmOXRjRUVCdWFueHpsbXVWNlJFTk1QZ29LQWlTWg?oc=5",
+              "image": "https://cdn.newsworker.co.kr/news/photo/202612/519742_526936_2941.jpeg",
+              "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=519742"
+            }
+          ]
+        },
+        {
+          "headline": "컨버스 X 콜리나 스트라다, 댄스 슈즈로 재해석한 척테일러",
+          "summary": "",
+          "source": "한국섬유신문",
+          "link": "http://www.ktnews.com/news/articleView.html?idxno=150938",
+          "original_title": "컨버스 X 콜리나 스트라다, 댄스 슈즈로 재해석한 척테일러",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "한국섬유신문",
+              "title": "컨버스 X 콜리나 스트라다, 댄스 슈즈로 재해석한 척테일러",
+              "link": "http://www.ktnews.com/news/articleView.html?idxno=150938",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/150938_135090_484_v150.jpg"
+            },
+            {
+              "name": "싱글리스트",
+              "title": "컨버스X콜리나 스트라다, 뉴 실루엣 ‘척테일러 플리에’ 공개",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5WTRkbVBUMmhzYnVJYWo2VEFtWFZlRXVHU0lCV0NVMWptNHpyaFR1b3lKU1UyUXQ0a1UxN3dUVjBfVmRZZjhsQjZlRy16ZmQ3cS1ybWVxZV9MUnk1bE9ENDhuOWpBdw?oc=5",
+              "image": "https://cdn.slist.kr/news/thumbnail/202612/790020_1205161_5542_v150.jpg",
+              "url": "https://www.slist.kr/news/articleView.html?idxno=790020"
+            },
+            {
+              "name": "RNX뉴스",
+              "title": "컨버스X콜리나 스트라다, 새로운 실루엣 ‘척테일러 플리에’ 공개!",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pTmNzS1ltN3VsMlNwSjZpMzljYVAtMXJ4OXdNSjlWOVZKU0pJbGNJZS1CUnFJLXdDb2loNmJWbDM3YzFZRHAybEYwRGxoOE42eFVGX0JWNjM3TmJRY05keWdxZw?oc=5",
+              "image": "https://cdn.rnx.kr/news/thumbnail/202612/932282_970163_1822_v150.jpg",
+              "url": "https://www.rnx.kr/news/articleView.html?idxno=932282"
+            },
+            {
+              "name": "지피코리아",
+              "title": "\"클래식 운동화에 댄스 슈즈 감성을\"…컨버스·콜리나 스트라다 협업",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pR0JmVWQ0M2xOelM2XzFWYngwVDNEZVRKdzJabUMzOXMwSXJLemxTMTFPQTJmMWlfMEViX3BFczM5N3B1R1F2OVpGNXNRTVkxak1VbGNGRnlCMGlZblRWSzZpNm9MMjdJY2c?oc=5",
+              "image": "https://cdn.gpkorea.com/news/photo/202612/149643_318434_3939.jpg",
+              "url": "https://www.gpkorea.com/news/articleView.html?idxno=149643"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "식약처 규제외교, K-뷰티 수출길 넓혔다",
+          "summary": "",
+          "source": "장업신문",
+          "link": "https://www.jangup.com/news/articleView.html?idxno=100806",
+          "original_title": "식약처 규제외교, K-뷰티 수출길 넓혔다",
+          "coverage": 11,
+          "sources": [
+            {
+              "name": "장업신문",
+              "title": "식약처 규제외교, K-뷰티 수출길 넓혔다",
+              "link": "https://www.jangup.com/news/articleView.html?idxno=100806",
+              "image": "https://www.jangup.com/news/thumbnail/202612/100806_72755_586_v150.jpg"
+            },
+            {
+              "name": "팜뉴스",
+              "title": "식약처, 규제 외교 강화…K뷰티 글로벌 시장 확대 지원",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMUVQRFlWRWFETmN6MFo4bXJBUWp0c1lSbjgtaGM5R2JwQ0RfZ0pmZUhvNlJTei1Wal9HbFpFNnpxTS1jRXJrX3Q3ZGFDVENKczl2cTdGZkZUaUhXZmZEUWNLNE93VFBpVGxNcQ?oc=5",
+              "image": "https://cdn.pharmnews.com/news/photo/202612/308978_211162_1156.png",
+              "url": "https://www.pharmnews.com/news/articleView.html?idxno=308978"
+            },
+            {
+              "name": "미래경제",
+              "title": "세계 2위 올라선 K-뷰티…식약처, 규제외교로 수출길 넓힌다",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tNHhOR0RXRU5oS2J1LWJrLW9Ua3NmSHdkdnYyUkdHbGh6M09SM3ZuWC1QU1Yta0thcXpHLTdBd25BcE14ckl5UHpOZEhFc29WejJobWppdGhEUDhOUExzd2tTRXhOeFFuYnI4Qw?oc=5",
+              "image": "https://www.mirae-biz.com/news/thumbnail/202612/114477_120743_1538_v150.jpg",
+              "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114477"
+            },
+            {
+              "name": "서울파이낸스",
+              "title": "식약처, 규제 외교 강화···K뷰티 해외 진출 지원 확대",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IMnZtVlUya01HY1M2QlprNVpKeTExMUxIc1Job3ZiTzlhdEZ5OTl2akdzdmloYUhadTZ6dlBZbG1sNDhxUm5Fei15MzhOV1BtVG9iUUVTS284VzBIOEJPTUtuWVRoZmpLWmc?oc=5",
+              "image": "https://cdn.seoulfn.com/news/photo/202612/645849_451165_5211.jpg",
+              "url": "https://www.seoulfn.com/news/articleView.html?idxno=645849"
+            },
+            {
+              "name": "보건신문",
+              "title": "식약처 규제외교, K-뷰티 글로벌 영토 확장 견인",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aN2ZzRHVmZW9SOW0xbEF1Z2VleWE2REl5b0o0LUNTRWpyTnlwTVB2VG5pQXM2a0VMLXA2NEk2bF9fM0U5NVlKckFKVDVWU29xd0xFUlFiRjU2cEwwa1RUQkVlSQ?oc=5",
+              "image": "https://www.bokuennews.com/data/photos/cdn/20261251/art_1797315356.jpg",
+              "url": "https://www.bokuennews.com/m/m_article.html?no=288728"
+            }
+          ]
+        },
+        {
+          "headline": "올리브영, 글로벌몰 900만명 돌파...K뷰티 해외진출 판 바꾼다",
+          "summary": "",
+          "source": "재외동포신문",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuejlla2syVlRWNlZCWFlveWtsTFBOX3duTkxlZUNzT2VzX0lCX1JocEJLTG40b2dDcWFrUmQ1R01sV2R0bGFzRE56UkJ4ZVVYcWVJNTJiNTV4dXZiQVdVM1JKWFlicEhnaDJZZQ?oc=5",
+          "original_title": "올리브영, 글로벌몰 900만명 돌파...K뷰티 해외진출 판 바꾼다",
+          "coverage": 8,
+          "sources": [
+            {
+              "name": "재외동포신문",
+              "title": "올리브영, 글로벌몰 900만명 돌파...K뷰티 해외진출 판 바꾼다",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuejlla2syVlRWNlZCWFlveWtsTFBOX3duTkxlZUNzT2VzX0lCX1JocEJLTG40b2dDcWFrUmQ1R01sV2R0bGFzRE56UkJ4ZVVYcWVJNTJiNTV4dXZiQVdVM1JKWFlicEhnaDJZZQ?oc=5",
+              "image": "https://cdn.dongponews.net/news/thumbnail/202612/62307_219946_719_v150.jpg",
+              "url": "https://www.dongponews.net/news/articleView.html?idxno=62307"
+            },
+            {
+              "name": "메트로신문",
+              "title": "CJ올리브영, 글로벌몰 회원 600만…\"K뷰티 직항로\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96dzFWa2NkU2R0OXduaDVCZnd1Y1lTMHAwdjltNzVNdjdNNTJUc1dIZlh6UXg0OVotbGdCOU9XWk1UZW85bTFndmNVRnhiWU1DazZIVURNTzl4eVc0VDZSRA?oc=5",
+              "image": "https://cdn.emetro.co.kr/data2/content/image/2026/12/15/.cache/512/20261215500926.png",
+              "url": "https://www.metroseoul.co.kr/article/20261215500929"
+            },
+            {
+              "name": "전자신문",
+              "title": "CJ올리브영, 글로벌몰 월간 이용자 900만명 돌파…K뷰티 해외 판로 확대",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56Uk41TVJKMHNmZjhiRUw1S2xISEJ2NmNkVmlhc1dObjRqTGlVcFNnMWNrbTZoXzZ3TFdrWk9IdXUyR3ZFbFdOTWVrQkI0UQ?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.0e8cfb246ea54127988003e740678e42_P1.png",
+              "url": "https://www.etnews.com/20261215000277"
+            },
+            {
+              "name": "그린포스트코리아",
+              "title": "올리브영 글로벌몰 월 이용자 900만명···중소 K뷰티 해외 판로 확장",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ORVVhNmc4akZLWVprSVA2N09VUC1ZSm5CYUl2Y20xQzFmTVpoV0R0ZE82N1d0Z2tqeXpYV3R1OVMzNGNaWnhXSjlwNXlNSkd1RTZmalV1NlR3bXhHSDFMVkJ5WE4yRUxQNk9mSGNTQkNLZ2xUdlHSAXpBVV95cUxQRU5JeWlCM0NLTlc3WTVydzZoNlRUNWtWODZQLVVHU0NOX3FOOVZGU1pWNDdVQzh3SkpiYjlDaHNvMEFXbzFOQkdpN2FtZGpZSncwQ1VYVzI2N18xUHc3ZFNOM0xES2U4cXFyMmVRQlQ1RDYxd3U5UDlpUQ?oc=5",
+              "image": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308365_312367_2758.png",
+              "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308365"
+            },
+            {
+              "name": "오늘경제",
+              "title": "CJ올리브영 글로벌몰, 월간 이용자 900만명 돌파··· K뷰티 글로벌 훈풍 이끈다",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GX3lrdkxRa2twTDczdmppdURodmVTRXU0a0RrbFFPMmJFRkxaRXRuQkhzMkdpaDhjQ2N3OGxCSHJIYUxXQmJxNU92REtfRm5WN2Y2ekFYeDRpczg5VWZoREFkN2NLR2ZzQnM3ZDJENTcxeFk?oc=5",
+              "image": "https://cdn.startuptoday.co.kr/news/photo/202612/821953_620789_1312.png",
+              "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821953"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "정관장, 명동에 첫 플래그십 연다… 홍삼도 K-웰니스 콘텐츠로",
+          "summary": "",
+          "source": "천지일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rOHVRdnlMY1pIcmo4YTZMNnVacHV1RDVJT0VMdjcxX2VLeUozdFR6OWJ0NURvVFp1WjNOOWhwWXZFV2pWRDlkODBDR3I4VFRsZGVzZ3ppRWUxbkVoMk1Ra29pc0cyRlF3TkE?oc=5",
+          "original_title": "정관장, 명동에 첫 플래그십 연다… 홍삼도 K-웰니스 콘텐츠로",
+          "coverage": 9,
+          "sources": [
+            {
+              "name": "천지일보",
+              "title": "정관장, 명동에 첫 플래그십 연다… 홍삼도 K-웰니스 콘텐츠로",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rOHVRdnlMY1pIcmo4YTZMNnVacHV1RDVJT0VMdjcxX2VLeUozdFR6OWJ0NURvVFp1WjNOOWhwWXZFV2pWRDlkODBDR3I4VFRsZGVzZ3ppRWUxbkVoMk1Ra29pc0cyRlF3TkE?oc=5",
+              "image": "https://cdn.newscj.com/news/thumbnail/202612/3457736_3588687_2139_v150.jpg",
+              "url": "https://www.newscj.com/news/articleView.html?idxno=3457736"
+            },
+            {
+              "name": "뉴스투데이",
+              "title": "정관장, 명동에 첫 플래그십 스토어…외국인 관광객에 ‘K-웰니스’ 알린다",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01YUF1RDU3MzN6VUxoaWxCZG9ZOXJkMVBWT05mQ2dWU0YxVGhfYWxib0FDbnpXM2hsVnAyTW1MS285LThhd2doY2p2NUVDa2E2U1JuZWpSMXl0Nks1S2c?oc=5",
+              "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/15/.cache/512/20261215500135.png",
+              "url": "https://www.news2day.co.kr/article/20261215500138"
+            },
+            {
+              "name": "뉴스웍스",
+              "title": "정관장, 명동에 첫 플래그십 스토어 오픈…K-웰니스 알린다",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41RHpLTXo0M2d0Q3l3ZU04Q0ZIcU11cTJRSUgxaHptN093dWhSbGxhNGhISEU3WUhla1JxZXVWb3FvVXFvdEQ5UHE4TE9RSWpmektXYzVEekNYZV9TRWNRR2k2TDgzdXZVUXBXYUR0NNIBc0FVX3lxTE56SVBNY3RWWHhXUnN5aWNYTTdtZDAyb2czc1VncFF0YmtraDllT29PWVRETTczajNJZ3l3cXZZTUo1M0ZSeUNmdkg4czU2MjEwRGduODJOcWpmODZQY25SQXhTcVlyMzhZV1hNenJ0ZGo0YkU?oc=5",
+              "image": "https://cdn.newsworks.co.kr/news/photo/202612/906730_909742_856.png",
+              "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906730"
+            },
+            {
+              "name": "매일일보",
+              "title": "정관장, 명동에 첫 플래그십 스토어…K웰니스 경쟁력 강화",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jVmpBVWI3SFJGZmI5UkVBUUxWNnFyUGxOQ24wMVVfYTBDcGJpSnJqS210ZGQ0aHpJclVReWlqOU1zS3ZIVXFLd1JUSllScDlzQUstUWlHdjNpLWctQkZjNkdGUkc?oc=5",
+              "image": "https://cdn.m-i.kr/news/photo/202612/2031148_2032279_4814.png",
+              "url": "https://www.m-i.kr/news/articleView.html?idxno=2031148"
+            },
+            {
+              "name": "CNB뉴스",
+              "title": "정관장, 명동에 첫 플래그십 스토어···K-웰니스 체험 공간 조성",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00d3dUQzUtczRfMzQ5Q1FiTzdoVnA1YUJ6M0x5Q3V2VEFfa0tRdGpucmUxQjFrNFZPQV9HNVYzZzZQM3RkRlJjYjFxNkZPR2JRdm91Wkc5M2dLa245Tm1VUS0zclZYVW1JSGNF?oc=5",
+              "image": "https://cdn.cnbnews.com/news/photo/202612/1028288_531543_90.png",
+              "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028288"
+            }
+          ]
+        },
+        {
+          "headline": "대구 북구보건소, ‘2026년 해외유입 모기매개 감염병 뎅기열 예방관리사업’ 질병관리청장 우수기관상 수상",
+          "summary": "",
+          "source": "시사뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WRlh6aUx1RHVCZEYyZ09zbnh4WENiTGtUVXktMTZuVGpEUThzS3dvc3l2emRSa29UUEd0cFpHamQzeUUtVnA5dm5jb1FLVFlXWEhCRlVRT1ZFbjVG?oc=5",
+          "original_title": "대구 북구보건소, ‘2026년 해외유입 모기매개 감염병 뎅기열 예방관리사업’ 질병관리청장 우수기관상 수상",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "시사뉴스",
+              "title": "대구 북구보건소, ‘2026년 해외유입 모기매개 감염병 뎅기열 예방관리사업’ 질병관리청장 우수기관상 수상",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WRlh6aUx1RHVCZEYyZ09zbnh4WENiTGtUVXktMTZuVGpEUThzS3dvc3l2emRSa29UUEd0cFpHamQzeUUtVnA5dm5jb1FLVFlXWEhCRlVRT1ZFbjVG?oc=5",
+              "image": "https://www.sisa-news.com/data/photos/20261251/art_179734439456_bfd4a1.jpg",
+              "url": "http://sisa-news.com/news/article.html?no=281229"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "한동훈 의원 탄핵 규탄집회에서 물체 맞음",
+          "summary": "무소속 한동훈 의원이 대법원장 탄핵을 규탄하는 집회에 참석해 시민이 던진 물체에 얼굴을 맞았다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894503",
+          "original_title": "탄핵 반대 집회 참석한 한동훈, 시민이 던진 물체 맞아",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "탄핵 반대 집회 참석한 한동훈, 시민이 던진 물체 맞아",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894503",
+              "image": "https://img.sbs.co.kr/newimg/news/20261215/202250436_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "대법원장 탄핵 규탄집회 참석한 한동훈, 물체에 얼굴 맞아(종합2보)",
+              "link": "https://www.yna.co.kr/view/AKR20261215175852053",
+              "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215175852053_01_i_P4.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "[속보]‘조희대 탄핵 규탄’ 영남대총학 집회 찾은 한동훈, 시민이 던진 물건에 봉변 당해",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BR0VYUGlTbFJoYzViWmZRM3YwT2otZEh6b2U4RkF4cXp3LUg4VGZSRTIwR25aa3R2SzNGUjFqQ3Z3U1hiam9LMmtENWROUjF1TE5RcGw0M2t5UdIBX0FVX3lxTFBaUktzTG9CMmhadS1MbjYtd2EzY0VEUVNCMmw3enVaY3E4S1F4b3BkLTBHMlBlbDNzYWtuMmpKYjlYUkI3RGVCSGViWmxieDl2blNnZ0psZ3dwc00wTmJn?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/15/news-p.v1.20261215.d23a7fbecefd46349f152d6442c79c3c_P1.jpg",
+              "url": "https://www.khan.co.kr/article/202612151822001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "호르무즈에서 LNG선 화재 발생",
+          "summary": "호르무즈 해협을 통과하던 카타르 LNG선이 발사체에 맞아 화재가 발생했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894519",
+          "original_title": "호르무즈서 카타르 LNG선 피격…이란 \"유조선 2척 기뢰 접촉\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "호르무즈서 카타르 LNG선 피격…이란 \"유조선 2척 기뢰 접촉\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894519",
+              "image": "https://img.sbs.co.kr/newimg/news/20260930/202227285_1280.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "호르무즈서 카타르 LNG선 피격…이란 \"유조선 2척 기뢰 충돌\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84cHdxUDNwWjJ4UEtHS2NtNWN5U19ORWtlT1dweXVvM2o2NE9yQWhUX2Zvck5VRy1rRUk1QnV0TFE1ekw5SGh4ZWNzSVhORHZsRnZyTXZZODV1RzRSeTNrVldrdXo2elE?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR202612151923532Mg_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR202612151923532Mg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "호르무즈서 카타르 LNG선 피격…이란 \"유조선 2척 기뢰 접촉\"",
+              "link": "https://www.yna.co.kr/view/AKR20261215177500079",
+              "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215177500079_01_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "모두의 AI 정식 출시, 대통령 발언",
+          "summary": "국가 차원에서 무료 AI 서비스 ‘모두의 AI’를 정식 출시했다. 대통령은 국민이 유능한 AI 경험을 나누며 키워야 한다고 밝혔다.",
+          "source": "강원도민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jVExBbF9iY2xUeEtDcEtRY1dJU2NzTjlpMmk2VHdldUhrYmFJaGk0eG54WUJPNXZEX2VOWGVZbjF6SkdoRDhRckZ5eUNKMldTSWtOcTA5aGVOeVlVMFVCVEk1a1ZEQTQ?oc=5",
+          "original_title": "인공지능 비서 ‘모두의 AI’ 서비스 시작…이 대통령 “국민 소중한 경험 나누며 유능한 AI로 키워야”",
+          "coverage": 13,
+          "sources": [
+            {
+              "name": "강원도민일보",
+              "title": "인공지능 비서 ‘모두의 AI’ 서비스 시작…이 대통령 “국민 소중한 경험 나누며 유능한 AI로 키워야”",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jVExBbF9iY2xUeEtDcEtRY1dJU2NzTjlpMmk2VHdldUhrYmFJaGk0eG54WUJPNXZEX2VOWGVZbjF6SkdoRDhRckZ5eUNKMldTSWtOcTA5aGVOeVlVMFVCVEk1a1ZEQTQ?oc=5",
+              "image": "https://cdn.kado.net/news/photo/202612/2091615_903879_0040.jpg",
+              "url": "https://www.kado.net/news/articleView.html?idxno=2091615"
+            },
+            {
+              "name": "울산매일",
+              "title": "‘모두의 AI’ 첫발…이 대통령 “인공지능 강국 실현 이정표”",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJeDFmZF8xUnlXWHFkV0JLWkRrUjNzVlNJa3BaaF9WSUhYd0w5UXVWUnhMcm84cmFHbWFEeW1EYnpQME00LTBfd3hKVDZ6SXNvb2sxb3MwNnFrZGlJeHFDSkN4S2FYYkY5aWc?oc=5",
+              "image": "https://cdn.iusm.co.kr/news/thumbnail/202612/1071699_634080_4006_v150.jpg",
+              "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1071699"
+            },
+            {
+              "name": "파이낸스투데이",
+              "title": "[포토] 정부 대국민 AI 서비스 '모두의 AI' 정식 출시",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yN2IzLWc0MWpyWGRydnY2QkstVlB0bXdnRFpmaEo4U0VpVDR4emN3YmdBY3dqZGxCaV9kN3ZUT1lYUk9DR093VDhrUDVCcXZBSkZmRlRYLWM3bkt3c0FDa3ZQUmtITEk?oc=5",
+              "image": "https://www.fntoday.co.kr/news/thumbnail/202612/407360_328883_1847_v150.jpg",
+              "url": "https://fntoday.co.kr/news/articleView.html?idxno=407360"
+            },
+            {
+              "name": "오피니언뉴스",
+              "title": "정부, 대국민 AI 서비스 ‘모두의 AI’ 출시…전화·문자·TV로도 이용",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oUGJSMHdaU0NfTDdNQ05meC1ldzBYT3d3SlY4SVFxUW5oR29QY1p6OXdxLTd4NnR1SWplMl9NWTFxNUU3b21zbkZJWm42d3Nmb0hOXzJXajBHUVlRbkJjUTNQR1NQbUtUZ2lxdUZkWkFxZw?oc=5",
+              "image": "https://www.opinionnews.co.kr/news/thumbnail/202612/148369_109828_2612_v150.jpg",
+              "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=148369"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스 둠스데이 사전 예매 143만장 돌파",
+          "summary": "어벤져스: 둠스데이 개봉 1일 전 사전 예매가 143만장에 달아 역대 2위 기록을 세웠다",
+          "source": "이뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwejE5VlVFUVpkU2Rxd2F2NS1Ca2RGMkZVVVh6dU1NTHRPcDNhR0dpaEJaSjROY0Z3ZTA4Q2ZHNGQtRGRFampaZUpPSGZhTGM?oc=5",
+          "original_title": "‘어벤져스: 둠스데이’, 개봉 D-1 사전 예매 143만장 돌파…역대 2위",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "이뉴스코리아",
+              "title": "‘어벤져스: 둠스데이’, 개봉 D-1 사전 예매 143만장 돌파…역대 2위",
+              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwejE5VlVFUVpkU2Rxd2F2NS1Ca2RGMkZVVVh6dU1NTHRPcDNhR0dpaEJaSjROY0Z3ZTA4Q2ZHNGQtRGRFampaZUpPSGZhTGM?oc=5",
+              "image": "https://www.enewko.com/wp-content/uploads/2026/12/bis-avengers-doomsday.jpg",
+              "url": "https://www.enewko.com/archives/39229/"
+            },
+            {
+              "name": "재경일보",
+              "title": "어벤져스 둠스데이 예매 143만 돌파…역대 2위 기록",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WN1NCejR1czhDX2lac0JvdDVlOG4tZFdPRHg4YTJsMVYyNU9lbGpjdEMtNnZiRlQtd3VIN193YkctNlFEQTY5UzUwSQ?oc=5",
+              "url": "https://news.jkn.co.kr/post/1168254"
+            },
+            {
+              "name": "더리포트",
+              "title": "16일 개봉 둠스데이·듄3 예매 190만장 육박",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6Y25MVHMwenNkdXh6V1d5b1JhWERlNEtCaGJnSTBrMTUtRk9RZWFOQUZsVFNjNWswaVU2X1M1UnRzZXlTZ3RfU3dkTVFuRnFodmFScllCTjhZYVhhcnVvQld4bEIyZHA0Uml1TVRn?oc=5",
+              "image": "https://cdn.thereport.co.kr/news/photo/202612/94409_122244_148.jpg",
+              "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94409"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'어벤져스: 둠스데이' 개봉 D-1",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZR29kVWVhZWpWT1I2anl0RUl2eEhPampwU1hXNk9rU3BZdDdYNmFIaEtsQ2wyRm9ZSGNpSjc1ZVFIR003bVBQRXIzS09iNG11M3E0aUhKUkk3bW1rUENtYQ?oc=5",
+              "image": "https://img1.newsis.com/2026/12/15/NISI20261215_0021568937_web.jpg",
+              "url": "https://www.newsis.com/view/NISI20261215_0021568937"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "최동원, 대한민국 스포츠 영웅으로 헌액",
+          "summary": "롯데 전 감독 고 최동원이 대한민국 스포츠 영웅에 헌액됐다. 그는 1984년 한국시리즈에서 4승을 거두며 롯데의 첫 우승을 이끌었다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894506",
+          "original_title": "'불멸의 투혼' 최동원, 야구인 첫 '스포츠 영웅' 헌액",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'불멸의 투혼' 최동원, 야구인 첫 '스포츠 영웅' 헌액",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894506",
+              "image": "https://img.sbs.co.kr/newimg/news/20261215/202250439_1280.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "‘마운드의 전설’ 고 최동원, 야구선수로는 첫 대한민국 스포츠영웅 헌액",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14VnVieHlMNzB1a3doYUk1Y2ozTWk4MzdyamFYV1FmaTdXLXVqN2xIb1F0Q1hIdlM5aWJiQkw0UTAtR3lRUm5HS3ZBa1FEeGxlQ1pQU0EzNXpTZ9IBX0FVX3lxTFBiaVc3bHlibG5FeHZ4Q0JlS2N5di1oZlRRQ29zYmJQSVhjbE5VNFlOTEJYZEtJb2lRcmt0b0d2LUZYSTBlcjNxd1ZpSkNjTFpRak9femlUSGJGdVV0UEhV?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/15/l_2026121601000477000043961.jpg",
+              "url": "https://www.khan.co.kr/article/202612152012015"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "'무쇠팔' 최동원, 스포츠영웅 헌액…\"선수 권익 보호 앞장\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261215138151007",
+              "image": "https://img5.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515530001300_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "故 최동원 눈물의 대한민국 스포츠영웅 헌액식…\"불굴의 투지, 귀감 되길\"(종합)",
+              "link": "https://www.newsis.com/view/NISX20261215_0003909913",
+              "image": "https://img1.newsis.com/2026/12/15/NISI20261215_0021569108_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "rule",
+    "title": "젠데이아 드레스 입은 ‘듄: 파트 3’ 신인 배우, 아이다 브룩",
+    "tagline": "VOGUE Korea 최신 기사",
+    "description": "",
+    "items": [],
+    "tips": [],
+    "weather_tip": "",
+    "weather": {
+      "city": "서울",
+      "t_max": 8,
+      "t_min": 4,
+      "rain_pct": 8,
+      "sky": "흐림",
+      "display": "서울 4~8°C · 흐림 · 강수 8%"
+    },
+    "articles": [
+      {
+        "title": "젠데이아 드레스 입은 ‘듄: 파트 3’ 신인 배우, 아이다 브룩",
+        "name": "VOGUE Korea",
+        "link": "https://www.vogue.co.kr/2026/12/15/%ec%a0%a0%eb%8d%b0%ec%9d%b4%ec%95%84-%eb%93%9c%eb%a0%88%ec%8a%a4-%ec%9e%85%ec%9d%80-%eb%93%84-%ed%8c%8c%ed%8a%b8-3-%ec%8b%a0%ec%9d%b8-%eb%b0%b0%ec%9a%b0-%ec%95%84%ec%9d%b4%eb%8b%a4-%eb%b8%8c/",
+        "image": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b210760de1c1-1920x1080.jpg?x=1200&y=759&ver=1.1.98",
+        "url": "https://www.vogue.co.kr/2026/12/15/%EC%A0%A0%EB%8D%B0%EC%9D%B4%EC%95%84-%EB%93%9C%EB%A0%88%EC%8A%A4-%EC%9E%85%EC%9D%80-%EB%93%84-%ED%8C%8C%ED%8A%B8-3-%EC%8B%A0%EC%9D%B8-%EB%B0%B0%EC%9A%B0-%EC%95%84%EC%9D%B4%EB%8B%A4-%EB%B8%8C/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "잘못하고도 고치지 않는 것, 이것을 잘못이라 한다.",
+    "author": "공자",
+    "work": "논어"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운시작이반짝인다"
+      },
+      {
+        "animal": "소",
+        "text": "우유처럼부드러운하루"
+      },
+      {
+        "animal": "호랑이",
+        "text": "용감한발걸음이길을열어"
+      },
+      {
+        "animal": "토끼",
+        "text": "달콤한웃음이주변을감싸"
+      },
+      {
+        "animal": "용",
+        "text": "불꽃처럼빛나는아이디어"
+      },
+      {
+        "animal": "뱀",
+        "text": "유연한움직임이기운을주다"
+      },
+      {
+        "animal": "말",
+        "text": "자유로운길을향해달려"
+      },
+      {
+        "animal": "양",
+        "text": "따뜻한우정이마음을채운다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "재치있는아이디어가번개처럼"
+      },
+      {
+        "animal": "닭",
+        "text": "새벽의소리처럼시작을알린다"
+      },
+      {
+        "animal": "개",
+        "text": "충실한마음이길을밝혀준다"
+      },
+      {
+        "animal": "돼지",
+        "text": "달콤한꿈이현실로이어진다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
