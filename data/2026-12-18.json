@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-18",
+  "weekday": "금요일",
+  "vol": 66,
+  "generated_at": "2026-12-18T08:28:46+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5039.69,
+      "change": 29.65,
+      "change_pct": 0.59,
+      "direction": "up",
+      "display": "5,039.69",
+      "change_display": "▲ 0.59%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1339.4,
+      "change": -1.5,
+      "change_pct": -0.11,
+      "direction": "down",
+      "display": "1,339.4원",
+      "change_display": "▼ 0.11%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 61246000.0,
+      "change": 746000.0,
+      "change_pct": 1.23,
+      "direction": "up",
+      "display": "6,125만원",
+      "change_display": "▲ 1.23%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 4,
+    "t_min": -4,
+    "rain_pct": 0,
+    "sky": "구름 조금",
+    "display": "서울 -4~4°C · 구름 조금 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "AI반도체",
+      "headline": "필라델피아 반도체 지수 8.7% 급등",
+      "summary": "필라델피아 반도체 지수가 8.7% 상승하며 중국 반도체 수출 확대 기대감이 반영된 사실이다.",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tVlFmZ1hwaTcxdk9oSk0tN1RDSzVNU2F1YlJXOGYwSU9MQjRoSnZTZ2NlZ2VoT1ZuYjNhQWN2bV91N2EyRXM2ZFlaQlB1X3hqSHNXU05wdG1YbnI1dHVqYlV2WGhrd3M?oc=5",
+      "original_title": "필라델피아 반도체 지수 8.7% 급등…中 반도체 수출 확대 기대감",
+      "sources": [
+        {
+          "name": "뉴스1",
+          "title": "필라델피아 반도체 지수 8.7% 급등…中 반도체 수출 확대 기대감",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tVlFmZ1hwaTcxdk9oSk0tN1RDSzVNU2F1YlJXOGYwSU9MQjRoSnZTZ2NlZ2VoT1ZuYjNhQWN2bV91N2EyRXM2ZFlaQlB1X3hqSHNXU05wdG1YbnI1dHVqYlV2WGhrd3M?oc=5",
+          "url": "https://www.news1.kr/world/international-economy/6390960"
+        },
+        {
+          "name": "뉴시스",
+          "title": "[오늘의 증시]나스닥 4%·美 반도체지수 8.7% 급등…코스피 상승 랠리 이어가나",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DaldaYlFIUFlJSHVBZ1JQZ2JJZDRZZnZTa2JSMC1kS1JxVkJuWm1MejRLdEZsQTd6WmVIRmVXTXdpdkVtYTBmTGVyRkpJZW8yNkRwb1NJT252bUs5dFZnY9IBeEFVX3lxTE1ockc0QklvNzhoZktJWjJaS2RyWV92UDZ0OUVfRTFvdkstQ091d3FXaUY3bWhRZl9hYnAxVTJsanlGNkZGbnM4cGIyWVh5Q3FoRjQxTG9mQ1ZqMVUzY0JOSW1qRDFnVk9vYnAyMk5IVzdNeGRzRkNtaA?oc=5",
+          "image": "https://img1.newsis.com/2026/12/17/NISI20261217_0021572051_web.jpg",
+          "url": "https://www.newsis.com/view/NISX20261218_0003914202"
+        }
+      ]
+    },
+    {
+      "kicker": "교량",
+      "headline": "포항 영일만대교 절충안 합의",
+      "summary": "포항 영일만대교 건설에 2조7000억 원 규모 절충안이 합의된 사실이다.",
+      "source": "경북매일",
+      "link": "https://www.kbmaeil.com/article/20261217500003",
+      "original_title": "포항 영일만대교 2조7000억 ‘절충안’ 합의",
+      "sources": [
+        {
+          "name": "경북매일",
+          "title": "포항 영일만대교 2조7000억 ‘절충안’ 합의",
+          "link": "https://www.kbmaeil.com/article/20261217500003",
+          "image": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/17/.cache/512/20261217500001.jpg"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "경북도·포항시, 영일만대교 노선 국토부 안에 합의",
+          "link": "https://www.yna.co.kr/view/AKR20261216175800053",
+          "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216175800053_01_i_P4.jpg"
+        },
+        {
+          "name": "경북도민일보",
+          "title": "18년 표류 영일만대교, 해상교량 줄인 ‘국토부 절충안’ 청신호",
+          "link": "https://www.hidomin.com/news/articleView.html?idxno=734212",
+          "image": "https://cdn.hidomin.com/news/photo/202612/734212_438072_5204.jpg"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "[여기는 포항] 포항시, 영일만 대교 노선 국토부 절충안 합의 외",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XdUx6b3FiY0twVm5UaTRZU3d0SlBZSGViT2Jzc0xzZ1pHUVZRQWpXenFZRGVFQXpieGJvWGdZR3ZSZzBvOWN6d05vQXpNUjFpSkFJMWUxUzZoRGc?oc=5",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8741891"
+        }
+      ]
+    },
+    {
+      "kicker": "주식",
+      "headline": "나스닥 100지수 개편 주목 포인트",
+      "summary": "나스닥 100 지수가 개편돼 주요 변동 사항이 주목된 사실이다.",
+      "source": "글로벌이코노믹",
+      "link": "https://www.g-enews.com/article/Opinion/2026/12/202612161559448301906806b77b_1",
+      "original_title": "[김대호 진단] 나스닥 100지수 개편... 주목할 점",
+      "sources": [
+        {
+          "name": "글로벌이코노믹",
+          "title": "[김대호 진단] 나스닥 100지수 개편... 주목할 점",
+          "link": "https://www.g-enews.com/article/Opinion/2026/12/202612161559448301906806b77b_1",
+          "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121616043601499906806b77b1752093689.jpg"
+        },
+        {
+          "name": "알파경제",
+          "title": "[분석] 앤트로픽, 나스닥100 편입 예정..사이버보안이 AI 수익화 성장 엔진",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YRGIyZG5BSE5ORk5tUWtENFo5eS1pcTFITUZPYWFMbG1hbVpJYWl4eUpabUVkZWl1SE9zdmdYUUdudE5JTFlJYjJKcm5TREdYbzhwZGdHVGluX1A5M2FQbmVaeml3REppYkN3NVZn?oc=5",
+          "image": "https://cdn.alphabiz.co.kr/news/photo/202612/204106_168425_1714.png",
+          "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=204106"
+        },
+        {
+          "name": "www.tmgm.com",
+          "title": "나스닥 100, 엔비디아 주도 기술주 반등에 27,000선 회복",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3c3cTVzY2x1YTVFUkl4LUtlR1ZkWXdVdG83a0pJNjBHWVNhaU5VcjNEU0ZTanVoZ21YV3dFRENSa2xlVnliSm9ES0ZHUlJvVzl6YUtxVExPNUFOcENkblZDWEFRLS1CcTExN25TUWtyYnd1LUhGcGozamdXdk4zcVVVT3hMcHFkbWdlNUdEYndvRUpIOWhsT1BjV0EzaDBWYUs3aUVJWTczTnNXNUJSU2JRZGNrbEtzbTBYS3VlS1hDdw?oc=5",
+          "image": "https://editorial.fxsstatic.com/images/i/Equity-Index_DJI-1_Large.jpg",
+          "url": "https://www.tmgm.com/ko/analysis/market-news/article/nasdaq-100-regains-27-000-as-nvidia-leads-the-tech-rebound-202612172145"
+        },
+        {
+          "name": "BeInCrypto",
+          "title": "나스닥100 변동성 2025년 4월 이후 최대…연준 금리 인상 임박",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwRjlIcEdCSmhyVS13a2k0Y2QxQmM4ZkdtN2d1WnNGZ1FueGNtblhUY01pWVd2ZUpDOTY4VUs2QzNqTHBaRTRvWmpkSWpFYXo3MGxMbG82NU42dEdJMl8yM3FfaHNYTGplajhHUC1fOHk?oc=5",
+          "url": "https://kr.beincrypto.com/tech-stocks-volatility-fed-rate-hike/"
+        },
+        {
+          "name": "Naver Blog",
+          "title": "앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편 : 네이버 블로그",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWW4tbWNTb0pOTU1Ic1FYSlJucE91XzA2eTlxb2VfTG5oOWNHbV85ejF6YkhlRXlHZ29yUTZiS3NvRm9IWmZhUmVabVpnNEI3Qk5XNGkwNVA0SDVyVmN0TWN2SUhvUVR4ZDNrUDhMRFdjZUdTXzFVdTJMNHoyQl9OWGI2dU1xQTU2cUpfc3NaQQ?oc=5",
+          "image": "https://blogthumb.pstatic.net/MjAyNjEyMTRfNTQg/MDAxNzk3MjI5MzE2NTA4.1JrMVm6MVQ-CAY1N06TmwG5_ic7orRkSC_d-qaMbc2gg.wRSK7hp95zOXHC2vW02v38R9jUQn_DF6KV4S-CfBGjkg.JPEG/6.jpg?type=w2",
+          "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224516531457&redirect=Dlog"
+        },
+        {
+          "name": "비즈니스포스트",
+          "title": "HANARO 에이전틱AI ETF, 나스닥100 입성 앞둔 앤트로픽 비중 28.7% '선점'",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UWXQzN2JoLWhnbVJMVXA1a05lZnoxMHVQTGFPa2JCWTROekJnaWh5eW1iU29KdUtTSGM2SExMMjFnN2ctQkhMT2dENXE0dFJkRDdmbFh1UXcwczBLVkhVQnR4WmZZTzZWaFVFWEg4bC05Z0k?oc=5",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454784"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "SK이노, 비톨과 공동경영 9185억 투자",
+          "summary": "SK이노베이션이 인천석화 지분 50%를 비톨에 매각해 9185억 원 규모 자금을 유치, 재무 건전성 강화와 원유 도입처 확대를 목표로 한다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261217/135221463/2",
+          "original_title": "SK이노, 인천석화 지분 50% 넘겨 9185억 투자 유치, 비톨과 공동경영",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "SK이노, 인천석화 지분 50% 넘겨 9185억 투자 유치, 비톨과 공동경영",
+              "link": "https://www.donga.com/news/Economy/article/all/20261217/135221463/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135220354.3.jpg"
+            },
+            {
+              "name": "인베스트조선",
+              "title": "SK이노, SK인천석화 지분 50% 비톨에 매각…9185억 규모",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZkdLZDFKc0FnQ2Z3cDU2bFh6Sk5yWTQ5LVlWV29DS1ZvbHlKZ2NPdlFlTEZROXVpenlQNjl2eWtqd0NsWVFZNk03aDlOdnZ0RmM4Zzl3dGxWOFY3bF9fOHNYdjdTcHR2bVdCTTltSzVPZkFOaUt4SlhkZVpUdHZCNTFhUQ?oc=5",
+              "image": "https://img.investchosun.com/site/data/img_dir/2026/12/17/2026121780160_0.png",
+              "url": "https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780162.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "SK이노베이션, 인천석화 지분 50% 비톨에 9천억원 매각",
+              "link": "https://www.yna.co.kr/view/AKR20261217162300003",
+              "image": "https://img7.yna.co.kr/photo/cms/2026/05/18/62/PCM20260518000062003_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "미국 4개 주 AI 기업에 고위험 개발 중단 소송",
+          "summary": "미국 4개 주가 오픈AI, 앤스로픽, 구글 등 9개 AI 기업을 상대로 고위험 AI 개발 중단을 요구하는 소송을 제기, 독립 감독관이 안전성 검증 전 모델 훈련 금지 요청.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261217/135221139/2",
+          "original_title": "美4개주, AI기업들에 소송 “고위험 AI 개발 중단해야”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "美4개주, AI기업들에 소송 “고위험 AI 개발 중단해야”",
+              "link": "https://www.donga.com/news/Economy/article/all/20261217/135221139/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135220443.1.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "미 4개 주, ’고위험 AI’ 개발 중단 소송…“주민 생명 건 러시안룰렛“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvRUR6US1mYjBZZ3ZmRDRTbFBfY0RPbWs1b0lMUTlWYjBzcnEtS3FBeFdyNHdqNUtiOTZhYjVLQU9SLWhGcnhZanZmekVSU05BM2Rfa1VkM0dhaFNKaWt3UldOMHpzS3c?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217085354Rm4_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217085354Rm4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "삼성패션연구소, 2026년 패션 산업 10대 이슈 발표... 키워드는 ‘연금술사’",
+          "summary": "",
+          "source": "한국섬유신문",
+          "link": "http://www.ktnews.com/news/articleView.html?idxno=150994",
+          "original_title": "삼성패션연구소, 2026년 패션 산업 10대 이슈 발표... 키워드는 ‘연금술사’",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "한국섬유신문",
+              "title": "삼성패션연구소, 2026년 패션 산업 10대 이슈 발표... 키워드는 ‘연금술사’",
+              "link": "http://www.ktnews.com/news/articleView.html?idxno=150994",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/150994_135215_143_v150.jpg"
+            },
+            {
+              "name": "코리아리포트",
+              "title": "삼성패션연구소, 2026년 패션산업 10대 이슈 공개...키워드 ‘연금술사’",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CdWtTSWtVTWpjaC1sMm5TcDVDbVB2V1dMUGJENDFtb2ExVkU1TE91VWdUN20zVFdUSWpGc29DeDFYbWlsLUg5NUVENWhkYWVydUNjZm5TZ3J0QjZIbnRmajRvZUJkU0lZd29GSS1KSkY?oc=5",
+              "image": "https://cdn.koreareport.co.kr/news/photo/202612/56135_59809_2912.png",
+              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56135"
+            },
+            {
+              "name": "패션서울",
+              "title": "삼성패션연구소가 꼽은 2026 패션 10대 이슈… 키워드는 ‘연금술사(ALCHEMISTS)’",
+              "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8wLUVPWS1fQ3ZDTHpIaEd2NFNPVXRYbzZ5UzlXcXlwbS1LYlJtTHJQSG5Gb18xS1BhMUVMQVlmZWJyWE8yNVE?oc=5",
+              "image": "https://fashionseoul.com/wp-content/uploads/2026/12/20261217_samsungfashionlab-1-1200x630.jpg",
+              "url": "https://fashionseoul.com/277887"
+            },
+            {
+              "name": "파이낸셜투데이",
+              "title": "올해 패션 키워드는 ‘연금술사’…삼성패션연구소 10대 이슈 공개",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EdGpqeUNCOFZEQThkczRwTVUtcnNJVG9reTY3Qy13dUtfbEhqNnZqdTFmVnBTNm52WFE4WmE4UmppVnhNWXphdlFSQWxYV1FNSnhnU0tlZDFLM2R5RVI3czBuQU04aWp5SnfSAW5BVV95cUxOOWFXb0xtTnphVW5ZMDZHVzI4SkFaY2pDMjh1RlNzcFNEN2Y5Wm9wbTJ4ekhyUFlVQzhfdVFtbnFUQTl4VjJMbVhIeGR3RjRtN19Ia1pHYnd5SV9Tall6ODdEODRhLVFjN0JrWm5CQQ?oc=5",
+              "image": "https://cdn.ftoday.co.kr/news/thumbnail/202612/372294_382886_239_v150.jpg",
+              "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372294"
+            }
+          ]
+        },
+        {
+          "headline": "[뉴스워커_한섬] 무스너클·아워레가시 등 해외패션 20개 브랜드 최대 30% 할인",
+          "summary": "",
+          "source": "뉴스워커",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EblNHaWdJS3NSazNaMXBVUHc5TjZsZkl3dkFFcGtXd3RyQ3lNT1M0eWlCTktmbGhuXzVWRFl3ZlZVU1p3LWMxenlZMUdhZE0yNEJpTXpNd2FldHZXdWxQYS15bnRnT01QeXlwY3dTWHrSAXRBVV95cUxPWjQzeGp2OEpMcDdlQV9HY0ZBQlo4ODdYRGZkX2ctTEtpSlJodlJMZEhaMmRDOGRPajNydV9sbHVNMmtFZlp6aVVNcHNJYmxzRDQ4MjExZEZUSkJCdzBHOGFRUVFTZ2pBaVIwVlc3RG55cFBncw?oc=5",
+          "original_title": "[뉴스워커_한섬] 무스너클·아워레가시 등 해외패션 20개 브랜드 최대 30% 할인",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴스워커",
+              "title": "[뉴스워커_한섬] 무스너클·아워레가시 등 해외패션 20개 브랜드 최대 30% 할인",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EblNHaWdJS3NSazNaMXBVUHc5TjZsZkl3dkFFcGtXd3RyQ3lNT1M0eWlCTktmbGhuXzVWRFl3ZlZVU1p3LWMxenlZMUdhZE0yNEJpTXpNd2FldHZXdWxQYS15bnRnT01QeXlwY3dTWHrSAXRBVV95cUxPWjQzeGp2OEpMcDdlQV9HY0ZBQlo4ODdYRGZkX2ctTEtpSlJodlJMZEhaMmRDOGRPajNydV9sbHVNMmtFZlp6aVVNcHNJYmxzRDQ4MjExZEZUSkJCdzBHOGFRUVFTZ2pBaVIwVlc3RG55cFBncw?oc=5",
+              "image": "https://cdn.newsworker.co.kr/news/photo/202612/520412_527856_246.jpg",
+              "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520412"
+            },
+            {
+              "name": "뉴스락",
+              "title": "현대백화점그룹 한섬, 해외패션 20개 브랜드 최대 30% 할인",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xMVNYR1J4T25nWWdoS1FLUjJYSkkyOGdvaFIxSHR3RktaUTNBZ3ZjS1I1SmNrV1dqMnM1NHJvalBvZjZuQnJkMVYyQXJaR0Q2Z0xnb2pXak5IbTNwT05ZMGExazJyYzRxQjJKcg?oc=5",
+              "image": "https://cdn.newslock.co.kr/news/thumbnail/202612/142824_129658_3856_v150.jpg",
+              "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142824"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "title": "한섬, 해외패션 20개 브랜드 최대 30% 할인",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MS1JJRGxqUHpUM0lJbVZpRkotZjhzSG5wMzhDb1o2eHJGUnR5WHA1UWpIY0VFak1WdlRHY2lDZmxxM3JQRlFJRjlCZGZmcFJlMkk4TUl0U2JuZw?oc=5",
+              "image": "https://image.fnnews.com/resource/media/image/2026/12/17/202612171024381899_e.jpg",
+              "url": "https://www.fnnews.com/news/202612171023364950"
+            },
+            {
+              "name": "뉴스1",
+              "title": "한섬, 해외패션 브랜드 시즌 오프 행사…최대 30% 할인",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRX3I5RDhVYmNzS1VvU0xHZ3VOSjNpMWdLS0I4c1RsbGJkeU95RUF0VG9ucklfcFhFQl9QNF9lYjJDT3NuRWFQaFFnX05URlRvd0EzQU9mR0wwTktRSzFB?oc=5",
+              "url": "https://www.news1.kr/industry/distribution/6389802"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "한섬, 해외 패션 20개 브랜드 시즌 오프",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41dFJqUVN2enZwcjhIbjMtV2NEWlNWRGtCdkRXdFF2dF9yRzFWd3M3TGFjZ2pzczdobFdQSWtuSlpTdVI1V2tZckw5blVyeFdSTF9MY3NFaUozQ0pB?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/17/2612170908004620_255_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261217000204"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "애드바이오텍·인플루언서협회, 중앙아시아 K‑뷰티 MOU",
+          "summary": "애드바이오텍과 대한인플루언서협회가 중앙아시아 K‑뷰티 유통망 구축을 위한 MOU를 체결했다.",
+          "source": "팜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01RnJtMm1Cc3haMmMyRHozbUxTR1JNRTVVTTlJbXBTdUk4dFVGblI5ZHBWTW1feFJXeGRUaEFkOVhseXFnZ3l2alN0V1UtSGtsSXppLThhSUE5b3N0dzUtNUd1cUkzNWVBU21uQg?oc=5",
+          "original_title": "애드바이오텍, 대한인플루언서협회와 '중앙아시아 K-뷰티 시장 진출' MOU체결",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "팜뉴스",
+              "title": "애드바이오텍, 대한인플루언서협회와 '중앙아시아 K-뷰티 시장 진출' MOU체결",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01RnJtMm1Cc3haMmMyRHozbUxTR1JNRTVVTTlJbXBTdUk4dFVGblI5ZHBWTW1feFJXeGRUaEFkOVhseXFnZ3l2alN0V1UtSGtsSXppLThhSUE5b3N0dzUtNUd1cUkzNWVBU21uQg?oc=5",
+              "image": "https://cdn.pharmnews.com/news/photo/202612/309054_211251_537.png",
+              "url": "https://www.pharmnews.com/news/articleView.html?idxno=309054"
+            },
+            {
+              "name": "블로터",
+              "title": "애드바이오텍, 인플루언서 커머스 연계로 중앙亞 K뷰티 유통 키운다",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45a2l2OFdFTnVhanBHa1NZOTFveV96VGVHcGZuc1dCQ2JOVzNtMTk3am8wcE9PY2VFVEJhTEotLXVJXzRLakt3c0M1U21ydXZpeS1BVWZrMDRQWlhjRi1oRlR4WjczQWtf0gFsQVVfeXFMUDhFRlg4bF9Od2hndmI2N1ctQTBqR180Qi13ZjhWQjhBODVvVWx1bzFvY3JMVlE1eG9teURrYkRLX0I0NUIzdFJiSEJ0N0xLQm4wZzlLdkowcEU5QXVjRWpuMTVJdVpTV3BGMjlJ?oc=5",
+              "image": "https://cdn.bloter.net/news/thumbnail/202612/681692_297469_3042_v150.jpg",
+              "url": "https://www.bloter.net/news/articleView.html?idxno=681692"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "애드바이오텍, 대한인플루언서협회와 협력",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mRDA5enBTaFRUMTVDY0taZl9LcU0tNnJhOXFYbUtMRGFaeVVTZXR6R1h0MkFXRVBOM1JzY0xjS1pESGx6TmY0cmNOcC1Uc3ZJWmRNRGh6UlM3d05m?oc=5",
+              "image": "https://img.newspim.com/news/2026/06/05/2606050927117690_t1.jpg",
+              "url": "https://www.newspim.com/news/view/20261217001156"
+            },
+            {
+              "name": "한스경제",
+              "title": "‘좋아요’를 매출로…애드바이오텍, 중앙아시아 K-뷰티 공략",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45dm9GWWJpenRxTE9mcmdCcklrbGJRTDZMVzZJRDhBRU9RaFRtTm9iSDRkR0gtVnJ6ZUppemxoR3FmZ3J2enBDQWk1cDJvcjl6VzNIY214dEI3NnlxeHV1UWhOWi02MVRrQ00wQtIBb0FVX3lxTE9OUVpOMlNGT0xydl9vV3VFVUwyWGhPUnBGSW1GMWgyZzZrWUJnWWNadzk2Ym93ZXFULUFTMWRkYW1RdXFYOEROUmV3ODhOV3FrSGJmVzdaOENGSlctRUYxZDRsejNVWXZtd29rdTVjSQ?oc=5",
+              "image": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/895631_923033_2854_v150.jpg",
+              "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=895631"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "title": "애드바이오텍, K-뷰티에 '인플루언서 커머스' 접목…해외 판로 확대",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRQ0xfaHNlamR6aUVFb3VyUnM3YngxMXRpSzdXWVVBWWVBS2l2WUdlcndNbTgwc005MW1NR0k4dTM5dlpOSzFRUW9CdHZKY0NsMUxsRGRNQUpQZw?oc=5",
+              "image": "https://image.fnnews.com/resource/media/image/2026/12/10/202612100932285248_e.jpg",
+              "url": "https://www.fnnews.com/news/202612171458210877"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "켄싱턴호텔, 윈터 코지 스테이 패키지",
+          "summary": "이랜드파크 켄싱턴호텔앤리조트가 겨울 온천과 프라이빗 스파를 포함한 ‘윈터 코지 스테이’ 패키지를 출시해 웰니스 여행객을 겨냥한다.",
+          "source": "https://www.ppss.kr/",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nUnVUdGlWTm1mOTh4RV96eW4ySnVJZ3E1VGhCSlNDWHZrNE1EYTJTT0FmWHpCUlk1aXQ0ZnhKS3Fhek02cERZRnZPMUxzN05Ld1Blczl5RU4tZl9iWjVyeGpLSnU?oc=5",
+          "original_title": "이랜드파크 켄싱턴호텔앤리조트, '윈터 코지 스테이'로 겨울 온천부터 프라이빗 스파까지…웰니스 여행객 공략",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "ppss.kr",
+              "title": "이랜드파크 켄싱턴호텔앤리조트, '윈터 코지 스테이'로 겨울 온천부터 프라이빗 스파까지…웰니스 여행객 공략",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nUnVUdGlWTm1mOTh4RV96eW4ySnVJZ3E1VGhCSlNDWHZrNE1EYTJTT0FmWHpCUlk1aXQ0ZnhKS3Fhek02cERZRnZPMUxzN05Ld1Blczl5RU4tZl9iWjVyeGpLSnU?oc=5",
+              "image": "https://cdn.ppss.kr/news/photo/202612/327024_151938_265.jpg",
+              "url": "https://www.ppss.kr/news/articleView.html?idxno=327024"
+            },
+            {
+              "name": "브레이크뉴스",
+              "title": "켄싱턴호텔앤리조트, 온천·스파 '윈터 코지 스테이' 패키지 판매",
+              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1JSWdIV3pmU0hMR2FOZml6eDQzZm5BdWMtaFlpWU9nQmhEamZlSE81bmNQSjJab1NHYTM1RmotSHI5UQ?oc=5",
+              "image": "https://www.breaknews.com/data/breaknews_com/bigimg/202612175142518.jpg",
+              "url": "http://breaknews.com/1261424"
+            },
+            {
+              "name": "내외경제TV",
+              "title": "켄싱턴호텔앤리조트, 겨울 온천·스파 패키지…전국 6곳서 운영",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Wei1TNU41alRiZllJSGpWbngtYXZtbVRHd1lEUFl6MzZuZEo5UXR4YzRtRzd6Y1QwSXRHb1d5S3NKVWVRVFlTbEQ5QjlRdGJfelg2QVphTk1JUEZiYl9rQWJkUWRmYVdZLTNZ?oc=5",
+              "image": "https://cdn.nbntv.co.kr/news/photo/202612/4029237_305087_2513.jpg",
+              "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029237"
+            },
+            {
+              "name": "메가경제",
+              "title": "켄싱턴호텔앤리조트, 전국 6개 호텔·리조트서 겨울 온천·스파 패키지 운영",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55akZpM1NjdVphVTJVMU11NVdxemM0blh2aDFVVk1TVHYwdm8yVXYwaUl4OUdqTkhsc1lJdUlJYXcwQUZTSjFuSE9Sal8wNUt4ekRjRG5Vb0xXeFZ5bE13X1RtQWNfYWdMWkxud2I2WG1mM2lk0gFyQVVfeXFMT296empwSENhM2hPd1U2akxuU2FNZmhYMksxbE5idDZVQWI2U0FOZlQ3b0hVS25mYVBmSllwR0dnZVRlOEZhY1ZHZVZJUldTdTloaTczNUN0bVRTaTl3cWtiWVI1NWsxVEtxSDJNXzNVcVVB?oc=5",
+              "image": "https://megaeconomy.co.kr/news/data/20261217/p1065595105058205_135_thum.jpg",
+              "url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065595105058205"
+            },
+            {
+              "name": "ACROFAN",
+              "title": "이랜드파크 켄싱턴호텔앤리조트, 겨울 웰니스 여행 위한 ‘윈터 코지 스테이’ 패키지 출시",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJRVAzekRHWjZSUnNlWW44UDVDbXNRR2VFZGRvYTQ0eDRJWGpYVjRUSkZvc1JtRHFETVRIRldJTjRmWkZMQXFNVXYzNWwydlRJY0pUNG5pQ1FpRUU?oc=5",
+              "url": "https://kr.acrofan.com/detail.php?number=467767"
+            }
+          ]
+        },
+        {
+          "headline": "SK인텔릭스, 나무엑스 AI 고도화",
+          "summary": "SK인텔릭스는 자율주행·AI 기술을 고도화해 ‘나무엑스’를 통해 맞춤형 웰니스 케어를 강화한다.",
+          "source": "CNB뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZdV9pUnBuSnNzbnV5UmZNOXcwTFJhcEtlOWRRUmgtRDkyUVA3UTIybXg0R04yZGFMbVE2UHNucV9xRUFKOElBUjNxc3RTWFdpS0RkTmc2ZnA1QkZnT0hPUWktN3BMN2IxYmZN?oc=5",
+          "original_title": "SK인텔릭스, 웰니스 로봇 ‘나무엑스’ AI 고도화···맞춤형 건강관리 강화",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "CNB뉴스",
+              "title": "SK인텔릭스, 웰니스 로봇 ‘나무엑스’ AI 고도화···맞춤형 건강관리 강화",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZdV9pUnBuSnNzbnV5UmZNOXcwTFJhcEtlOWRRUmgtRDkyUVA3UTIybXg0R04yZGFMbVE2UHNucV9xRUFKOElBUjNxc3RTWFdpS0RkTmc2ZnA1QkZnT0hPUWktN3BMN2IxYmZN?oc=5",
+              "image": "https://cdn.cnbnews.com/news/photo/202612/1028934_532238_95.jpg",
+              "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028934"
+            },
+            {
+              "name": "로봇신문",
+              "title": "SK인텔릭스, ‘나무엑스’ 자율주행·AI 기술 고도화 및 맞춤형 웰니스 케어 강화",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DWW9yOEdMWUI5eTkxM2wwVWtlM3JDWE1ZSUs4UVlBSjlLQWp1X1cwY1RJc1I3VUNzWXZMMXlrNWI5X3NvUHBzRTdValVmYzRGOGp5aXV6dThVNVBoOVJNTG1aZW5YaDdNbkVGaw?oc=5",
+              "image": "https://cdn.irobotnews.com/news/photo/202612/50163_106582_479.jpg",
+              "url": "https://www.irobotnews.com/news/articleView.html?idxno=50163"
+            },
+            {
+              "name": "뉴스드림",
+              "title": "SK인텔릭스, '나무엑스' 자율주행·AI 고도화…맞춤형 웰니스 강화",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14aC0yOUVZVV92dlJzTDhmZFBXdE1rRWRXRThheGpYam5iQmVmd1lucjNrRldfLVJia2FsZW5aNUVyMVJ1NFl5TEhmMTNtU1oxNV9LcF9wczBYVWN1STBIYmRWT0QxQkZOUFHSAW5BVV95cUxQQ2N2eF9kMkdrT25ZNzI0WmJ3T0FYUjB3SGNVZjJfYnZJUUlFMEFudTQ2MWY5MnZNYUxVSWFLMGFJdjh1ZlMzRkRhWVRlb21MNlRNLXFqRk5yUzIzZnFtbmJYS0taelA4bnJHUVBVQQ?oc=5",
+              "image": "https://cdn.newsdream.kr/news/thumbnail/202612/124627_97791_922_v150.jpg",
+              "url": "http://www.newsdream.kr/news/articleView.html?idxno=124627"
+            },
+            {
+              "name": "비욘드포스트",
+              "title": "SK인텔릭스, 웰니스 로봇 ‘나무엑스’ 자율주행·AI 기술 고도화",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYNkthaGZVV2ZzZ0k5dm5NMjBzOGNuQjd6UGZlWjgzMXFpMl9EY2dBQWZvNXpnSXNwdm5pMzdaeUFWQzQ3VGJ4WDlkaXBFSzFPVXItSlVIQUduNmpJR0xtc3Z1ZjNYY3M4eVhMX0EwSzlSOXBhaHppSmE0eUw?oc=5",
+              "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026121709531001884046a9e4dd7f220867377.jpg&nmt=30",
+              "url": "https://www.beyondpost.co.kr/view.php?ud=20261217095159924446a9e4dd7f_30"
+            },
+            {
+              "name": "디지털데일리",
+              "title": "SK인텔릭스, 웰니스 로봇 `나무엑스` 고도화…자율주행·맞춤형 AI 강화",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RYjNNbEU0d0Y2cDZPd004NlVuamFESllhMVl1a2ZCNWg1aXgwM3o1aFU4Ml9RWG1xeHVfekQ1UmFhcTI5MFVUaTk5Z2VuSHBOMDNZWHBzQ0xDTlp1SnZDcmJPYW4?oc=5",
+              "image": "https://www.ddaily.co.kr/photos/2026/12/17/2026121709012552640_l.jpg",
+              "url": "https://www.ddaily.co.kr/page/view/2026121709021698559"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "고려대 학생총회, 대법원장 탄핵소추 규탄 결의 채택",
+          "summary": "서울 성북구 고려대학교 학생총회에서 18일, 국회 탄핵소추를 규탄하는 결의안이 98.4% 찬성으로 가결됐다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612180720001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "고려대 학생총회서 조희대 탄핵소추 규탄 결의…2년 만에 정치 현안 표결",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "고려대 학생총회서 조희대 탄핵소추 규탄 결의…2년 만에 정치 현안 표결",
+              "link": "https://www.khan.co.kr/article/202612180720001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/18/rcv.YNA.20261218.PYH2026121801950000401_P1.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "2년 만에 학생총회…'탄핵 규탄 결의' 채택",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898726",
+              "image": "https://img.sbs.co.kr/newimg/news/20261218/202251249_1280.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "[속보] 고려대 학생총회, ‘조희대 탄핵 규탄 결의안’ 가결…찬성률 98.4%",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zR01NVEdReFlENGNOSWF5cjZjWTF4dGVTc2FhWlFjU2lYWDA5a1F6YmE2dUlwZHZRUFNoN1ktUVZvYVEwajJIVzlMdjJfUEVINHg5aFE4RkVONTZyQmlWdHlhWmJrMUhwVGs1cE9wcVhoQQ?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/995/597/imgdb/child/2026/1218/53_17975318764883_20261218500066.webp",
+              "url": "https://www.hani.co.kr/arti/society/society_general/1292553.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "고려대 학생총회 2년 만에 개최…'曺탄핵 규탄' 새벽 채택(종합2보)",
+              "link": "https://www.yna.co.kr/view/AKR20261218002152004",
+              "image": "https://img2.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801980000401_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "트럼프 \"중국과 올바른 합의 이뤄진다면 무역휴전 연장할 것\"",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261218_0003914173",
+          "original_title": "트럼프 \"중국과 올바른 합의 이뤄진다면 무역휴전 연장할 것\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "트럼프 \"중국과 올바른 합의 이뤄진다면 무역휴전 연장할 것\"",
+              "link": "https://www.newsis.com/view/NISX20261218_0003914173",
+              "image": "https://img1.newsis.com/2026/12/16/NISI20261216_0001824979_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "트럼프, 미중 무역휴전 연장에 \"올바른 합의하면 그럴 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vczJsb3hDd214ZWc4akFsWFFxVFRQaHpodzJnZGE0N29RTl9kOXZjTm5QaUZ0cE81OV9nQUFFVURYRDZhQ3FpREhrSWstazd4dzNIWUx4Wi1WLXfSAWBBVV95cUxPSGpsQlRteHZuRHBOVFNIX0dfU0lQSUgzc0tXR1cxVDZxUkxGd2NBUUk0ZmlEWHU3TE1VRkx3YS14WllwVVROUzVYM21SZnAxYkpuUDZyNUlaNUNyRmlSWTA?oc=5",
+              "image": "https://img6.yna.co.kr/photo/etc/gt/2026/12/16/PGT20261216053701009_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261218011600071"
+            },
+            {
+              "name": "동아일보",
+              "title": "中 “美와 무역휴전 추가 연장할 것”",
+              "link": "https://www.donga.com/news/Inter/article/all/20261218/135222234/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135222049.1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "SK하이닉스, HBM 설계 플랫폼 STCO 공개",
+          "summary": "SK하이닉스가 AI 서비스별 최적 HBM 설계 플랫폼 STCO를 공개했다.",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOVEVLazE5cWxSVnZ3MnlzcklaVXROLWx1VFFkQVh2NklBLUR6N3ZWMFVzTzlieEtPZ3EtWXpKbFNjMjBURzBnM2tuZw?oc=5",
+          "original_title": "SK하이닉스, AI 서비스별 최적 HBM 설계 플랫폼 'STCO' 공개",
+          "coverage": 9,
+          "sources": [
+            {
+              "name": "아이뉴스24",
+              "title": "SK하이닉스, AI 서비스별 최적 HBM 설계 플랫폼 'STCO' 공개",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOVEVLazE5cWxSVnZ3MnlzcklaVXROLWx1VFFkQVh2NklBLUR6N3ZWMFVzTzlieEtPZ3EtWXpKbFNjMjBURzBnM2tuZw?oc=5",
+              "image": "https://image.inews24.com/v1/580e359bbfd7f9.jpg",
+              "url": "http://www.inews24.com/view/2038744"
+            },
+            {
+              "name": "한국경제",
+              "title": "SK하이닉스, AI 서비스별 맞춤형 HBM 설계 플랫폼 ‘STCO’ 공개",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4RE9NMUxHbDdVcFhPMzhlNFBhNkpJNmJDLXEzS0k4NU1SN2x2NF9vTDJONUhEYnBVSnlxWXJaZW5rRXhtUzFaaE5Rd1hTSXpRTEFYOWlnM3lQdw?oc=5",
+              "image": "https://img.hankyung.com/photo/202612/01.46778002.1.jpg",
+              "url": "https://www.hankyung.com/article/202612176941i"
+            },
+            {
+              "name": "이데일리",
+              "title": "SK하닉, AI서비스 맞춤형 HBM 설계 ‘STCO’ 플랫폼 공개",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHBHMEJQQ0ZjNURKQ0Z4Qnc4Y1BaQlhGZ2p3UFhPajBrb0RCXzluWW9ZdjdrejY5bkE4SURXMDMzdVlBV2hzR2sxN0RKVi16TjYwMTRaQ2FLaGRld19YOF9lRlhwVFdLcEY4cGFkUTU3MnF3UmVPTGtSZXY2S0szOA?oc=5",
+              "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002102100220631.jpg",
+              "url": "https://www.edaily.co.kr/News/Read?newsId=03588326645679504&mediaCodeNo=257"
+            },
+            {
+              "name": "이지경제",
+              "title": "AI 서비스마다 필요한 HBM 다르다…SK하이닉스, 차세대 설계 플랫폼 공개",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2eURKVHlOLW9DdlNNNkprWGJ4MEI2ZWx3azhBUE94N0xjbm41eHBOQldmNkIzd012R0hmWkEwYk5EcGN2QzVrNE5TMHppbG1kUDIwT0hydS1VNEplOTd4WmlsMTRFWmt5VUpqMldn?oc=5",
+              "image": "https://cdn.ezyeconomy.com/news/thumbnail/202612/242994_144861_238_v150.jpg",
+              "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242994"
+            },
+            {
+              "name": "스트레이트뉴스",
+              "title": "SK하이닉스, AI 서비스별 맞춤형 HBM 설계 제시…시뮬레이션 결과 에너지 효율 최대 2.3배",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91cjRiMlZVa0RUNDlBaWIwaDJsM2c0SzM1UHlqY3JxYm80STU0VkxRNVFWbHJJakZQc190dnBydjVrcjFRSFRNQUM4bmg5WDloM2lESjBUM3AxTUZRZHpNbVpXVDNHaUd1OEZuWDBwYWZZQXfSAXdBVV95cUxQOHZLcktmY2pnek0zbVU4b2JWbUpHeVJhTk5nOVdIemZGYnJIUWRTM0FNUjVuUWVQWk5MYTg0VEFZZzk2SDdYbzFiWi1lWVpsc19aVVg0T2d6ekw5VXZDUGktMVJEbG5HNFpvOU5iRjZRdW9JdG13cw?oc=5",
+              "image": "https://cdn.straightnews.co.kr/news/thumbnail/202612/317952_231951_2611_v150.jpg",
+              "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317952"
+            }
+          ]
+        },
+        {
+          "headline": "우리은행, AI 서비스어워드 최고대상 수상",
+          "summary": "우리은행이 해외송금 심사에 AI를 도입해 AI 서비스어워드 최고대상을 수상했다.",
+          "source": "비즈월드",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WTTE1THdwTi1IaElkZGYtWVRBQjUxeHJ3TVhhRTJZSFJpM0V4eUV1VElpYTZsRFp2dmZlZ3lRVXN3Vkw3QmpVZEp2R3ZLTmZncXlERFA5VGRWOWVIdFJyUHN1aEJXM2N0OEE?oc=5",
+          "original_title": "우리은행, ‘AI 서비스어워드’ 최고대상 받아…외화송금 심사에 AI 도입",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "비즈월드",
+              "title": "우리은행, ‘AI 서비스어워드’ 최고대상 받아…외화송금 심사에 AI 도입",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WTTE1THdwTi1IaElkZGYtWVRBQjUxeHJ3TVhhRTJZSFJpM0V4eUV1VElpYTZsRFp2dmZlZ3lRVXN3Vkw3QmpVZEp2R3ZLTmZncXlERFA5VGRWOWVIdFJyUHN1aEJXM2N0OEE?oc=5",
+              "image": "https://cdn.bizwnews.com/news/thumbnail/202612/155651_173841_250_v150.jpg",
+              "url": "http://www.bizwnews.com/news/articleView.html?idxno=155651"
+            },
+            {
+              "name": "미디어스",
+              "title": "우리은행, 해외송금 AI 심사로 ‘AI 서비스어워드’ 최고대상",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXN1lWSlNMLVJ2RDc3ZmdsZFplZ0lSdWltckRxbjJ4Wm9PVVR1aEFNNVZERE9NR3BOS1M4ZlRWYTQxSVJLVkcwdlFyMF92ZFBObVBhanNiU0ZlRTVXTkJmbWVrU0pzME1qaVpiQdIBcEFVX3lxTFBGU2szUldpbENxV21HZV9vYzNQZWlaN2NPQzRXRDJWcy1kT0tyT0tKOXo1MkhKS1ZoeFFPZDlOOUgyRW50aUdiUTBfTVFhTUpJSUZObHhxNnZ3YTB0czZPcFIybFpxLUVkNEZWSFp1ZjE?oc=5",
+              "image": "https://cdn.mediaus.co.kr/news/thumbnail/202612/319659_235433_4817_v150.jpg",
+              "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319659"
+            },
+            {
+              "name": "뉴시안",
+              "title": "우리은행, 해외송금 심사 시스템으로 ‘AI 서비스어워드’ 최고대상",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BN01ZUlBwLUZkY0dwWmxiXzU4M3p0LUlsZklrZmNIVlU2SG9XcTUzNnpDeDNkOVAzWnVZQUNXNGppdVh0Z1hMR25EUFVfWXBrX0ZfcXhnTVd6N1VlOURqejhDd092TkhhTGlzUQ?oc=5",
+              "image": "https://cdn.newsian.co.kr/news/photo/202612/103418_104439_820.png",
+              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103418"
+            },
+            {
+              "name": "파이낸셜신문",
+              "title": "우리은행, AI 서비스어워드 최고대상 수상…업무 효율·내부통제↑",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MN1JydXpuYndfdER5VzFRUXBxR2pEV0tqVmtZbGhNOWhac2pQR2F3VE90RXVJRkFGZFZMNDlWWjA0WVRNb1VwQjQ2eGNqdnV0NGprU3Bkb3F5U296R19QWk1yaTVnTnNWR2xr?oc=5",
+              "image": "https://www.efnews.co.kr/news/photo/202612/134883_123134_4215.png",
+              "url": "https://www.efnews.co.kr/news/articleView.html?idxno=134883"
+            },
+            {
+              "name": "더트래커",
+              "title": "우리은행, ‘AI 서비스어워드’ 최고대상 수상",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GMWRQRFhlbmFQODliM0tfLWtGdlY3azVNMXEzX0tONTByZnN3c0s0ZnAyTG5GQjNKMFloWEFISzNfdVd2bnlwdnVrSEJMRjF5MGhjWFBhTVA?oc=5",
+              "image": "https://cdn.coenworks.com/Files/478/News/202612/8663_20261217152355043.jpg",
+              "url": "https://thetracker.co.kr/View.aspx?No=4363579"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스 개봉 이틀째 100만 관객 돌파",
+          "summary": "영화 '어벤져스: 둠스데이'가 개봉 이틀째 17일 관객 수 100만명을 돌파했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261217180200005",
+          "original_title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
+          "coverage": 13,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
+              "link": "https://www.yna.co.kr/view/AKR20261217180200005",
+              "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613430001300_P4.jpg"
+            },
+            {
+              "name": "스타뉴스",
+              "title": "100만 돌파 '어벤져스: 둠스데이', 호불호는 극명·흥행은 독주 [★무비차트]",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90MVFpV05YaUxrUzhER284OFUzbS1tSFZMbGhKdlNWemF6VXVHUU5pbnBJWVB6ejVJNnBZYUR5SDc0eTEyUVRpRTNEbElEcHdYVDl5U3FHc1JocTBlXzlwalpvV2hVcExUVXBxOW5fcmN3X2dG?oc=5",
+              "image": "https://www.starnewskorea.com/og-card/ko/2026121808013715360/2-20261218081709.jpg",
+              "url": "https://www.starnewskorea.com/movie/2026/12/18/2026121808013715360"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "’어벤져스: 둠스데이’ 개봉 이틀째 100만 돌파…올해 최단 기록",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ibm9wbGhacVRWRThpMnlvTUtqSHlya0RlWnF1Q0xnd2RSSlFfNFVFR3F1Z2dyR3dISExLWnlQLXExYmp3RnRvYXY4UHhEWklXQTRDa1BUR184WFY2cHhrTllnOGhUNjQ?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR202612180631451Lj_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR202612180631451Lj"
+            },
+            {
+              "name": "ER 이코노믹리뷰",
+              "title": "‘폭설’ 30일 연속 한국영화 1위…‘어벤져스: 둠스데이’ 개봉 2일차 100만 돌파 [12월 17일 영화 박스오피스]",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0TnM1ZlprcVFMSmg3dEJ2WVUwZ1ltUXRKcGs5SHlScDFlREFFYTdPbHZxd1lZaUVaQTZObE9JdUR2VXc1RnlJbldNUUdYcHRaVDctdGNpSFFuSDRqX1ZPQ3lsSlVBMGJ6T244aA?oc=5",
+              "image": "https://cdn.econovill.com/news/thumbnail/202612/761368_740509_1445_v150.jpg",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=761368"
+            },
+            {
+              "name": "천지일보",
+              "title": "‘어벤져스: 둠스데이’ 개봉 이틀 만에 100만 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zU2hZamF1bGFYSGtlMzRpbzZUTFc1QUNfNm5wb2ZVdndzVmpoSjZfbkxvLVFNRjJQN2xrVGNjaUVsYWpCaWJBWWNDbVM4UE9ZWVVhOWxxalpOd2g0TGExbE1TNi12MGZjdmc?oc=5",
+              "image": "https://cdn.newscj.com/news/thumbnail/202612/3458517_3589880_4338_v150.jpg",
+              "url": "https://www.newscj.com/news/articleView.html?idxno=3458517"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "이현중, NBA 진출 전망 마줄스 감독 선언",
+          "summary": "국가대표 마줄스 감독이 이현중 선수의 NBA 진출 가능성을 ‘충분하다’라고 평가했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898693",
+          "original_title": "\"이현중, NBA 뛸 능력 충분하다\"…마줄스 감독의 '강렬한 전망'",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "\"이현중, NBA 뛸 능력 충분하다\"…마줄스 감독의 '강렬한 전망'",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898693",
+              "image": "https://img.sbs.co.kr/newimg/news/20261218/202251286_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "이현중, 꿈의 무대 NBA 밟을까…마줄스 감독은 \"충분하다\" 단언",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QX0wtajV4VGJsMllJU19qWlBKUEVQa3Vfakp2S0VlWmxwek1BdXR3OVk3MXRvcjYxRmZHanlXVXZpSzhvVXU0NXZyXzF0TnJzdHpSclJEWmpKMEHSAWBBVV95cUxQWWRjNHVNLUlNX0cyQVo1bU1vWTdneGpWc2RDWUh1NjMzUVozWkFSc1YwTzlmWmthblA4NzdwUjNucTcxM0lHbHQ2VVlwZTEtY2RfZlVpZXM1UUlSVmRBOWY?oc=5",
+              "image": "https://img4.yna.co.kr/photo/yna/YH/2026/09/18/PYH2026091821640001300_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261217151400007"
+            },
+            {
+              "name": "뉴시스",
+              "title": "마줄스 농구 대표팀 감독 \"이현중, NBA에서도 좋은 모습 보일 것\"",
+              "link": "https://www.newsis.com/view/NISX20261217_0003913216",
+              "image": "https://img1.newsis.com/2026/09/18/NISI20260918_0021443430_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "프레피",
+    "tagline": "하이킹에 딱 맞는 프레피 룩",
+    "description": "프레피는 깔끔한 실루엣과 클래식 컬러를 강조하는 스타일이다. 겨울 레이어링에 하이킹에 적합한 룩이 제안된다. 실용적이면서도 정제된 분위기를 연출한다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "네이비 데님 재킷",
+        "color": "네이비",
+        "hex": "#000080"
+      },
+      {
+        "category": "top",
+        "name": "화이트 셔츠",
+        "color": "화이트",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bottom",
+        "name": "블루 치노 팬츠",
+        "color": "블루",
+        "hex": "#0000FF"
+      },
+      {
+        "category": "shoes",
+        "name": "브라운 레더 부츠",
+        "color": "브라운",
+        "hex": "#8B4513"
+      },
+      {
+        "category": "bag",
+        "name": "블랙 토트백",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "hat",
+        "name": "베이지 비니",
+        "color": "베이지",
+        "hex": "#F5F5DC"
+      }
+    ],
+    "tips": [
+      "가벼운 니트를 레이어링해 보온을 강화한다.",
+      "부츠와 함께 발목을 드러내는 스커트로 변화를 준다.",
+      "토트백을 활용해 실용성을 높인다."
+    ],
+    "weather_tip": "구름 조금, -3°C에 프레피 부츠와 베이지 비니가 따뜻함을 더한다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 4,
+      "t_min": -4,
+      "rain_pct": 0,
+      "sky": "구름 조금",
+      "display": "서울 -4~4°C · 구름 조금 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "겨울 레이어링이 즐거워지는 하이킹 프레피 룩",
+        "name": "Harper's BAZAAR Korea",
+        "link": "https://www.harpersbazaar.co.kr/article/1915005",
+        "note": "겨울 레이어링에 하이킹에 적합한 프레피 룩을 제안한다.",
+        "image": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/17/54e4b76f-6b26-4e4c-9de3-e8ba16e6c1d1.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "가장 좋은 것은 물과 같다.",
+    "author": "노자",
+    "work": "도덕경"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "오늘은 작은 기회가 큰 웃음으로 이어진다"
+      },
+      {
+        "animal": "소",
+        "text": "부드러운 대화가 마음을 따뜻하게 한다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전정신이 빛을 발하는 순간"
+      },
+      {
+        "animal": "토끼",
+        "text": "여유로운 하루가 창의력을 높여준다"
+      },
+      {
+        "animal": "용",
+        "text": "열정이 번쩍이는 순간을 잡아라"
+      },
+      {
+        "animal": "뱀",
+        "text": "차분한 판단이 큰 결정을 돕는다"
+      },
+      {
+        "animal": "말",
+        "text": "활력 넘치는 대화가 에너지를 충전한다"
+      },
+      {
+        "animal": "양",
+        "text": "협력의 힘이 작은 문제를 해결한다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머 감각이 분위기를 밝게 만든다"
+      },
+      {
+        "animal": "닭",
+        "text": "아침의 상쾌함이 하루를 빛낸다"
+      },
+      {
+        "animal": "개",
+        "text": "충성심이 동료를 믿게 만든다"
+      },
+      {
+        "animal": "돼지",
+        "text": "풍요로운 생각이 마음을 가득 채운다"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
