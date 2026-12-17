@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-17",
+  "weekday": "목요일",
+  "vol": 65,
+  "generated_at": "2026-12-17T10:21:37+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5138.14,
+      "change": 128.1,
+      "change_pct": 2.56,
+      "direction": "up",
+      "display": "5,138.14",
+      "change_display": "▲ 2.56%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1352.4,
+      "change": 11.5,
+      "change_pct": 0.86,
+      "direction": "up",
+      "display": "1,352.4원",
+      "change_display": "▲ 0.86%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 61003000.0,
+      "change": 503000.0,
+      "change_pct": 0.83,
+      "direction": "up",
+      "display": "6,100만원",
+      "change_display": "▲ 0.83%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 6,
+    "t_min": 3,
+    "rain_pct": 100,
+    "sky": "이슬비",
+    "display": "서울 3~6°C · 이슬비 · 강수 100%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "채무",
+      "headline": "채무 공방, 이혜영·이상민 사과 합의",
+      "summary": "이혜영과 이상민이 40억 채무 공방을 마무리하며 사과를 받아들였다.",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/hot-issues/12236040",
+      "original_title": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
+      "sources": [
+        {
+          "name": "매일경제",
+          "title": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
+          "link": "https://www.mk.co.kr/news/hot-issues/12236040",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.cfbea4c60ae047248de87d5b32cecccc_R.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "주식",
+      "headline": "윤성한, 250억 단타 매매 손실",
+      "summary": "개그맨 윤성한이 주식 단타 매매로 250억을 사고, 1억700만원의 손실을 기록했다.",
+      "source": "뉴시스",
+      "link": "https://mobile.newsis.com/view.html?ar_id=NISX20261217_0003912310",
+      "original_title": "단타로 250억 사고판 윤성한, 남은 건 '마이너스 1억700만원'",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "단타로 250억 사고판 윤성한, 남은 건 '마이너스 1억700만원'",
+          "link": "https://mobile.newsis.com/view.html?ar_id=NISX20261217_0003912310",
+          "image": "https://img1.newsis.com/2026/12/17/NISI20261217_0002322000_web.jpg"
+        },
+        {
+          "name": "재경일보",
+          "title": "윤성한, 주식 단타 250억 매매…손실액 1억700만원",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUYzJDUnp6Nm9kNHFHLTBxd3FUMVVndUdrSWNWckVtcnFUaU1GdldkTUNkc0tnTm94SDl1S3BrTGxQUWdMeWI5V01zTQ?oc=5",
+          "url": "https://news.jkn.co.kr/post/1172158"
+        }
+      ]
+    },
+    {
+      "kicker": "우주",
+      "headline": "스페이스X, 스타링크 1000기 궤도에",
+      "summary": "스페이스X가 스타링크 위성 1000기를 궤도에 내리며 상업 우주 사업을 확대한다.",
+      "source": "동아일보",
+      "link": "https://www.donga.com/news/It/article/all/20261216/135211082/2",
+      "original_title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…이유는?",
+      "sources": [
+        {
+          "name": "동아일보",
+          "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…이유는?",
+          "link": "https://www.donga.com/news/It/article/all/20261216/135211082/2",
+          "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/16/135211733.3.jpg"
+        },
+        {
+          "name": "지디넷코리아",
+          "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…왜? [우주로 간다]",
+          "link": "https://zdnet.co.kr/view/?no=20261215153758",
+          "image": "https://image.zdnet.co.kr/2025/12/04/5562d9c4f1351b0c97d52a1f1c52d600.jpg"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "산업부 장관, 미상무장관에 관세 합의 존중 요청",
+          "summary": "미국을 방문 중인 김정관 산업통상부 장관은 하워드 러트닉 상무장관과의 회담에서 기존 관세 합의 수준을 존중해야 한다고 강조했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261217058000003",
+          "original_title": "산업장관, 美상무장관에 \"관세, 기존 합의 수준 존중돼야\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "산업장관, 美상무장관에 \"관세, 기존 합의 수준 존중돼야\"",
+              "link": "https://www.yna.co.kr/view/AKR20261217058000003",
+              "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217058000003_01_i_P4.jpg"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "김정관 산업부 장관, 미 러트닉 상무장관에 “기존 관세 합의 존중해야”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DSnFqa3BlVnRta0xxVmpvNFpXbU95Sm0tQjhHbHFQanZxTXNBc05rZE51c21xVGdQbDZlM3d2R0xZT1pzRXc0YldCZ2djc0NjSzZJNkN1Wm9VLWs?oc=5",
+              "image": "https://news.kbs.co.kr/data/news/2026/12/17/20261217_n3lNiA.jpg",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8741234"
+            }
+          ]
+        },
+        {
+          "headline": "11월 취업자 증가폭 9.4만명…청년 고용률 악화",
+          "summary": "국가데이터처가 발표한 11월 취업자 증가폭이 9.4만 명으로 5개월 만에 가장 낮았으며, 청년 고용률이 31개월째 하락했다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12235677",
+          "original_title": "11월 취업자 증가폭 10만명 밑돌아…청년고용률 31개월째 하락",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "11월 취업자 증가폭 10만명 밑돌아…청년고용률 31개월째 하락",
+              "link": "https://www.mk.co.kr/news/economy/12235677",
+              "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "11월 취업자 증가폭 9.4만 명…청년 고용률 더 악화",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jQTViU1k1eWxkNG1ZTGF0Undib2FhRXdpaE1mUkJzQlNFcS1BQVJnYUtDTkw1azdfRWtWcmY1VXQyd0U5ZVN4cnVacWJsREpCUDB4Z21WLXl5ZGU1MWw3NkJ5VkN2QQ?oc=5",
+              "image": "https://news.kbs.co.kr/data/news/title_image/newsmp4/news12/2026/12/16/100_8740324.jpg",
+              "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740324"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "그래놀라 코어, 겨울 패션 트렌드 부상",
+          "summary": "그래놀라 코어가 남녀 겨울 패션 트렌드로 떠오르며 에이블리와 4910에서 수요가 급증했다.",
+          "source": "한국섬유신문",
+          "link": "http://www.ktnews.com/news/articleView.html?idxno=150969",
+          "original_title": "에이블리·4910, ‘그래놀라 코어’ 부상…거래액 405% 증가",
+          "coverage": 9,
+          "sources": [
+            {
+              "name": "한국섬유신문",
+              "title": "에이블리·4910, ‘그래놀라 코어’ 부상…거래액 405% 증가",
+              "link": "http://www.ktnews.com/news/articleView.html?idxno=150969",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/150969_135155_1722_v150.jpg"
+            },
+            {
+              "name": "로이슈",
+              "title": "에이블리·4910, 겨울 패션 트렌드 ‘그래놀라 코어’ 부상",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qMzlVWmoxSTVwZnh4TDVkSWxucnp1QW1MbTZMeEVFSy1uc3ZwdzBsTWFqckMyUWQ4cnczQjhQYmpIdmVYLThfU0F4MnlOVXRxZGhHdnpmRWFSSlZCWEdZd1hVN0Z2allzd00tZWdRV0FQbEpZc2dXaHhB?oc=5",
+              "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261216180410051870204ead079118023320059.jpg&nmt=12",
+              "url": "https://www.lawissue.co.kr/view.php?ud=202612161802276818204ead0791_12"
+            },
+            {
+              "name": "애드뉴스인천",
+              "title": "[패션] 올겨울 패션 트렌드 ‘그래놀라 코어’…플리스·빈티지 인기",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DMWVoeHJKVEFuSVlSWFJ2UlVBM0lPUUZNTERNYk1VU3Y5TmVZSkFRODVZeWlYdGE4Y1NKdWpia3JJeTVleURTLXVrcWxIdk9hWV80UDRFLVhoUjhqSkVhdXVGSnJlQ2JGVWhR?oc=5",
+              "image": "https://cdn.addnewsin.com/news/photo/202612/64768_19285_1524.jpg",
+              "url": "https://www.addnewsin.com/news/articleView.html?idxno=64768"
+            },
+            {
+              "name": "패션비즈",
+              "title": "올겨울 ‘그래놀라 코어’ 열풍… 에이블리 거래액 5배↑",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LM29SbndzbG9hcmttd25sRTc2dHpTNlBacW9icmFjMkk1N2FpNm52ZkpGbEY0dTk5Nzlnd1JwWkk3NHowUVc3UkRTTWFCZHRK?oc=5",
+              "image": "https://www.fashionbiz.co.kr/images/articleImg/mainImg/1797381147068-[%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%9E%90%EB%A3%8C]%20%EC%97%90%EC%9D%B4%EB%B8%94%EB%A6%AC-4910,%20%EC%98%AC%EA%B2%A8%EC%9A%B8%20%EB%82%A8%EB%85%80%20%ED%8C%A8%EC%85%98%20%EC%82%AC%EB%A1%9C%EC%9E%A1%EC%9D%80%20%E2%80%98%EA%B7%B8%EB%9E%98%EB%86%80%EB%9D%BC%20%EC%BD%94%EC%96%B4%E2%80%99.jpg",
+              "url": "https://fashionbiz.co.kr/article/231902"
+            },
+            {
+              "name": "데일리포스트",
+              "title": "에이블리·4910, 올겨울 트렌드 ‘그래놀라 코어’ 분석…관련 거래액 최대 16배 급증",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jUUhXV0ZkZTNvRllib0Y0ai1uVUc3QmJOWXM4bXJmZFY0eDlWeTlDekR1OW1HaDZnd0tCWDZWZ19fdGZkcmE5VklGcnBpeHlJNnpUdlFpWXlJMGNoSlZSNWE2amZiSUI2Y1oxUXpmTdIBc0FVX3lxTE9kVVV1dnpJT2x3UXBsaGc5VC1WZ0xWTzBhOUNtanhCNUtIZktrblN5R2t6czlZTFNTRE9FYi02Vk9aMC10SnBhVGxSaHFjekVGb1dRekZpX1RqenVKYndYT3NyWGhfaU1hQms3TlFWajcxV1k?oc=5",
+              "image": "https://cdn.thedailypost.kr/news/thumbnail/202612/118011_123097_3550_v150.jpg",
+              "url": "https://www.thedailypost.kr/news/articleView.html?idxno=118011"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "신라면세점, 리페라·코링코 단독 입점",
+          "summary": "신라면세점이 리페라·코링코를 단독 입점시켜 K-뷰티 브랜드 확대를 추진했다.",
+          "source": "이코노미톡뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OZTJEQl91RGZtOHZEd3lWaWZ5ZDB1Y3hTdHRpbHZWbEdFMl9OSEk5U2YxMzVOUVZKeExhUEs1ZjhhUlBMT1RfeUFZbUZJZmNYYzh1WG12S08yMHNtc3V2MWFzRmFGb1ltWjBJRERB?oc=5",
+          "original_title": "유망 K뷰티로 면세 쇼핑 승부수… 신라면세점, ‘리페라’·‘코링코’ 단독 입점",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "이코노미톡뉴스",
+              "title": "유망 K뷰티로 면세 쇼핑 승부수… 신라면세점, ‘리페라’·‘코링코’ 단독 입점",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OZTJEQl91RGZtOHZEd3lWaWZ5ZDB1Y3hTdHRpbHZWbEdFMl9OSEk5U2YxMzVOUVZKeExhUEs1ZjhhUlBMT1RfeUFZbUZJZmNYYzh1WG12S08yMHNtc3V2MWFzRmFGb1ltWjBJRERB?oc=5",
+              "image": "https://cdn.economytalk.kr/news/photo/202612/425930_235188_2852.jpg",
+              "url": "https://www.economytalk.kr/news/articleView.html?idxno=425930"
+            },
+            {
+              "name": "비즈트리뷴",
+              "title": "신라면세점, K-뷰티 브랜드 상품 확대… 리페라·코링코 단독 선보여",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wZWxLbGw4YWhfY01ZenJZUm1QUWc1Zl9Vazk3ZThvNC1QTzhjUVNmemtfZnZKWkhfNURQaXRDeU9PYlpIeGxpeE9yaVhHdDJjeHhQdjdxRWJFNGxLc3I3ZEpGOGxhSENFc3R2SVYtMEU?oc=5",
+              "image": "https://www.biztribune.co.kr/news/thumbnail/202612/364492_270925_3947_v150.jpg",
+              "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=364492"
+            },
+            {
+              "name": "오늘경제",
+              "title": "신라면세점, K뷰티 유망 브랜드 단독 상품 확대",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LYTFuZFVRd1F3QVBOclBrQUJfRUNrNkxRdGxBQ1R3cHlUUnROS0xnTnpDS0xMcm51ZUhtR3BGUGIzRi1TZkVia0kyY1VXMDN5WmJOWXJxUGQ5VXBkSHRuenVJU3UyN3ROVVl5elczTFBaZFU?oc=5",
+              "image": "https://cdn.startuptoday.co.kr/news/photo/202612/822170_621012_193.jpg",
+              "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822170"
+            },
+            {
+              "name": "데이터뉴스",
+              "title": "신라면세점, K-뷰티 라인업 확대…리페라·코링코 단독 선봬",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRcHhBTmk0N3NmM0laa1RiU0V4RFVUT3l2Y1JhNVRyYzI1Smw3NHN4QXBqV1BBMlY3NHFmak1XUWNPZDRXMVJqUjYtVXAzbWlrOVQwT1NMRjNqbi1IYVVn?oc=5",
+              "image": "https://www.datanews.co.kr/data/photos/cdn/20261251/art_1797399246.jpg",
+              "url": "https://datanews.co.kr/news/article.html?no=148219"
+            },
+            {
+              "name": "한국NGO신문",
+              "title": "신라면세점, 유망 K-뷰티 브랜드 단독 상품·신규 브랜드 론칭",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FUGRPcnhSMlJvUEh5T183NU9ZQ2ZuWDRRdWtfM0FZX19ta2tHSWhjckNjZVR1Q2t5NFpyQml5Uk9DY0NQclN3VkpUZEwtU0U2UFBrZWYwZjBLX3F1bWtIbFplNUJ2STQy?oc=5",
+              "image": "https://cdn.ngonews.kr/news/photo/202612/246209_251882_1533.jpg",
+              "url": "https://www.ngonews.kr/news/articleView.html?idxno=246209"
+            }
+          ]
+        },
+        {
+          "headline": "CJ올리브영, 수출입은행과 상생협약 체결",
+          "summary": "CJ올리브영이 한국수출입은행과 상생협약을 체결해 중소·중견기업 K-뷰티 브랜드에 금융 지원을 확대했다.",
+          "source": "장업신문",
+          "link": "https://www.jangup.com/news/articleView.html?idxno=100814",
+          "original_title": "CJ올리브영, 한국수출입은행과 상생협약 체결",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "장업신문",
+              "title": "CJ올리브영, 한국수출입은행과 상생협약 체결",
+              "link": "https://www.jangup.com/news/articleView.html?idxno=100814",
+              "image": "https://www.jangup.com/news/thumbnail/202612/100814_72763_60_v150.jpg"
+            },
+            {
+              "name": "뉴스웍스",
+              "title": "CJ올리브영, 수출입은행과 K-뷰티 중소협력사 금리우대…최대 1.5%포인트",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwTGc0d3RMemdxbUZ3b0staF9CdHNPZmFtX2xxRXBWSHdJejVuYkFOck5Md09jWjRxSjFVbEI2SUlGalhMSjJVTmtYWWZ6Umo4YkJYeFU5NGdsWUQ0dGVYRlVXRUtyYndlSnNuc0NkNNIBc0FVX3lxTE5nZ2xZZFVuUkdTTlpud1lwX1ZtbEpPQ1ZFX0NVVl9CZ0s3bzhJWEFDekJyOG84UXh1SmlkbVBZVUxzY04zMzNzQkhLWmYyc2pSZkdrSkxvZFNfOHo0bnBpZlBrZUVtNXJwa21iSk1rTUNCNWc?oc=5",
+              "image": "https://cdn.newsworks.co.kr/news/photo/202612/907058_910202_527.jpg",
+              "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907058"
+            },
+            {
+              "name": "빅데이터뉴스",
+              "title": "CJ올리브영, 수출입은행과 맞손 수출 K뷰티 중소기업에 금융 지원...11월 '수출' 관심도↑",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vZ003YUh1RzlYajh4clNrMmo4M1AtaTdFbnhZVEFRTHlPY2xnYktHbFA3QWhEVHI5amdKRUdLWjVhSUo4M2sxZDAwXzQ4dTRpOUNFdEVQQkNKTWhqenpPeGU4NWJTdVZNOVVFbWJjUk1FNDBNMjJyWGxFcUU?oc=5",
+              "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261216135814073790d0a8833aad12116214060.jpg&nmt=23",
+              "url": "https://www.thebigdata.co.kr/view.php?ud=202612161358045297d0a8833aad_23"
+            },
+            {
+              "name": "한국일보",
+              "title": "CJ올리브영, 한국수출입은행과 상생협약… '수출 K뷰티' 지원",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFekhBX3VFbWRvR29ETU94WHIwU2VUNl9KWWJsblR6MVJtUWRISGpQQmE0OUpnNXg2VDAwdHJuOE1RTmVwUXhQNWRLRHB6M21YZkNQbWRjTm1Xdk04dFBTM3Utc0t0Sm9iT3FRd2xn0gFzQVVfeXFMTlJTS2pZM1hQaXpfR01rbFZvZ0RkMmtpZjJxZWZEZzV2bVZlSU9ST3llQW5jR1haSmpCZ2ZrbVcxeU1YYzdFckptQmpWNHlUVVVLYVZTc0NRYVV6YVVpSDNCYzhpTjFsWnhQRm5DMkNKREZfQQ?oc=5",
+              "image": "https://newsimg.hankookilbo.com/2026/12/16/5875609d-17ca-447f-97e1-1ac45d0d084d.jpg",
+              "url": "https://www.hankookilbo.com/news/article/A2026121611090002637"
+            },
+            {
+              "name": "에너지경제신문",
+              "title": "올리브영 유통망에 정책금융 더한다…수출입은행, K-뷰티 지원",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mNldBWW56T3pKeHUxMm9xWEVZYW42akFiSkVJb0t3ZlA3S2dBSkIwWkZxX0hCdzhpNnkyOXdIVWJCdEVobS1oeWc2azNiMDVYTXFiNC1KYlpRVE0?oc=5",
+              "image": "https://www.ekn.kr/mnt/file_m/202612/news-p.v1.20261216.af6c3308bfdd4e03a131c2f94acd514a_P1.jpg",
+              "url": "https://m.ekn.kr/view.php?key=20261216027284130"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "SK인텔릭스, 나무엑스 자율주행·AI 고도화",
+          "summary": "SK인텔릭스가 웰니스 로봇 나무엑스에 자율주행과 맞춤형 AI 기능을 추가해 기술을 고도화했다고 발표했다.",
+          "source": "비욘드포스트",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYNkthaGZVV2ZzZ0k5dm5NMjBzOGNuQjd6UGZlWjgzMXFpMl9EY2dBQWZvNXpnSXNwdm5pMzdaeUFWQzQ3VGJ4WDlkaXBFSzFPVXItSlVIQUduNmpJR0xtc3Z1ZjNYY3M4eVhMX0EwSzlSOXBhaHppSmE0eUw?oc=5",
+          "original_title": "SK인텔릭스, 웰니스 로봇 ‘나무엑스’ 자율주행·AI 기술 고도화",
+          "coverage": 10,
+          "sources": [
+            {
+              "name": "비욘드포스트",
+              "title": "SK인텔릭스, 웰니스 로봇 ‘나무엑스’ 자율주행·AI 기술 고도화",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYNkthaGZVV2ZzZ0k5dm5NMjBzOGNuQjd6UGZlWjgzMXFpMl9EY2dBQWZvNXpnSXNwdm5pMzdaeUFWQzQ3VGJ4WDlkaXBFSzFPVXItSlVIQUduNmpJR0xtc3Z1ZjNYY3M4eVhMX0EwSzlSOXBhaHppSmE0eUw?oc=5",
+              "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026121709531001884046a9e4dd7f220867377.jpg&nmt=30",
+              "url": "https://www.beyondpost.co.kr/view.php?ud=20261217095159924446a9e4dd7f_30"
+            },
+            {
+              "name": "공감신문",
+              "title": "SK인텔릭스, 웰니스 로봇 ‘나무엑스’에 자율주행·AI 기술 더한다",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qelFTcXdxUmdQaEVFYktJeVdPYkRJR0JuaWcxR0RDMzRQWVlJZHV2NU5vWkFheHZMYVJfQjhoUEc2S2NFbXNCM2JrVWV2dlFlTjA3d0VnOVF1cVFQRXhkbVE4UlYzeDNp?oc=5",
+              "image": "https://cdn.gokorea.kr/news/thumbnail/202612/889538_167379_4228_v150.jpg",
+              "url": "https://www.gokorea.kr/news/articleView.html?idxno=889538"
+            },
+            {
+              "name": "디지털데일리",
+              "title": "SK인텔릭스, 웰니스 로봇 `나무엑스` 고도화…자율주행·맞춤형 AI 강화",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RYjNNbEU0d0Y2cDZPd004NlVuamFESllhMVl1a2ZCNWg1aXgwM3o1aFU4Ml9RWG1xeHVfekQ1UmFhcTI5MFVUaTk5Z2VuSHBOMDNZWHBzQ0xDTlp1SnZDcmJPYW4?oc=5",
+              "image": "https://www.ddaily.co.kr/photos/2026/12/17/2026121709012552640_l.jpg",
+              "url": "https://www.ddaily.co.kr/page/view/2026121709021698559"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "SK인텔릭스, '나무엑스' 자율주행·AI 기술 고도화...웰니스 케어 강화",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqblZXblVUQXdYQzFsQ3JZT1lyc2xvUWtJamZkd3hvSWw2MGF2V0NPdHRXbC0wX0lYaS1ISzlyRFNHR0RIOU91dFJLeWV5NnRZdUNNb3lwMXFxRl9Y?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/17/2612170846176510_566_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261217000152"
+            },
+            {
+              "name": "핀포인트뉴스",
+              "title": "SK인텔릭스, '나무엑스' 자율주행·건강상담 기능 확대…맞춤형 웰니스 강화",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wenh1SGhMVmNtX1huZ1B3d2JyUnN6Tlh5aV9RZWlDckhTUnFQalNwYXp3UHNQT0FsRTh2SjFVdGtqT0NRa3V6eU0zZWZxTmVpV3JFZ1cwdWRWMUo5VDNBUlYzUzV3ZEVxYlF3WHV2aUZ2UkHSAXdBVV95cUxNM0M5OWpfVVJGcXVJR1NuTnd3RXpKYXhSQlRERFhPLWhXajlVMVRfV2huNjh3QkE3U2ZTZS1vSzcydHFGNXJWVmhMWk14LTVOZ2tKZF9fd0Z2a3RsZWRrU19PdWwzZGV6ZWZySXZSNFVUZkdERU8wTQ?oc=5",
+              "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515059_499264_114_v150.jpg",
+              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515059"
+            }
+          ]
+        },
+        {
+          "headline": "노년층 낮잠 45분이 적정",
+          "summary": "의사는 노년층의 잦은 낮잠이 치매 위험 신호가 될 수 있다고 지적하며, 적정 낮잠 시간은 45분이라 권고했다.",
+          "source": "허프포스트코리아",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbmtyZ01PNzhuWk9oU3JOVTJkb1ZPODBMVExscmxIcUV3YXlxNTFMV0h1Q1JRZ0xjejJiYTBsTFRxWmQ2TGh1YkF2WnFSU29JdkxVamVMNA?oc=5",
+          "original_title": "[허프 US] 노년층 잦은 낮잠, 치매 위험 '신호'일 수 있다 : 의사 권장 '적정 낮잠 시간'은 45분",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "허프포스트코리아",
+              "title": "[허프 US] 노년층 잦은 낮잠, 치매 위험 '신호'일 수 있다 : 의사 권장 '적정 낮잠 시간'은 45분",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbmtyZ01PNzhuWk9oU3JOVTJkb1ZPODBMVExscmxIcUV3YXlxNTFMV0h1Q1JRZ0xjejJiYTBsTFRxWmQ2TGh1YkF2WnFSU29JdkxVamVMNA?oc=5",
+              "image": "https://cdn.huffingtonpost.kr/news/photo/202612/202612161983.png?v=262958",
+              "url": "https://www.huffingtonpost.kr/article/262958"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "임웅순 외교장관 재가, 한미 정상회담 출국",
+          "summary": "이재명 대통령이 임웅순 외교부 장관 임명안을 재가해 19일 마이애미에서 열리는 한미 정상회담에 참석할 예정이다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897172",
+          "original_title": "이 대통령, 임웅순 외교부 장관 임명안 재가…한미 정상회담 참석할 듯",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "이 대통령, 임웅순 외교부 장관 임명안 재가…한미 정상회담 참석할 듯",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897172",
+              "image": "https://img.sbs.co.kr/newimg/news/20261217/202250978_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "임웅순 신임 외교장관, 한미정상회담 위해 임명 당일 출국",
+              "link": "https://www.yna.co.kr/view/AKR20261217040400504",
+              "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121012940001300_P4.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "이 대통령, 임웅순 임명안 재가…청 “한-미 회담에 외교장관 필요”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42NUxpQ29KbS1VdTNsd0lhQ3l5Y2F4eXdFNUtJM0czMXFtdmw3N1pTeWZuZmpvbXJXaUktdWZLRkc5OHpwNjUteS0wZkxTYUpmcU9mRjdCLThleUJMY2lZcGxxUVJfRklZTUtRZkx2WVRhczcx?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/945/647/imgdb/original/2026/1210/20261210504058.webp",
+              "url": "https://www.hani.co.kr/arti/politics/politics_general/1292381.html"
+            }
+          ]
+        },
+        {
+          "headline": "한미 국방장관, 전작권 전환 목표연도 논의 진전",
+          "summary": "강신철 국방장관과 미국 국방장관이 알링턴에서 회담 중 내년 초 한미안보협의회에서 전시작전통제권 전환 목표연도 발표를 논의할 것이라고 밝혔다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612170105001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "한·미 국방장관 “전작권 전환 목표연도 발표 논의 진전 등 내년 초 SCM 기대”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "한·미 국방장관 “전작권 전환 목표연도 발표 논의 진전 등 내년 초 SCM 기대”",
+              "link": "https://www.khan.co.kr/article/202612170105001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/17/news-p.v1.20261217.88476afb03b54c249ca692e1fd26c000_P1.png"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "한미 국방 \"내년 초 SCM서 전작권 전환 목표연도 발표 등 논의 진전 기대\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896681",
+              "image": "https://img.sbs.co.kr/newimg/news/20261217/202250881_1280.jpg"
+            },
+            {
+              "name": "조선일보",
+              "title": "한미 국방장관 \"내년초 SCM서 전작권 전환연도 논의 진전 기대\"",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDVUdXhyeE9XNUJkcU9jMlFob3ZlOXFBTkxiVEZvMTZtX0didWpXSllDMk1ZZkdjalFlVkFBQ0RKaXo1SEg4ejBJWWVXcXg4amJDV05RRDRRNlJEWnF1cjBDZXFpbGlITzF5TUZtY2xqU05adllzSjIwWWV1MzExeHNVWmg0MFFTTFhac0pCNkU3QQ?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/RJXUHS4FWFL2VCQFOVBE4ZB5EI.jpg?auth=58c59c1373fe50301af0a1e4e6d1643fadb5211110cfaf17c3fb2e0d0f9464c8&width=750&height=393&focal=374,0",
+              "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/17/PZ7Q6NGA4FHMPADFTC3SR4BWKE/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "이스라엘군, 시리아 유엔시설 오폭… 평화유지군 4명 사망",
+          "summary": "",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261217/135215489/1",
+          "original_title": "이스라엘군, 시리아 유엔시설 오폭… 평화유지군 4명 사망",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "이스라엘군, 시리아 유엔시설 오폭… 평화유지군 4명 사망",
+              "link": "https://www.donga.com/news/Inter/article/all/20261217/135215489/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135215513.1.jpg"
+            },
+            {
+              "name": "VOA 한국어 홈페이지",
+              "title": "시리아 남부서 이스라엘군 포격으로 유엔 평화유지군 4명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BU205R2tkY1FIb0kwZTIxZWc1ZlNNRG9heTlLbTU4dFY2Mkx0ZVZ1T1dZcHZjNUY4UFpaS0hzajJtb1FsRG1xYVhaeXE2MHp60gFTQVVfeXFMTXFyMl92UWI3U05rSjhaRHlFbWp0b2FmbEtLQnZKSnFWRXRYUVp1OEFxbnZJTUF0ZTNCRzdEUnJySkoyNHRlOVNUYmhLT0NNYjkwTlk?oc=5",
+              "image": "https://gdb.voanews.com/8e230a27-8fc3-44b7-8941-a91da32aa777_cx0_cy2_cw0_w1200_h630.jpg",
+              "url": "https://www.voakorea.com/a/8236840.html"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "이스라엘군 오발로 시리아 유엔 시설 피격…네팔 대원 2명 사망",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896745",
+              "image": "https://img.sbs.co.kr/newimg/news/20261217/202250888_1280.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "이스라엘군, 시리아 유엔 관측소 포격…평화유지군 2명 사망, 軍 \"의도치 않아\"",
+              "link": "https://www.newsis.com/view/NISX20261217_0003912284",
+              "image": "https://img1.newsis.com/2026/08/24/NISI20260824_0002219003_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "수산아이앤티 ‘eSafe AI’, KOSA AI 제품·서비스 확인서 획득",
+          "summary": "",
+          "source": "바이라인네트워크",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55T1pBTzJJV3FCUzMwT2xOcGs2RTA4Q3k0amRRQW1KZll5b3VQZXZUcVdQMmFsX0VCT2xoY0R4SjRBOXJONTdlSHBmVVl1Ym8?oc=5",
+          "original_title": "수산아이앤티 ‘eSafe AI’, KOSA AI 제품·서비스 확인서 획득",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "바이라인네트워크",
+              "title": "수산아이앤티 ‘eSafe AI’, KOSA AI 제품·서비스 확인서 획득",
+              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55T1pBTzJJV3FCUzMwT2xOcGs2RTA4Q3k0amRRQW1KZll5b3VQZXZUcVdQMmFsX0VCT2xoY0R4SjRBOXJONTdlSHBmVVl1Ym8?oc=5",
+              "image": "https://cdn.byline.network/wp-content/uploads/2026/12/Soosan-eSafe-AI_261216.jpg",
+              "url": "https://byline.network/2026/12/16-761/"
+            },
+            {
+              "name": "보안뉴스",
+              "title": "수산아이앤티 ‘이세이프 AI’, 인공지능 제품·서비스 확인서 획득",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHWjNVbTJyMkx5RlA5bG1OVW1kYWZJM2hpSGNmT1Vub0luR2dmVjNBbl9HMnJYSElmbVdqVUd0N1dnTmhSbDVkbk00TTA3a0NHbldMbHBYM3M5RndPcmEwR0w4TkRabFItbkxB?oc=5",
+              "image": "https://cdn.boannews.com/news/photo/202612/148048_131065_3645.jpg",
+              "url": "https://www.boannews.com/news/articleView.html?idxno=148048"
+            },
+            {
+              "name": "전자신문",
+              "title": "수산아이앤티, 생성형 AI 게이트웨이 'AI 제품·서비스 확인서' 획득",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SNmZScmozZC1vQ2tvT2ZQa0lrZGhOV0RwbDBtQk1yWVJmV2p2R3RLVUQtZlFRN1A2bFpWX2pndXhydU1sLWJMcjE5YmJkUQ?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/16/news-p.v1.20261216.8ee23ed8ea064928ae7b7fa4b109a541_P1.jpg",
+              "url": "https://www.etnews.com/20261216000306"
+            },
+            {
+              "name": "아이티데일리",
+              "title": "수산아이앤티 ‘eSafe AI’, 인공지능 제품·서비스 확인서 획득",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14MWM3RVF2YUxVd3g5TXZzaHcxMGFTWWNRVWx1RDBfWndMVVZ1NjI2SThmRkRiT2ZlQWpHcFk0bHlGcnRrNWxkOU9OaTVaR0E1WGdMSW9sOTBTVmx2ZktfVlRseUdZXzFj?oc=5",
+              "image": "https://cdn.itdaily.kr/news/thumbnail/202612/243714_249932_856_v150.jpg",
+              "url": "https://www.itdaily.kr/news/articleView.html?idxno=243714"
+            },
+            {
+              "name": "데일리시큐",
+              "title": "수산아이앤티 ‘eSafe AI’, 인공지능 제품·서비스 확인서 획득…공공 AI 보안 시장 공략",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80d2UzdkowYnFCLWNQVUxGaXRhOFh2RlpkZkM3LWNrMU41TGlON0pRalYyU0toRDRRRnZ1X2E3RTk0WnFLV3ZaWnpXZW85YV94S3lDOF9EUWdBM1B4azN3NWRYUURJNmo4WU5zcA?oc=5",
+              "image": "https://cdn.dailysecu.com/news/photo/202612/210273_211394_2917.jpg",
+              "url": "https://www.dailysecu.com/news/articleView.html?idxno=210273"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "'어벤져스: 둠스데이', 개봉 첫날 67만 관객 동원",
+          "summary": "",
+          "source": "더팩트",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jOVRIV1J6blpsMHUzN2tHYzhFaUNvaUFSTnlSbkR1ZTl6YkwtM2JkTFVOSVdlVFl3Q05GWTZBanZ4a0tLOGNEeEVYaExkeHU1Q01iNnc4RFlVVUZZ0gFXQVVfeXFMTXlzQjNZRjVsdkY1RnRDZm9mNkk1NVROUWZST19jTWozTVpGYm9UVkNhUXQzNHluNl9kUFQ0UGdJcmM5Q3JqOTdGWFFuN0Jlc2Q2LXRsZ2k4?oc=5",
+          "original_title": "'어벤져스: 둠스데이', 개봉 첫날 67만 관객 동원",
+          "coverage": 16,
+          "sources": [
+            {
+              "name": "더팩트",
+              "title": "'어벤져스: 둠스데이', 개봉 첫날 67만 관객 동원",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jOVRIV1J6blpsMHUzN2tHYzhFaUNvaUFSTnlSbkR1ZTl6YkwtM2JkTFVOSVdlVFl3Q05GWTZBanZ4a0tLOGNEeEVYaExkeHU1Q01iNnc4RFlVVUZZ0gFXQVVfeXFMTXlzQjNZRjVsdkY1RnRDZm9mNkk1NVROUWZST19jTWozTVpGYm9UVkNhUXQzNHluNl9kUFQ0UGdJcmM5Q3JqOTdGWFFuN0Jlc2Q2LXRsZ2k4?oc=5",
+              "image": "https://img.tf.co.kr/article/home/2026/12/17/202642021797467106.jpg",
+              "url": "https://news.tf.co.kr/read/entertain/2402136.htm"
+            },
+            {
+              "name": "브레이크뉴스",
+              "title": "‘어벤져스: 둠스데이’, 개봉 첫날 박스오피스 1위..2위 ‘듄: 파트 3’·3위 ‘폭설’",
+              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBqY2FUZndXcC03bWtQS2pfVE5yN2tfZXRuNjA1MnJ0ai10WE9LM1V5RWhqWHl4TkYxZWl3aVhPQTJIZw?oc=5",
+              "image": "https://www.breaknews.com/data/breaknews_com/bigimg/2026121407374503.jpg",
+              "url": "http://breaknews.com/1261029"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "title": "'어벤져스: 둠스데이' 첫날 67만6500명…전체 매출 82.6% 차지",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5keUJpWmhKYkkxVF9QanRkeFR0c3laM1ZFbVBsREZXRk45SkxGWVFUYUtaYU5WQndHQ1BlWnNXMVVxZzRlSUVUYVpnTWhNSmpaQVJZdkFLMGlmZw?oc=5",
+              "image": "https://image.fnnews.com/resource/media/image/2026/12/16/202612161430223158_e.jpg",
+              "url": "https://www.fnnews.com/news/202612170848151295"
+            },
+            {
+              "name": "머니투데이",
+              "title": "'어벤져스: 둠스데이' 67만·'듄3' 10만...개봉일 나란히 1위·2위 [박스오피스]",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kZ0NUdktmWHFkTTZwOGU5UGRnRzR4d2x4Q1hTNFQzcWRBdE1ZbVRxNU5rcmVJNEFsYlJsbWNrZlkxLXBHUUdCNHBGd2VqLXVSUUMwNkVCTGtqRzNsZnd0aWpnSklJSjQ4T0trY3VORkpCaWfSAXhBVV95cUxNMk0tVFZUMkdBSTFwck54ZTAzd3dsWm1Td0R1NkdxQV9KdHlFWnNqV1FjNE1JdlJRTXdSNjY5U0MwbUZGVm0xd0VtcVhFOHZRUUNhQThHR1J0em40SXNNbzZQZjEtb0RFMTNYYmFOTzhOTWZIdURqZzE?oc=5",
+              "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=860,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121708487242166_1.jpg",
+              "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708487242166"
+            },
+            {
+              "name": "맥스무비",
+              "title": "[박스오피스] ‘어벤져스: 둠스데이’, 개봉 첫날 67만 동원…‘에이지 오브 울트론’ 넘었다",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zLWp3NG8yX1NxdXBsMHFtWm1aeHRNUDRIa01EUmlGOTFQbEtPNFBGbmtnWUIwUVN3X2NoeXVHemdhRjJrTGNFZFhfVzZiLVIwNDlPZVhlZUZDMGhOaW1wbUtnbF8wbTlwMzFR?oc=5",
+              "image": "https://cdn.maxmovie.com/news/photo/202612/503508_45147_2957.jpeg",
+              "url": "https://www.maxmovie.com/news/articleView.html?idxno=503508"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "이강인, 아틀레티코 국왕컵 32강 대승 이끈다",
+          "summary": "이강인이 시즌 3호, 4호 도움을 연이어 기록하며 아틀레티코 마드리드가 국왕컵 32강전에서 대승을 거두었다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896699",
+          "original_title": "아틀레티코 이강인, 국왕컵 32강전 대승 이끌어",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "아틀레티코 이강인, 국왕컵 32강전 대승 이끌어",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896699",
+              "image": "https://img.sbs.co.kr/newimg/news/20261217/202250947_1280.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "이강인, 아틀레티코 이적 후 첫 멀티 도움‥국왕컵 16강행 기여",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82Rl9DMHdiVkhSWTh4ck9kR21QdjNzOHFlSlpSR0xzaEVPVllqT3RrNkVWaDl2dGdXUWVBSUs1bWVDdFJybHZraUxRaEkzM1lLdWd1MXg1c2R3N1pUYkNHZzlYSG1xUElYeE5JM1pwbmFob1REeWdv0gF3QVVfeXFMTXZVeXhoWExRM1FweFVFSUVJRXBsYkp5MHZQdEphMDdGQWRJOERVRjc2ZUhfWVVYeHU2TUhobzR1Vy14ODBPdG5GNWY4SUFwWFlTbVgzV1BDem5waHlxanFiVDhtbDdQbW1xbDFZMnN6SXNQLUNpSHc?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/sports/article/__icsFiles/afieldfile/2026/12/17/daseul_20261217_074027_341f6180.jpg",
+              "url": "https://imnews.imbc.com/news/2026/sports/article/10001204_36946.html"
+            },
+            {
+              "name": "뉴시스",
+              "title": "이강인 이적 후 첫 멀티 도움…AT마드리드는 국왕컵 16강행",
+              "link": "https://www.newsis.com/view/NISX20261217_0003912330",
+              "image": "https://img1.newsis.com/2026/08/09/NISI20260809_0001488053_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "이강인, 아틀레티코 이적 후 첫 멀티 도움…국왕컵 16강행 기여",
+              "link": "https://www.yna.co.kr/view/AKR20261217015000007",
+              "image": "https://img6.yna.co.kr/photo/etc/af/2026/12/13/PAF20261213258401009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "니트부츠",
+    "tagline": "한겨울에도 빛나는 따뜻함과 스타일",
+    "description": "니트 부츠는 니트 소재의 부츠로 겨울에 보온성과 편안함을 제공한다. 최근 패션 잡지에서 트렌드로 부각되며 다양한 길이와 디자인이 인기를 끌고 있다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "갈색 니트 코트",
+        "color": "갈색",
+        "hex": "#8B4513"
+      },
+      {
+        "category": "top",
+        "name": "흰색 니트 스웨터",
+        "color": "흰색",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bottom",
+        "name": "검정 스키니진",
+        "color": "검정",
+        "hex": "#000000"
+      },
+      {
+        "category": "shoes",
+        "name": "검정 니트 부츠",
+        "color": "검정",
+        "hex": "#000000"
+      },
+      {
+        "category": "bag",
+        "name": "갈색 레더 토트",
+        "color": "갈색",
+        "hex": "#8B4513"
+      },
+      {
+        "category": "scarf",
+        "name": "네이비 스카프",
+        "color": "네이비",
+        "hex": "#000080"
+      }
+    ],
+    "tips": [
+      "니트 부츠와 스키니진으로 캐주얼 룩을 완성한다.",
+      "니트 부츠와 트렌치코트로 포멀한 분위기를 연출한다.",
+      "니트 부츠에 롱 스카프를 매치하면 따뜻함을 더한다."
+    ],
+    "weather_tip": "이슬비와 3~6℃에 방수 재킷과 니트 부츠를 매치하면 실내외 이동이 편리하다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 6,
+      "t_min": 3,
+      "rain_pct": 100,
+      "sky": "이슬비",
+      "display": "서울 3~6°C · 이슬비 · 강수 100%"
+    },
+    "articles": [
+      {
+        "title": "어그부터 롱부츠까지, 니트 부츠 트렌드가 돌아왔다!",
+        "name": "Harper's BAZAAR Korea",
+        "link": "https://www.harpersbazaar.co.kr/article/1914933",
+        "note": "니트 부츠 트렌드가 재등장하며 어그부터 롱부츠까지 다양한 길이와 디자인이 인기를 끌고 있다.",
+        "image": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/16/5e439eb2-b603-4399-a44d-96c1de44818b.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "남을 아는 것은 지혜요, 자신을 아는 것은 밝음이다.",
+    "author": "노자",
+    "work": "도덕경"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "아이디어가 솟아오른다"
+      },
+      {
+        "animal": "소",
+        "text": "평온한 하루가 찾아온다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전이 활력을 주다"
+      },
+      {
+        "animal": "토끼",
+        "text": "유연함으로 기회를 잡는다"
+      },
+      {
+        "animal": "용",
+        "text": "열정이 불타오른다"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 선물처럼 흐른다"
+      },
+      {
+        "animal": "말",
+        "text": "속도와 자유를 느낀다"
+      },
+      {
+        "animal": "양",
+        "text": "조화로운 순간이 찾아온다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머가 넘치는 하루"
+      },
+      {
+        "animal": "닭",
+        "text": "새벽을 깨우는 힘이 있다"
+      },
+      {
+        "animal": "개",
+        "text": "충성심이 빛을 비춘다"
+      },
+      {
+        "animal": "돼지",
+        "text": "풍성한 기쁨이 흐른다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
