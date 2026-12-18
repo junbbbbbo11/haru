@@ -1,0 +1,674 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-19",
+  "weekday": "토요일",
+  "vol": 67,
+  "generated_at": "2026-12-19T08:28:34+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5153.66,
+      "change": 113.97,
+      "change_pct": 2.26,
+      "direction": "up",
+      "display": "5,153.66",
+      "change_display": "▲ 2.26%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1344.0,
+      "change": -9.2,
+      "change_pct": -0.68,
+      "direction": "down",
+      "display": "1,344.0원",
+      "change_display": "▼ 0.68%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 61836000.0,
+      "change": 1067000.0,
+      "change_pct": 1.76,
+      "direction": "up",
+      "display": "6,184만원",
+      "change_display": "▲ 1.76%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 1,
+    "t_min": -5,
+    "rain_pct": 0,
+    "sky": "흐림",
+    "display": "서울 -5~1°C · 흐림 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "자동차",
+      "headline": "현대 싼타페 가솔린 5% 인상",
+      "summary": "2027년 현대 싼타페 페이스리프트 국내 가솔린 모델 가격이 5% 인상되고, 하이브리드 모델 가격은 동결된다.",
+      "source": "Korean Car Blog",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3l1TXFIWVlIWThON1JJN2xqMDhubUV3eXRaSVcyTlZOY0ZQRi1NMDhiLU9BTHVLM1VPc3I4aFUtZHdrMjJsSjhvUDRMakEteVlSR2ZLYWpwSHVXcXFoMVNfR09VbWNYdVl1ckpLMk5jX1lvOXdhS2tMUXNxUWFaZFNEbWNiY3FQRzZOaQ?oc=5",
+      "original_title": "2027 현대 싼타페 페이스리프트 국내 가격: 가솔린 약 5% 인상, 하이브리드 동결",
+      "sources": [
+        {
+          "name": "Korean Car Blog",
+          "title": "2027 현대 싼타페 페이스리프트 국내 가격: 가솔린 약 5% 인상, 하이브리드 동결",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3l1TXFIWVlIWThON1JJN2xqMDhubUV3eXRaSVcyTlZOY0ZQRi1NMDhiLU9BTHVLM1VPc3I4aFUtZHdrMjJsSjhvUDRMakEteVlSR2ZLYWpwSHVXcXFoMVNfR09VbWNYdVl1ckpLMk5jX1lvOXdhS2tMUXNxUWFaZFNEbWNiY3FQRzZOaQ?oc=5",
+          "url": "https://thekoreancarblog.com/ko/2027-hyundai-santa-fe-facelift-korea-price-increase/"
+        }
+      ]
+    },
+    {
+      "kicker": "연예",
+      "headline": "하정우·차정원 신혼집 120억",
+      "summary": "하정우와 차정원이 120억 원 규모의 신혼집을 계약했으며, 100평 규모의 집이 주목된다.",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612162450H",
+      "original_title": "'분양가 120억'…하정우·차정원 '100평 신혼집' 어디길래 [집코노미-핫!부동산]",
+      "sources": [
+        {
+          "name": "한국경제",
+          "title": "'분양가 120억'…하정우·차정원 '100평 신혼집' 어디길래 [집코노미-핫!부동산]",
+          "link": "https://www.hankyung.com/article/202612162450H"
+        }
+      ]
+    },
+    {
+      "kicker": "정치",
+      "headline": "트럼프·이대통령, 골프 회담 여부 불확실",
+      "summary": "한미 정상회담 중 트럼프 대통령이 이대통령과의 골프 회담 여부를 밝히지 않고, 비즈니스 논의가 우선시될 것이라고 말했다.",
+      "source": "대전일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HTzRnRHRmZEZOaFN4ZUNqQzVfV2NxVUx2VnpWdnl3ZDlhZmtnaXNXWnl4ZVBzdVlTUDFuelFJSlhNRjVCV1VVUzk5RURDWGpONjJWQThzWmRrZy1fV2RSN0NnZTdxQm1hZXNrVVM5MA?oc=5",
+      "original_title": "한미 정상회담 돌입…트럼프, 李대통령과 골프회동 여부에 \"모르겠다\"",
+      "sources": [
+        {
+          "name": "대전일보",
+          "title": "한미 정상회담 돌입…트럼프, 李대통령과 골프회동 여부에 \"모르겠다\"",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HTzRnRHRmZEZOaFN4ZUNqQzVfV2NxVUx2VnpWdnl3ZDlhZmtnaXNXWnl4ZVBzdVlTUDFuelFJSlhNRjVCV1VVUzk5RURDWGpONjJWQThzWmRrZy1fV2RSN0NnZTdxQm1hZXNrVVM5MA?oc=5",
+          "image": "https://cdn.daejonilbo.com/news/photo/202612/2321730_759312_4039.jpg",
+          "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2321730"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "김포 아파트 감정가 6배 낙찰",
+          "summary": "경기 김포시 오스타파라곤 아파트가 인천지방법원 부천지원 경매에서 감정가 6배에 달하는 41억원에 낙찰됐다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261218_0003915673",
+          "original_title": "'0' 하나 더 썼나…6억대 김포 아파트 41억원에 낙찰",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "'0' 하나 더 썼나…6억대 김포 아파트 41억원에 낙찰",
+              "link": "https://www.newsis.com/view/NISX20261218_0003915673",
+              "image": "https://img1.newsis.com/2026/12/18/NISI20261218_0002323565_web.jpg"
+            },
+            {
+              "name": "주간조선",
+              "title": "감정가 6억짜리 김포 아파트가 41억에 낙찰…또 ‘0’ 하나의 실수?",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OQzhtQnFFMFpiNGpfeGk4WWFIbEZDdzhHSHl4a01BNkQyQ0k5aGJud1BUZmJsTzdIN2ExeUpnOU03SUFmNHNUNlJ6XzlHdlpNOWVvOG1DcUxDVnpzRzZTMEs5RE8xQ0lXbjZB?oc=5",
+              "image": "https://cdn.weekly.chosun.com/news/photo/202612/60876_90989_3943.jpg",
+              "url": "https://weekly.chosun.com/news/articleView.html?idxno=60876"
+            }
+          ]
+        },
+        {
+          "headline": "물가지수에 AI 구독료·마라탕 포함",
+          "summary": "챗GPT 등 AI 구독료와 마라탕, 스마트워치, 밀키트가 소비자물가지수 조사 대상에 새로 포함되며 전월세 가중치도 확대된다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12238044",
+          "original_title": "달라지는 물가지수 품목 … AI구독료·마라탕 넣는다",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "달라지는 물가지수 품목 … AI구독료·마라탕 넣는다",
+              "link": "https://www.mk.co.kr/news/economy/12238044",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/19/20261219_01110108000010_S00.jpg"
+            },
+            {
+              "name": "KBC광주방송",
+              "title": "\"AI구독료·마라탕 넣고 전월세 가중치 올리고\"…물가지수 대개편",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MOHktSDRXZUxLQlp5dGs0UkhzWlloZVFKNzgxSG1uVDA4ajFCMzYyenh0cHJKaUpBMVp6T2VjTjZEOHBISVJwaDhHcE1vNkk0UXc4aEpSNzFuME5SWXpzWQ?oc=5",
+              "image": "https://www.ikbc.co.kr/data/kbc/image/2026/12/18/kbc202612180123.jpg",
+              "url": "https://www.ikbc.co.kr/article/view/kbc202612180054"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "이영애 구찌 앰버서더 선정",
+          "summary": "배우 이영애가 구찌의 새로운 브랜드 앰버서더로 발탁됐다.",
+          "source": "bnt뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pZ1lyVFRFRGJva0UxYWhPZ3pIMUxra0N0d0s3dGtuZkFWT3Z6d2NuRWlNME04Yi1BRnpVeW9PaXRPWWR1UDdKU1lfM1NwdWR3TXRrYjBWb0hZamowbUVPLXRNMDY?oc=5",
+          "original_title": "이영애, 구찌 앰버서더 발탁",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "bnt뉴스",
+              "title": "이영애, 구찌 앰버서더 발탁",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pZ1lyVFRFRGJva0UxYWhPZ3pIMUxra0N0d0s3dGtuZkFWT3Z6d2NuRWlNME04Yi1BRnpVeW9PaXRPWWR1UDdKU1lfM1NwdWR3TXRrYjBWb0hZamowbUVPLXRNMDY?oc=5",
+              "url": "https://www.bntnews.co.kr/article/view/bnt202612190011"
+            },
+            {
+              "name": "RNX뉴스",
+              "title": "구찌, 새로운 브랜드 앰버서더에 배우 이영애 선정",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90cnZheWRTOVAtRnRPSV9zN2V5a0VJMTZ2VVMyMHNNaFZNNkN4NnBySHliRFBJZDNZN1JsRjFBdVVoOGxoenFJQkpsYUlyR2Y1d0tCYjlJUEctXzZ1b1RtbWR3?oc=5",
+              "image": "https://cdn.rnx.kr/news/thumbnail/202612/934646_972588_1021_v150.jpg",
+              "url": "http://www.rnx.kr/news/articleView.html?idxno=934646"
+            },
+            {
+              "name": "재경일보",
+              "title": "구찌, 배우 이영애 브랜드 앰버서더로 선정",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UV183THBSU2ZueXVLTmc4Qk9TR0xoX2dFRGRGVTl3ME44azBMZmhGc25CX0pKYU0waVBsLVRCODUzTmFoT0F5NnhZWQ?oc=5",
+              "url": "https://news.jkn.co.kr/post/1176963"
+            },
+            {
+              "name": "이데일리",
+              "title": "구찌, ‘한류 아이콘’ 이영애 앰버서더 발탁",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZlhTUVNjSFl6SlAxLWMzVmpPbUxxbG1ZMmZJRWZ1aEtZV3VnTGZ2bldZMU0xbEFhd2ZIeDdaSDE3Nm51V0lQa2JoZ1ZNX1Bkc2ptRS1MUzc5THcyT0tsVndOZnUxQjFVMWF1ZGgteHdOSDNqbXkxWjhaVWJoTlpsRA?oc=5",
+              "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121801002277500239051.jpg",
+              "url": "https://www.edaily.co.kr/News/Read?newsId=04201686645679832&mediaCodeNo=257"
+            },
+            {
+              "name": "스포츠동아",
+              "title": "이영애, 구찌 새 앰버서더 선정 “무척 설렌다”",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XejNCTG9NMXlkTlJZNzJFR1lsaGdZUEVsNDkycFVLTi1La3NwdlFhdTFPb2I0NGYtWjVlMGVlaVg4Y3c2a2VnY3hhRTg4XzNPMk5tOEJjaGFMY1ZmRXRVRFVGbURoRkFJRkx2MGtR?oc=5",
+              "image": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/18/135227954.1.jpg",
+              "url": "https://sports.donga.com/ent/article/all/20261218/135227965/1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "K-뷰티, 페루 리마에서 글로벌 진출 지원",
+          "summary": "중소벤처기업부는 12월 16일부터 18일까지 페루 리마에서 K-뷰티 우수제품을 지원하는 ‘글로우 위크 인 페루’를 개최했다.",
+          "source": "장업신문",
+          "link": "https://www.jangup.com/news/articleView.html?idxno=100844",
+          "original_title": "K-뷰티 중남미 진출 지원, 「글로우 위크 인 페루」 개최",
+          "coverage": 9,
+          "sources": [
+            {
+              "name": "장업신문",
+              "title": "K-뷰티 중남미 진출 지원, 「글로우 위크 인 페루」 개최",
+              "link": "https://www.jangup.com/news/articleView.html?idxno=100844",
+              "image": "https://www.jangup.com/news/thumbnail/202612/100844_72799_102_v150.jpg"
+            },
+            {
+              "name": "주간신문씨엠엔",
+              "title": "중기부, K뷰티 중남미 진출 지원 프로젝트 가동",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CaG00OEg3SmhtZlhoa3o1ME1lbWVYZlkzRFhMZG1sMDBlenNNTXZhbjlRU3lfNFA2OFBuaUpiMUZFeDg1QWVTaHZKRU5xVzNTSlBra0QzM1N6bTJ0MFVQRUoxSno1VEJmWUtn?oc=5",
+              "image": "https://www.cmn.co.kr/webupload/ckeditor/images/20261218_211702_0772762_re.jpg",
+              "url": "https://www.cmn.co.kr/sub/news/news_view.asp?news_idx=51933"
+            },
+            {
+              "name": "서남투데이",
+              "title": "중기부, 페루서 'K-뷰티 글로우 위크' 개최…중남미 시장 공략",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01blZQcWxyVHVmdVJYV00yVVVla1psOWw2emZscldSUnQ1d0kyZmNSVHhhV0x4OXJXNUpfLU5pdDBEQ0d6ZTVfbHNSRmJDZlJDcFdtOWtXcTkwZw?oc=5",
+              "image": "https://seonamtoday.com/data/cheditor4/2612/49deaa573280d8926ccc0717a6686e930ffb8f9c.jpg",
+              "url": "http://seonamtoday.com/news/view.php?idx=57475"
+            },
+            {
+              "name": "더글로벌기빙뉴스",
+              "title": "노용석 중기부 제1차관, 'K-뷰티 글로우 위크 인 페루' 참석",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sajdzaEFHSUhTX1NScTYwakNkS1FFMHJvX2dpX0wxZjBodXNpSlN6c19yYVRHcldwRU5QbDBJWFFxdUU4d1NabmtWSUJxZmt1NUNhVA?oc=5",
+              "url": "https://theggnews.com/ko-kr/articles/28986"
+            },
+            {
+              "name": "머니투데이",
+              "title": "K-뷰티 우수 제품, 중남미 진출 지원 '시동'…韓 화장품 전시회 개최",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NbGZOX20xUmIwdm9tYXVDeHh6aWJKMzFnYkREUWNqUDZ2RS1RUGdfQUNvZGREQ1hHNEhMMVZQRmd0YUNsUGlyMUlyT1NWdU5nMElleU4zdG1vampPdXhQeUo2UUNKcVBhZ2Zj0gFwQVVfeXFMTmlhYjhvd1JrTXBaZUpxTkljYlVMSTZIcXRxRkhCUGFCMmdmem1PSXRWMktWUXAxZzY0R1ZaMkQyUlRFVkVUcGwzb1BiWUV1ODlFYndQQzc5eWlRLXROdmhrV191OVVjYkFHOWFneVJ6aA?oc=5",
+              "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121813093328662_1.jpg",
+              "url": "https://www.mt.co.kr/economy/2026/12/18/2026121813093328662"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "현대백화점, 연말 웰니스 체험",
+          "summary": "현대백화점 천호점이 19~20일 연말에 따뜻한 휴식 행사를 진행하며 웰니스 체험과 이글루 휴게공간을 운영했다.",
+          "source": "로이슈",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NZ3ByTnNNTXN3V0hERk85WHRJbVRNMlJPMG1PWFdHV1M2NFFQbC1JSnpIZ1VKZHJCV25ZU3BoQm1XUmtNdHpCOFFJa2ttT0RtM2tpdXFIRHJNZWRwcGF5cVIxS1lkZnN5ZzU5UncwZHVPcUptS1pUVTBR?oc=5",
+          "original_title": "현대백화점 천호점, 연말 맞아 웰니스 체험·휴식 공간 운영",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "로이슈",
+              "title": "현대백화점 천호점, 연말 맞아 웰니스 체험·휴식 공간 운영",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NZ3ByTnNNTXN3V0hERk85WHRJbVRNMlJPMG1PWFdHV1M2NFFQbC1JSnpIZ1VKZHJCV25ZU3BoQm1XUmtNdHpCOFFJa2ttT0RtM2tpdXFIRHJNZWRwcGF5cVIxS1lkZnN5ZzU5UncwZHVPcUptS1pUVTBR?oc=5",
+              "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261218195057096750204ead079118023320059.jpg&nmt=12",
+              "url": "https://www.lawissue.co.kr/view.php?ud=202612181950347364204ead0791_12"
+            },
+            {
+              "name": "투어코리아",
+              "title": "현대백화점 천호점, 연말 '따뜻한 휴식' 행사…웰니스 체험·이글루 휴게공간 운영",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yUzk3WVl1WE0tU3dEaWstRC0xeWRNUFcyUlpDUkZ0NHl3NFRXM1BNU2dFX3h2enZTcTdsa3g4WVUyNi1VdVhIYnpQbnJ3ZEgwR2NicVl6aWxJT3lyN3JQVWZ3dUx4YUU0cmFBRUpB?oc=5",
+              "image": "https://cdn.tournews21.com/news/photo/202612/150755_279212_5943.jpg",
+              "url": "https://www.tournews21.com/news/articleView.html?idxno=150755"
+            },
+            {
+              "name": "넥스트데일리",
+              "title": "현대백화점 천호점, 19~20일 '산타스 홀리데이'… 웰니스 체험 마련",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04aWJHTXNBalNGMDRtR1VpcDJCaDdlYWFpVlotbEVacnNnR1ZMWWs0VzVPbXM4Y25wWXdXUEFqUTlQbnBlZHNCTklMUGl5WnNjc2E0WGhFb2NkOC0zY2xhOUo3cWhjM1FrYjlpTHlFQdIBc0FVX3lxTE9aanR3dTA1S1ZTUVp5cmNORXBhNmM4bWl6bXhkTldqamYzWVdLdFpvZWhGdFBkQ3JrUm9LenM4Q1FQZThWd2hhbVdDZzlhM2JISldqTkFpdjltY204blFkUE9rNUNhY0ZheXFiWWYxZEN2eE0?oc=5",
+              "image": "https://cdn.nextdaily.co.kr/news/photo/202612/256169_355651_629.jpg",
+              "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256169"
+            },
+            {
+              "name": "이지경제",
+              "title": "현대백화점 천호점, 연말 맞아 웰니스 체험·겨울 휴식 공간 마련",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYW1GdFVIaExDcjVhOG1VbkVxTWY4NUZYUk03SWhraHlRelJlLVlFZzZyT1g0OWR4RlYwVUZaMFhNWlhmak5OTXgtTE02b19PUXNkaXQwQWRXRks0VmFTMmhiVXZaVW13X09LRExn?oc=5",
+              "image": "https://cdn.ezyeconomy.com/news/thumbnail/202612/243034_144910_581_v150.jpg",
+              "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243034"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "선관위 직원 2명 구속영장 청구, 147억원 비리",
+          "summary": "이태한 선거관리위원회 특별검사는 147억원 규모 투표지분류기 입찰비리와 관련해 선관위 직원 두 명에 대해 구속영장을 청구했다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612181838001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "특검, 선관위 직원 2명 구속영장 청구…투표지분류기 입찰비리 관련",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "특검, 선관위 직원 2명 구속영장 청구…투표지분류기 입찰비리 관련",
+              "link": "https://www.khan.co.kr/article/202612181838001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/18/news-p.v1.20261218.adc1320545464cad8c3a0fabb3cc848d_P1.jpeg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "147억원 투표지분류기 입찰비리…선관위 공무원 2명 구속영장",
+              "link": "https://www.yna.co.kr/view/AKR20261218157551004",
+              "image": "https://img9.yna.co.kr/photo/cms/2026/12/18/14/PCM20261218000114990_P4.jpg"
+            },
+            {
+              "name": "YTN",
+              "title": "[속보] 특검, 선관위 전·현직 직원 2명 구속영장 청구...장비 납품비리 관련",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SMWgycDY2RHNRRGtZbF9LSVNpMkQxTm5nZEhQYlY3Vy16TEdIVUthQkE0UUc5NFZteUI2SjI3MU9ad01YeXRVV3p1UnEtY2pOal9TOXY1QjRaOVd3U1NMY2c1NjJaWVgwaGhIMUxMaw?oc=5",
+              "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612181753395826_005.html"
+            }
+          ]
+        },
+        {
+          "headline": "김민석, 헌재를 향해 국힘 강력 규탄",
+          "summary": "김민석 대표는 전남광주 북구에서 열린 예산성과 최고위원회에서 헌법재판소를 비판하며 국힘의 내란 옹호를 규탄했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899414",
+          "original_title": "김민석 \"헌재 윽박지른 국힘 강력 규탄…내란과의 전쟁 미완성\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "김민석 \"헌재 윽박지른 국힘 강력 규탄…내란과의 전쟁 미완성\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899414",
+              "image": "https://img.sbs.co.kr/newimg/news/20261218/202251372_1280.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "김민석, 헌재 달려간 국힘에 “내란 옹호 판 벌여…내란과 전쟁 미완성”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wbzR4b0ZJcUJ3aEFFTnIxU2RoeGt4LWlHenkzOHc4SDZ1NzZwQThqODdEOXBzaUxQOXNDUGZJSGhKdnlsTjRPNGhBN1UzQWljT1Fob0R1a0ozR2tPc3pCNVdlTTBtajRVQWtpaGEtekk1S1Ra?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/915/imgdb/original/2026/1218/20261218500990.webp",
+              "url": "https://www.hani.co.kr/arti/politics/politics_general/1292597.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "이란, 호르무즈 '불법 통항' 선박에 제재 감면 시사",
+          "summary": "",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261219_0003915793",
+          "original_title": "이란, 호르무즈 '불법 통항' 선박에 제재 감면 시사",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "이란, 호르무즈 '불법 통항' 선박에 제재 감면 시사",
+              "link": "https://www.newsis.com/view/NISX20261219_0003915793",
+              "image": "https://img1.newsis.com/2026/07/01/NISI20260701_0002175749_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "이란, 새해 맞아 호르무즈 '불법 통항' 선박 제재 해제 시사",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11ZDNjeFFfeUtTNVplMzFUYzJDdnNzOEFYdlVERGV3NUI4cW84dE4xOW01RDNQSGpXeEl6aGVtQ3g0SzIwWE5uVnpwbl91N1lTMF82RGIxYXFYdjDSAWBBVV95cUxQbWRtWTlCOVoyTnFrcjg2QXJkRDVhLWhuVzRVYUo2Z2VWcVI1MG1zdk95U21Nb1RkUC1vaUhOWHVaenpOU1lKcmVYSWFNVGZLdmNXSFAyM1ZrOTBjc2hrZGM?oc=5",
+              "image": "https://img2.yna.co.kr/photo/etc/af/2026/11/22/PAF20261122091501009_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261219006100079"
+            }
+          ]
+        },
+        {
+          "headline": "LA 한인회, '한인경비원 사망'에 \"증오사건 의심…강력 처벌해야\"",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899714",
+          "original_title": "LA 한인회, '한인경비원 사망'에 \"증오사건 의심…강력 처벌해야\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "LA 한인회, '한인경비원 사망'에 \"증오사건 의심…강력 처벌해야\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899714",
+              "image": "https://img.sbs.co.kr/newimg/news/20261217/202251152_1280.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "LA한인회, 한인경비원 사망에 \"증오사건 의심돼‥강력처벌 촉구\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yTzVjRjBuTHR0bGpoeVNVX01IVk85TENMbzJfbi1WQVFjbHR4ekRuOExCVzMtS1g2dV9QSFB4UGNoUXoxYTNtdUpRT2NSOWNldjM1MUk2MHp1RWhGWi1hOG5ubk84NFFrcnpWVnc5NzAzYXc3R3fSAXZBVV95cUxOaFBaQ19hTkQzSjRTaG9CUVZOaXptV1pVaEtIcUc2RExhUUZLbXZfWXN0Xzh0YktXNUZ6d3BRZHFnV2dnMU8yQkJqWWo2VldBRmx1S0NObDd5dkpXYlRRSWdaeGZXcHpmcnppaXlMaFg2Z2ZGM2x3?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/18/muyeon5556_20261218_103056_e7445532.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/10001525_36925.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "대덕전자, 5040억 추가 증설…반도체 기판에 베팅",
+          "summary": "",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=681862",
+          "original_title": "대덕전자, 5040억 추가 증설…반도체 기판에 베팅",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "블로터",
+              "title": "대덕전자, 5040억 추가 증설…반도체 기판에 베팅",
+              "link": "https://www.bloter.net/news/articleView.html?idxno=681862",
+              "image": "https://cdn.bloter.net/news/thumbnail/202612/681862_297726_5334_v150.jpg"
+            },
+            {
+              "name": "ZDNet Korea",
+              "title": "대덕전자, 반도체기판 5040억원 추가투자...올해만 1.8조원 투자발표",
+              "link": "https://zdnet.co.kr/view/?no=20261218203410",
+              "image": "https://image.zdnet.co.kr/2026/12/18/d30a8006e611419eea8c633785eb1ad0.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스: 둠스데이, 개봉 이틀 만에 누적 100만 명 돌파",
+          "summary": "개봉 이틀 만에 누적 관객 100만 명을 넘어섰으며, 매출 점유율이 ‘듄: 파트 3’와 함께 95%에 육박한다.",
+          "source": "싱글리스트",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGejhRNzlOOGpQME1ldUNmdUd4a210OUZYSXVkVWtSTnd4M2NwS3hybzNSdXZGN0pxWTV1Y1VnQzN2c25qZ3NBNEhtenpyRmd3c0VXSWxBUHRRYjNvSVJsN3pseVZtZw?oc=5",
+          "original_title": "‘어벤져스: 둠스데이’ 150만 돌파 눈앞…‘듄3’과 매출 점유율 95% 육박",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "싱글리스트",
+              "title": "‘어벤져스: 둠스데이’ 150만 돌파 눈앞…‘듄3’과 매출 점유율 95% 육박",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGejhRNzlOOGpQME1ldUNmdUd4a210OUZYSXVkVWtSTnd4M2NwS3hybzNSdXZGN0pxWTV1Y1VnQzN2c25qZ3NBNEhtenpyRmd3c0VXSWxBUHRRYjNvSVJsN3pseVZtZw?oc=5",
+              "image": "https://cdn.slist.kr/news/thumbnail/202612/790979_1206492_5558_v150.jpg",
+              "url": "https://www.slist.kr/news/articleView.html?idxno=790979"
+            },
+            {
+              "name": "재경일보",
+              "title": "‘어벤져스: 둠스데이’ 개봉 이틀 만에 누적 100만 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nRXlfakROYklQZFBwWTc5WDJsTHppOXRmVGl6Ujl2clNHMVVUd1BYeWZxUl9ud0p1UkRtY3MyLTBnSWFmRUx1N0UyMA?oc=5",
+              "url": "https://news.jkn.co.kr/post/1177258"
+            },
+            {
+              "name": "비즈니스포스트",
+              "title": "'어벤저스:둠스데이' 개봉 2일 만에 누적관객 105만 명, OTT 드라마 1위는 '천천히 강렬하게'",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzMFN3aWVxUFdwZDl2RlYyY21rdWF6NGhTYkdoQjhTNFd3SDhQcnFUdTNFN2hDaUh2SDBCTXEwMURsX0huOHhycGFNbHhpWXFCNlNuQnBZYm4tMjlfd1lCSUdNZnhqWUZBdmFvd0hSMGRPcW8?oc=5",
+              "image": "https://www.businesspost.co.kr/news/photo/202612/20261218170944_152936.jpg",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454880"
+            },
+            {
+              "name": "문화일보",
+              "title": "오디세이보다 빠르다… ‘둠스데이’, 이틀만에 100만",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hNHlyWGZsTE1PeHdaREtNWlRqRlhyS1lsaEE3cXFGbkdITkQtN1VHNGlDZF9zR1hTNUFZS1l3SXFBbGU2R2VqYlkzNEVHbkJ2?oc=5",
+              "image": "https://wimg.munhwa.com/news/cms/2026/12/18/news-p.v1.20261218.7580c38a875c4a2d8cde83d874bda8cc_R.jpg",
+              "url": "https://www.munhwa.com/article/11639724"
+            },
+            {
+              "name": "세계일보",
+              "title": "혹평도 못 막은 ‘둠스데이’ 흥행 질주…이틀 만에 100만",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HN0VudkJqaUM2NnhLX25Pekd4QkpCczRDdzFzUWVBZ0xRdklhbjdnNzlkRFkwT0xXWENGRnpoU095OGdNWEE2V2VSeHRrSzhqQnNTbg?oc=5",
+              "url": "https://m.segye.com/ampView/20261218505435"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "프로축구연맹, '임금 체불' 파주FC에 전액 융자 지원 추진",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900177",
+          "original_title": "프로축구연맹, '임금 체불' 파주FC에 전액 융자 지원 추진",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "프로축구연맹, '임금 체불' 파주FC에 전액 융자 지원 추진",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900177",
+              "image": "https://img.sbs.co.kr/newimg/news/20261123/202243383_1280.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "프로축구연맹, ’임금 체불’ 파주 프런티어 FC에 긴급 융자",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85V014bEE5VFNYYU5fcW9jbElmTmo1RFR3dlB3TUlUZW1QSXRvUXpVRmhvZ0NPeTcwTmNia3IxWVhmSWJIUlhQTmRtVkM2T1g3Mm95OUphWGM4YlhXcUhtZmNFVmpXT1k?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261218/AKR20261218222501cMK_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218222501cMK"
+            },
+            {
+              "name": "뉴시스",
+              "title": "프로축구연맹 \"파주 선수단 체불 임금 전액 융자 계획\"",
+              "link": "https://www.newsis.com/view/NISX20261218_0003915650",
+              "image": "https://img1.newsis.com/2025/05/14/NISI20250514_0001842219_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "프로축구연맹, '임금체불' K리그2 파주 지원…전액 융자 추진",
+              "link": "https://www.yna.co.kr/view/AKR20261218163300007",
+              "image": "https://img4.yna.co.kr/photo/cms/2026/06/30/06/PCM20260630000306007_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "프로야구 LG, FA 홍창기 보상 선수로 KIA 내야수 박민 지명",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899780",
+          "original_title": "프로야구 LG, FA 홍창기 보상 선수로 KIA 내야수 박민 지명",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "프로야구 LG, FA 홍창기 보상 선수로 KIA 내야수 박민 지명",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899780",
+              "image": "https://img.sbs.co.kr/newimg/news/20261218/202251438_1280.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "프로야구 LG, 'FA 이적' 홍창기 보상선수로 KIA 내야수 박민 지명",
+              "link": "https://www.newsis.com/view/NISX20261218_0003915039",
+              "image": "https://img1.newsis.com/2026/10/20/NISI20261020_0021497630_web.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "LG, 홍창기 보상선수로 KIA 내야수 박민 지명",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vTUlQUC1BbkdKYnkzTGpqMXNTSVdUUURHa05xbUlwMmdfSmNjVHhNMnlQOEhfdDZLWGZ0Z1lFU0dzUHQwZzQ5Mlp6cUg2UjNZM3lHQnBMbTBHc2Z0ekRRSGJKY1kzNDA?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/905/imgdb/original/2026/1218/20261218501635.webp",
+              "url": "https://www.hani.co.kr/arti/sports/baseball/1292636.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "프로야구 LG, FA 홍창기 보상선수로 KIA 내야수 박민 지명",
+              "link": "https://www.yna.co.kr/view/AKR20261218105800007",
+              "image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218105800007_01_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "뷔스티에",
+    "tagline": "드레스 대신 선택하는 연말 파티룩",
+    "description": "뷔스티에는 격식 있는 디자인과 부드러운 소재가 결합된 블라우스로, 드레스 대신 연말 파티에 적합하다. 가벼운 소재와 세련된 라인으로 포멀함과 편안함을 동시에 제공한다.",
+    "items": [
+      {
+        "category": "top",
+        "name": "크림색 뷔스티에 블라우스",
+        "color": "크림",
+        "hex": "#FFFDD0"
+      },
+      {
+        "category": "shoes",
+        "name": "브라운 레더 부츠",
+        "color": "브라운",
+        "hex": "#A52A2A"
+      },
+      {
+        "category": "bag",
+        "name": "브라운 가죽 토트",
+        "color": "브라운",
+        "hex": "#A52A2A"
+      },
+      {
+        "category": "scarf",
+        "name": "네이비 실크 스카프",
+        "color": "네이비",
+        "hex": "#000080"
+      }
+    ],
+    "tips": [
+      "뷔스티에를 입고 단정한 블레이저를 매치하면 격식이 높아진다",
+      "부츠와 매치하면 발목이 보이면서도 따뜻함을 유지한다",
+      "액세서리는 최소화해 부드러운 분위기를 연출한다"
+    ],
+    "weather_tip": "추운 서울에서도 부츠와 스카프를 더해 따뜻하게 연말 파티룩을 완성",
+    "weather": {
+      "city": "서울",
+      "t_max": 1,
+      "t_min": -5,
+      "rain_pct": 0,
+      "sky": "흐림",
+      "display": "서울 -5~1°C · 흐림 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "연말 파티룩, 드레스 대신 뷔스티에를 입어보세요",
+        "name": "Harper's BAZAAR Korea",
+        "link": "https://www.harpersbazaar.co.kr/article/1915121",
+        "note": "뷔스티에를 연말 파티룩으로 제안하며 드레스 대신 선택하도록 권유하면서 스타일리시하면서도 편안함을 제공한다",
+        "image": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/18/0e52822d-bbf6-4cfe-bb44-de245da8f97f.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "사람들은 모두 쓸모 있는 것의 쓸모는 알지만, 쓸모없는 것의 쓸모는 알지 못한다.",
+    "author": "장자",
+    "work": "장자"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새벽 공기처럼 상쾌한 하루"
+      },
+      {
+        "animal": "소",
+        "text": "풍경을 바라보며 한숨 쉬어"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전은 늘 멋진 동반자"
+      },
+      {
+        "animal": "토끼",
+        "text": "귀여운 발걸음이 웃음 선물"
+      },
+      {
+        "animal": "용",
+        "text": "불꽃 같은 열정이 빛나"
+      },
+      {
+        "animal": "뱀",
+        "text": "유연한 움직임이 매력"
+      },
+      {
+        "animal": "말",
+        "text": "바람 따라 자유롭게 달려"
+      },
+      {
+        "animal": "양",
+        "text": "평온 속에 작은 기쁨이"
+      },
+      {
+        "animal": "원숭이",
+        "text": "재치 넘치는 하루를 즐겨"
+      },
+      {
+        "animal": "닭",
+        "text": "새벽빛을 맞아 활력 충전"
+      },
+      {
+        "animal": "개",
+        "text": "친근한 눈빛이 마음을 녹여"
+      },
+      {
+        "animal": "돼지",
+        "text": "달콤한 순간이 가득해"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
