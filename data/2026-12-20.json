@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-20",
+  "weekday": "일요일",
+  "vol": 68,
+  "generated_at": "2026-12-20T07:52:53+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5150.48,
+      "change": -3.18,
+      "change_pct": -0.06,
+      "direction": "down",
+      "display": "5,150.48",
+      "change_display": "▼ 0.06%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1347.0,
+      "change": 8.2,
+      "change_pct": 0.61,
+      "direction": "up",
+      "display": "1,347.0원",
+      "change_display": "▲ 0.61%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 64053000.0,
+      "change": 2082000.0,
+      "change_pct": 3.36,
+      "direction": "up",
+      "display": "6,405만원",
+      "change_display": "▲ 3.36%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 3,
+    "t_min": -6,
+    "rain_pct": 0,
+    "sky": "흐림",
+    "display": "서울 -6~3°C · 흐림 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "부동산",
+      "headline": "전문가, 내년 부동산 상승 전망",
+      "summary": "전문가가 내년에 부동산이 상승할 세 가지 이유를 제시했다.",
+      "source": "뉴시스",
+      "link": "https://www.newsis.com/view/NISX20261218_0003914767",
+      "original_title": "\"내년 부동산 결국 오른다\"…전문가가 꼽은 세 가지 이유",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "\"내년 부동산 결국 오른다\"…전문가가 꼽은 세 가지 이유",
+          "link": "https://www.newsis.com/view/NISX20261218_0003914767",
+          "image": "https://img1.newsis.com/2026/12/18/NISI20261218_0002323637_web.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "프리미어",
+      "headline": "맨시티, 헐 시티 2-1 제압",
+      "summary": "맨시티가 헐 시티를 2-1로 이기며 아스널과의 승점 차를 좁혔다.",
+      "source": "제민일보",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=853371",
+      "original_title": "‘홀란드 멀티골’ 맨시티, 헐 시티 2-1 제압…아스널 승점 3점 차 추격",
+      "sources": [
+        {
+          "name": "제민일보",
+          "title": "‘홀란드 멀티골’ 맨시티, 헐 시티 2-1 제압…아스널 승점 3점 차 추격",
+          "link": "https://www.jemin.com/news/articleView.html?idxno=853371",
+          "image": "https://cdn.jemin.com/news/thumbnail/202612/853371_441169_5252_v150.jpg"
+        },
+        {
+          "name": "재경일보",
+          "title": "맨시티, 헐 시티 2-1 제압…홀란 멀티골",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnY3Zjcm1yZExPSUY3VFJUWTRweEVRZnE5dWZjNTBMYm41U29SWjhqZzZJTERTeWZJdGh0Tmx2czBKZGl6YThtdHRvbw?oc=5",
+          "url": "https://news.jkn.co.kr/post/1179486"
+        }
+      ]
+    },
+    {
+      "kicker": "영화",
+      "headline": "오디세이, 어벤져스 둠스데이 200만 관객 돌파",
+      "summary": "영화 '오디세이'와 '어벤져스: 둠스데이'가 나흘 만에 200만 관객을 돌파했다.",
+      "source": "경향신문",
+      "link": "https://www.khan.co.kr/article/202612191451001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+      "original_title": "혹평·논란에도 ‘오디세이’ 보다 빠르다···‘어벤져스: 둠스데이’ 나흘 만에 관객 200만 돌파",
+      "sources": [
+        {
+          "name": "경향신문",
+          "title": "혹평·논란에도 ‘오디세이’ 보다 빠르다···‘어벤져스: 둠스데이’ 나흘 만에 관객 200만 돌파",
+          "link": "https://www.khan.co.kr/article/202612191451001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+          "image": "https://img.khan.co.kr/news/2026/12/19/rcv.YNA.20261216.PYH2026121613420001300_P1.jpg"
+        },
+        {
+          "name": "경북신문",
+          "title": "'어벤져스: 둠스데이' 개봉 4일만에 200만 돌파…올해 최단 기록",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pWE5qY2IzSUdHV09mdy11X1ZraVdlR3NvSjZyb0FLV0dWT2lXTk0xbkVsMlVqSFVGVGpZVURtQUstUGJHUDhFSlprS1V2V2lNaFZUdHRIRWg?oc=5",
+          "image": "https://www.kbsm.net/data/newsThumb/1797713065ADD_thumb780.jpg",
+          "url": "https://www.kbsm.net/news/view.php?idx=546643"
+        },
+        {
+          "name": "ER 이코노믹리뷰",
+          "title": "‘어벤져스: 둠스데이’ 4일 만에 200만 돌파…올해 흥행 12위 [12월 19일 영화 박스오피스]",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jN2ZGd2M3cHBqaUhDanBVYm1ZWHpBekZxcU5zdk96bEY4VWd5YmFZMTh5WDBrbDFkZE5DX2VodVJRX2lhc1Fwb0NvR1h1TzZpNHh1U3N0dVFkcHlSZ1FXWWVTeGlOcUs0UW5EZA?oc=5",
+          "image": "https://cdn.econovill.com/news/thumbnail/202612/761565_740725_917_v150.jpg",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=761565"
+        },
+        {
+          "name": "싱글리스트",
+          "title": "‘어벤져스: 둠스데이’, 4일만에 200만 돌파…土 하루 72만명 동원",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92czM2MHh3YnpXckEta0FsdlZLRUFUakVhQ3k0TGJWVUMwQlBMYjdGVXpRUzRQLWFONzZjSFZwUTVNTlE1bmNEckFyNkFkdUdDWTdMRjdfa1llTGx4MmVPU2otSTVYdw?oc=5",
+          "image": "https://cdn.slist.kr/news/thumbnail/202612/791090_1206646_432_v150.jpg",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=791090"
+        },
+        {
+          "name": "매일경제",
+          "title": "‘어벤져스: 둠스데이’, 개봉 4일 만에 200만 돌파…‘왕사남’ 보다 빠르다",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9SVm9ldlJ1WlN2M3BPWWZSaHR5S283QmRlcFFwNmJ0czk2bTd3Qk9wT1gtTmp3MWtEZWdXR3BPdzhwQUZINXc?oc=5",
+          "image": "https://wimg.mk.co.kr/news/cms/202612/19/news-p.v1.20261219.01c3f8dd00ef4f148508dcbee4e0e425_R.png",
+          "url": "https://m.mk.co.kr/amp/12238385"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "엔비디아 이사회, 황 CEO 복귀 결정",
+          "summary": "엔비디아 이사회가 젠슨 황 CEO의 복귀를 현실적 결정이라 미국 의회에 서한했으며, 대안은 없었다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261220_0003916129",
+          "original_title": "엔비디아 이사회 \"젠슨 황 복귀, 현실적 결정…대안 없었다\" 의회 서한",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "엔비디아 이사회 \"젠슨 황 복귀, 현실적 결정…대안 없었다\" 의회 서한",
+              "link": "https://www.newsis.com/view/NISX20261220_0003916129",
+              "image": "https://img1.newsis.com/2026/12/04/NISI20261204_0001795319_web.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없는 선택\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzbUxzZ0FTR0RtVHAtWmNYTFktRVZwODhGTW5oT3R5SFBQdm1ma2hOVl9ibFRLa0h4YmVoMlcxRlhONzQxNHV4cDVjUERZaXRZOTlHTzdmSU9FeldNYjVNVXJ1SVZJVUk?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261219/AKR20261220033721RDz_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261220033721RDz"
+            }
+          ]
+        },
+        {
+          "headline": "비트코인 미실현손실 538조원",
+          "summary": "비트코인 가격이 급락하면서 투자자들의 미실현손실 규모가 4천억달러(538조원)를 넘어섰으며, 이는 4년 전 약세장 시점의 두 배에 해당한다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261219018200009",
+          "original_title": "비트코인 미실현손실 538조원…4년 전 약세장의 두배",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "비트코인 미실현손실 538조원…4년 전 약세장의 두배",
+              "link": "https://www.yna.co.kr/view/AKR20261219018200009",
+              "image": "https://img6.yna.co.kr/photo/reuters/2026/12/18/PRU20261218219501009_P4.jpg"
+            },
+            {
+              "name": "조선일보",
+              "title": "비트코인 평가 손실 538조원… 4년 전 폭락장 때 두 배",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXhlc2hmWGVZaXYtaEEtMnRQcXhXX1FTd1VhNG5TWTZlQzA5WC04Mmo4ZUVEcWp5eXM4QmtZcHhlai1OS045bjh5VXZoRzl4cDdIdUk1bEEzQTJwQjZteVFPXzhqWmo0V0dBZHdEWTA5MHp6U216RVRmaHhtclh5TWJPeDFSY1p4SE40QVpR?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/GA3GIYJVMUYTGY3EGRSTGMJUGA.jpg?auth=13f50e058a0c76b1c193a0623c3dc7bcf89025d3f9e868229671a6589c6d0642&width=1200&height=630&smart=true",
+              "url": "https://www.chosun.com/economy/economy_general/2026/12/19/GDJ4CZJFCFDBJORRGT27UI2PNI/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "구찌, 이영애를 새 앰버서더로 발탁",
+          "summary": "구찌가 55세 이영애를 브랜드 앰버서더로 발탁했다. 각선미를 강조한 근황이 공개됐다.",
+          "source": "아시아뉴스통신",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Tc0swa181OHBIb3dKT2R2NGhnR3dCRGh4SnBKU3R6cWVub2puTlZJVFNtbTBJLWtZa2xFSW1nTGQyb0ZDQW5QMW5lQ2E2QmwtUGZURjFZUVI3TlNHTjNmYlFqc3Q1aW1raVQzV0NYdEl6b3Rt?oc=5",
+          "original_title": "구찌, 새 브랜드 앰버서더에 이영애 선정",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "아시아뉴스통신",
+              "title": "구찌, 새 브랜드 앰버서더에 이영애 선정",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Tc0swa181OHBIb3dKT2R2NGhnR3dCRGh4SnBKU3R6cWVub2puTlZJVFNtbTBJLWtZa2xFSW1nTGQyb0ZDQW5QMW5lQ2E2QmwtUGZURjFZUVI3TlNHTjNmYlFqc3Q1aW1raVQzV0NYdEl6b3Rt?oc=5",
+              "image": "https://www.anewsa.com/news_images/2026/12/19/mark/20261219100439.jpg",
+              "url": "https://m.anewsa.com/article_sub3.php?number=3230263&type=&mobile="
+            },
+            {
+              "name": "전남일보|진일보",
+              "title": "구찌, 이영애 새 브랜드 앰버서더 발탁",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6enVXRHlxQzV1OEg2ZnVZN0ZKU09rNTc1cjF2czdWYVNuek9WOUx1V3pPdXgyVklEYzB4eGhnTkhFdWdBakI2ZVk5V0VSdEFVanFIOXpKdGJURXBUaTMyU3VicFB0ZWtJVmVObU5QSQ?oc=5",
+              "image": "https://cdn.jnilbo.com/news/photo/202612/90000095231_635015_2311.jpg",
+              "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095231"
+            },
+            {
+              "name": "MHN스포츠",
+              "title": "\"55세 맞아?\" 이영애, 각선미 뽐낸 근황… 구찌 앰버서더 발탁",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FUHBSVWh2UG90em01T1l6T29HUUpqeEdPbkdGY0dMMTRxeWhTN3BBT1BtT29DVTNBTGRxcHFRNjhORmItYm11Vl9pTWxHVWJGeFNCTW5LOUpPc3h4XzgtcE42VQ?oc=5",
+              "url": "https://mhnse.com/news/articleView.html?idxno=1742577"
+            },
+            {
+              "name": "베이비뉴스",
+              "title": "[패션·잡화 트렌드] 구찌, 새 브랜드 앰버서더에 배우 이영애 선정 外",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRVmZpcmozNkIxNWtxMVJ4STQzUENwTFNIODhNTmdMUDdURG10bS1yOWk2ckloenRsYjJNWk9KT29sVDFjRVNmN3dFZHBlSFQ5WVR1c3M0Z2ZKV1dvOTVDY2poOWVUc3NURG5NaA?oc=5",
+              "image": "https://www.ibabynews.com/img/og/158548_f73ad96e.jpg",
+              "url": "https://www.ibabynews.com/news/articleView.html?idxno=158548"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "K-뷰티 131억 달러 수출 돌파",
+          "summary": "K-뷰티가 131억 달러를 수출하며 글로벌 1위를 기록했다.",
+          "source": "유스연합",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QN1pNNDZxNzRQUFd6UGp1QndvU3VzT0UySXJacjlBakhJZjJHb1pfakRmcnIweVBqWnVIbnRMLWdRSTduVzlpVFUtOWFzQUFDdkpN?oc=5",
+          "original_title": "수출 131억 달러 돌파한 K뷰티, 정부 '글로벌 1위' 전략 업고 페루·미국 영토 확장",
+          "coverage": 1,
+          "sources": [
+            {
+              "name": "유스연합",
+              "title": "수출 131억 달러 돌파한 K뷰티, 정부 '글로벌 1위' 전략 업고 페루·미국 영토 확장",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QN1pNNDZxNzRQUFd6UGp1QndvU3VzT0UySXJacjlBakhJZjJHb1pfakRmcnIweVBqWnVIbnRMLWdRSTduVzlpVFUtOWFzQUFDdkpN?oc=5",
+              "image": "https://img.ehom.kr/news/2026/12/19/6061ab03f675400bdddebd1a12809760212720_thumb.png",
+              "url": "https://www.youthassembly.kr/news/1077963"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "라면보다 혈당지수 높은 음식",
+          "summary": "라면보다 혈당지수가 높은 음식을 소개하고, 이를 대체할 수 있는 옵션을 제시한다.",
+          "source": "세계일보",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUUdDNVYyR25BMTB6NTRuS05aQ0E1WElGR1BHeEx1TkU5TUMydUZ6X0N0ZzloNVNrWGx4cnp3aWJ1UkZESEY3NTZVWmR2NWRfMG1QeUU4YVY?oc=5",
+          "original_title": "속 편하자고 먹었는데…라면보다 혈당지수 높은 ‘의외의 음식’",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "세계일보",
+              "title": "속 편하자고 먹었는데…라면보다 혈당지수 높은 ‘의외의 음식’",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUUdDNVYyR25BMTB6NTRuS05aQ0E1WElGR1BHeEx1TkU5TUMydUZ6X0N0ZzloNVNrWGx4cnp3aWJ1UkZESEY3NTZVWmR2NWRfMG1QeUU4YVY?oc=5",
+              "image": "https://www.segye.com/content/image/2026/12/20/20261220500628.jpg",
+              "url": "https://www.segye.com/newsView/20261220500627"
+            }
+          ]
+        },
+        {
+          "headline": "심장에 좋은 술은 없다",
+          "summary": "미국 심장학계가 심장에 좋은 술이 없음을 경고하며, 알코올 섭취와 심장 건강의 관계를 논한다.",
+          "source": "미주한국일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVnNYVElidUowTjVOUE5aUEUyWkI3WDBPUE9zVlcxRXNIbEE0NFFkWHMxMm9qWjl0eFdISHJhX3pWSWdDNnpaRTdNY3dZWktnSkNMWWZB?oc=5",
+          "original_title": "[위클리 건강] “심장에 좋은 술은 없다”…美 심장학계의 새로운 경고",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "미주한국일보",
+              "title": "[위클리 건강] “심장에 좋은 술은 없다”…美 심장학계의 새로운 경고",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVnNYVElidUowTjVOUE5aUEUyWkI3WDBPUE9zVlcxRXNIbEE0NFFkWHMxMm9qWjl0eFdISHJhX3pWSWdDNnpaRTdNY3dZWktnSkNMWWZB?oc=5",
+              "image": "https://wimg.koreatimes.com/news/cms/2026/12/19/news-a.v1.20261219.99f8902a64c84b0daf8fedd159df1814_T1.jpg",
+              "url": "https://www.koreatimes.com/article/11636096"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "이재명 대통령, 강금실·홍익표 임명",
+          "summary": "이재명 대통령이 국가정보원장 강금실과 통일부 장관 홍익표를 임명해 한미 정상회담에 성과를 기대했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261219054200001",
+          "original_title": "與, 李대통령 '강금실·홍익표 임명'에 \"환영…성과 기대\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "與, 李대통령 '강금실·홍익표 임명'에 \"환영…성과 기대\"",
+              "link": "https://www.yna.co.kr/view/AKR20261219054200001",
+              "image": "https://img2.yna.co.kr/photo/cms/2026/12/19/01/PCM20261219000001990_P4.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900594",
+              "image": "https://img.sbs.co.kr/newimg/news/20261219/202251625_1280.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "국민의힘, 이 대통령 ‘강금실·홍익표 임명’에 “문제 인사 기습 임명하러 순방 갔나”",
+              "link": "https://www.khan.co.kr/article/202612191344001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/19/rcv.YNA.20261219.PYH2026121904190005300_P1.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HcE5JeFU2UENONENUa3h0bktJN3E3R215TzZLWDFweTQ3TXJkaHlocmIzUklJN0Z2clJSaS1kZEdqSUJnNVJQMkFrTmRvakVQZFBPalVmUmZaZW9DRTJ5UWYtNzZJdUVvbkstQktlNHNPQkZsR21sZnR30gF6QVVfeXFMTzdsc01sNmF6b01ySVlWallIQldpd0lsaFRlX082dkhHSjZPd3gxTHhsRU9Sa01fMjRVOHFmYW44YWQtNF81cXZJdEpJSktOT0g4YTNGcWRoX2piSGY5Rkx2NUtaX3dpYUl3TzQ0aVIxbFJaYWprRFJ3S0E?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/19/jh1215_20261219_101152_67886ba3.jpg",
+              "url": "https://imnews.imbc.com/news/2026/politics/article/10001751_36911.html"
+            }
+          ]
+        },
+        {
+          "headline": "조희대 대법원장 탄핵 심리 본격화 예상",
+          "summary": "대법원장 조희대 탄핵 심리가 내주 본격화될 전망이며, 재산분할 재상고심 결론이 발표되었다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612191756001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "“많이 야위었네” 김민석 입에 꽈배기·호떡 넣어준 전남광주 상인들···각 세우는 정청래엔 “혼내줘라” “챙겨달라” 엇갈려",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "“많이 야위었네” 김민석 입에 꽈배기·호떡 넣어준 전남광주 상인들···각 세우는 정청래엔 “혼내줘라” “챙겨달라” 엇갈려",
+              "link": "https://www.khan.co.kr/article/202612191756001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/19/rcv.YNA.20261219.PYH2026121905050005400_P1.jpg"
+            },
+            {
+              "name": "한국경제",
+              "title": "\"많이 야위었네\"…김민석 입에 호떡·꽈배기 넣어준 호남 상인들",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5Zl9CRlBFX3FydUJBQVpfaV9SRmJDTk10QlAzRGJPUEZZTGh1LV9KellZRnpyNVo5MTNVNm9uNWxwYjZMOXRxdm5tTlRiZS1IaVVpVE9rZkc4UQ?oc=5",
+              "image": "https://img.hankyung.com/photo/202612/ZN.46796343.1.jpg",
+              "url": "https://www.hankyung.com/article/2026121904517"
+            },
+            {
+              "name": "동아일보",
+              "title": "“김민석 야위었네” 호떡-꽈배기 입에 넣어준 전남광주 상인들",
+              "link": "https://www.donga.com/news/Politics/article/all/20261219/135230252/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135230254.2.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "러시아 군정보국, 세르비아 폭발 배후 지목",
+          "summary": "미국 정보당국이 세르비아 방위산업 공장 폭발 배후를 러시아 군정보국으로 지목했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901171",
+          "original_title": "\"미국 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "\"미국 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901171",
+              "image": "https://img.sbs.co.kr/newimg/news/20261215/202250226_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "\"美 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
+              "link": "https://www.yna.co.kr/view/AKR20261220006800009",
+              "image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220006800009_03_i_P4.jpg"
+            },
+            {
+              "name": "YTN",
+              "title": "NYT \"미 정보당국, 세르비아 대폭발 배후 러시아로 판단\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QS1lwQ01CNExzUEcwbkZ5bnFYLWxjRExOWmZBekZDQnNZWng1Nk5DdzVHdThsUEVteEM3dDBkUmlqY01NM2c1WVdUUlJWbjVCZWZxNnZQY25QZy1xaFE?oc=5",
+              "url": "https://www.ytn.co.kr/_ln/0104_202612200352496325"
+            },
+            {
+              "name": "뉴시스",
+              "title": "\"세르비아 대규모 폭발 참사 배후에 러시아…美정보당국 판단\"",
+              "link": "https://www.newsis.com/view/NISX20261220_0003916128",
+              "image": "https://img1.newsis.com/2026/12/18/NISI20261218_0002324378_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "삼성전자 3분기 스마트폰 생산 1억 8260만대",
+          "summary": "삼성전자는 3분기 누적 스마트폰 생산량을 1억 8260만대로 집계했다. 애플은 1억 7120만대로 1140만대 적었다.",
+          "source": "ZDNet Korea",
+          "link": "https://zdnet.co.kr/view/?no=20261219170929",
+          "original_title": "삼성폰 3분기 누적 1.8억대 생산...애플에 1100만대 우위",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "ZDNet Korea",
+              "title": "삼성폰 3분기 누적 1.8억대 생산...애플에 1100만대 우위",
+              "link": "https://zdnet.co.kr/view/?no=20261219170929",
+              "image": "https://image.zdnet.co.kr/2026/05/30/cb6ecb809e032cfef8c7be6a8367c820.png"
+            },
+            {
+              "name": "지디넷코리아",
+              "title": "삼성폰 3분기 누적 1.8억대 생산...애플에 1100만대 우위",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtMEFSdzUwTmhvMjlreG80UDYxOExOdG1YdzdWbzJFQlhISkYwQld0ZC1maGxINjJQbWJjQlRaRjlIWGNmazAzODFjZUJGVVNhNW1VZjhR?oc=5",
+              "image": "https://image.zdnet.co.kr/2026/05/30/cb6ecb809e032cfef8c7be6a8367c820.png",
+              "url": "https://zdnet.co.kr/view/?no=20261219170929"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스·둠스데이, 개봉 첫날 매출 2420억원 기록",
+          "summary": "영화 ‘어벤져스:둠스데이’는 18일 개봉 첫날 하루에 2420억원을 벌어 역대 최고 기록을 세웠다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Culture/article/all/20261220/135230559/1",
+          "original_title": "하루 2420억원 ‘어벤져스:둠스데이’ 역대 최고 기록 세웠다",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "하루 2420억원 ‘어벤져스:둠스데이’ 역대 최고 기록 세웠다",
+              "link": "https://www.donga.com/news/Culture/article/all/20261220/135230559/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135230560.1.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "하루 2420억원 '어벤져스:둠스데이' 역대 최고 기록 세웠다",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11SVR2X1p4XzZkR1FlSERhdWNhUGc0cUhnOEtJbVNmZ055Y0NhS0Y2OHhoc3hnaHRNZzJTSTdvcHVGOTh3U1hGTXZYUUxRTHdIR05MT3NIem96ajhzbXVldF9TV3RVZTR4SVE3Vl9aSlZmRTFPSnNlRNIBeEFVX3lxTE11SVR2X1p4XzZkR1FlSERhdWNhUGc0cUhnOEtJbVNmZ055Y0NhS0Y2OHhoc3hnaHRNZzJTSTdvcHVGOTh3U1hGTXZYUUxRTHdIR05MT3NIem96ajhzbXVldF9TV3RVZTR4SVE3Vl9aSlZmRTFPSnNlRA?oc=5",
+              "image": "https://img1.newsis.com/2026/12/16/NISI20261216_0021570381_web.jpg",
+              "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261220_0003916137"
+            },
+            {
+              "name": "그들이 지키고자 했던 것은",
+              "title": "25화 영화 어벤져스 둠스데이",
+              "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RaUd5VVVqeFR0b2dvVi01b09NZGFtbl9uLThsdmYxaWhpN252aXQ4TERfV0J6aTYtQUozbFM4YWZQbkxjUmlfNg?oc=5",
+              "image": "https://img1.kakaocdn.net/thumb/R1280x0.fjpg/?fname=https://t1.kakaocdn.net/brunch/service/user/cckJ/image/6_2xttoU5dAMqy2z78ki6KCAQFY.jpg",
+              "url": "https://brunch.co.kr/@yeonipeo/93"
+            },
+            {
+              "name": "Vietnam.vn",
+              "title": "영화 '어벤져스: 둠스데이'와 '듄 3'가 베트남 극장에서 개봉했고, 배우 댄 트루옹은 '복면가왕'에 특별 출연했다.",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVp6OU0tVk1nNUZWWFF4bFRFOWdKUG80WTk3TE9teUZwWGtBazA2NDByR3BNT1QxYzVlOWNod0dqMzVGS2xvTTJEeE9QclFoRmF4UHNjQ1c5d0hLZk80Qi04SGRZUGw4ZXVOOWZtd196SFQzRzdpSHEyRDZFTVpjdHB5QXl3dFRpN2V2aEVuTWtyOHc1OHVFTHFQZW04VEE5dlowSFEzV1YtNmVTZlFtYnR1OA?oc=5",
+              "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/19/1797640324191_17975702584866362356938365968243636235693836596824390270ce313e319f4d4658a2b6a2a3c80-1797580039562881647803-8-0-1348-2560-crop-1797591101663693581516.jpeg",
+              "url": "https://www.vietnam.vn/ko/avengers-doomsday-va-dune-3-do-bo-rap-viet-anh-bo-dan-truong-lam-khach-moi-ca-si-mat-na"
+            }
+          ]
+        },
+        {
+          "headline": "듄: 파트3, 중국 시사회 취소·개봉 불투명",
+          "summary": "‘듄: 파트3’의 중국 시사회가 연달아 취소돼 개봉 일정이 불투명해졌다.",
+          "source": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ONzBvSjNoNUFJa0laZDFfVFozbG80RGhfRHNvbDBsYzVsOXBIS19aSjdUdklsLWRwaTl6RlZtb1NmVzl2SVZsX3Z2WQ?oc=5",
+          "original_title": "‘듄: 파트 3’ 中 시사회 취소…개봉 불투명",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "재경일보",
+              "title": "‘듄: 파트 3’ 中 시사회 취소…개봉 불투명",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ONzBvSjNoNUFJa0laZDFfVFozbG80RGhfRHNvbDBsYzVsOXBIS19aSjdUdklsLWRwaTl6RlZtb1NmVzl2SVZsX3Z2WQ?oc=5",
+              "url": "https://news.jkn.co.kr/post/1179480"
+            },
+            {
+              "name": "아주경제",
+              "title": "듄: 파트3 중국 프리미어 취소…빌뇌브 감독 방중 일정 불투명",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pQXBkSUU3cUU2VW9ZMmN5bEprYjN0OWVqUXJ3Tk9GSTZVaFRwbTlHSmFGWWF1TUxHQ09LR0t4Rkk3RjQ2LWplS0tHcnJad0ZaS1NRc3FKQlJrZ9IBWEFVX3lxTFBSYTJmSmxHa0t0alRGbV8tYXh5T0xOa1VmUTliRVpVRFhFQlVwNWtpQ0VlcmRocnhWMkkyMGFLd3hlM0dHZUJaaWdqNWNzZzBHbWgyUzI4N3I?oc=5",
+              "image": "https://image.ajunews.com/content/image/2026/12/19/20261219202844942592.jpg",
+              "url": "https://www.ajunews.com/view/20261219202131518"
+            },
+            {
+              "name": "헤럴드경제",
+              "title": "중국서 냉대받은 ‘듄: 파트 3’…시사회 연달아 취소",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WbU5ENGtfSmo4YXFNakQ3cWZudFplWEdhSFV1U1RyYUNDcDI3cEdNYkU3NExSVG43Rjk1Vjd6X3dhb01SRzU1cjJKU0ZCckstQkNOYzZn?oc=5",
+              "image": "https://wimg.heraldcorp.com/news/cms/2026/12/19/rcv.YNA.20261215.PYH2026121511990001300_P1.jpg",
+              "url": "https://biz.heraldcorp.com/article/10974852"
+            },
+            {
+              "name": "일간스포츠",
+              "title": "“레드라인 넘었다”…‘듄: 파트3’, 中 개봉 앞두고 시사회 돌연 취소 [IS해외연예]",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yX3BpQ3pabWcwaENQdUJZTVhSblp0cG9ucS1yZE02ak5KWTBNbGtUYlBQbHgtS3RnOWJ4TFlWVUZfWllCejkxUVpzSGRwRFNHaTRyaVpwdjBKY0k?oc=5",
+              "image": "https://isplus.com/data/isp/image/2026/12/19/isp20261219000054.800x.0.jpg",
+              "url": "https://isplus.com/article/view/isp202612190045"
+            },
+            {
+              "name": "경향신문",
+              "title": "중국서 ‘듄: 파트 3’ 시사회 취소 잇따라···정식 개봉도 ‘불투명’ 무슨 일?",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xaFFWTlJHZVVyV25PdGVhU2FCSGlUZlZ6WEszMWJDelh5QkhpLU4zNlR0YVE2VC04ZUlqeFZxbUJGM3RRS2dHMDRZNHdmMk1zWE14aFg4aU9wUdIBX0FVX3lxTE83Yl9hN2J4NURCYjYwR3JIS2ZRNXptRE0wSmdPV3EzZHVPTW91VEhEbzB3dkRZcnI0RWh6REFvQlJSTk8zVWcyaFR2VURVZW5ZUmJ4QVBZZ1RZMF9mWWI4?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/19/news-p.v1.20261214.f4dcc728fc31458383329eb158ce96d2_P1.jpeg",
+              "url": "https://www.khan.co.kr/article/202612191602001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "한국 U-18 축구, 수적 열세에도 코스타리카 꺾고 SBS컵 2연승 질주",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900878",
+          "original_title": "한국 U-18 축구, 수적 열세에도 코스타리카 꺾고 SBS컵 2연승 질주",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "한국 U-18 축구, 수적 열세에도 코스타리카 꺾고 SBS컵 2연승 질주",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900878",
+              "image": "https://img.sbs.co.kr/newimg/news/20261219/202251679_1280.jpg"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "축구 U-18 대표팀, 수적 열세에도 코스타리카 승부차기로 제압…SBS컵 선두 유지",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLZ2VteXljaExTV0U3V2I4RjhwSkI1Tk9jMjNyUTJPWVBpaVY0cjdmMUFQSDZIRXhmLWJrcjFTX1A4aVpKUFN6QjdPOFhKcnF0V0U3cXpXZE5RYzR0?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/19/2612191742157050_t1.jpg",
+              "url": "https://www.newspim.com/news/view/20261219000134"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "한국 U-18 축구, 수적 열세에도 코스타리카 꺾고 SBS컵 2연승",
+              "link": "https://www.yna.co.kr/view/AKR20261219053500007",
+              "image": "https://img0.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219053500007_01_i_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "한국 U-18 축구, 승부차기 끝 코스타리카 꺾고 SBS컵 2연승",
+              "link": "https://www.newsis.com/view/NISX20261219_0003915980",
+              "image": "https://img1.newsis.com/2026/12/19/NISI20261219_0002324521_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "트위드 자켓",
+    "tagline": "시크한 겨울, 깔끔한 라인",
+    "description": "트위드 자켓은 패딩이 덜 들어가도 따뜻함을 주는 실내외 맞춤형 소재다. 이번 시즌 트위드는 어두운 색조와 질감이 강조되며, 재킷 한 벌로 다양한 룩을 완성할 수 있다. 클래식하면서도 현대적인 감각이 공존한다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "네이비 트위드 자켓",
+        "color": "네이비",
+        "hex": "#000080"
+      },
+      {
+        "category": "top",
+        "name": "그레이 스웨터",
+        "color": "그레이",
+        "hex": "#708090"
+      },
+      {
+        "category": "bottom",
+        "name": "카키 치노 팬츠",
+        "color": "카키",
+        "hex": "#D2B48C"
+      },
+      {
+        "category": "shoes",
+        "name": "버건디 부츠",
+        "color": "버건디",
+        "hex": "#800020"
+      },
+      {
+        "category": "bag",
+        "name": "브라운 가죽 토트백",
+        "color": "브라운",
+        "hex": "#8B4513"
+      }
+    ],
+    "tips": [
+      "데일리 룩은 트위드 자켓에 가벼운 스웨터를 매치해 편안함을 더한다.",
+      "오피스 룩은 자켓 외에 슬림핏 치노로 깔끔한 라인을 강조한다.",
+      "겨울에는 부츠를 착용해 발목까지 따뜻하게 보호한다."
+    ],
+    "weather_tip": "서울이 흐리고 기온이 낮을 때, 트위드 자켓과 부츠를 매치해 따뜻함과 스타일을 동시에 챙긴다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 3,
+      "t_min": -6,
+      "rain_pct": 0,
+      "sky": "흐림",
+      "display": "서울 -6~3°C · 흐림 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "연말 모임에 청바지 추구한다면 트위드 자켓을 꺼내세요",
+        "name": "ELLE Korea",
+        "link": "https://www.elle.co.kr/article/1915090",
+        "note": "트위드 자켓은 어두운 색조와 질감이 강조된 겨울 트렌드다.",
+        "image": "https://www.elle.co.kr/resources/online/thumbnail/hf/2026/12/18/6ebfb1f4-8102-48be-9ce5-1aa65e9b9b4a.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "적을 알고 나를 알면 백 번 싸워도 위태롭지 않다.",
+    "author": "손자",
+    "work": "손자병법"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 기회가 찾아온다"
+      },
+      {
+        "animal": "소",
+        "text": "친근한 웃음이 퍼진다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "용감한 발걸음이 빛난다"
+      },
+      {
+        "animal": "토끼",
+        "text": "상상력이 폭발한다"
+      },
+      {
+        "animal": "용",
+        "text": "성공의 파도가 밀려온다"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜로운 선택이 빛을 비춘다"
+      },
+      {
+        "animal": "말",
+        "text": "속도와 자유가 함께한다"
+      },
+      {
+        "animal": "양",
+        "text": "평온한 마음이 풍성해진다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "창의력이 폭발해 문제를 풀어"
+      },
+      {
+        "animal": "닭",
+        "text": "새벽의 시작이 밝게 빛난다"
+      },
+      {
+        "animal": "개",
+        "text": "충성심이 길을 안내한다"
+      },
+      {
+        "animal": "돼지",
+        "text": "풍요로운 기분이 가득하다"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
