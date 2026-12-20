@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-21",
+  "weekday": "월요일",
+  "vol": 69,
+  "generated_at": "2026-12-21T08:15:22+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5150.48,
+      "change": -3.18,
+      "change_pct": -0.06,
+      "direction": "down",
+      "display": "5,150.48",
+      "change_display": "▼ 0.06%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1342.2,
+      "change": 3.4,
+      "change_pct": 0.26,
+      "direction": "up",
+      "display": "1,342.2원",
+      "change_display": "▲ 0.26%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 62867000.0,
+      "change": -1036000.0,
+      "change_pct": -1.62,
+      "direction": "down",
+      "display": "6,287만원",
+      "change_display": "▼ 1.62%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 3,
+    "t_min": -5,
+    "rain_pct": 4,
+    "sky": "흐림",
+    "display": "서울 -5~3°C · 흐림 · 강수 4%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "반도체",
+      "headline": "삼성E&A, 삼성전자 24조원 추가 수주 전망",
+      "summary": "삼성E&A가 삼성전자로부터 24조원 규모의 추가 수주가 예상돼 매출 전망이 상승했다.",
+      "source": "머니투데이",
+      "link": "https://www.mt.co.kr/stock/2026/12/20/2026122010015021413",
+      "original_title": "삼성E&A, 삼성전자서 24조원 추가 수주 전망…코스맥스 목표가 올리고 오리온 내려",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "title": "삼성E&A, 삼성전자서 24조원 추가 수주 전망…코스맥스 목표가 올리고 오리온 내려",
+          "link": "https://www.mt.co.kr/stock/2026/12/20/2026122010015021413",
+          "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1219,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122010015021413_1.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "골프",
+      "headline": "홍현지, 골프존 차이나 오픈 상금 10억 원 우승",
+      "summary": "홍현지가 골프존 차이나 오픈에서 상금 10억 원을 차지하며 대회 정상에 올랐다.",
+      "source": "SBS 뉴스",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901959",
+      "original_title": "홍현지, '골프존 차이나 오픈' 우승…상금 10억 원 거머쥐어",
+      "sources": [
+        {
+          "name": "SBS 뉴스",
+          "title": "홍현지, '골프존 차이나 오픈' 우승…상금 10억 원 거머쥐어",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901959",
+          "image": "https://img.sbs.co.kr/newimg/news/20261221/202251937_1280.jpg"
+        },
+        {
+          "name": "동아일보",
+          "title": "임성재도, 황유민도 아니었다…홍현지, 우승 상금 10억 원 2026 골프존 차이나 오픈 정상에",
+          "link": "https://www.donga.com/news/Sports/article/all/20261220/135234848/1",
+          "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135234851.1.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "영화",
+      "headline": "어벤져스: 둠스데이 개봉 첫 주말 박스오피스 1위",
+      "summary": "영화 '어벤져스: 둠스데이'가 개봉 첫 주말에 박스오피스 1위를 차지하며 19일 연속 예매율 정상세를 기록했다.",
+      "source": "스포츠월드",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nTHJDRWJvV1JjWHFRQnEtdy1jcW1lU2kwbXMzQm13M1d0Qm0tczFfSTM0UVJQb05tZ2dNcUNGZkh3VngybVFTS0xWa25FcEIwUjhOQnE4MDFEOEI2cDlLVnVB?oc=5",
+      "original_title": "‘어벤져스: 둠스데이’, 개봉 첫 주말 박스오피스 1위…19일 연속 예매율 정상",
+      "sources": [
+        {
+          "name": "스포츠월드",
+          "title": "‘어벤져스: 둠스데이’, 개봉 첫 주말 박스오피스 1위…19일 연속 예매율 정상",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nTHJDRWJvV1JjWHFRQnEtdy1jcW1lU2kwbXMzQm13M1d0Qm0tczFfSTM0UVJQb05tZ2dNcUNGZkh3VngybVFTS0xWa25FcEIwUjhOQnE4MDFEOEI2cDlLVnVB?oc=5",
+          "image": "https://www.sportsworldi.com/content/image/2026/12/21/20261221502111.jpg",
+          "url": "https://www.sportsworldi.com/newsView/20261221502112"
+        },
+        {
+          "name": "뉴스버즈",
+          "title": "첫 주말 172만 동원·누적 277만… '어벤져스: 둠스데이', 박스오피스 1위·19일 연속 예매율 정상",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IQ0w5aXZlUzZKVFB2Vjk1WU9YVUpLYmhhWEFLQzJteDFWRFBQT3Fsd20yWjJQb2JubzlzYlEtaGNuSmVhVU93VEdDWFdmOW9wcGIxRkFGYWw0ekppSkVNY0pFeDJwWVcwVExPYg?oc=5",
+          "image": "https://cdn.newsbuzz.co.kr/news/thumbnail/202612/28080_31511_523_v150.jpg",
+          "url": "https://www.newsbuzz.co.kr/news/articleView.html?idxno=28080"
+        },
+        {
+          "name": "파이낸셜포스트",
+          "title": "'어벤져스: 둠스데이', 개봉 첫 주말 172만 동원…19일 연속 예매율 1위 '300만 목전'",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yMlB1M3VxVGM1TGRjc3huMHc5amIzQ2FxNTVUUFkwQnJTUmVDaGMtNndOcWtxaDh3dE9laFlXNmQ4MEI0ZUFsUE5qWmh0Ykh6eDR5NV9vVmdwU3VHZlNKRzg0aFVvN2tyaE9WWF80ZmRYbmNh?oc=5",
+          "image": "https://cdn.financialpost.co.kr/news/photo/202612/307819_416227_04.jpg",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307819"
+        },
+        {
+          "name": "싱글리스트",
+          "title": "‘어벤져스: 둠스데이’, 개봉 첫주 277만명 동원…‘듄: 파트3’ 50만 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HdDlPb1Q5UzRmRjd2ZzZKSmxWVC0tR1NydkxXXzJfeWlFQ2tTcERGNjRjUkdPOHh1NndLVUlxcWRQOURoWGkwSDZfM3lOLTItWENudVA5UTNRbXl0TTAyTXFNU2UzZw?oc=5",
+          "image": "https://cdn.slist.kr/news/thumbnail/202612/791198_1206798_5619_v150.jpg",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=791198"
+        },
+        {
+          "name": "이투데이",
+          "title": "'어벤져스: 둠스데이', 개봉 신기록…'스파이더맨' 넘었다",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81QnBLN3pEdVdYaWVOM1VxRENqV1lYd1JubWVrMFRGMldmUTVkVmFOV2VTVG9ONC0xN3VtaXNPWWU0OGhYZTk0ZjRudUp0WHN0ZWo0NQ?oc=5",
+          "image": "https://img.etoday.co.kr/pto_db/2026/12/20261214145639_2433151_1200_1719.jpg",
+          "url": "https://www.etoday.co.kr/news/view/2663137"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "정년연장 논의, 상생고용추진단 구성",
+          "summary": "더불어민주당과 정부가 인구구조 변화 대응으로 정년연장을 필요로 한다고 밝혔다. 청년 반발에 대비해 상생고용추진단을 구성해 청년·고령층 지원책을 마련할 예정이다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Politics/article/all/20261221/135235322/2",
+          "original_title": "당정 “청년 목소리 듣고 정년연장” 상생고용추진단 구성",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "당정 “청년 목소리 듣고 정년연장” 상생고용추진단 구성",
+              "link": "https://www.donga.com/news/Politics/article/all/20261221/135235322/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135234659.1.jpg"
+            },
+            {
+              "name": "JTBC",
+              "title": "이 대통령 \"한은만 지방 이전 예외 안 돼\"…당정, 정년 연장 대비 ‘상생고용추진단’ 구성",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qenBkdWViR0VVVkpuYmNpdkRHMlZ2UWQtSGo3SllMWlpWTFctY3c2Rko2LVY1cGg4Z1JTNUJ1V0xwRDIzQTlQX2hFclZqNjJ6TTRiQg?oc=5",
+              "image": "https://thumb.jtbc.co.kr/photo/r600x0/etc/2026/12/20/20261220231718938001.png",
+              "url": "https://news.jtbc.co.kr/article/NB12333934"
+            }
+          ]
+        },
+        {
+          "headline": "한수원 1.7만명 개인정보 유출",
+          "summary": "한국수력원자력이 약 1만7000명의 임직원·퇴직자 개인정보가 유출됐으며, 원전 제어망과는 분리돼 있어 원전 운영에는 영향이 없다고 확인했다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261220_0003916546",
+          "original_title": "한수원 임직원·퇴직자 1.7만명 개인정보 유출…\"원전 제어망은 이상無\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "한수원 임직원·퇴직자 1.7만명 개인정보 유출…\"원전 제어망은 이상無\"",
+              "link": "https://www.newsis.com/view/NISX20261220_0003916546",
+              "image": "https://img1.newsis.com/2026/02/19/NISI20260219_0002065613_web.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "한수원, 해킹으로 직원 자료 유출‥\"원전 제어망은 안뚫려\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SVEtSU2o5VlYxUHFKMFliTngyM0FLOFdtU0xlZm9VV3Y4QzVtSWVuV3ZhdDNYcllPY0s0Q1p4SWFlWmdZN042aHl4Q25vRXp5WlpKS2NpSGRCSEdzN0xpakFoX0ZUdExuMlNfcEhqR2ozS0V3aVHSAXZBVV95cUxQYlRCQTBfTEdYelI3YTZSeC1jT1kyWjJpWVFjdHZybFJUTGJyU0pDLXU5UlFvVGZzM0dycmxfVWY0bWhiQTFzS2hhdXFKQ0kydGlVMkdrRDNQMWVpWi1rTzNtRTlWd0tlSjYxWWphN3BOSnpBbXRR?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/20/tmddk307_20261220_194829_07265ae4.jpg",
+              "url": "https://imnews.imbc.com/news/2026/econo/article/10001904_36932.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "롯데백화점, 아오삭 유치로 라이프스타일 경쟁력 강화",
+          "summary": "롯데백화점이 잠실 롯데월드몰에 프리미엄 라이프케어 브랜드 아오삭을 유치했다. 브랜드 이미지와 매출 증대를 기대한다.",
+          "source": "아시아타임즈",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZNzRuUjN6dGQzd2VwelFaX1djQ2tMRHRCNnozMXNFXzZ3VFN4WUkyWERxN1pDTGx5dFdadmJnSHF6YVVqLXVHbjlZZEJ4aXVPa0F0eEFremVYSTlHNUE?oc=5",
+          "original_title": "롯데백화점, '아오삭' 최초 유치…라이프스타일 경쟁력 강화",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "아시아타임즈",
+              "title": "롯데백화점, '아오삭' 최초 유치…라이프스타일 경쟁력 강화",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZNzRuUjN6dGQzd2VwelFaX1djQ2tMRHRCNnozMXNFXzZ3VFN4WUkyWERxN1pDTGx5dFdadmJnSHF6YVVqLXVHbjlZZEJ4aXVPa0F0eEFremVYSTlHNUE?oc=5",
+              "image": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/20/.cache/512/20261220500053.jpg",
+              "url": "https://www.asiatime.co.kr/article/20261220500054"
+            },
+            {
+              "name": "월요신문",
+              "title": "라이프케어 브랜드 '아오삭'...롯데백화점, 잠실 롯데월드몰에 유통사 최초 유치",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84ZkNKSmpYZ3R3VTNQWVRFdUVlV2NwQlRlM04tbjFBeXpBOG5hVDdaeTMtZFllSDRZRkF2LXB2bFFpY1lGYmRTQnhuamFkLXk3Ym5GcXpUVFBpdlVraDBtb1c2cVhGeWljd3c?oc=5",
+              "image": "https://cdn.wolyo.co.kr/news/photo/202612/322416_232655_96.jpg",
+              "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322416"
+            },
+            {
+              "name": "뉴스후플러스",
+              "title": "롯데百, 프리미엄 라이프케어 '아오삭' 유통사 첫 입점",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hLTR0REl5VWpwY2FkV1kxZkN1RXlob1liVXRHb2h3NEZnejBFMmR5ZGY5eDMwbUpabzhCLVhVUEZhWjFxMnNXQmE4M3pWYjNFYl8xbHI5YmJIdjJqTFgwNmxrLVpSdm53SDE3M1l3?oc=5",
+              "image": "https://cdn.newswhoplus.com/news/thumbnail/202612/77591_118435_234_v150.jpg",
+              "url": "https://www.newswhoplus.com/news/articleView.html?idxno=77591"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "K뷰티 원료 절반 외국산, 아킬레스건",
+          "summary": "세계 2위 K뷰티 기업이 원료의 절반이 외국산인 점을 아킬레스건으로 지적했다.",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JZGpucm5EUDhuak05ZHk1QWxCMFhLR1NaVDhzU1VmTHhDMEJibXhpRFlLMzE1elFUV1pxUThGdUpYcGpqMGJ6VXF5RQ?oc=5",
+          "original_title": "\"원료 절반이 외국산\"⋯세계 2위 K뷰티의 아킬레스건",
+          "coverage": 1,
+          "sources": [
+            {
+              "name": "아이뉴스24",
+              "title": "\"원료 절반이 외국산\"⋯세계 2위 K뷰티의 아킬레스건",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JZGpucm5EUDhuak05ZHk1QWxCMFhLR1NaVDhzU1VmTHhDMEJibXhpRFlLMzE1elFUV1pxUThGdUpYcGpqMGJ6VXF5RQ?oc=5",
+              "image": "https://image.inews24.com/v1/0867c3332c6b5c.jpg",
+              "url": "http://www.inews24.com/view/9990097"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "인슐린펌프 연구 6년 추적 결과",
+          "summary": "당뇨병 환자 6년간 인슐린펌프 사용을 추적한 결과, 인슐린 투여량이 감소하고 췌장 기능이 개선된 것으로 나타났다.",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nRXIxMjU1TXA3eDE4NEVGWFRsb1N6SGZpVXJJcmtTQ1hQNHp1NGludlRKWTctUThFQmxJclVLa01xLWdpbkdCa25sRUZpUGhNbmpDaFU2b0UzNXhGcFA1bVhTM0o0aEE4clHSAW9BVV95cUxORlZISXFVd1lTU3NSZXJ0NnlZM2hZNy1UMXZieXZwNGhFYkFmQ3RtMWZaYVpOTEVCa1V4Y3diNjdiNHRuY2o0NXVvbnQ1YnFnZU5YZTJjT2NxMjN6M1RoSm5TYVd0anhjS1k4TGY0SU0?oc=5",
+          "original_title": "인슐린펌프 단 당뇨병 환자 6년 추적…\"인슐린 투여 줄고 췌장기능 개선\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "머니투데이",
+              "title": "인슐린펌프 단 당뇨병 환자 6년 추적…\"인슐린 투여 줄고 췌장기능 개선\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nRXIxMjU1TXA3eDE4NEVGWFRsb1N6SGZpVXJJcmtTQ1hQNHp1NGludlRKWTctUThFQmxJclVLa01xLWdpbkdCa25sRUZpUGhNbmpDaFU2b0UzNXhGcFA1bVhTM0o0aEE4clHSAW9BVV95cUxORlZISXFVd1lTU3NSZXJ0NnlZM2hZNy1UMXZieXZwNGhFYkFmQ3RtMWZaYVpOTEVCa1V4Y3diNjdiNHRuY2o0NXVvbnQ1YnFnZU5YZTJjT2NxMjN6M1RoSm5TYVd0anhjS1k4TGY0SU0?oc=5",
+              "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=802,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122100581988842_1.jpg",
+              "url": "https://www.mt.co.kr/thebio/2026/12/21/2026122100581988842"
+            }
+          ]
+        },
+        {
+          "headline": "말투 시계, 목소리만으로 뇌 나이 측정",
+          "summary": "2,928명을 분석한 연구에서 사람의 말투를 통해 뇌 나이를 추정할 수 있는 ‘말투 시계’가 개발되었다.",
+          "source": "이뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FZnZ2a0U1b0p5TExGZVVFN3ItaUt4dWpVeTk3dGdSWlhwRmtkNzgtVElJM3lLWmxlemlaTlZyTXRYZ0FwMmZzT2diR2dMR0k?oc=5",
+          "original_title": "“목소리만 들어도 뇌 나이가 보인다?”… 2,928명 분석한 ‘말투 시계’의 반전",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "이뉴스코리아",
+              "title": "“목소리만 들어도 뇌 나이가 보인다?”… 2,928명 분석한 ‘말투 시계’의 반전",
+              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FZnZ2a0U1b0p5TExGZVVFN3ItaUt4dWpVeTk3dGdSWlhwRmtkNzgtVElJM3lLWmxlemlaTlZyTXRYZ0FwMmZzT2diR2dMR0k?oc=5",
+              "image": "https://www.enewko.com/wp-content/uploads/2026/12/enewko-lsh-speech-clock-20261220.jpg",
+              "url": "https://www.enewko.com/archives/39643/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "탄핵심판 범여 대리인단에 檢출신 한동수 등 9명",
+          "summary": "",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Society/article/all/20261221/135235316/2",
+          "original_title": "탄핵심판 범여 대리인단에 檢출신 한동수 등 9명",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "탄핵심판 범여 대리인단에 檢출신 한동수 등 9명",
+              "link": "https://www.donga.com/news/Society/article/all/20261221/135235316/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135234737.1.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "'조희대 탄핵심판' 국회 대리인단에 '윤석열 징계 주도' 한동수 등 9명",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901426",
+              "image": "https://img.sbs.co.kr/newimg/news/20261220/202251769_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "曺탄핵심판 국회 대리인단 9人·대표는 한동수…\"전관보다 실력\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261220022351001",
+              "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122003810001300_P4.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "[속보] ‘조희대 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2ZDdId2U3MzRVaVR0WHhRT0dsZllKeUFWWV9uS1FoSTFYYkVlUzJObXJ3TEJVZno1ek5mRVk2UU5NcmJVcGE1Wng0THIwbHFGMG1aM1p6RVJiZ9IBX0FVX3lxTFBzRENJNU1tZjFYYXBYZzUtY043YUdjV2RRWDBmeU9VVVdnYlJVWktkZFJGUnFlNTROMU5jc3BJWUFYMEhBVTNrRzhxTmc3M2t0UFBqX1Ita1J0cERPMThF?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/20/news-p.v1.20261220.b1cb2b89dba341f7a2963ea457d9b7a3_P1.jpg",
+              "url": "https://www.khan.co.kr/article/202612201049011"
+            }
+          ]
+        },
+        {
+          "headline": "대법원장 탄핵심판 본안심리 본격화…오늘 전국법관대표 임시회의도",
+          "summary": "",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612210802001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "대법원장 탄핵심판 본안심리 본격화…오늘 전국법관대표 임시회의도",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "대법원장 탄핵심판 본안심리 본격화…오늘 전국법관대표 임시회의도",
+              "link": "https://www.khan.co.kr/article/202612210802001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/21/news-p.v1.20261217.1fd0fffac63c457bbbf7e24f134dcc44_P1.jpeg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "초유의 대법원장 탄핵심판 본안심리 시작…법관대표 임시회의",
+              "link": "https://www.yna.co.kr/view/AKR20261219049300004",
+              "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121023620001300_P4.jpg"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "오늘 전국법관대표회의…‘조희대 탄핵’ 유감 표명할듯",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45WlZCWjZzMFc4Z0pTZGMxcEJwLW9UclE4T1JJVDlxYmJlMTd3LU5EQ0RVYjcwdURLY2l3dXB5Wm4zbHlTeFc4VnBSWHhMeWs1MG9LcTNOUDRtOE0?oc=5",
+              "image": "https://news.kbs.co.kr/data/news/2026/12/21/20261221_rMOnTK.png",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8743663"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "트럼프, 부정선거 보고서 완성",
+          "summary": "미 정보당국이 중간선거 부정선거 여부를 평가한 보고서가 완성되었으며, 내용은 아직 공개되지 않았다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901865",
+          "original_title": "트럼프 \"부정선거 보고서 완성\"…'조작설' 명분 쌓기?",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "트럼프 \"부정선거 보고서 완성\"…'조작설' 명분 쌓기?",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901865",
+              "image": "https://img.sbs.co.kr/newimg/news/20261221/202251886_1280.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "트럼프 “부정선거 보고서 완성돼···적절한 시점 기밀 해제”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KdlZVQVFzOHNydXRubDZtSzN6bU4ya3dMS0lhVEIwZjRSUnRfSHBjVEpMUTFKNWtCYjd4aS1PUmJBYzlmdjQzUWhRN1R4QnpIZ05lRnl4X0p2d9IBX0FVX3lxTE0xc0Y2RFBsejlBNUJLYkpIYllwY2w0TzU3blNKZlQyS0ZpMnFkVWRZeXQ3ZWJtTDRaYzBSdHFpZHUyRDdpUzFMNTVKWWdualJHUmpXQmdKRFhNRUgtSUZB?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/21/rcv.YNA.20261219.PRU20261219078101009_P1.jpg",
+              "url": "https://www.khan.co.kr/article/202612210744001"
+            },
+            {
+              "name": "뉴시스",
+              "title": "부정선거 군불떼나…트럼프 \"중간선거 보고서 완성됐지만 일단 기밀\"",
+              "link": "https://www.newsis.com/view/NISX20261221_0003916650",
+              "image": "https://img1.newsis.com/2026/11/08/NISI20261108_0002285825_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "트럼프, '중간선거 조작설' 명분 쌓나…\"부정선거 보고서 완성\"",
+              "link": "https://www.yna.co.kr/view/AKR20261221001100071",
+              "image": "https://img7.yna.co.kr/photo/reuters/2026/12/19/PRU20261219081501009_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "헤즈볼라, 무장해제 반발 시위 중 총격",
+          "summary": "베이루트에서 무장해제 반발 시위가 끝날 무렵 헤즈볼라가 총격을 가해 최소 2명이 사망했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261221001600079",
+          "original_title": "'무장해제' 반발 헤즈볼라 반정부 시위 중 총격…최소 2명 사망",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "'무장해제' 반발 헤즈볼라 반정부 시위 중 총격…최소 2명 사망",
+              "link": "https://www.yna.co.kr/view/AKR20261221001600079",
+              "image": "https://img9.yna.co.kr/photo/reuters/2026/12/20/PRU20261220226001009_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "'무장해제' 반발 헤즈볼라 반정부 시위 중 총격‥최소 2명 사망",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhRVpEbG1yODIwdlRZSnBMTVJXZ0RXWm5Zd1pYNm8ycDJGMGFYeXg5Q0tLNERSSjNQc29SU2diMWhoMVd3T25lcTd2RVNpVW4ybHR3Q1k1bmE0bE5LaHNZZ05WUEplNnU1ZGJhUGRsYjR1ZGdTNEHSAXZBVV95cUxQSmZ6a2ljYldkVlFiUVl3RkhxdnZfTnJGV2JGeWdSQ3dFd3hsb3lzTVJCVXJ6QU00Q1V1WjFaczRCb3VwWTFKV0xpWklCVFhQalBXQnlMSWVfVGJQSmNhRXlnTXRjTjFfMzVTQlVPRlZncW1DSlVB?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/21/hjs123_20261221_042949_bc29f101.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/10001942_36925.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "SK넥실리스, 유럽 특허 소송 승소",
+          "summary": "SK넥실리스가 유럽에서 제기한 동박 특허 침해 소송에서 승소했다. 미국 배심원단과 동일한 침해 인정 평결을 받았다.",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=681906",
+          "original_title": "SK넥실리스, 유럽 동박 특허소송 승소…솔루스첨단소재 3년 공방 새국면",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "블로터",
+              "title": "SK넥실리스, 유럽 동박 특허소송 승소…솔루스첨단소재 3년 공방 새국면",
+              "link": "https://www.bloter.net/news/articleView.html?idxno=681906",
+              "image": "https://cdn.bloter.net/news/thumbnail/202612/681906_297801_4124_v150.jpg"
+            },
+            {
+              "name": "ZDNet Korea",
+              "title": "SK넥실리스, 유럽서도 특허 소송 승소…솔루스첨단소재 \"즉각 항소\"",
+              "link": "https://zdnet.co.kr/view/?no=20261220132222",
+              "image": "https://image.zdnet.co.kr/2022/11/13/2feee9f0948d4b68b86b8d42fbdb5321.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "이성복·유희경 시집, 전미도서비평가협회 후보",
+          "summary": "이성복 시인과 유희경 시인의 시집 ‘그 여름의 끝’과 ‘겨울밤 토끼 걱정’이 전미도서비평가협회 번역상 1차 후보에 오른다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/People/article/all/20261220/135235030/2",
+          "original_title": "이성복-유희경 시집, 전미도서비평가賞 1차 후보에",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "이성복-유희경 시집, 전미도서비평가賞 1차 후보에",
+              "link": "https://www.donga.com/news/People/article/all/20261220/135235030/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135235383.1.png"
+            },
+            {
+              "name": "경향신문",
+              "title": "이성복·유희경 시집, 전미도서비평가협회 번역상 1차 후보",
+              "link": "https://www.khan.co.kr/article/202612201049001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+              "image": "https://img.khan.co.kr/news/2026/12/20/news-p.v1.20261220.ba9f8f98a64c420c892e95b1a95b02c7_P1.png"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "이성복·유희경 시집, 전미도서비평가협회상 번역 부문 1차 후보",
+              "link": "https://www.yna.co.kr/view/AKR20261220019600005",
+              "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220019600005_01_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "스켈레톤 정승기, 올림픽 트랙서 월드컵 2연속 우승",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901669",
+          "original_title": "스켈레톤 정승기, 올림픽 트랙서 월드컵 2연속 우승",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "스켈레톤 정승기, 올림픽 트랙서 월드컵 2연속 우승",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901669",
+              "image": "https://img.sbs.co.kr/newimg/news/20261220/202251814_1280.jpg"
+            },
+            {
+              "name": "강원도민일보",
+              "title": "‘한국 스켈레톤 별’ 정승기 IBSF 월드컵서 2주 연속 우승",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aNVZoazFNSmZBM0NqdmJMUUZVR1lIcXBEOG56bHM4MGlEdjI5empod19iRlZaenJxeE9SM3hmT3otMnhIUUhVczY4TlVHSWFxZjBCbzgzUy00Si00QlhyMkpWamhBVUk?oc=5",
+              "image": "https://cdn.kado.net/news/photo/202612/2092739_905161_1309.jpg",
+              "url": "https://www.kado.net/news/articleView.html?idxno=2092739"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "스켈레톤 정승기, 올림픽 트랙서 월드컵 2연속 우승",
+              "link": "https://www.yna.co.kr/view/AKR20261220032900007",
+              "image": "https://img0.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220032900007_02_i_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "스켈레톤 정승기, 허리 부상 털고 월드컵 2개 대회 연속 금메달",
+              "link": "https://www.newsis.com/view/NISX20261220_0003916181",
+              "image": "https://img1.newsis.com/2026/12/20/NISI20261220_0002324682_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "오버사이즈 코트",
+    "tagline": "긴 겨울, 실용적 우아함을 담은 코트",
+    "description": "오버사이즈 코트는 어깨를 넓게 보이게 하고 길이가 변동되는 스타일이다. 현재 겨울 패션에서 따뜻함과 편안함을 제공하며 트렌디한 실루엣을 보여준다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "네이비 오버사이즈 코트",
+        "color": "네이비",
+        "hex": "#000080"
+      },
+      {
+        "category": "top",
+        "name": "그레이 크루넥 니트",
+        "color": "그레이",
+        "hex": "#808080"
+      },
+      {
+        "category": "bottom",
+        "name": "다크 블루 데님 팬츠",
+        "color": "다크 블루",
+        "hex": "#00008B"
+      },
+      {
+        "category": "shoes",
+        "name": "블랙 부츠",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "bag",
+        "name": "카키 토트백",
+        "color": "카키",
+        "hex": "#8B864E"
+      }
+    ],
+    "tips": [
+      "오버사이즈 코트는 단일 색상으로 매치하면 깔끔한 실루엣을 연출한다.",
+      "두꺼운 니트와 함께 입으면 보온성을 높일 수 있다.",
+      "심플한 액세서리와 매치하면 스타일이 정돈된다."
+    ],
+    "weather_tip": "차가운 아침에도 두꺼운 니트와 오버사이즈 코트로 따뜻함을 유지한다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 3,
+      "t_min": -5,
+      "rain_pct": 4,
+      "sky": "흐림",
+      "display": "서울 -5~3°C · 흐림 · 강수 4%"
+    },
+    "articles": [
+      {
+        "title": "케이트 미들턴의 겨울 패션이 늘 우아했던 이유, 코트에 있었네요",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/20/%ec%bc%80%ec%9d%b4%ed%8a%b8-%eb%af%b8%eb%93%a4%ed%84%b4%ec%9d%98-%ea%b2%a8%ec%9a%b8-%ed%8c%a8%ec%85%98%ec%9d%b4-%eb%8a%98-%ec%9a%b0%ec%95%84%ed%96%88%eb%8d%98-%ec%9d%b4%ec%9c%a0-%ec%bd%94%ed%8a%b8/",
+        "note": "기사에서는 왕세자비 케이트 미들턴이 선보인 짧아진 오버사이즈 코트가 한결같은 취향을 유지한다는 점을 언급한다.",
+        "image": "https://www.wkorea.com/wp_data/w/2026/12/style_6b27488328835-scaled-1920x1080.jpg?x=1681&y=1268&ver=1.2.21",
+        "url": "https://www.wkorea.com/2026/12/20/%EC%BC%80%EC%9D%B4%ED%8A%B8-%EB%AF%B8%EB%93%A4%ED%84%B4%EC%9D%98-%EA%B2%A8%EC%9A%B8-%ED%8C%A8%EC%85%98%EC%9D%B4-%EB%8A%98-%EC%9A%B0%EC%95%84%ED%96%88%EB%8D%98-%EC%9D%B4%EC%9C%A0-%EC%BD%94%ED%8A%B8/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "푸른색은 쪽에서 나왔지만 쪽보다 더 푸르다.",
+    "author": "순자",
+    "work": "순자"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 아이디어가 빛을 발한다"
+      },
+      {
+        "animal": "소",
+        "text": "팀워크가 당신을 빛나게 한다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "용감한 선택이 기회를 가져온다"
+      },
+      {
+        "animal": "토끼",
+        "text": "달콤한 순간이 기다리고 있다"
+      },
+      {
+        "animal": "용",
+        "text": "창의력이 폭발할 시간"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 당신을 이끈다"
+      },
+      {
+        "animal": "말",
+        "text": "활동이 활력을 주는 순간"
+      },
+      {
+        "animal": "양",
+        "text": "협업이 밝은 결과를 만든다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "새로운 도전이 재미를 더한다"
+      },
+      {
+        "animal": "닭",
+        "text": "정확한 계획이 성공을 부른다"
+      },
+      {
+        "animal": "개",
+        "text": "친구와의 대화가 즐거움을 주다"
+      },
+      {
+        "animal": "돼지",
+        "text": "감사함이 풍요를 이끈다"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
