@@ -1,0 +1,753 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-22",
+  "weekday": "화요일",
+  "vol": 70,
+  "generated_at": "2026-12-22T11:01:32+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5211.16,
+      "change": 60.68,
+      "change_pct": 1.18,
+      "direction": "up",
+      "display": "5,211.16",
+      "change_display": "▲ 1.18%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1339.6,
+      "change": -2.8,
+      "change_pct": -0.21,
+      "direction": "down",
+      "display": "1,339.6원",
+      "change_display": "▼ 0.21%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 61170000.0,
+      "change": 96000.0,
+      "change_pct": 0.16,
+      "direction": "up",
+      "display": "6,117만원",
+      "change_display": "▲ 0.16%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 6,
+    "t_min": -3,
+    "rain_pct": 0,
+    "sky": "구름 조금",
+    "display": "서울 -3~6°C · 구름 조금 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "사회정책",
+      "headline": "새벽배송 규제, 정부와 노동조합 갈등 심화",
+      "summary": "정부는 새벽배송 제한을 제안했으나 노동조합은 과로 우려를 제기했다.",
+      "source": "동아일보",
+      "link": "https://www.donga.com/news/Politics/article/all/20261220/135232185/1",
+      "original_title": "이언주 “배송기사는 새벽배송 원하는데 정부가 규제…‘건강에 이롭다’ 강변 말라”",
+      "sources": [
+        {
+          "name": "동아일보",
+          "title": "이언주 “배송기사는 새벽배송 원하는데 정부가 규제…‘건강에 이롭다’ 강변 말라”",
+          "link": "https://www.donga.com/news/Politics/article/all/20261220/135232185/1",
+          "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135232428.1.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "산업투자",
+      "headline": "삼성중공업, 3.6조원 FLNG 사업에 일본 금융지원",
+      "summary": "삼성중공업이 3.6조원 규모 FLNG 사업에 일본 금융 지원을 받아 사업 안정성을 높였다.",
+      "source": "핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XeWsteXlrbTQ3UW9YNHFVYm5iREdTRGJXeXZ6d2xndlpCZ2U1cWU3WngyWG91SU1pWWlsV2hqQ2ZETi1yZ0dLUUpjeHI4NXdBbWxCZHk3Y2JRT2dZei1TenFrUDA3eGRIQ0FkVlFJb3BHVGfSAXdBVV95cUxPUGF0bXlyXzZsNGpFT0lWLTBiMmdwOVN1aWlpdlFzUW1JSi1PWVc3UU5WdFN4c3dFdzNjZHFJVjA5V01QTHhWRmxPNVUxZG9SeS1lU2FKamxHWW1EX1dWMDM1X3AtWEJ2V0JZOWExX3IySy1ndDBqcw?oc=5",
+      "original_title": "삼성중공업 3.6조원 FLNG 사업에 日 금융지원…사업 안정성 높인다",
+      "sources": [
+        {
+          "name": "핀포인트뉴스",
+          "title": "삼성중공업 3.6조원 FLNG 사업에 日 금융지원…사업 안정성 높인다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XeWsteXlrbTQ3UW9YNHFVYm5iREdTRGJXeXZ6d2xndlpCZ2U1cWU3WngyWG91SU1pWWlsV2hqQ2ZETi1yZ0dLUUpjeHI4NXdBbWxCZHk3Y2JRT2dZei1TenFrUDA3eGRIQ0FkVlFJb3BHVGfSAXdBVV95cUxPUGF0bXlyXzZsNGpFT0lWLTBiMmdwOVN1aWlpdlFzUW1JSi1PWVc3UU5WdFN4c3dFdzNjZHFJVjA5V01QTHhWRmxPNVUxZG9SeS1lU2FKamxHWW1EX1dWMDM1X3AtWEJ2V0JZOWExX3IySy1ndDBqcw?oc=5",
+          "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516359_500482_537_v150.jpg",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516359"
+        }
+      ]
+    },
+    {
+      "kicker": "전통음식",
+      "headline": "동지팥죽, 혈관·대사 건강에 도움 주는 겨울 보약",
+      "summary": "동지팥죽이 혈관과 대사 건강을 지키는 겨울 보약으로 평가되며 콩팥병 환자는 주의가 필요하다.",
+      "source": "뉴스1",
+      "link": "https://www.news1.kr/local/busan-gyeongnam/6394884",
+      "original_title": "동지 팥죽, 혈관·대사 건강 지키는 겨울 보약…\"콩팥병 환자는 주의\"",
+      "sources": [
+        {
+          "name": "뉴스1",
+          "title": "동지 팥죽, 혈관·대사 건강 지키는 겨울 보약…\"콩팥병 환자는 주의\"",
+          "link": "https://www.news1.kr/local/busan-gyeongnam/6394884"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "생산자물가 4개월 만에 하락",
+          "summary": "축산물 4.9%, 화학제품 0.7% 하락으로 생산자물가가 11월 전월 대비 0.4% 감소했다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12239913",
+          "original_title": "농축산물·공산품 가격 하락에 생산자물가 4개월 만에 내려",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "농축산물·공산품 가격 하락에 생산자물가 4개월 만에 내려",
+              "link": "https://www.mk.co.kr/news/economy/12239913",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/22/rcv.YNA.20261002.PYH2026100211590001300_R.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "생산자물가 4개월 만에 하락 전환…\"물가 상승 압력 여전\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQkFIYlR5VVhUYnJ4cDNLN2Y0ZUdocHBRVTlFVVFyemxxTDh1bkxRWmMtTUNUUmtkTU1yaVAybUdDRFNoMkJ0NlVpX2YtYmFLTjAwTUx3enFJTGQ4ZUZDQUtLVlYxRzA?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261221/AKR202612220815101UW_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR202612220815101UW"
+            },
+            {
+              "name": "동아일보",
+              "title": "11월 생산자물가 0.4%↓…4개월 만에 하락 전환",
+              "link": "https://www.donga.com/news/Economy/article/all/20261222/135243431/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/22/135243432.1.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "정부, 내년 성장률 3.9% 전망",
+          "summary": "반도체 수출·투자 호조가 내수로 파급돼 2027년 한국 경제 성장률이 3.9%로 예상된다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12240076",
+          "original_title": "[속보] 정부, 내년 성장률 3.9% 전망…1.7%포인트 상향",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "[속보] 정부, 내년 성장률 3.9% 전망…1.7%포인트 상향",
+              "link": "https://www.mk.co.kr/news/economy/12240076",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.2bd3f526341b46b6b43cac65ad921b96_R.png"
+            },
+            {
+              "name": "뉴시스",
+              "title": "정부, 내년 성장률 3.9% 전망…경제전망 연 3회로 늘린다 [2027 경제정책]",
+              "link": "https://www.newsis.com/view/NISX20261221_0003917890",
+              "image": "https://img1.newsis.com/2026/12/22/NISI20261222_0002326279_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "[2027 경제정책] 정부, 내년 성장률 3.9% 전망…1.7%p 상향",
+              "link": "https://www.yna.co.kr/view/AKR20261221126900002",
+              "image": "https://img1.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103630001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "배민, 제너럴아이디어 입점으로 패션 퀵커머스 확대",
+          "summary": "배민이 장보기·쇼핑 플랫폼에 제너럴아이디어를 입점시켜 패션 퀵커머스를 확대했다.",
+          "source": "인더뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5TVAxT21zY1kxbHNJWFNsNnI2OHE3czB0dkgzRlhJbFZHRnNUYWYxalpMZUlYM2plV00wNUdPOWl1bUJIZ3hZaHFQb2RZb2JfdFRrQmJZTEhERDdyOTBQTXRHS1E?oc=5",
+          "original_title": "배민, 장보기·쇼핑에 ‘제너럴아이디어’ 입점…패션 퀵커머스 확대",
+          "coverage": 10,
+          "sources": [
+            {
+              "name": "인더뉴스",
+              "title": "배민, 장보기·쇼핑에 ‘제너럴아이디어’ 입점…패션 퀵커머스 확대",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5TVAxT21zY1kxbHNJWFNsNnI2OHE3czB0dkgzRlhJbFZHRnNUYWYxalpMZUlYM2plV00wNUdPOWl1bUJIZ3hZaHFQb2RZb2JfdFRrQmJZTEhERDdyOTBQTXRHS1E?oc=5",
+              "image": "https://www.inthenews.co.kr/data/photos/20261252/art_17979036797915_12ae66.jpg",
+              "url": "https://www.inthenews.co.kr/news/article.html?no=96249"
+            },
+            {
+              "name": "아시아경제",
+              "title": "배민, 장보기·쇼핑에 패션 브랜드 제너럴아이디어 입점",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80Qzd5RGFBclhkMURURzRaS0ZQNzZHS2N6UDhQNFFJZEtTQkpsU0JNOFBidEZZMUdXMEdkS0JHbHpZUzduU1RhOUotdFQwNjdlNWQ0UDVvclpobUdhUjFmNg?oc=5",
+              "image": "https://cphoto.asiae.co.kr/listimglink/1/2026122210183654778_1797902316.jpg",
+              "url": "https://www.asiae.co.kr/article/2026122210203214254"
+            },
+            {
+              "name": "뉴스1",
+              "title": "\"옷도 바로 배달\"…배민, 제너럴아이디어 입점해 패션 퀵커머스 확대",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4M0lfY0lJVWE1bXI5NDNzRmZoZ1B6cm9aekxWMjJPS3BRUENHNVhZZ2hidlFyZzVlbFZtWWg0eTFZYnZ2STZzOHlwWldwS2VTTVEzRWp6SG5qZFJ0N3Fr?oc=5",
+              "url": "https://www.news1.kr/industry/distribution/6394811"
+            },
+            {
+              "name": "월요신문",
+              "title": "\"가디건도 배달한다\"...배민, SPA 브랜드 '제너럴아이디어' 입점",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13Z01jYXYyY1E5ak9PQnBDZFFDNGZSTkZiMmVTYng4WlUtWGQ1VkZERU9FSXRYRHFSMWNrdDY1Z01zUFlpUTZ3YWV5dFJ3d3R2N2diQVkzbEhBN1JVOFF0S1ZTdTROQm1iNkE?oc=5",
+              "image": "https://cdn.wolyo.co.kr/news/photo/202612/322522_232807_034.jpeg",
+              "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322522"
+            },
+            {
+              "name": "뉴시스",
+              "title": "한파에 옷도 배달시킨다…배민, 제너럴아이디어 입점",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01eVUzX0tOMzJROVNObTRfLUNYV210dmx2UV8zZ0tlaWhMai1wRDZEYklrcGhacVlIdzlnUEUyRmNpcDBNRk82WGJKYkYxWmxYLU43RkFnYXptRmZKcm9EUA?oc=5",
+              "image": "https://img1.newsis.com/2026/12/22/NISI20261222_0002326392_web.jpg",
+              "url": "https://www.newsis.com/view/NISX20261222_0003918797"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "랜딩인터내셔널, 주한미군 대상 ‘K뷰티 마스터클래스’ 성료",
+          "summary": "",
+          "source": "장업신문",
+          "link": "https://www.jangup.com/news/articleView.html?idxno=100870",
+          "original_title": "랜딩인터내셔널, 주한미군 대상 ‘K뷰티 마스터클래스’ 성료",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "장업신문",
+              "title": "랜딩인터내셔널, 주한미군 대상 ‘K뷰티 마스터클래스’ 성료",
+              "link": "https://www.jangup.com/news/articleView.html?idxno=100870",
+              "image": "https://www.jangup.com/news/thumbnail/202612/100870_72829_4119_v150.jpg"
+            },
+            {
+              "name": "전자신문",
+              "title": "랜딩인터내셔널, 미군 기지서 K뷰티 체험 행사 열어",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85QWVwTHZSX0NuaDFBN3RLSWI3cVpZOUtHSzhlOFZCNi02NGlaRy0zZEJlVmNfUTh4cUZEQ1pwOW9VcktrZ0c1VTFSdUNvdw?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.5053900efc4348adb938e310da7454d5_P1.jpeg",
+              "url": "https://www.etnews.com/20261222000147"
+            },
+            {
+              "name": "약업닷컴",
+              "title": "랜딩인터내셔널, 주한미군 대상 뷰티 클래스 개최",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83blV1TkowMHlsVUFSb3BuQmpkMWVrWmxpdllmRWxhTTJrenhHY0RyZDRZS2N0RzVHNDVITHpVbnc2TGZ4U2ZTeVhBS0owdjhYWEJRQzgzckd1ZzRuZzRpVXJmY1V1dEM0dU54M0xBTWYzOXQ5R2lWZlVB?oc=5",
+              "image": "https://www.yakup.com/data/editor/news/202612/015019b581e01c2a185019e848167922.jpg",
+              "url": "http://www.yakup.com/news/?mode=view&cat=12&cat2=122&cat3=0&nid=336950"
+            },
+            {
+              "name": "로이슈",
+              "title": "랜딩인터내셔널, 험프리스 기지서 주한미군 대상 K뷰티 교육",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhZ01SajE1R0ZEVGFWMG1BWHdsczhoWE0tVGlQTGtDYWNQVE5vSjJKajVZV0dLRTJqU05QMi00a2gyQzhJVVJWdUlBX1FpSG4zaGhFcUdudmZ3ZmN2aEZ4bXhoSTJJQ0k2M2czRFdDMXBVekpRd0Z5dFdn?oc=5",
+              "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261222084159023950204ead079118023320059.jpg&nmt=12",
+              "url": "https://www.lawissue.co.kr/view.php?ud=202612220841213800204ead0791_12"
+            },
+            {
+              "name": "문화체육관광부 한국문화원",
+              "title": "활동 - [K-Culture Festival 2026 #1] K-뷰티 클래스",
+              "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcFJKa3VsRzJCSjJSU0JncXRIWm5nZXNyd056aGl6dEQxM28yYnZYTGZhQkRJU1NFM25WYVR0d1dVTk1nOHhQMzhGMU1LTmJ6eWJ4bnh1VFV4cW5PQmV4QVVhVzdGeVNEQTZ3S3I0Wm9hZGV3eU12TFlydGNoaElfZHRXTTFmUVJKT3c0eEk4WlREYTFYM3pyUUVfTFNUNk5yOW5SQmlYdGpNTmdMTVJXMTdWR2NIQk1ib21lVTliRnhXWEVKeTlxNU9FekRLa0E5MlF5aXJ4Y0JBS3V1TGc4LXpQM241RlowbjJic1RDRWxQWkps?oc=5",
+              "image": "https://www.korean-culture.org/images/layout/og_image.png",
+              "url": "https://www.korean-culture.org/kocc/view.do?seq=1056419&page=1&pageSize=10&photoPageSize=6&totalCount=0&searchType=menu0023&searchText=&searchCondition=1&ctrcode="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "세라젬, CES 2027에서 AI 웰니스 홈 제안",
+          "summary": "세라젬이 미국 CES 2027에서 AI 기반 웰니스 홈 솔루션을 공개하며 ‘웰니스 공간 구독’ 모델을 제안했다.",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yb2sycWcxZ0cwbW5PQm14M1JUNXRHZDNkNndHRzU3SmxlNVBTeHl0Wmd3VnQ0Y0syaVN2U0F1S25QZlpmVGwtaHk3RHU0R0pnNmpveG10ZXN0Wjlx?oc=5",
+          "original_title": "세라젬, CES 2027서 'AI 웰니스 홈' 진화…'웰니스 공간 구독' 제안",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "뉴스핌",
+              "title": "세라젬, CES 2027서 'AI 웰니스 홈' 진화…'웰니스 공간 구독' 제안",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yb2sycWcxZ0cwbW5PQm14M1JUNXRHZDNkNndHRzU3SmxlNVBTeHl0Wmd3VnQ0Y0syaVN2U0F1S25QZlpmVGwtaHk3RHU0R0pnNmpveG10ZXN0Wjlx?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/22/2612221039291600_t1.jpg",
+              "url": "https://www.newspim.com/news/view/20261222000559"
+            },
+            {
+              "name": "캠페인 인사이트",
+              "title": "“삼성·엔비디아 다음이 세라젬?”···CES서 ‘웰니스 공간 구독’ 공개",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDdno5MW50OElFSS1LYTExb3cyd2RhWnZWU3RsaVRwZjN4d2QwR0Z3R2pBWU1JRmZlQS1pVUdBNEkxanU5Wk9CanNyVkVxSmh6YlFvck1hMzJHeEZHc054bm5vNldqaVpzbFdwTmZrYndrOG53?oc=5",
+              "image": "https://cdn.campaigninsight.co.kr/news/photo/202612/8053_10563_618.jpg",
+              "url": "https://www.campaigninsight.co.kr/news/articleView.html?idxno=8053"
+            },
+            {
+              "name": "지디넷코리아",
+              "title": "세라젬, CES서 '웰니스 공간 구독' 제안",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YbFhFeEYzZjN2QmpUbVo5UUxvTGYyaExUamZaMERFMDN4WHN0TDZSdmc1ckpMMkRZQjFDTmdRWWY4aTVSX05iMS15UnN1R2F6Z2R4S3ZB?oc=5",
+              "image": "https://image.zdnet.co.kr/2026/12/22/d68b81252f73e4f769a47e47932f68b2.png",
+              "url": "https://zdnet.co.kr/view/?no=20261222095336"
+            },
+            {
+              "name": "디지털데일리",
+              "title": "세라젬, CES 2027서 `AI 웰니스 홈` 공개…웰니스 공간 구독 모델 제시",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ONHgybVFjdWhmb2h0UnExODRqbzltam0zeEl2WFVPMTNQSzBsQ241cmZhYUVfNmtGMU82RHFQUVZTZXZDeDNRZnlZOG9ZTjJVdThYU3ZGVGNDSC1RVC1NUlQ2T18?oc=5",
+              "image": "https://www.ddaily.co.kr/photos/2026/12/22/2026122209383660550_l.jpg",
+              "url": "https://www.ddaily.co.kr/page/view/2026122209384714677"
+            },
+            {
+              "name": "비욘드포스트",
+              "title": "세라젬, CES 2027서 진화한 ‘AI 웰니스 홈’ 공개",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wMkFDZjRjZ0N2SXdpQ2dZV3phNWZOd3N6RmppQXY2YllzYngwaW1iaS14Um1PSnNPa3ZjQl90Nnk4VDBENld5elRVSEhpd2d6VDBRWG5vU3JwOUhjclBYd0hCaVN6dlVsYUVWQ1NBQVVhQUp3ZTdEYW9OZGg?oc=5",
+              "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026122209245000476046a9e4dd7f220867377.jpg&nmt=30",
+              "url": "https://www.beyondpost.co.kr/view.php?ud=20261222092408920646a9e4dd7f_30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "중앙대 학생총회, 조희대 탄핵 규탄 결의",
+          "summary": "중앙대학교 다빈치캠퍼스 총학생회가 22일 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결했다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612220900011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "중앙대 다빈치캠퍼스 학생총회 ‘조희대 탄핵소추 규탄’ 결의안 가결···“충분한 숙의 없이 사법부 수장 직무 정지”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "중앙대 다빈치캠퍼스 학생총회 ‘조희대 탄핵소추 규탄’ 결의안 가결···“충분한 숙의 없이 사법부 수장 직무 정지”",
+              "link": "https://www.khan.co.kr/article/202612220900011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.89e27f7f8a3c4192b866d84e59a5122c_P1.png"
+            },
+            {
+              "name": "한겨레",
+              "title": "연세대 학생총회도 ‘조희대 탄핵 규탄’ 결의…밤샘 끝 가결",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBncS1MMGFWbkYzM2dmM1RrSHNYQWx1b3QyM3MwNDdJYU5obW5hb0NQZmxQWDBVbnBqMFdmclJmczg2MEVkeFY2MTFCY2lTbWc2S18xSzhsZXhJczdydnZKTUlIaDIwVEZ3QXM4U0FCNFl2UQ?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/800/451/imgdb/original/2026/1222/20261222500160.webp",
+              "url": "https://www.hani.co.kr/arti/society/society_general/1293058.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "연대 학생총회, 曺탄핵소추 규탄 결의…밤새 난상토론(종합2보)",
+              "link": "https://www.yna.co.kr/view/AKR20261221167752004",
+              "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221167752004_02_i_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "캄보디아 마약왕 등 초국가범죄 146명 송환",
+          "summary": "경찰청이 제공한 필로폰 10.6㎏을 밀반입·유통 혐의로 146명의 초국가범죄 피의자를 국내로 송환했다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612220905001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "‘캄보디아 마약왕’ 등 초국가범죄 146명 무더기 송환 ‘역대 최대’",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "‘캄보디아 마약왕’ 등 초국가범죄 146명 무더기 송환 ‘역대 최대’",
+              "link": "https://www.khan.co.kr/article/202612220905001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.2103604eb70d4e738b0e5c85dcc15a6e_P1.png"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "’캄보디아 마약왕’ 등 초국가범죄 피의자 146명 송환…역대 최대 규모",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNVZLSGVLSnBlSVNzVHppb1NLYklRcnpwbVUtaTJDNno1eUZ6ZnlYZHkwb2t1Ty1GX185VGlxNW9FZzZEYmN0b2kzN3k0RWRXZ0xEa0RTVi1JUGZuNEVtM1NicEJoXzA?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261221/AKR20261222080712y9S_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222080712y9S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "미 의회, 대중국 AI칩 수출통제법 통과",
+          "summary": "미 국회가 대중국 첨단 AI칩 및 관련 기술 수출을 제한하는 법안을 가결했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261222015651071",
+          "original_title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합)",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261222015651071",
+              "image": "https://img7.yna.co.kr/photo/reuters/2026/12/12/PRU20261212180501009_P4.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "대중국 첨단 AI칩 수출통제법 미 의회 통과…트럼프 서명만 남아",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903886",
+              "image": "https://img.sbs.co.kr/newimg/news/20261221/202252155_1280.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "美하원도 대중국 반도체 수출통제법 가결…트럼프 서명만 남아",
+              "link": "https://www.donga.com/news/Inter/article/all/20261222/135243576/1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "시몬스, 쿠션형 프레임 `세딜` 출시…\"최신 트렌드 반영\"",
+          "summary": "",
+          "source": "마이데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IbzhxN2hBTjRxTTIwRmhFX1pVYWNYX2NwbGpaMmdoOGJURnRMU1hmNXcyOFM0UG5tOG96Y2hDVXF1RFhRWTQ2aEYzN1hjMWlHa2ZwTHA5NHJLSThqX1NWWlV0UU11UQ?oc=5",
+          "original_title": "시몬스, 쿠션형 프레임 `세딜` 출시…\"최신 트렌드 반영\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "마이데일리",
+              "title": "시몬스, 쿠션형 프레임 `세딜` 출시…\"최신 트렌드 반영\"",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IbzhxN2hBTjRxTTIwRmhFX1pVYWNYX2NwbGpaMmdoOGJURnRMU1hmNXcyOFM0UG5tOG96Y2hDVXF1RFhRWTQ2aEYzN1hjMWlHa2ZwTHA5NHJLSThqX1NWWlV0UU11UQ?oc=5",
+              "image": "https://img.mydaily.co.kr/photos/2026/12/22/2026122210430060444_x.jpg",
+              "url": "https://www.mydaily.co.kr/page/view/2026122210451424201"
+            },
+            {
+              "name": "핀포인트뉴스",
+              "title": "시몬스, 쿠션형 침대 프레임 '세딜' 선봬…헤드보드·전면·양 측면 쿠션 적용",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41bHBhX3FLU3FuVnlEYms5OGpEQkN5Vm5TYzBZRWlIWVY3U0VGZWJEcUlFcXJWdzJzbWN0a1Z6bThtOFZ6RTNCQl9aTk5zOGExUkhHZWdYcmkxNEpGaHZSWXh6aDUtUnR5Y1VBWmxxU3VtTm_SAXdBVV95cUxOUTk5ak9kOXVZR0JfS3gxNnp0b05PcXNqaVRpTlhMT09XSjlaeEdhMTdZdFJWbkZsMkg4ZUFud0V4ejBxTm80VXU3MjB6MThuM2JsajQyMmNseHdfY25tUDd2QnBpSnQ2b0pqdGlPd3NadFA5OXhRWQ?oc=5",
+              "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516668_500751_5124_v150.jpg",
+              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516668"
+            },
+            {
+              "name": "전자신문",
+              "title": "침대에 쿠션·충전 포트까지…시몬스, 프레임 '세딜' 출시",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6RmxEcG5VSXZmdG5icDRZMXQzc3R4LWlaT2kxb2FreEpkZmg5SnVhTlVkTzlhT3ZnbHkzaUhmMGJlZ0liczdhMVpVRDR3UQ?oc=5",
+              "url": "https://www.etnews.com/20261222000133"
+            },
+            {
+              "name": "파이낸셜투데이",
+              "title": "시몬스 침대, 쿠션형 저상형 신제품 프레임 ‘세딜’ 출시",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zX3I3WUItWXVFWFVfZ1BqTTlKUVFRczA1RWpYX1hxZzNOMzhFX0dKVkxmOTdQT0NYOEEwRS1oR3pKVUdaZGxtR2ZIQWkydkt1RHVZRzY2anowRjFUMXJlWDA4NTVkTjM3OWfSAW5BVV95cUxQRDZTOVhKMFlPelNsNV9mMXFvdUhDSVdGQXFpbGJobmZrSEtLLU9BOWRhdTAwTm15YWg5VFhSUzA3SllqdTJzM2FORWpuZGNMTndzQmQ4WUpJUFBYa0RnaWJtMFgzVVZkc0hBYVlHdw?oc=5",
+              "image": "https://cdn.ftoday.co.kr/news/thumbnail/202612/372605_383235_519_v150.jpg",
+              "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372605"
+            },
+            {
+              "name": "일요시사",
+              "title": "시몬스 침대, 신제품 프레임 ‘세딜’ 출시",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Rb1lrb3RqbWZic0NCbFVCVGRNeVR2UEVvYXdPSW8zZndpQlF2WG5jMlJIbGlCOXJMYUY5SFRvUWVIZkhxWUNJdHZfYWhYa0wyUW4xN3RYYlp4R2xlaGFHN0MyNjM?oc=5",
+              "image": "https://www.ilyosisa.co.kr/data/photos/20261252/art_17979001021236_5b080c.jpg",
+              "url": "https://www.ilyosisa.co.kr/news/article.html?no=259738"
+            }
+          ]
+        },
+        {
+          "headline": "LG유플러스, AI 안심 기능에 교육 콘텐츠 더한 ‘무너폰3’ 출시",
+          "summary": "",
+          "source": "이로운넷",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MbzhXbkZXdTRXWkpYSXBndHZlUHFmRHFCLXVUSl94ZGpuTkZlYjNDeEsxd3oxOWN2YnhBQ2RRVVNJY2NRbUZJb2RTMHpITUJQSERZNVIyRTlJcEdyalVLVFd2QmFOQQ?oc=5",
+          "original_title": "LG유플러스, AI 안심 기능에 교육 콘텐츠 더한 ‘무너폰3’ 출시",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "이로운넷",
+              "title": "LG유플러스, AI 안심 기능에 교육 콘텐츠 더한 ‘무너폰3’ 출시",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MbzhXbkZXdTRXWkpYSXBndHZlUHFmRHFCLXVUSl94ZGpuTkZlYjNDeEsxd3oxOWN2YnhBQ2RRVVNJY2NRbUZJb2RTMHpITUJQSERZNVIyRTlJcEdyalVLVFd2QmFOQQ?oc=5",
+              "image": "https://cdn.eroun.net/news/thumbnail/202612/99939_158403_5328_v150.jpg",
+              "url": "https://www.eroun.net/news/articleView.html?idxno=99939"
+            },
+            {
+              "name": "이지경제",
+              "title": "LG유플러스, AI로 유해 이미지 감지 ‘무너폰3’ 출시…자녀보호·교육강화",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kVDVvSEhFSTNXUERmZFJrVXlZeVZXVDc3cGFlMG9VaWlQUjdlZXlUX3NHMF9pbGZOdXBMQTZUX2NabkkwOHVOSFQ0eDNYeWIzRUlSNm9jOG54TE5qTnY4ZkljNGZ2UjAwY2wzTnpB?oc=5",
+              "image": "https://cdn.ezyeconomy.com/news/thumbnail/202612/243118_145007_4354_v150.jpg",
+              "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243118"
+            },
+            {
+              "name": "워크투데이",
+              "title": "LG유플러스, AI 안전관리·학습 기능 강화한 키즈폰 ‘무너폰3’ 출시",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rYXhIbWFLeVgyYkkyY3pBR1NKTjQwNTRvaGxROGVMT0tzdnQ5d0VjZUVVYnZEaUhWZG1MaXJmSmVrZThQNlM0TVVJNGVxb1pfOU1JeUltVFE3WkJUazEwckxWMThPMm9yWm1YNQ?oc=5",
+              "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94234"
+            },
+            {
+              "name": "이데일리",
+              "title": "LG유플러스, AI 안심 기능 담은 ‘무너폰3’ 출시…\"자녀 스마트폰 관리 지원\"",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGZSSlg1Vkp2d1lDZ3FsQ3V2dmVnTzhWVy1laVFkSGNwaWNCYTVQN3ZpWTN0NnozNGo2QzVkTmZzWFVXQ0swYXNseVJKODZlNzVhdE5DUFRiV2pKeEJaSm5yMzQ3am1wakpuNWg0eEpIcDVHV29sUm5yUHVqeU1YcA?oc=5",
+              "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122201002609700273941.jpg",
+              "url": "https://www.edaily.co.kr/News/Read?newsId=02788006645681144&mediaCodeNo=257"
+            },
+            {
+              "name": "핀포인트뉴스",
+              "title": "LG유플러스, AI 안심 기능 담은 키즈폰 '무너폰3' 출시…35만원",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TZTN3SHIzQ09JT19KYkZMcThtc0NndEJJbXl4LW9qVUZEQUZhMWJlUzhITUhUZEpzT24yclAwY3FIeWNPZ0hia2s1RGdNcEdhaTFPYkl3a3RiaU5RSFhlREZzZXFEOHVZNG9QRTBCOEgwbUHSAXdBVV95cUxPOTBWRmZHNTFPQVVIZHU2a2h0aG5OV1VJR3E1RzZRam9mcFlON1plX2R5VW82SEJkZkVwRDVHUXAtZU5ucXBEWG1aMlZIb2Z4OV9sV2dlbjduLTlPNzNyamd5NXFCODJrcE9lWDN2VWI4NDRjblhTdw?oc=5",
+              "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516553_500642_2147_v150.jpg",
+              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516553"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스: 둠스데이 7일만에 300만 돌파",
+          "summary": "영화 어벤져스: 둠스데이가 개봉 7일 만에 관객 300만 명을 돌파했다.",
+          "source": "스포츠경향",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwc201bzk0NHF5dWtxZGM2cUh4OFdIUTlrclRuWUdnQ185Q2ZKWnAzMExXcXdPRWx4YzYtcXdIY2U3WGE4OHJGcDUzdF9GS3VmVWRJRk9PM1hnVHFzdGfSAWNBVV95cUxNa0Juc182dmdHOWdBMHBvbDZsRjBZbW9WSjN0V3pEaDZWV1dOWE5LbjhKSHJySkVzSDFHQUd5ZjJ1emF5QzY5ZFRFZ0F0UlBraHpXNHhlZGxfSlBwSmtjTHM3MEk?oc=5",
+          "original_title": "‘어벤져스: 둠스데이’, 개봉 7일 만에 300만 돌파…‘왕사남’보다 빠르다",
+          "coverage": 10,
+          "sources": [
+            {
+              "name": "스포츠경향",
+              "title": "‘어벤져스: 둠스데이’, 개봉 7일 만에 300만 돌파…‘왕사남’보다 빠르다",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwc201bzk0NHF5dWtxZGM2cUh4OFdIUTlrclRuWUdnQ185Q2ZKWnAzMExXcXdPRWx4YzYtcXdIY2U3WGE4OHJGcDUzdF9GS3VmVWRJRk9PM1hnVHFzdGfSAWNBVV95cUxNa0Juc182dmdHOWdBMHBvbDZsRjBZbW9WSjN0V3pEaDZWV1dOWE5LbjhKSHJySkVzSDFHQUd5ZjJ1emF5QzY5ZFRFZ0F0UlBraHpXNHhlZGxfSlBwSmtjTHM3MEk?oc=5",
+              "image": "https://images.khan.co.kr/article/2026/12/22/news-p.v1.20261222.ca4fc946920c449ca21b5464825cf400_P1.png",
+              "url": "https://sports.khan.co.kr/article/202612221051003"
+            },
+            {
+              "name": "SPOTV NEWS",
+              "title": "'어벤져스:둠스데이', 300만 돌파…개봉 7일만[공식]",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zWWpZVWltOUJZN1RmOXQwS2huRUdSX1UtemQ0NmYzejdkd1ZvVXBRdnMwcHJ5RlU1ZXJGc3BxcWFqOFhUMXJWYlVNSGlGVnRUczRtMmN6dFJwRlJNQndXRzJ1aWNwOTJuelFsZEc5eXk?oc=5",
+              "image": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1026159_2056430_8482.jpg",
+              "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026159"
+            },
+            {
+              "name": "뉴스1",
+              "title": "'어벤져스: 둠스데이' 개봉 7일만에 300만 돌파…'왕사남'·'오디세이'보다 빨라",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45YkNBWXRNNkkxZThrRVVrTWtJTUtqemxYQmU0XzJwclpndTlpRTlDNVNzRmFTRDFhU2hRWkY4bWFfWUpvS3VrVnRfQTdwalIyTkl3MEV5WQ?oc=5",
+              "url": "https://www.news1.kr/entertain/movie/6394848"
+            },
+            {
+              "name": "더팩트",
+              "title": "'어벤져스: 둠스데이', 개봉 7일째 300만 명 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtZml1czNoTG9makg3NnUwYUZuZzdJaW5iWDNYMUYyek40ajVYcXBpRWg1czZ3SjF1dVRLVm5ab1VCdVFNbjl6aTZ0c01PUXNwY1JueWRFTnRnX19H0gFXQVVfeXFMTUR2Yl9CdkliejZQTVBHMno5WUZoRE1id2xMTld2Q09yNEZpYl8zRWhNMFZ6SjdycUl0RVVIQ0hPRk1BY1B5NV9DWUlRZkNrZ0xTNkFHMmxR?oc=5",
+              "image": "https://img.tf.co.kr/article/home/2026/12/22/202617801797902100.jpg",
+              "url": "https://news.tf.co.kr/read/entertain/2404106.htm"
+            },
+            {
+              "name": "싱글리스트",
+              "title": "‘어벤져스: 둠스데이’ 개봉 7일 만에 300만 돌파…‘왕사남’보다 빠르다",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pNW5oMVpQZm5FcjBwMFQwOEs1bnQwb2pfSXJSZ3dEeUZVUkdlT0hERXcyei13ODBhM2lRRk81N0hPcG1ONGc2NEtLYm12eERmRk5fUmtrcTVOUnlsbXlhSWVLNFhiQQ?oc=5",
+              "image": "https://cdn.slist.kr/news/thumbnail/202612/791601_1207350_343_v150.jpg",
+              "url": "https://www.slist.kr/news/articleView.html?idxno=791601"
+            }
+          ]
+        },
+        {
+          "headline": "국제시장2 2027년 1월 27일 개봉 확정",
+          "summary": "이성민·강하늘 주연의 영화 국제시장2가 2027년 1월 27일 개봉 예정이며, 티저 포스터가 공개되었다.",
+          "source": "더팩트",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZNy1UaUhXTUpCRWtYbVRiYmZEVFJpSE5rYThJUjlBbXFnWElLaXYzVExFZHVZU013X3VKOWpxY2hteFNpX1dta25aeTFXbWVNQURWV0x0Z1VQN0xO0gFXQVVfeXFMTWpEb015azdHY2JhaEJ4czNiQnByRFVweWpaQnVudGNNenU1a29xaHFQSEtnMzBOOWFYdE9yWGVGdVFZREEzY3VFS0Ftem9sYnFZeUdhNFE0?oc=5",
+          "original_title": "이성민·강하늘 '국제시장2', 1월 27일 개봉 확정",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "더팩트",
+              "title": "이성민·강하늘 '국제시장2', 1월 27일 개봉 확정",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZNy1UaUhXTUpCRWtYbVRiYmZEVFJpSE5rYThJUjlBbXFnWElLaXYzVExFZHVZU013X3VKOWpxY2hteFNpX1dta25aeTFXbWVNQURWV0x0Z1VQN0xO0gFXQVVfeXFMTWpEb015azdHY2JhaEJ4czNiQnByRFVweWpaQnVudGNNenU1a29xaHFQSEtnMzBOOWFYdE9yWGVGdVFZREEzY3VFS0Ftem9sYnFZeUdhNFE0?oc=5",
+              "image": "https://img.tf.co.kr/article/home/2026/12/22/202671321797898961.jpg",
+              "url": "https://news.tf.co.kr/read/entertain/2404038.htm"
+            },
+            {
+              "name": "비욘드포스트",
+              "title": "‘국제시장2’, 2027년 1월 27일 개봉…이성민X강하늘 행복한 순간 담은 티저 포스터 공개",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lbV9GQmZDRG5XQTlvUFFsLTU2ZzNiODA5cW05a1Zld2NMakFMRnpxWEUtUEdyajlfNkZPSGpRa2NaTmlaV3BwbnJBS1laNElQRzB0VmhXQUVyYVlsWk9icXdmVzlMQVBBUWU5Q19mQmxtS3kydXZpcUNydVA?oc=5",
+              "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261222090232006530d3244b4fed58141237106.jpg&nmt=30",
+              "url": "https://www.beyondpost.co.kr/view.php?ud=202612220902087277d3244b4fed_30"
+            },
+            {
+              "name": "일간스포츠",
+              "title": "1427만 흥행 잇는다…‘국제시장2’ 내년 1월 27일 개봉 확정",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zRzk1Wk5KXzZ5cGJKdXZEeDlMYzl0cGI5WFJoWVNWckR0cWprNTdHMHFlc0twVVpLXzJQdHBwZGFaOWlfLWIxNURPU2xWWlNtQ3pyRGdNc3JvRkU?oc=5",
+              "image": "https://isplus.com/data/isp/image/2026/12/22/isp20261222000018.800x.0.jpg",
+              "url": "https://isplus.com/article/view/isp202612220017"
+            },
+            {
+              "name": "매일경제",
+              "title": "‘국제시장2’ 내년 1월 27일 개봉…이성민·강하늘 ‘국민 부자’ 예고",
+              "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9MSnVCdWItNDlaVXdaYW1jYUU5ZHZ4dmVXNXdjQW1vQkU2NkFPdG9fT3EtZWt4TjV0NFpkTVRuMk0zaTRXVEE?oc=5",
+              "image": "https://wimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.c81118f9f4ef42f28549daa66b1c9ff8_R.jpg",
+              "url": "https://m.mk.co.kr/amp/12239950"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "이성민·강하늘 '국제시장2', 내년 1월 27일 개봉",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YUlF3RmlhR3pQNlhuS2FHT1huUHFkRHVIWVdMQU1iczNybGNJa0hKanlKNmpOaHlpWGpiX1NUanZla2J5OUVjMjJWX01xOGNZRVRCRWtGMmRlUjBo?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/22/2612220815453770_795_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261222000114"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "히샤를리송, 토트넘 떠나 트라브존스포르 이적 합의",
+          "summary": "손흥민과 함께한 토트넘의 브라질 공격수 히샤를리송이 트라브존스포르와 이적료 약 1,000만 달러를 합의했다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261222_0003918701",
+          "original_title": "손흥민 동료였던 히샤를리송, 토트넘 떠나 트라브존스포르 이적",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "손흥민 동료였던 히샤를리송, 토트넘 떠나 트라브존스포르 이적",
+              "link": "https://www.newsis.com/view/NISX20261222_0003918701",
+              "image": "https://img1.newsis.com/2024/01/01/NISI20240101_0000746533_web.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억 원",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903882",
+              "image": "https://img.sbs.co.kr/newimg/news/20261222/202252311_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억원",
+              "link": "https://www.yna.co.kr/view/AKR20261222026300007",
+              "image": "https://img8.yna.co.kr/photo/ap/2026/10/23/PAP20261023099401009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "봄버 재킷",
+    "tagline": "가을과 겨울을 매끄럽게 연결",
+    "description": "봄버 재킷은 짧은 길이와 단정한 실루엣이 특징인 아우터다. 최근 패션계에서는 패딩 대신 봄버를 선택해 세련된 분위기를 연출한다. 색상과 소재의 다양성으로 다양한 코디가 가능하다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "네이비 봄버 재킷",
+        "color": "네이비",
+        "hex": "#000080"
+      },
+      {
+        "category": "top",
+        "name": "흰색 티셔츠",
+        "color": "흰색",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bottom",
+        "name": "블랙 진",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "shoes",
+        "name": "흰색 스니커즈",
+        "color": "흰색",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bag",
+        "name": "브라운 가죽 백",
+        "color": "브라운",
+        "hex": "#8B4513"
+      }
+    ],
+    "tips": [
+      "봄버 재킷을 단정한 티셔츠와 블랙 진에 매치하면 깔끔한 일상룩이 완성된다.",
+      "추운 날에는 레이어링을 위해 니트 스웨터를 넣어 보온성을 높인다.",
+      "카키나 회색 등 중간 톤의 재킷을 선택해 포인트를 주면 고급스러운 느낌이 납니다."
+    ],
+    "weather_tip": "-3~6°C 구름, 비무시, 봄버 재킷과 두꺼운 니트로 따뜻하게",
+    "weather": {
+      "city": "서울",
+      "t_max": 6,
+      "t_min": -3,
+      "rain_pct": 0,
+      "sky": "구름 조금",
+      "display": "서울 -3~6°C · 구름 조금 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "로제와 김나영도 푹 빠진 ‘이 재킷’, 내년까지 부지런히 입어보세요",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/22/%eb%a1%9c%ec%a0%9c%ec%99%80-%ea%b9%80%eb%82%98%ec%98%81%eb%8f%84-%ed%91%b9-%eb%b9%a0%ec%a7%84-%ec%9d%b4-%ec%9e%ac%ed%82%b7-%eb%82%b4%eb%85%84%ea%b9%8c%ec%a7%80-%eb%b6%80%ec%a7%80%eb%9f%b0/",
+        "note": "봄버 재킷이 패딩 대신 겨울 아우터로 주목받으며, 손목과 허리를 감싸는 디자인이 특징이다.",
+        "image": "https://www.wkorea.com/wp_data/w/2026/12/style_6b28cb7e0b3b8-scaled-1920x1080.jpg?x=1707&y=1820&ver=1.2.21",
+        "url": "https://www.wkorea.com/2026/12/22/%EB%A1%9C%EC%A0%9C%EC%99%80-%EA%B9%80%EB%82%98%EC%98%81%EB%8F%84-%ED%91%B9-%EB%B9%A0%EC%A7%84-%EC%9D%B4-%EC%9E%AC%ED%82%B7-%EB%82%B4%EB%85%84%EA%B9%8C%EC%A7%80-%EB%B6%80%EC%A7%80%EB%9F%B0/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "반드시 죽고자 하면 살고, 반드시 살고자 하면 죽는다.",
+    "author": "이순신",
+    "work": "난중일기"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "오늘은 작은 도전이 큰 기회로"
+      },
+      {
+        "animal": "소",
+        "text": "소박한 일상 속에서 웃음 찾는다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "활력 넘치는 순간이 찾아온다"
+      },
+      {
+        "animal": "토끼",
+        "text": "친구와의 작은 대화가 큰 웃음으로"
+      },
+      {
+        "animal": "용",
+        "text": "새로운 아이디어가 불꽃처럼 터진다"
+      },
+      {
+        "animal": "뱀",
+        "text": "차분한 마음이 오늘을 정리한다"
+      },
+      {
+        "animal": "말",
+        "text": "마음속 경주가 달려가며 에너지 충전"
+      },
+      {
+        "animal": "양",
+        "text": "따뜻한 햇살이 마음을 감싸준다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머 감각이 빛나는 순간이 찾아온다"
+      },
+      {
+        "animal": "닭",
+        "text": "새벽의 새소리처럼 에너지가 상승"
+      },
+      {
+        "animal": "개",
+        "text": "충실한 마음이 친구를 더 가까이 이끈다"
+      },
+      {
+        "animal": "돼지",
+        "text": "맛있는 순간이 풍성하게 이어진다"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
