@@ -1,0 +1,734 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-23",
+  "weekday": "수요일",
+  "vol": 71,
+  "generated_at": "2026-12-23T09:16:05+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5290.34,
+      "change": 139.86,
+      "change_pct": 2.72,
+      "direction": "up",
+      "display": "5,290.34",
+      "change_display": "▲ 2.72%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1337.8,
+      "change": 6.3,
+      "change_pct": 0.47,
+      "direction": "up",
+      "display": "1,337.8원",
+      "change_display": "▲ 0.47%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 64586000.0,
+      "change": -209000.0,
+      "change_pct": -0.32,
+      "direction": "down",
+      "display": "6,459만원",
+      "change_display": "▼ 0.32%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 8,
+    "t_min": 1,
+    "rain_pct": 29,
+    "sky": "구름 조금",
+    "display": "서울 1~8°C · 구름 조금 · 강수 29%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "AI",
+      "headline": "오픈AI, 미공개 모델 유료 제공 논란",
+      "summary": "오픈AI가 미공개 최상위 AI 모델을 기업에 유료로 선공개하며 강압적이라는 비판이 제기됐다",
+      "source": "위키리크스한국",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Wdmk2YWZoRDNhdmhTSXlpbzBmR2Q5cVZONGtncFQzdm8zeE1aOG9QOFdOQzNSZFAwNWI5emdoWlBoOW4xZUxmMzVad0xxMTNnc05sM0RNaU1kUzRhQ2xiMUhSaXRjT0lrT0VDTXNnUmI?oc=5",
+      "original_title": "[인공지능 줌인] 오픈AI·앤트로픽, 안전 내세우며 미공개 최첨단 AI 모델을 파트너사들에 유료로?… 기업들 “강압적이다”",
+      "sources": [
+        {
+          "name": "위키리크스한국",
+          "title": "[인공지능 줌인] 오픈AI·앤트로픽, 안전 내세우며 미공개 최첨단 AI 모델을 파트너사들에 유료로?… 기업들 “강압적이다”",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Wdmk2YWZoRDNhdmhTSXlpbzBmR2Q5cVZONGtncFQzdm8zeE1aOG9QOFdOQzNSZFAwNWI5emdoWlBoOW4xZUxmMzVad0xxMTNnc05sM0RNaU1kUzRhQ2xiMUhSaXRjT0lrT0VDTXNnUmI?oc=5",
+          "image": "https://www.wikileaks-kr.org/news/thumbnail/202612/196729_216987_1250_v150.jpg",
+          "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196729"
+        }
+      ]
+    },
+    {
+      "kicker": "반도체",
+      "headline": "미 수출통제 강화 반도체지수 6%대 하락",
+      "summary": "미국의 수출통제 강화로 반도체지수는 장중 6%대 하락했다",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261223006851072",
+      "original_title": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합)",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261223006851072",
+          "image": "https://img7.yna.co.kr/photo/reuters/2026/12/12/PRU20261212180501009_P4.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "배터리",
+      "headline": "삼성SDI, 테슬라 대규모 수주에도 목표가 17% 하향",
+      "summary": "삼성SDI가 테슬라 대규모 수주를 받았으나 목표가를 17% 하향 조정했다",
+      "source": "파이낸셜뉴스",
+      "link": "https://www.fnnews.com/news/202612230836091533",
+      "original_title": "테슬라 대규모 수주에도…삼성SDI 목표가 17% 하향",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "title": "테슬라 대규모 수주에도…삼성SDI 목표가 17% 하향",
+          "link": "https://www.fnnews.com/news/202612230836091533",
+          "image": "https://image.fnnews.com/resource/media/image/2026/12/09/202612091331593385_e.jpg"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "엔비디아 CEO, AI 칩 임대 지향",
+          "summary": "엔비디아 최고경영자가 AI 칩 임대 모델로 반복 매출 확대 방안을 제시했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261223019100009",
+          "original_title": "고개 숙인 젠슨 황…\"AI칩 임대 키워 세계 최대 반복매출 구상\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "고개 숙인 젠슨 황…\"AI칩 임대 키워 세계 최대 반복매출 구상\"",
+              "link": "https://www.yna.co.kr/view/AKR20261223019100009",
+              "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223019100009_01_i_P4.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "고개 숙인 젠슨 황‥\"AI칩 임대 키워 세계 최대 반복매출 구상\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByUkJFSDlXUVpnZnhFTEU4Qmw2WDlpV283TWU5eGhFcDBrOERTbU9VUUk1TmdPX2JPNlcyRDBQOEJDZTdma29kSEdpR2cySjl0NkRxbURaWUoyYXBxT1dMTTZ4eE1YMnJSUVJQclpsTHZKNE9uNEHSAXZBVV95cUxNRzJ3eXRIMW81RjRRbmxZYWVPb0x2WW5LbDdVTlBIS1FvdmlTU2MtemExdU5ybUFGaDBGRVVnbXA1OFhYVkMwSjJaQThFSjNFM2IzYzNxemw1QW9fc1Bpd0RORkZXTkZmdTFJWlY3OXFTM1RJdk53?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/23/daseul_20261223_081238_fa487075.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/10002561_36925.html"
+            }
+          ]
+        },
+        {
+          "headline": "중동 충돌, 유가 3%대 급등",
+          "summary": "중동 지역의 무력 충돌 격화로 국제유가가 3%대 상승했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261223008800072",
+          "original_title": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승",
+              "link": "https://www.yna.co.kr/view/AKR20261223008800072",
+              "image": "https://img7.yna.co.kr/photo/etc/af/2026/12/20/PAF20261220117901009_P4.jpg"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "국제유가, 중동 무력충돌 격화에 3%대 급등…브렌트유 5일 연속 상승",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfWThFX1hfbDhfTm1STlpzd2traElKWXFla1Y4YTBaSG5lVDQ1NVpNeUJNTlBmNXRHZ2c5Q3pFWTl5eHpSWWg1T2k4Y3pGLWRqd3N0UW5CRFZuMHNrbFdKOWRYSjhyUQ?oc=5",
+              "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745942"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "배민에 제너럴아이디어 입점, 즉시 배달 확대",
+          "summary": "배달의민족이 패션 브랜드 제너럴아이디어를 5개 매장에 입점시켜 주문 즉시 배달 서비스를 제공한다.",
+          "source": "비즈월드",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2RS1LUkZ3b0RQcHBKWjI3NFUwLTJkLVlINldLSk5Mei1TSEVWeUZ1NmViUks3LTY4WWpFcXVNTVVmLXM0YlBVY0dJQTMtUDYyVmthd1dFUldWS0pocDBOTTlPWldpbXhHcUE?oc=5",
+          "original_title": "우아한형제들, '제너럴아이디어 입점'…배민서 패션도 즉시 배달",
+          "coverage": 14,
+          "sources": [
+            {
+              "name": "비즈월드",
+              "title": "우아한형제들, '제너럴아이디어 입점'…배민서 패션도 즉시 배달",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2RS1LUkZ3b0RQcHBKWjI3NFUwLTJkLVlINldLSk5Mei1TSEVWeUZ1NmViUks3LTY4WWpFcXVNTVVmLXM0YlBVY0dJQTMtUDYyVmthd1dFUldWS0pocDBOTTlPWldpbXhHcUE?oc=5",
+              "image": "https://cdn.bizwnews.com/news/thumbnail/202612/156083_174354_5137_v150.jpg",
+              "url": "http://www.bizwnews.com/news/articleView.html?idxno=156083"
+            },
+            {
+              "name": "코리아리포트",
+              "title": "배달의민족, 패션 브랜드 제너럴아이디어 입점...5개 매장서 주문 즉시 배달",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZNjUxSUJXS0loV1lpLVBwcDlCSl9aVXpHNnFLeE9HY3VIMU5Ba3JlSHhGdlJ2NkZJNVN4YVRvV2xqT01RN05ZLS1jV0NMZlRhUHY2YUswWC1qdWNacnJINUwzdExuQnhMc29mRHhoN1M?oc=5",
+              "image": "https://cdn.koreareport.co.kr/news/photo/202612/56324_60036_826.jpeg",
+              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56324"
+            },
+            {
+              "name": "이코노미사이언스",
+              "title": "우아한형제들, 배민 패션 배송 확대...제너럴아이디어 5개 매장 입점",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12aFFFZWhIMXZKSDZuVXM5U0tCR2xLdWRiZ0lsaXN6VGlYU3NHNnM1SDdlSVJDZXJOMFJoWktOQlM3dzNvX3VwdnpLWDFGVklCLU1YLVhidFpzQnRNdWN5LUl6Q1ZaUzVFcFA3MWJhQQ?oc=5",
+              "image": "https://cdn.e-science.co.kr/news/photo/202612/142913_76207_4034.jpeg",
+              "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142913"
+            },
+            {
+              "name": "쿠키뉴스",
+              "title": "배민, 장보기·쇼핑에 패션 브랜드 ‘제너럴아이디어’ 입점 外 신라免·GS샵 [유통단신]",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zWWhIWEZFd0JSRFBPdm94eVpIVVRYU0Y1NTlnNDFLQXQtQW9aYWVQMzEtaUJIQ0l4VGRXZmpJam5JZjlHOWtlNkkyVHZQd3BSVU1oUk0ybVV4S2xIazh5WWxoaw?oc=5",
+              "url": "https://www.kukinews.com/article/view/kuk202612220182"
+            },
+            {
+              "name": "뉴스웍스",
+              "title": "배민, SPA 브랜드 '제너럴아이디어' 입점…패션 퀵커머스 확대",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsUk5DNXJCaEZoaGJGODlqd0pUN21TdVNGOW9kUklQUXlScjJxSEJkX3dLb2k0Nk1KUEdJc283S3Q4bzF0ZmRyemtRQnhxMTRIS3k0OWMwckY4M1JrVVBhWkpoTVB3dFhCTE1ELVVTVdIBc0FVX3lxTE1YTWZDaXNnMXdYV1pycmEzdDVvbENRZHhhLXVfdmpPTUlmclF4VnFxZlVnUzNQbmhuT3BkemNIR2pRcDU2N2tVREZxRUNpUElLWmlUbmpfWTZmQlFzQmxZdnVYWHhUVjVqZmNDYnphRHpScjQ?oc=5",
+              "image": "https://cdn.newsworks.co.kr/news/photo/202612/907704_911260_4745.jpeg",
+              "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907704"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "랜딩인터내셔널, 주한미군 대상 ‘K뷰티 마스터클래스’ 성료",
+          "summary": "",
+          "source": "장업신문",
+          "link": "https://www.jangup.com/news/articleView.html?idxno=100870",
+          "original_title": "랜딩인터내셔널, 주한미군 대상 ‘K뷰티 마스터클래스’ 성료",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "장업신문",
+              "title": "랜딩인터내셔널, 주한미군 대상 ‘K뷰티 마스터클래스’ 성료",
+              "link": "https://www.jangup.com/news/articleView.html?idxno=100870",
+              "image": "https://www.jangup.com/news/thumbnail/202612/100870_72829_4119_v150.jpg"
+            },
+            {
+              "name": "시사캐스트",
+              "title": "랜딩인터내셔널, 주한미군 대상 K뷰티 스킨케어 루틴 소개 ‘K뷰티 마스터클래스' 성료",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEcHZXbUhIZ28zeGtEeGtaT25ycXhqa3NSWUZSd2owT3pNMXVYNjFMNi1xUUl2S2JmODZ5eE5SenZ1ZEgyY1lFTzBNT0YwWVhVZ09BcHpqLW9hVlZqNmVERHE1UjV4Z0VP?oc=5",
+              "url": "http://www.sisacast.kr/news/articleView.html?idxno=103526"
+            },
+            {
+              "name": "세계비즈",
+              "title": "랜딩인터내셔널, 주한미군 대상 ‘K뷰티 마스터클래스' 마무리…K뷰티 스킨케어 루틴 소개",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QRGV0Z2dxWUFkQ0dvaXR5VkQ1Unl3WWtGSUFScFM5cngzbXRCbUdReTFxOEVvbVJsMWY0S1ZuZFNBMV9ybmNyb2FaRkZkakRoUHNxNGdocktDU1RE?oc=5",
+              "image": "https://www.segyebiz.com//content/image/2026/12/22/20261222512138.jpeg",
+              "url": "https://www.segyebiz.com/newsView/20261222512312"
+            },
+            {
+              "name": "전자신문",
+              "title": "랜딩인터내셔널, 미군 기지서 K뷰티 체험 행사 열어",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85QWVwTHZSX0NuaDFBN3RLSWI3cVpZOUtHSzhlOFZCNi02NGlaRy0zZEJlVmNfUTh4cUZEQ1pwOW9VcktrZ0c1VTFSdUNvdw?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.5053900efc4348adb938e310da7454d5_P1.jpeg",
+              "url": "https://www.etnews.com/20261222000147"
+            },
+            {
+              "name": "뷰티누리",
+              "title": "화장품신문 (Beautynury.com) :: 랜딩인터내셔널, 주한미군 대상 뷰티 클래스 개최",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4TlZybjZ1R2tyV0RHVmM5QVY4cmkwaXlFRXM2MDlxY0dSSE5CM20zRUdvbEQ3aW5FelBGUzdORFpKT3FVTFVUR09IS0NoTWtVbkhiVEJycFBUTXlpODhZ?oc=5",
+              "url": "https://www.beautynury.com/news/view/112867/cat/10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "세라젬, CES 2027 AI 웰니스 홈",
+          "summary": "세라젬이 CES 2027에서 AI 웰니스 홈을 공개했다. 헬스케어 구독 영역을 확대하는 모델을 제시했다.",
+          "source": "비즈트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lSU01QkR0NG5OcXBKVGZCVVc1T0x6cGUxQVNocUhhbExyLTBNc2E3UTNQbmdXY1ZtM21JY2N4ejhqLUVnc0lnek1VdzBpQ0NYWHluUnR0eW42aTFpTDBKR0hMMnFMMUpsc2JFUkkxdDk?oc=5",
+          "original_title": "세라젬, CES 2027서 ‘AI 웰니스 홈’ 공개… 헬스케어 구독 영역 공간으로 확대",
+          "coverage": 22,
+          "sources": [
+            {
+              "name": "비즈트리뷴",
+              "title": "세라젬, CES 2027서 ‘AI 웰니스 홈’ 공개… 헬스케어 구독 영역 공간으로 확대",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lSU01QkR0NG5OcXBKVGZCVVc1T0x6cGUxQVNocUhhbExyLTBNc2E3UTNQbmdXY1ZtM21JY2N4ejhqLUVnc0lnek1VdzBpQ0NYWHluUnR0eW42aTFpTDBKR0hMMnFMMUpsc2JFUkkxdDk?oc=5",
+              "image": "https://www.biztribune.co.kr/news/thumbnail/202612/364925_271419_1317_v150.jpg",
+              "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=364925"
+            },
+            {
+              "name": "파이낸셜신문",
+              "title": "[CES 2027] 세라젬, 'AI 웰니스 홈' 공개…구독형 웰니스 공간 모델 제시",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BUGEwMXhJME9qdVRyTzZINGJ3RnlrbGhsQ29DSGFCOFpGb0gwTFZsMEM1b1RzaDlzdEJvVklYZ1pRSXZZNS1UempyOGFVOWxIdVotQWtYT29wdER0d291SnY1SGRXQWRtYUJ3?oc=5",
+              "image": "https://www.efnews.co.kr/news/photo/202612/135014_123327_3545.jpg",
+              "url": "https://www.efnews.co.kr/news/articleView.html?idxno=135014"
+            },
+            {
+              "name": "데일리한국",
+              "title": "세라젬, CES서 ‘AI 웰니스 홈’ 공개…혁신상 9개 수상·누적 30개 달성",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96cDJXYk5NYm5hNUVzUWlyVXlfTm9qalBzX1UtU0I2d2ZLRm5CVVVMOG1rdEloS3hvZlg3YmVSeTlOYldoV3U4VWl0R1VZOVVvdTVqMlhTV1pwWXptb09EX2FNYzBQeXF3S2UtQUMyVdIBc0FVX3lxTFB2RldXNktvQ1JTOGhZc3FCTmxOS2E2Vl9mMFhqQmFweTZ5bGIzVmRqTVJ6TDZ4U0ZOSVZXVjlNMHhFTW5vS2RfRkdMb0RTLVMzbHRBYlo2ZHJvZlVIWjNFUkpqYktEeFVSMHNSQzdpTWFLQ2M?oc=5",
+              "image": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1438104_1615428_5615_v150.jpg",
+              "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438104"
+            },
+            {
+              "name": "스트레이트뉴스",
+              "title": "세라젬, CES2027서 '웰니스 공간 구독' 제안",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVQ0FOb3ZwWEVUeXdXcUtnV1FKMEFvVW5kS29Ia05pcW8wRFNUNW1QUkdXclpFdzFNUVVfeXlfVjJzdVJzcEh6d3lhUk16LVlaTGxzTEJodkRpOXRxMzllVG5TaHFBTzdPalhSc1ZoLUF4dFHSAXdBVV95cUxPMVlGSlp0QV9ORjZkV3VDa0ZSOU0zLXVhY1pHclFZWnoteG84MEZwdHRZam9wWjJWY1lxS3liR0xJUk9fUGJ2UjdCQlh2WElJV1J1NFJHTUdyOFhzcS00dS1JMjQ1M2lQUWJGX09MeEpPc3RxUFljRQ?oc=5",
+              "image": "https://cdn.straightnews.co.kr/news/thumbnail/202612/318320_232462_4250_v150.jpg",
+              "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318320"
+            },
+            {
+              "name": "주간한국",
+              "title": "세라젬, CES 2027서 AI 기반 웰니스 주거공간 공개",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1VHBRNFFLN0Q2U2Y4c0VOSUdGbFhSTFhWLTBrbF81UVROUDhjcWlpdkNNSHprTzJjcjM1ZDVVLU53VDctT2dld3VQSDlLR0dSYTNuUGp5X29FcmhjeV91UHBVakFGaG0yLW85Q1Ewa1fSAXRBVV95cUxOUlVpZDBCWWFvSl9iQThWQmM1X0Mya0xEOHBRaXhiN1lWNEVfT3AzZnFyNENvbjlDWHdwX1pHTzhaeUQ3cHhWOTZuZmw3ZkdwdTlaclg0dGZsT3R6UnFjZV9JdXQza21XX0FpSmh4TWx2b3BOUQ?oc=5",
+              "image": "https://cdn.weekly.hankooki.com/news/thumbnail/202612/7200106_260201_159_v150.jpg",
+              "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200106"
+            }
+          ]
+        },
+        {
+          "headline": "LX하우시스, 12월31일 마켓",
+          "summary": "LX하우시스가 ‘LX Z:IN 플래그십’에서 12월31일까지 크리스마스 마켓을 운영했다. 주방 견적 체험도 제공했다.",
+          "source": "데일리팝",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52QXlEclJyYXNKeGVtY2hlWDMwR2phRVM4dDJ5REM2N1BveEF5U2tyeGw5blF2ZXJROXhlT3NSdk9SdmRjRzI1T0NuVXVhS2tncGM5dl95bF8wc29fbXQzZ0xrcHJDU19B?oc=5",
+          "original_title": "LX하우시스, 'LX Z:IN 플래그십'서 12월 31일까지 크리스마스 마켓…주방 견적 체험도",
+          "coverage": 11,
+          "sources": [
+            {
+              "name": "데일리팝",
+              "title": "LX하우시스, 'LX Z:IN 플래그십'서 12월 31일까지 크리스마스 마켓…주방 견적 체험도",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52QXlEclJyYXNKeGVtY2hlWDMwR2phRVM4dDJ5REM2N1BveEF5U2tyeGw5blF2ZXJROXhlT3NSdk9SdmRjRzI1T0NuVXVhS2tncGM5dl95bF8wc29fbXQzZ0xrcHJDU19B?oc=5",
+              "image": "https://www.dailypop.kr/news/thumbnail/202612/106145_175336_332_v150.jpg",
+              "url": "http://www.dailypop.kr/news/articleView.html?idxno=106145"
+            },
+            {
+              "name": "뉴스캐치",
+              "title": "올 크리스마스·연말 인테리어, ‘LX Z:IN 플래그십’에서!",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81dmpqUmtMOHVmZENESmlWd2VUZkJPR3NZWG5zZ0JzNVo4QjY1aXozVVowcVBYNmtubk1qdGdKd0piVHIxbFJ5M2VaSWREN0YwdzVNLWN0ZXVyUjdEMXpNTmYzTUlmSlpGcVZETDlWMA?oc=5",
+              "image": "https://cdn.newscatch.or.kr/news/photo/202612/204371_203678_2827.jpg",
+              "url": "https://www.newscatch.or.kr/news/articleView.html?idxno=204371"
+            },
+            {
+              "name": "비즈트리뷴",
+              "title": "LX하우시스, ‘LX Z:IN 플래그십’서 크리스마스·연말 인테리어 체험 행사",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Xa1hJb2tfUmtlQXJkRDJoOUVvVUVZdmhsbFFfM0hZaV9nYWRfNGVRNldiODVRNnM3dGRIa2wtak50UTRLa3pvdjVHdHYzX2M1WDdZV2hibGtzWlpDZmh1TlE4VF9weG9wNDdHNGtrT3I?oc=5",
+              "image": "https://www.biztribune.co.kr/news/thumbnail/202612/364870_271347_4239_v150.jpg",
+              "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=364870"
+            },
+            {
+              "name": "KPI뉴스",
+              "title": "LX하우시스, ′LX Z:IN 플래그십′서 연말 체험형 인테리어 행사 개최",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMc2lMcGVWMzltb3lIU3dWcXVPekJORDNicDhmTWhfNzhDSEVWY1lsaWhUTXk1QmY0LTNQem90bWtmanlDODlpelk2clp1TkszQm5B0gFTQVVfeXFMUExzaUxwZVYzOW1veUhTd1ZxdU96Qk5EM2JwOGZNaF83OENIRVZjWWxpaFRNeTVCZjQtM1B6b3Rta2ZqeUM4OWl6WTZyWnVOSzNCbkE?oc=5",
+              "url": "https://m.kpinews.kr/amp/1065587161969812"
+            },
+            {
+              "name": "시사포커스",
+              "title": "LX하우시스, 크리스마스·연말 맞아 인테리어 체험 행사 운영",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WaFpINHYtWGJ5dHZrcy1VVHpYZDVkOWgxNEljUElJVmhvbWxXQUN6b3MtNHhONG5uQ1BEcXdQTEMzMUNla3RYbXR4LTFJTW1YWTZHZkhoSGJYLV84MUtDaVg4bmxKbU0zQVFzNHBJOA?oc=5",
+              "image": "https://cdn.sisafocus.co.kr/news/thumbnail/202612/369348_453682_5622_v150.jpg",
+              "url": "https://www.sisafocus.co.kr/news/articleView.html?idxno=369348"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "“자려고 누웠는데 땅이 흔들” 한밤 서천 규모 3.6 지진에 흔들림 신고 52건···중대본 1단계 가동",
+          "summary": "",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612230912001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "“자려고 누웠는데 땅이 흔들” 한밤 서천 규모 3.6 지진에 흔들림 신고 52건···중대본 1단계 가동",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "“자려고 누웠는데 땅이 흔들” 한밤 서천 규모 3.6 지진에 흔들림 신고 52건···중대본 1단계 가동",
+              "link": "https://www.khan.co.kr/article/202612230912001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/23/news-p.v1.20261223.7bcbb6df00a146d2832883e398ddf0b7_P1.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "충남 서천 규모 3.6 지진에 중대본 가동…여진 6차례",
+              "link": "https://www.donga.com/news/Society/article/all/20261223/135251792/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135251806.1.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "원안위 \"충남 서천 규모 3.6 지진, 원자로 안전에 영향 없어\"",
+              "link": "https://www.yna.co.kr/view/AKR20261223013900017",
+              "image": "https://img9.yna.co.kr/photo/cms/2019/03/09/58/PCM20190309000058063_P4.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "충남 서천 규모 3.6 지진…올해 한반도 최대 규모 지진",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84bzBMdWdvOUliVm0wdXo0akVnQ1FiYkZTNlY3dnJTeUJkejlIdkFfOHZNWGJPMjFWOGdlal80T0cxTG9YX0ZObDRfSUFKLUg2cXJsQzhvYUg1NlNSb3F3R0c2Y0w0YkU?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261222/AKR20261223012444n1c_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223012444n1c"
+            }
+          ]
+        },
+        {
+          "headline": "이 대통령, '조작기소 특검보'에 홍용호 임명…정원 8명 채워",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905407",
+          "original_title": "이 대통령, '조작기소 특검보'에 홍용호 임명…정원 8명 채워",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "이 대통령, '조작기소 특검보'에 홍용호 임명…정원 8명 채워",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905407",
+              "image": "https://img.sbs.co.kr/newimg/news/20261222/202252503_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "李대통령, 조작기소 특검보 1명 추가 임명…홍용호 변호사",
+              "link": "https://www.yna.co.kr/view/AKR20261222177000001",
+              "image": "https://img5.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122110160001300_P4.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "이 대통령, 조작기소 특검보에 홍용호 임명…정원 채워",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBteWd0SGlFa3g3MDd0ZHN6aFZKZ1NxZFoyMzNrZklkLUx4cm11U1U1NEZ2SG9IeDIzVFA3SDQ1WXJGOExoU1pZTm56YUU2TWk0OEhUOGxQWC1WM0NMZ2k2Q2dnbVdiY3c?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261222/AKR20261222190723VOy_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222190723VOy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "미 연방 의회, 이란 전쟁 청문회 예고",
+          "summary": "다수당 민주당이 1월부터 이란 전쟁에 대한 청문회를 연속 예고했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261223008000071",
+          "original_title": "\"헤그세스 나와라\"…美민주, 내달 새 의회서 이란전 연쇄청문회",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "\"헤그세스 나와라\"…美민주, 내달 새 의회서 이란전 연쇄청문회",
+              "link": "https://www.yna.co.kr/view/AKR20261223008000071",
+              "image": "https://img7.yna.co.kr/photo/ap/2026/07/22/PAP20260722040501009_P4.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "상·하원 장악 미 민주당, 1월부터 줄줄이 이란전 송곳 청문회 예고…“헤그세스, 나와라”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0VYamhacTFpNHlXckhSNmVvUjgyR2x5YThCb2RxQ29WZlpfT0FyTW9YOVVPUGZ1dXNfbnM5VGdPZWxRSHBBV3V2NzI3LWxURndERWdobU9sd9IBX0FVX3lxTFBBaHA3cE1qN29KSjdaVm5sczJ5N3FBenBXVzNzS1o2bzRPYXFRcVhmemdmZ0pFWE9qaW1tV201MXFrT0RZNFN0bWszczVjZmZaQ1FtU2ZOMGxOSlpGd1NF?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/23/rcv.YNA.20261223.PAF20261223016001009_P1.jpg",
+              "url": "https://www.khan.co.kr/article/202612230657001"
+            },
+            {
+              "name": "뉴시스",
+              "title": "美민주, 내달 12일 헤그세스 청문회…이란전 책임 추궁",
+              "link": "https://www.newsis.com/view/NISX20261223_0003920223",
+              "image": "https://img1.newsis.com/2026/05/01/NISI20260501_0001220123_web.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "트럼프, 이스라엘 신임 총리와 첫 회담",
+          "summary": "도널드 트럼프 미국 대통령이 가디 아이젠코트 이스라엘 총리와 첫 정상회담을 가졌다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261223022800071",
+          "original_title": "트럼프, 이스라엘 신임 총리와 첫 회담…이란전 향배 주목",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "트럼프, 이스라엘 신임 총리와 첫 회담…이란전 향배 주목",
+              "link": "https://www.yna.co.kr/view/AKR20261223022800071",
+              "image": "https://img5.yna.co.kr/photo/reuters/2026/12/23/PRU20261223062201009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "시몬스, 쿠션형 침대 프레임 ‘세딜’ 출시",
+          "summary": "시몬스가 쿠션형 디자인과 편의성을 강화한 신제품 프레임 ‘세딜’을 출시했다.",
+          "source": "월드투데이",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBneEVXTmRDTFk5ZTU2Y1g4T1A1dFJWc0dJX1hwdG1ubjc0TW9EVEhzUDZudzRZSXUwR1kyNlhZRGVsU1loci1hTzN2Wk9FTWQ2RXV0OVBxeG04cUFnU3pKTWl1TkJfZXRTX1NMMDlJOA?oc=5",
+          "original_title": "시몬스 침대, 쿠션형 신제품 프레임 ‘세딜’ 출시…디자인·편의성 강화",
+          "coverage": 10,
+          "sources": [
+            {
+              "name": "월드투데이",
+              "title": "시몬스 침대, 쿠션형 신제품 프레임 ‘세딜’ 출시…디자인·편의성 강화",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBneEVXTmRDTFk5ZTU2Y1g4T1A1dFJWc0dJX1hwdG1ubjc0TW9EVEhzUDZudzRZSXUwR1kyNlhZRGVsU1loci1hTzN2Wk9FTWQ2RXV0OVBxeG04cUFnU3pKTWl1TkJfZXRTX1NMMDlJOA?oc=5",
+              "image": "https://cdn.iworldtoday.com/news/thumbnail/202612/426083_236796_3056_v150.jpg",
+              "url": "https://www.iworldtoday.com/news/articleView.html?idxno=426083"
+            },
+            {
+              "name": "중앙이코노미뉴스",
+              "title": "쿠션으로 침실 감싼다…시몬스, 신제품 프레임 ‘세딜’ 출시",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFcjk5bDFPOWtadHBvSDVfZVhDa0pNeWhMQmJRTzRnRThZZVlaNDdIaEtGQWEwLXE2R1dYQmJMbGhQRTBRMHdXN3FPZkhtcFh5Ui1XNlRESElGeFllSnlCdXlDcGd2T1lhd1gtbjJmalFkUQ?oc=5",
+              "image": "https://cdn.joongangenews.com/news/photo/202612/572873_381331_838.jpg",
+              "url": "https://www.joongangenews.com/news/articleView.html?idxno=572873"
+            },
+            {
+              "name": "중소기업신문",
+              "title": "시몬스, 신제품 침대 프레임 '세딜' 출시",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BSWVxOFczU1FWTWdXVVJodVdpTGlpUm5TMVdQVmY0Wk54NTh4ZklTaW1mYmxFRDNCRjVkU0tfUmNoNkZ5QURVZUswb2hFV3RvWExaQmxWSzFuNjNKTHQ0ME9CcV9TbHpQYVVOeg?oc=5",
+              "image": "https://cdn.smedaily.co.kr/news/thumbnail/202612/367903_303026_45_v150.jpg",
+              "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367903"
+            },
+            {
+              "name": "공감신문",
+              "title": "시몬스 침대, 신제품 프레임 ‘세딜’ 출시…쿠션형 디자인·USB-C 충전",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ObGM4RjdsZ19iYzAyLThkYzIwMjc1LVlJV2FjVGcxbzY0YkpjYm9mSDU4SWFtQkxOaHRzMjRwa3M3OGpSTDlkSkxGb0RrVXBKME04a0s5UGdESGx4WWRjQzJZdzlZU095?oc=5",
+              "image": "https://cdn.gokorea.kr/news/thumbnail/202612/890121_168017_2955_v150.jpg",
+              "url": "https://www.gokorea.kr/news/articleView.html?idxno=890121"
+            },
+            {
+              "name": "뉴스로드",
+              "title": "시몬스, ‘코쿤 베드룸’ 겨냥한 신제품 프레임 ‘세딜’ 선보였다",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45WHJGYXIwaFlCeFVDMzhfVE5BVXc0ajhKRFFoZ1k2ZnRVc0p4LWZVSzh6TkZZenFLd3dhR0hUbHB3OUdLcjVGaEpmQjYtLVlIZjNNZ2d1S3BBWl9MWFJEOTBKeUZwaUZPZzg40gFvQVVfeXFMUDlJUnowWWtTRUJYZWNjY1hhZ3hTTS1CT1F0VDNKcE1pX3hBTE5scnEzUk5nZnlpcmIwR2I5ZEVTc19fWEJDTE5zS0R4YXo0WjVPT0J3YWxoeC1CRmxkRFppSkJtdG9JNVd0TndDWGNJ?oc=5",
+              "image": "https://cdn.newsroad.co.kr/news/thumbnail/202612/70006_95209_5512_v150.jpg",
+              "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70006"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "국립현대미술관 AI 영상 전시 호평",
+          "summary": "심은록 감독의 AI 영상 4편이 국립현대미술관 ‘파리의 이방인’ 전시에서 상영돼 호평을 받았다.",
+          "source": "코리아아트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RdlB4M2lZVF9NUG1WaTN4U0hjTTJ6Nm45Q0dRYW80ZWp0NTg0TmQtX0QtY3FSR1lhem45Ui1ER253WlkzaGQ2NjY3a2RMUVk?oc=5",
+          "original_title": "국립현대미술관 ‘파리의 이방인’에 전시 중인 나라지식정보 심은록 감독의 AI 영상 4편 호평",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "코리아아트뉴스",
+              "title": "국립현대미술관 ‘파리의 이방인’에 전시 중인 나라지식정보 심은록 감독의 AI 영상 4편 호평",
+              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RdlB4M2lZVF9NUG1WaTN4U0hjTTJ6Nm45Q0dRYW80ZWp0NTg0TmQtX0QtY3FSR1lhem45Ui1ER253WlkzaGQ2NjY3a2RMUVk?oc=5",
+              "image": "https://koreaartnews.cdn.presscon.ai/prod/125/images/20261222/1797938560123_571824359.webp",
+              "url": "https://koreaartnews.com/post/cLXvLV9T"
+            },
+            {
+              "name": "한스경제",
+              "title": "나라지식정보, 국립현대미술관 전시에 AI 영상 4편 상영",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBERkdaTnM5YkZlZktrVU9PQmFjOGJLNXY2bVFZMlNFU1NpOEJlbzVjSlpoY0VleHRQYmxiR3FjTW1KVjJCN3dsRE1DQzF4eWFKdnp1UEREckpnUXNOZHNVSzk1cUFTdVJFWWJZ0gFvQVVfeXFMTnB1dTY5OC03YlNfM0JSdG9fVmRDZlFCNUoxbkRzdEx2bVBrczlKNUcza1VhZ1Z0RXpLeVB4S3Z6d2gxMFJIU0pObHFxNHJCUzN2TmZaTlJVaEUwQWRwTm5LT09rVUs0VDYyUkhyNFVN?oc=5",
+              "image": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/897320_924826_2857_v150.jpg",
+              "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897320"
+            },
+            {
+              "name": "레디앙",
+              "title": "국립현대미술관 ‘파리의 이방인’, 심은록 감독 AI 영상 4편 상영",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vWmZDcjZDdHRkVXdhNXY3aVBRNEN3UWlTeEZSTFUxRUtUZDFLTkdTNGZRYXZLMHFNUWc0U3NxdE5Vc19BR09mS05pQ3Rxc1AxUTNQTU1QRjNHb1RybEpuek1vZjBvLWRG?oc=5",
+              "image": "https://cdn.redian.org/news/thumbnail/202612/257881_64654_5654_v150.jpg",
+              "url": "https://www.redian.org/news/articleView.html?idxno=257881"
+            },
+            {
+              "name": "뉴스탭",
+              "title": "AI로 재구성한 이우환 전시와 한국 화가의 파리…국립현대미술관서 영상 4편 상영",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ObEcyNzZvYXA1ZTctZVJIZFhYLXlZb2Roa0tOLW00OVQyczNIcTQwWFl2OENFaHFja0Zub0JpalRZY1NGeGNocjNuZ1UyN3pfM0FJdlRrZXc5bnhpZ1ZaZ2xjb19mUWtXYTdGNw?oc=5",
+              "image": "https://cdn.newstap.co.kr/news/photo/202612/340869_453294_5449.jpg",
+              "url": "https://www.newstap.co.kr/news/articleView.html?idxno=340869"
+            },
+            {
+              "name": "경기이코노미뉴스",
+              "title": "AI로 되살아난 한국 화가들의 파리… 심은록 감독 영상 4편 국립현대미술관서 상영",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1RklobVJ5T3QtT0hoS21mYXRDb2dQTGtWcFZDSFF1bGI2LXh5UHJrYXJ6YjdoWjYxSF9Yamd0ZTdhX0Nia2V3SlllRHJkMjAtaDU4VU1qRHpseVozRXVfeXNEN2QzcXfSAWtBVV95cUxNeUhheFVoSDJSWl9fYzVoOGhUclBZQnQ4Y2Vpd0N1U3NIcXdiOTVNRTdYVk9yRlV1RHg2T0w5OGUweWVYUlQxSDJKVTNvMW41eWNjRDlJNTVkNDRXcU54djNQUHVLSzV6VkZ4WQ?oc=5",
+              "image": "https://cdn.ihknews.com/news/thumbnail/202612/13253_16920_2722_v150.jpg",
+              "url": "http://www.ihknews.com/news/articleView.html?idxno=13253"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "'벚꽃 돌풍' 노구치 사쿠라, 올스타전 팬투표 1위",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905740",
+          "original_title": "'벚꽃 돌풍' 노구치 사쿠라, 올스타전 팬투표 1위",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'벚꽃 돌풍' 노구치 사쿠라, 올스타전 팬투표 1위",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905740",
+              "image": "https://img.sbs.co.kr/newimg/news/20261223/202252667_1280.jpg"
+            },
+            {
+              "name": "조선일보",
+              "title": "신한은행 노구치 사쿠라, 여자 프로농구 올스타 팬투표 1위",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUHNMdlJiQ2QzellxWkczRHpFckxpcXBTVzJzZnRULWU0ZUhKMEYzZlZpVThUVFIwZDgzTVhyd0hXRUhJelp4NzNGM0JKdUxhV2g1OXVWQ1lQNzZ5cEM3WTh5Y0l6d1IwWFROeExTQkQ5WHFyVnhIZDc4dktFeE0wNWFhU1hNUQ?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/G4DKNA5Q7RG3JMH6UIGWVDSZDM.JPG?auth=7386193596ee3a85ecedcb4860eecb5dc25038a2c14805b0108a984e50d59198&width=1200&height=630&smart=true",
+              "url": "https://www.chosun.com/sports/basketball/2026/12/22/XBZJ3JODFRDQDHWUSFUGFCNY6M/"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "신한은행 사쿠라, WKBL 올스타 팬 투표 1위…2위는 이소희",
+              "link": "https://www.yna.co.kr/view/AKR20261222077100007",
+              "image": "https://img2.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222077100007_01_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "모피 아우터",
+    "tagline": "포근함과 세련함을 동시에",
+    "description": "모피 아우터는 겨울철 포근함을 제공하면서도 패션 아이콘이 선호하는 고급스러운 소재다. 최근 시즌에 모피 재킷이 주목받으며 복슬복슬한 질감이 돋보인다. 이 스타일은 따뜻함과 우아함을 동시에 추구하는 트렌드다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "베이지 모피 재킷",
+        "color": "베이지",
+        "hex": "#F5F5DC"
+      },
+      {
+        "category": "top",
+        "name": "크림 컬러 니트",
+        "color": "크림",
+        "hex": "#FFFDD0"
+      },
+      {
+        "category": "bottom",
+        "name": "다크 그레이 트위드 스커트",
+        "color": "다크 그레이",
+        "hex": "#2F4F4F"
+      },
+      {
+        "category": "shoes",
+        "name": "브라운 가죽 부츠",
+        "color": "브라운",
+        "hex": "#8B4513"
+      },
+      {
+        "category": "bag",
+        "name": "다크 블루 토트백",
+        "color": "다크 블루",
+        "hex": "#00008B"
+      },
+      {
+        "category": "hat",
+        "name": "블랙 트위드 모자",
+        "color": "블랙",
+        "hex": "#000000"
+      }
+    ],
+    "tips": [
+      "모피 재킷은 단독으로 입어도 충분히 스타일을 완성하며, 아래에 니트와 스커트를 매치해 균형을 맞춘다.",
+      "다크 그레이 트위드 스커트와 브라운 부츠를 조합하면 색상 대비가 자연스럽고 고급스러움을 더한다.",
+      "토트백은 방수 소재를 선택해 비오는 날에도 실내외에서 편리하게 사용한다."
+    ],
+    "weather_tip": "구름 조금에 비가 올 때는 모피 재킷과 방수 토트백을 활용해 따뜻함과 실용성을 동시에 챙긴다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 8,
+      "t_min": 1,
+      "rain_pct": 29,
+      "sky": "구름 조금",
+      "display": "서울 1~8°C · 구름 조금 · 강수 29%"
+    },
+    "articles": [
+      {
+        "title": "폭닥하게, 때로는 힙하게! 셀럽들의 모피 아우터 스타일링",
+        "name": "VOGUE Korea",
+        "link": "https://www.vogue.co.kr/2026/12/22/%ed%8f%ad%eb%8b%a5%ed%95%98%ea%b2%8c-%eb%95%8c%eb%a1%9c%eb%8a%94-%ed%9e%99%ed%95%98%ea%b2%8c-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%98-%eb%aa%a8%ed%94%bc-%ec%95%84%ec%9a%b0%ed%84%b0-%ec%8a%a4%ed%83%80/",
+        "note": "모피 아우터가 겨울 패션을 주도하며 스타들이 복슬복슬한 소재를 활용해 스타일링을 완성한다。",
+        "image": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b2a11aa86992-scaled-1920x1080.jpg?x=1919&y=2559&ver=1.1.94",
+        "url": "https://www.vogue.co.kr/2026/12/22/%ED%8F%AD%EB%8B%A5%ED%95%98%EA%B2%8C-%EB%95%8C%EB%A1%9C%EB%8A%94-%ED%9E%99%ED%95%98%EA%B2%8C-%EC%85%80%EB%9F%BD%EB%93%A4%EC%9D%98-%EB%AA%A8%ED%94%BC-%EC%95%84%EC%9A%B0%ED%84%B0-%EC%8A%A4%ED%83%80/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "성찰하지 않는 삶은 살 가치가 없다.",
+    "author": "소크라테스",
+    "work": "플라톤 『변론』"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 기회가 찾아온다"
+      },
+      {
+        "animal": "소",
+        "text": "선한 에너지로 가득 찬 하루"
+      },
+      {
+        "animal": "호랑이",
+        "text": "용감하게 도전하면 보상이 따른다"
+      },
+      {
+        "animal": "토끼",
+        "text": "부드러운 마음이 사람을 끌어당긴다"
+      },
+      {
+        "animal": "용",
+        "text": "창의력이 빛나는 순간을 놓치지 말라"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜로운 선택이 길을 밝혀준다"
+      },
+      {
+        "animal": "말",
+        "text": "열정이 힘이 되어 일상을 가득 채운다"
+      },
+      {
+        "animal": "양",
+        "text": "평온한 마음으로 균형을 찾는다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머가 분위기를 밝게 만든다"
+      },
+      {
+        "animal": "닭",
+        "text": "일찍 일어나는 새가 기회를 잡는다"
+      },
+      {
+        "animal": "개",
+        "text": "충성심이 인연을 이어준다"
+      },
+      {
+        "animal": "돼지",
+        "text": "따뜻한 배려가 풍성한 하루를 만든다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
