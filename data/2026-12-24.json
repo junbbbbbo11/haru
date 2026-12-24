@@ -1,0 +1,707 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-24",
+  "weekday": "목요일",
+  "vol": 72,
+  "generated_at": "2026-12-24T09:04:54+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5290.34,
+      "change": 139.86,
+      "change_pct": 2.72,
+      "direction": "up",
+      "display": "5,290.34",
+      "change_display": "▲ 2.72%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1334.2,
+      "change": -2.1,
+      "change_pct": -0.16,
+      "direction": "down",
+      "display": "1,334.2원",
+      "change_display": "▼ 0.16%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 63624000.0,
+      "change": 35000.0,
+      "change_pct": 0.06,
+      "direction": "up",
+      "display": "6,362만원",
+      "change_display": "▲ 0.06%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 4,
+    "t_min": -2,
+    "rain_pct": 33,
+    "sky": "흐림",
+    "display": "서울 -2~4°C · 흐림 · 강수 33%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "주식",
+      "headline": "산타 랠리 실체, 반도체·바이오 두각",
+      "summary": "산타가 찾아온 종목은 반도체와 바이오를 중심으로, 주식시장의 상승세를 이끌었다.",
+      "source": "브릿지경제",
+      "link": "https://www.viva100.com/article/20261222501171",
+      "original_title": "[산타랠리의 실체③] 산타가 찾아온 종목은⋯반도체·바이오 두각",
+      "sources": [
+        {
+          "name": "브릿지경제",
+          "title": "[산타랠리의 실체③] 산타가 찾아온 종목은⋯반도체·바이오 두각",
+          "link": "https://www.viva100.com/article/20261222501171",
+          "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/23/.cache/512/20261223501139.jpg?v=20261224090928"
+        }
+      ]
+    },
+    {
+      "kicker": "스타",
+      "headline": "홍윤화 40kg 감량 후 주차차단기 일화",
+      "summary": "홍윤화가 40kg 감량 후 요요를 겪으며, 주차차단기가 열리는 모습을 공개했다.",
+      "source": "동아일보",
+      "link": "https://www.donga.com/news/Culture/article/all/20261224/135259683/1",
+      "original_title": "‘40㎏ 감량 후 요요’ 홍윤화…“지나가는데 주차차단기 열려”",
+      "sources": [
+        {
+          "name": "동아일보",
+          "title": "‘40㎏ 감량 후 요요’ 홍윤화…“지나가는데 주차차단기 열려”",
+          "link": "https://www.donga.com/news/Culture/article/all/20261224/135259683/1",
+          "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135259684.1.jpg"
+        },
+        {
+          "name": "조선일보",
+          "title": "'40kg 감량→요요' 홍윤화, 살 얼마나 쪘으면..\"주차장 지날때 차단기 올라가\" 충격",
+          "link": "https://www.chosun.com/entertainments/broadcast/2026/12/23/G42WCNZUMRRDMYJWHEZWKOBXMU/",
+          "image": "https://www.chosun.com/resizer/v2/MU4WKNBVMI4TIM3FGVTDIYLCGU.jpg?auth=a5334c8127ad41f396cc3a73fe5845775e0194952aa7d57d4f72b2faa824db28&width=650&height=341&smart=true"
+        },
+        {
+          "name": "스포츠서울",
+          "title": "홍윤화, 40㎏ 감량 후 요요…주차 차단기 일화에 신기루도 경험자",
+          "link": "https://www.sportsseoul.com/news/read/1658260",
+          "image": "https://file.sportsseoul.com/news/cms/2026/12/23/news-p.v1.20261223.842db5b0c0d84ae49cc27480f80691ef_T1.png"
+        },
+        {
+          "name": "뉴시스",
+          "title": "'40㎏ 감량 후 요요' 홍윤화…\"지나가는데 주차차단기 열려\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XVGU1cWs2QjRKX1AwaFhQQnBOeGZqQnhTNFNNd1VkLWVKdEpPREtTenNhdHhkbkdrNkUxd2FHQXQ4aF9WVU5lNFZ1WmxHSFUtLXIxVFhVMmJlUGJHRk9meNIBeEFVX3lxTE93b2dqQ2tSNWd1VlRmdnIxR01aWG5JalZ1dmlBdGNMX2kwUEExUzFFanQwc2RqZ1M5RmNPV3ZKRGdVX0xZYlNKS2FtSVEzU1d5bnR6X3hQaHdYeHNUTzAxLWJNWG9xOHB0WHh2MjYtV1pqVXdxTHVzQg?oc=5",
+          "image": "https://img1.newsis.com/2026/12/23/NISI20261223_0002327880_web.jpg",
+          "url": "https://www.newsis.com/view/NISX20261223_0003920577"
+        }
+      ]
+    },
+    {
+      "kicker": "시장",
+      "headline": "VIX 최저치, 미 증시 15.68 마감",
+      "summary": "미 증시 상승에 따라 VIX가 한 달 만에 최저치에 도달하며, 시장 변동성이 낮아졌다.",
+      "source": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NSG11WnBXdGw0Z0Y4djczNEJXY3YzcEhqRXJtZExrZGNQNGJ3MldWUTU3RXpicFVqbHdja001VVd0YVVhUW82Wjl6Yw?oc=5",
+      "original_title": "VIX 한 달 만의 최저치…미 증시 상승에 15.68 마감",
+      "sources": [
+        {
+          "name": "재경일보",
+          "title": "VIX 한 달 만의 최저치…미 증시 상승에 15.68 마감",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NSG11WnBXdGw0Z0Y4djczNEJXY3YzcEhqRXJtZExrZGNQNGJ3MldWUTU3RXpicFVqbHdja001VVd0YVVhUW82Wjl6Yw?oc=5",
+          "url": "https://news.jkn.co.kr/post/1191727"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
+          "summary": "",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12241777",
+          "original_title": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
+              "link": "https://www.mk.co.kr/news/economy/12241777",
+              "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+            },
+            {
+              "name": "문화일보",
+              "title": "피치, 한국 국가신용등급 ‘AA-’ 유지…전망 ‘안정적’",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wNER3ZnFhRUV5OFNsVllQQ05xZWVLcDhZWk1sWkRMdkhUTHIyZXRrZlBRazREbnJzMDFsWHIxTl9SQzgxUXEzZkJwdTl1M21N?oc=5",
+              "image": "https://wimg.munhwa.com/news/cms/2026/12/24/news-p.v1.20261223.ab56de1e284f48e9a193460b13b384f2_R.jpg",
+              "url": "https://www.munhwa.com/article/11640948"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "피치, 한국 신용등급 'AA-' 유지…내년 성장률 3.7% 전망(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261223177051008",
+              "image": "https://img2.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "피치, 한국 국가신용등급 'AA-' 유지…내년 성장률 3.7% 전망",
+              "link": "https://www.newsis.com/view/NISX20261223_0003922022",
+              "image": "https://img1.newsis.com/2023/08/02/NISI20230802_0000389599_web.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "하나금융, ‘3총괄’ 체제 도입…이호성 행장, 지주 부회장으로 시너지총괄 맡는다",
+          "summary": "",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12241720",
+          "original_title": "하나금융, ‘3총괄’ 체제 도입…이호성 행장, 지주 부회장으로 시너지총괄 맡는다",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "하나금융, ‘3총괄’ 체제 도입…이호성 행장, 지주 부회장으로 시너지총괄 맡는다",
+              "link": "https://www.mk.co.kr/news/economy/12241720",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/23/rcv.YNA.20261002.PYH2026100211500006500_R.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "[인사] 하나금융지주·하나은행",
+              "link": "https://www.yna.co.kr/view/AKR20261223175300002"
+            },
+            {
+              "name": "인베스트조선",
+              "title": "신한금융, 지주·은행 경영진 물갈이…핵심 참모진 재편",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekE5YkkzSGdTbGI1RkFpZjdaaThHbTBwVWFnV3YxSzZiYV8wQk1Ca195NnI2cHZQa3MzWlFyUDhHWDhYbVY5aWdvelJwcEswQ0gtU0NwY1E2Mm9jQTBaTTRsSlVFSExwNDB1SEdJOW1UMjdBNXVIbVNEMTdqMzdCcEpUSQ?oc=5",
+              "image": "https://img.investchosun.com/site/data/img_dir/2026/12/23/2026122380196_0.png",
+              "url": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380196.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "삼성패션연구소, 2027 시장 전망 발표",
+          "summary": "삼성패션연구소가 2027년 패션시장을 ‘힘찬 도약(STRIDE)’으로 전망했다.",
+          "source": "한국섬유신문",
+          "link": "http://www.ktnews.com/news/articleView.html?idxno=151135",
+          "original_title": "삼성패션연구소, 2027년 시장전망... 키워드는 ‘힘찬도약(STRIDE)’",
+          "coverage": 13,
+          "sources": [
+            {
+              "name": "한국섬유신문",
+              "title": "삼성패션연구소, 2027년 시장전망... 키워드는 ‘힘찬도약(STRIDE)’",
+              "link": "http://www.ktnews.com/news/articleView.html?idxno=151135",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/151135_135518_3818_v150.jpg"
+            },
+            {
+              "name": "마일드경제",
+              "title": "삼성패션연구소, 2027년 패션 시장 전망 발표",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95Q3hsQm1xVHJmSXBnNkcxc293QXdBY0xzcVgxSEFsREpUMzJNWWlRTTFJaDRid0JiQWhhazh3VTJkY1hxQUJ4SEp5Q0d0Uk5vWEd1MFJ4STNmd2ZWZWhKNUJMWmZnejc3UllJ?oc=5",
+              "image": "https://cdn.todaymild.com/news/thumbnail/202612/42768_50080_4446_v150.jpg",
+              "url": "https://www.todaymild.com/news/articleView.html?idxno=42768"
+            },
+            {
+              "name": "이투데이",
+              "title": "삼성패션연구소 “내년 시장 2%대 성장⋯키워드는 STRIDE”",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwN0ZNcjQyazN3X3lqNENYel8tY3J3dy1yaWV5TWFhLUE5VEhPUkdLSlNXMTBtdzFjc3lBLWNUS1otLUh3VVFjMmNZZ054Rm5IUS1rcw?oc=5",
+              "image": "https://img.etoday.co.kr/pto_db/2026/12/20261223160902_2438270_1200_669.png",
+              "url": "https://www.etoday.co.kr/news/view/2664707"
+            },
+            {
+              "name": "아이뉴스24",
+              "title": "삼성패션연구소, 내년 키워드 'STRIDE'…'개성·수익성'이 관건",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lTUhiRl9HcTJzb2VCWktBTmo3enlvcXJib3pkNHVZN2lkNmtmQmJwQVVlXzBiaU1LcUdjSHVVVmNZWDI0X0FxR3JNZw?oc=5",
+              "image": "https://image.inews24.com/v1/7e8473b06d2225.jpg",
+              "url": "http://www.inews24.com/view/9991431"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "해외직구 화장품 부적합률 18.1%",
+          "summary": "식품의약품안전처가 1,200개 해외직구 화장품 시험검사에서 217개(18.1%)가 안전기준 부적합으로 확인했다.",
+          "source": "뷰티경제",
+          "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313564",
+          "original_title": "해외직구 화장품 급증…부적합 제품 89.4% 중국서 판매",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "뷰티경제",
+              "title": "해외직구 화장품 급증…부적합 제품 89.4% 중국서 판매",
+              "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313564",
+              "image": "https://cdn.thebk.co.kr/news/photo/202612/313564_83976_332.png"
+            },
+            {
+              "name": "의학신문",
+              "title": "해외 직구 화장품 18% 안전기준 부적합",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sNElFdkRaVnA2a0NDVnZFQXJKbkdFYjQ3dGxVMms0cGdFWHhXaXVGWnFZX295NlFqMkFKaUl1UVpBWHFWUDJoLXlBVDJzNHBaZUZwN1hMRFpNTVdER0I4U3ZQTmdSNUVfZ0E?oc=5",
+              "image": "https://cdn.bosa.co.kr/news/photo/202612/3019576_420395_1858.jpg",
+              "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019576"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "보령시, 목재 활용 직장 웰니스 시범 운영",
+          "summary": "보령시가 자투리 목재를 활용해 직장 웰니스 프로그램을 시범 운영했다.",
+          "source": "뉴스충청인",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MX3pwRC1fRlM1UUg2VFJfZGpJNmZwdDBzWGl1czZWNkR0VUJQZ0xwc3FndkdRTjJ2Z1J5ZXQzWDBRdHRXRFE?oc=5",
+          "original_title": "보령시, 자투리 목재로 직장 스트레스 해소…숲 웰니스 시범 운영",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴스충청인",
+              "title": "보령시, 자투리 목재로 직장 스트레스 해소…숲 웰니스 시범 운영",
+              "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MX3pwRC1fRlM1UUg2VFJfZGpJNmZwdDBzWGl1czZWNkR0VUJQZ0xwc3FndkdRTjJ2Z1J5ZXQzWDBRdHRXRFE?oc=5",
+              "image": "https://www.cndnews.co.kr/data/cndnews_co_kr/mainimages/202612/2026122343325057.jpg",
+              "url": "http://www.cndnews.co.kr/465820"
+            },
+            {
+              "name": "일간투데이",
+              "title": "보령시, 자투리 목재 활용 직장 웰니스 ‘다시, 숨 트는 숲’ 운영",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OUDE2bE1GWDVhWnNaNUI3dXlnaE12M2FadjNQXzgyMmJrWTBIWVM4OElqSjVaR21hb0NEOUtkQUdOZ2xwYndkVlJ0RTBDX09DZVU0VVo5UVlObkJQSXNtaDNrMC10ejRQZWpn?oc=5",
+              "image": "https://cdn.dtoday.co.kr/news/thumbnail/202612/812465_686288_3820_v150.jpg",
+              "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=812465"
+            },
+            {
+              "name": "뉴스홈(newshome)",
+              "title": "충남 보령시, 자투리 목재로 직장 웰니스 실현…‘다시, 숨 트는 숲’ 운영",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCbFNKUlV1N1JaM0daR1Y5b056cWx0Z3NwVC02cTFvUUZmX1ZZY0lVZ0NVSWF3ZFFTTlNrV0pKRmNGblFENTVBMlMtS2J6NTNlNExxZFltSGtBN21CZDJ2Zk5tZjgwdUtCelRuMVJB?oc=5",
+              "image": "https://cdn.news-home.co.kr/news/thumbnail/202612/83041_117678_124_v150.jpg",
+              "url": "https://www.news-home.co.kr/news/articleView.html?idxno=83041"
+            },
+            {
+              "name": "뉴스21 통신",
+              "title": "보령시, 자투리 목재로 직장 웰니스 프로그램 운영",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fSnRHWjlONDhxTDVfQVlvaEF3Z29HVlVKTEpiX2lELV9wWGROUTh6SVNqWVYzV1p4MzJXXzFUYUx0UkNCT3FFZHd3T19KcTNGeXVyZlR3?oc=5",
+              "url": "https://www.news21tongsin.co.kr/news/313808"
+            },
+            {
+              "name": "충남내포뉴스",
+              "title": "보령시, 자투리 목재 활용 직장 웰니스 체험",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tNE5jMzJzV3RXUmJnNXVjWUsyanpWa25MTC1CbW9lc3g5T2NDU0xXS0Zab1dtNW5DZ2lsaG5zaThkSWRETFpwcG0tRDdRWjVkTWNfY3lVLVZkMUtISzAwbWpDTERPX1psakRhY3lR?oc=5",
+              "image": "https://cdn.naeponews.co.kr/news/photo/202612/77670_96626_3349.jpg",
+              "url": "https://www.naeponews.co.kr/news/articleView.html?idxno=77670"
+            }
+          ]
+        },
+        {
+          "headline": "mRNA 전달 나노입자, 급성 폐 손상 치료 효과 확인",
+          "summary": "연구팀이 폐에 mRNA를 전달하는 나노입자를 개발해 급성 폐 손상 치료에 효과를 확인했다.",
+          "source": "세계일보",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3anFISFM4OXJIWlF2dnY2ZTROdzRoTDV4aTBELUY0SS1yRnl2empvZEk4SVVRUGYwdllpZjN3Mmdxd1ItVW1Rc2w2WTA2N1o4bGZIbjREc3k3UlVkcklyc3VFelpuN3U2TGNF?oc=5",
+          "original_title": "‘폐에 mRNA 선택 전달’ 나노입자 개발…급성 폐 손상 치료 효과 확인",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "세계일보",
+              "title": "‘폐에 mRNA 선택 전달’ 나노입자 개발…급성 폐 손상 치료 효과 확인",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3anFISFM4OXJIWlF2dnY2ZTROdzRoTDV4aTBELUY0SS1yRnl2empvZEk4SVVRUGYwdllpZjN3Mmdxd1ItVW1Rc2w2WTA2N1o4bGZIbjREc3k3UlVkcklyc3VFelpuN3U2TGNF?oc=5",
+              "image": "https://www.segye.com/content/image/2026/12/23/20261223516847.jpg",
+              "url": "https://www.segye.com/newsView/20261223516841?OutUrl=google"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "아주대·경기대서도 조희대 탄핵소추 규탄 결의안 채택",
+          "summary": "",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612240839001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "아주대·경기대서도 조희대 탄핵소추 규탄 결의안 채택",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "아주대·경기대서도 조희대 탄핵소추 규탄 결의안 채택",
+              "link": "https://www.khan.co.kr/article/202612240839001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/24/news-p.v1.20261223.890010b5af7b4003a730096ae502daad_P1.jpeg"
+            },
+            {
+              "name": "동아일보",
+              "title": "포스텍 학생총회서도 조희대 탄핵소추 규탄 결의안 가결",
+              "link": "https://www.donga.com/news/Society/article/all/20261224/135259758/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135259763.1.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "포스텍 학생총회서 대법원장 탄핵소추 규탄 결의안 가결(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261224003700053",
+              "image": "https://img0.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224003700053_01_i_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "국회 앞으로 온 대학생들···조희대 대법원장 탄핵소추 규탄 집회 [현장 화보]",
+          "summary": "",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612240700001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "국회 앞으로 온 대학생들···조희대 대법원장 탄핵소추 규탄 집회 [현장 화보]",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "국회 앞으로 온 대학생들···조희대 대법원장 탄핵소추 규탄 집회 [현장 화보]",
+              "link": "https://www.khan.co.kr/article/202612240700001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/24/news-p.v1.20261223.4ef9ca94d44249b0a92d189f4f219b70_P1.jpeg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "국민의힘, 조희대 대법원장 탄핵소추 취소 결의안 제출",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907339",
+              "image": "https://img.sbs.co.kr/newimg/news/20261223/202252912_1280.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "국힘, 조희대 탄핵소추 취소 결의안 제출‥\"조 의장 즉시 상정해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DTEpYa1V1SDN3RERaYXUzRHIzUWFFbTBEMi14bUtDMzVuSFJOWGRGd2dvdWZIUmlSQlpoY19fcjZ1UHFYeGxoSlVfaFBnbG56eHFvLUNTQXhNeHI2U3BqeFZ1V2VOSnRWQXZmeE9qRFEtZDdQOGl4ZVJB0gF6QVVfeXFMT3VIb1FtWTYzNUNhQWxZbTUybTZaWnZjcl9XbThkOThjX0lmdzlYMW5qMjZSZmRMOF9QWTFHWEhNRUR2QUN5U2VEVDBDeVloZ19YTHlfM1dONTNHZUlvaC1pTWlkWEJyR19kdlZsaGhWVWM2cVVFN29wOVE?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/23/lyj0411_20261223_183448_84e29943.jpg",
+              "url": "https://imnews.imbc.com/news/2026/politics/article/10002730_36911.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "우크라·러시아, 48시간 성탄 휴전 돌입",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907829",
+          "original_title": "우크라·러시아, 48시간 성탄 휴전 돌입",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "우크라·러시아, 48시간 성탄 휴전 돌입",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907829",
+              "image": "https://img.sbs.co.kr/newimg/news/20261224/202253104_1280.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "우크라와 러시아, 48시간 크리스마스 휴전 돌입",
+              "link": "https://www.donga.com/news/Inter/article/all/20261224/135259894/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135259908.1.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "우크라·러시아, 48시간 성탄 휴전 돌입…새해에도 휴전",
+              "link": "https://www.yna.co.kr/view/AKR20261224019300009",
+              "image": "https://img9.yna.co.kr/photo/etc/epa/2026/12/24/PEP20261224034601009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "[네오위즈 리빌드]② 예금 줄이고 펀드·ETF…333억 평가손실 부메랑",
+          "summary": "",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=682305",
+          "original_title": "[네오위즈 리빌드]② 예금 줄이고 펀드·ETF…333억 평가손실 부메랑",
+          "coverage": 1,
+          "sources": [
+            {
+              "name": "블로터",
+              "title": "[네오위즈 리빌드]② 예금 줄이고 펀드·ETF…333억 평가손실 부메랑",
+              "link": "https://www.bloter.net/news/articleView.html?idxno=682305",
+              "image": "https://cdn.bloter.net/news/thumbnail/202612/682305_298319_5553_v150.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "넷마블, 마블 퓨처파이트에 영화 연계 콘텐츠 확장",
+          "summary": "",
+          "source": "스페셜경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DZy1acWVpMlRVMUU5Q2FUWVRGZVlQc1ExZEJEekVGZEVBWXdpeXE2SmtJWkNtS19sd3ZEQ245aDdKWE1zYUhKTDRGRTNNUllySzFCOGpPellJX09nR3hsaW5JN0R6V0NFcE1naA?oc=5",
+          "original_title": "넷마블, 마블 퓨처파이트에 영화 연계 콘텐츠 확장",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "스페셜경제",
+              "title": "넷마블, 마블 퓨처파이트에 영화 연계 콘텐츠 확장",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DZy1acWVpMlRVMUU5Q2FUWVRGZVlQc1ExZEJEekVGZEVBWXdpeXE2SmtJWkNtS19sd3ZEQ245aDdKWE1zYUhKTDRGRTNNUllySzFCOGpPellJX09nR3hsaW5JN0R6V0NFcE1naA?oc=5",
+              "image": "https://cdn.speconomy.com/news/photo/202612/421256_417559_1639.jpg",
+              "url": "https://www.speconomy.com/news/articleView.html?idxno=421256"
+            },
+            {
+              "name": "워크투데이",
+              "title": "넷마블 ‘마블 퓨처파이트’, 영화 ‘어벤져스: 둠스데이’ 테마 업데이트",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjWk5ESTlubC1fbURCSVBtSTdQSVNXcXc2dGpPS0lxRVlnZW9oY2hHa19Kd3F2OVpFTmh3T3NlTWFZczNPWk11amxKSmtLQkpfUlVaMWVWX1NpbDFhaENiUlR4a1Atd3lOYjdUMQ?oc=5",
+              "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94345"
+            },
+            {
+              "name": "PNN",
+              "title": "영화 개봉 기념, '마블 퓨처파이트' 둠스데이 파트 1 업데이트",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SRnJnZjVnUnBWNGsyYVd5YWFLbVZIRmdfUmludy14cDlaVVgtYWJ3YmNibWt5ZUE2T2N3VXdRd0Zlc0pYWW1QZzdocVRDc21tc3FBQ0tOY3Y2bnZiM29GcFo0bGNFenU5?oc=5",
+              "image": "https://cdn.ipnn.co.kr/news/photo/202612/418755_81599_143.jpg",
+              "url": "https://www.ipnn.co.kr/news/articleView.html?idxno=418755"
+            },
+            {
+              "name": "전국뉴스",
+              "title": "[마블의 귀환]마블 팬들 기다린 '둠스데이'…넷마블, 퓨처파이트 대규모 업데이트",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zRnpSSnZjcmkwV0R4Zl9qY29IWDVmam5jcnhkRzN5QVhpUWFfRXNhUXE3Z0NiZ2FZV3Y1ZTluTXBMMUl5LWxvS1J5bW85aTRnMW5hZ05DMDhkaUs0RVpKazF2QkdCNlYyYU51Uk1vck4?oc=5",
+              "image": "https://cdn.jeonguknews.co.kr/news/photo/202612/88931_95321_532.jpg",
+              "url": "https://www.jeonguknews.co.kr/news/articleView.html?idxno=88931"
+            },
+            {
+              "name": "Korea IT Times",
+              "title": "넷마블 ‘마블 퓨처파이트’, 어벤져스: 둠스데이 업데이트…영화 세계관 확장",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UU1NDbEdJS3lFVUdvSVVvTTU5Zi16c1BKdzZiU1lHSnVVa1VfUnF4Mk5aQ2NIXzQwVktfaGdralRhTUxSWHJyZWl4RzR6aTBnWG5LbjYxUzh0cVRxN3BrZ19xb094S01PTG1odDctbGk?oc=5",
+              "image": "https://www.koreaittimes.com/news/thumbnail/202612/160472_110115_4526_v150.jpg",
+              "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160472"
+            }
+          ]
+        },
+        {
+          "headline": "‘젤다의 전설’ 첫 실사 영화, 내년 4월 개봉 확정..하이랄 누비는 링크",
+          "summary": "",
+          "source": "브레이크뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PQUdJMlE2ZnRJNjdOUVZIOGJHY1NIVm9aLXl3V0R3LTh3enltZWN2VGRiVS16VlVSazczckdJTmtMUQ?oc=5",
+          "original_title": "‘젤다의 전설’ 첫 실사 영화, 내년 4월 개봉 확정..하이랄 누비는 링크",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "브레이크뉴스",
+              "title": "‘젤다의 전설’ 첫 실사 영화, 내년 4월 개봉 확정..하이랄 누비는 링크",
+              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PQUdJMlE2ZnRJNjdOUVZIOGJHY1NIVm9aLXl3V0R3LTh3enltZWN2VGRiVS16VlVSazczckdJTmtMUQ?oc=5",
+              "image": "https://www.breaknews.com/data/breaknews_com/bigimg/2026122358212765.jpg",
+              "url": "http://breaknews.com/1263271"
+            },
+            {
+              "name": "애드뉴스인천",
+              "title": "‘젤다의 전설’ 실사 영화, 내년 4월 28일 국내 개봉",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mTktnY1dQTGRzMl9KYjJVVG1HVDR6S2dka2d3VG4xNVZ2emg1RHFUWWJPRlFGaHRpTjN1WWtXU1RRZnNBeGlFcTZKZHQ1aldYYUxwRTM4VFVPUlBqZXNVS25sV0l6S2Q5dWM0?oc=5",
+              "image": "https://cdn.addnewsin.com/news/photo/202612/65001_19517_3151.jpg",
+              "url": "https://www.addnewsin.com/news/articleView.html?idxno=65001"
+            },
+            {
+              "name": "지디넷코리아",
+              "title": "닌텐도, 실사 영화 ‘젤다의 전설’ 첫 예고편 공개…새해 4월 28일 국내 개봉",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40QXp0WEV2cExfVHFWcU83aVNBSnc2bWhCU252YjliQ21jelNkREF4TVpadGx4bF9LNGVGaVhucEJOOF9zdjRISmJFVmUtOF9jOFY3MnJR?oc=5",
+              "image": "https://image.zdnet.co.kr/2026/12/23/b7beacdcafcb2d4dc00e4c09cf0f3f9b.png",
+              "url": "https://zdnet.co.kr/view/?no=20261223101835"
+            },
+            {
+              "name": "IT조선",
+              "title": "실사 영화 ‘젤다의 전설’, 내년 4월 28일 韓 개봉… 美보다 이틀 빨라",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50bDdYOWI4bTZfYklEdzBjZkNqamdfS0o0eWFSQTVtMW01MFVTeDJFUUhRNU94Y3ExenZGYjRSYXltYVVkWjZHVlE1aEJ2LUE1QzQtNkNITXNNd1FYVXdQeTlTLXJ3ZlJraVVxNFVGaljSAXRBVV95cUxNazVhUUktWDZzSU1oQVRmX1VUNTJtb0Y1VnRTQTVMY1NuS0FMMXVOdEVRVW5IVFl3QnVBZXB0TXNnbVV6RGM3dDN3OHhVZ3c5SVBZVHBSYktMd1hPMXVOWkFFOUJacEoyS2RwQ2hIMl9hS0VlSA?oc=5",
+              "image": "https://cdn.it.chosun.com/news/photo/202612/3000000003999_504583_724.png",
+              "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003999"
+            },
+            {
+              "name": "뷰어스",
+              "title": "게임 속 모습 그대로…영화 ‘젤다의 전설’, 내년 4월 개봉",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWZ3BqWUI2a0FLb1JmOTRqMVJLUmNnU05ZbDBFSmVQZmRjTHpacjRBaDY2QVJ0eFQtU0FsRURreDFmZU1vOVhoVnk1aFA3R2lWRHBxSXlQaGE?oc=5",
+              "image": "https://cdn.coenworks.com/Files/30/News/202612/6456_20261223094500151.jpg",
+              "url": "https://theviewers.co.kr/View.aspx?No=4371063"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "김주원 310억 계약, 10년 대단계",
+          "summary": "국가대표 유격수 김주원이 10년 총액 310억 원에 다년 계약을 체결했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907716",
+          "original_title": "'국대 유격수' NC 김주원, 10년 310억 '역대 최고액' 계약",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'국대 유격수' NC 김주원, 10년 310억 '역대 최고액' 계약",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907716",
+              "image": "https://img.sbs.co.kr/newimg/news/20261224/202253088_1280.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "이번엔 310억… NC 김주원, 프로야구 역대 최고액 계약",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KMUxoaHdkeDBVNEJoaDNjVEZrQTZ3NHE5aHVDaXAzSXlLTTNVU3pnR1luYmNKcERQc3U2T3EyQTQxdUVINW1zRnluU3d0MnFPUGJ1R3c3bFU4QkdnNWF0Tnh1SEZETTRyVGVuSlFxVk5vWEhf0gFmQVVfeXFMTUhkYzlHczhCeEJwekQtN3NRNVVzR0VxcWF3RlFmdHVINjZwekpvTko2cExkNXNXMk1OMGNveHFZU1lxMzhDMjJjSDJ1LWNaM2ppMkV0RlI1ekM5aWxaT3poYXo0d2d3?oc=5",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135256665.4.jpg",
+              "url": "https://www.donga.com/news/Sports/article/all/20261224/135258561/2"
+            },
+            {
+              "name": "뉴시스",
+              "title": "NC, 김주원과 10년 총액 310억원 비FA 다년 계약…구자욱 넘어 역대 최고액(종합)",
+              "link": "https://www.newsis.com/view/NISX20261223_0003921188",
+              "image": "https://img1.newsis.com/2026/08/13/NISI20260813_0002212332_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "롱코트",
+    "tagline": "겨울의 정석, 실용과 세련의 조화",
+    "description": "롱코트는 겨울철 필수 아우터로, 길이와 소재가 다양해 온기와 스타일을 동시에 만족시킨다. 최근 연예인들의 매치에서 보듯 깔끔한 라인과 중성 색상이 인기를 끌고 있다. 실용성과 트렌드를 동시에 잡는 아이템으로 자리매김했다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "네이비 데님 롱코트",
+        "color": "네이비",
+        "hex": "#000080"
+      },
+      {
+        "category": "top",
+        "name": "블랙 터틀넥 니트",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "bottom",
+        "name": "다크그레이 스키니 진",
+        "color": "다크그레이",
+        "hex": "#1C1C1C"
+      },
+      {
+        "category": "shoes",
+        "name": "브라운 레더 부츠",
+        "color": "브라운",
+        "hex": "#8B4513"
+      },
+      {
+        "category": "bag",
+        "name": "그레이 크로스백",
+        "color": "그레이",
+        "hex": "#808080"
+      },
+      {
+        "category": "scarf",
+        "name": "카키 울 스카프",
+        "color": "카키",
+        "hex": "#F0E68C"
+      }
+    ],
+    "tips": [
+      "롱코트와 터틀넥을 매치하면 보온과 스타일을 동시에 챙긴다.",
+      "스키니 진으로 몸매 라인을 강조하면 가방 없이도 세련된 룩을 완성한다.",
+      "부츠를 고를 때는 무게감 있는 가죽이 겨울 분위기를 더한다."
+    ],
+    "weather_tip": "서울이 흐린 날씨와 낮은 기온에도 롱코트와 두꺼운 스카프를 겹쳐 입으면 따뜻함을 유지할 수 있다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 4,
+      "t_min": -2,
+      "rain_pct": 33,
+      "sky": "흐림",
+      "display": "서울 -2~4°C · 흐림 · 강수 33%"
+    },
+    "articles": [
+      {
+        "title": "요즘 옷 잘 입는 연예인들의 롱 코트 스타일링 8",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/23/%ec%9a%94%ec%a6%98-%ec%98%b7-%ec%9e%98-%ec%9e%85%eb%8a%94-%ec%97%b0%ec%98%88%ec%9d%b8%eb%93%a4%ec%9d%98-%eb%a1%b1-%ec%bd%94%ed%8a%b8-%ec%8a%a4%ed%83%80%ec%9d%bc%eb%a7%81-8/",
+        "note": "연예인들이 선보인 롱코트 스타일링을 소개하며, 다양한 색상과 소재의 장점을 강조한다.",
+        "image": "https://www.wkorea.com/wp_data/w/2026/12/style_6b2b917963c1d-1920x1080.jpg?x=777&y=835&ver=1.2.21",
+        "url": "https://www.wkorea.com/2026/12/23/%EC%9A%94%EC%A6%98-%EC%98%B7-%EC%9E%98-%EC%9E%85%EB%8A%94-%EC%97%B0%EC%98%88%EC%9D%B8%EB%93%A4%EC%9D%98-%EB%A1%B1-%EC%BD%94%ED%8A%B8-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-8/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "시작이 일의 가장 중요한 부분이다.",
+    "author": "플라톤",
+    "work": "국가"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 아이디어가 날아올라"
+      },
+      {
+        "animal": "소",
+        "text": "지속적인 노력으로 풍성한 수확"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전의 열정이 길을 비춘다"
+      },
+      {
+        "animal": "토끼",
+        "text": "배려가 당신을 부드럽게 감싸"
+      },
+      {
+        "animal": "용",
+        "text": "빛나는 비전이 당신을 이끈다"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜로운 선택이 길을 열어준다"
+      },
+      {
+        "animal": "말",
+        "text": "자유로운 발걸음이 꿈을 이끈다"
+      },
+      {
+        "animal": "양",
+        "text": "평온한 마음이 새로운 시작을 맞이한다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머가 당신을 빛내는 비밀키"
+      },
+      {
+        "animal": "닭",
+        "text": "새벽의 시작이 성공의 열쇠를 쥔다"
+      },
+      {
+        "animal": "개",
+        "text": "충실한 마음이 인연을 이어준다"
+      },
+      {
+        "animal": "돼지",
+        "text": "풍부한 에너지가 당신을 감싸준다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
