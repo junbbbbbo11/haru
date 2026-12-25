@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-25",
+  "weekday": "금요일",
+  "vol": 73,
+  "generated_at": "2026-12-25T09:00:17+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5223.44,
+      "change": 50.03,
+      "change_pct": 0.97,
+      "direction": "up",
+      "display": "5,223.44",
+      "change_display": "▲ 0.97%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1336.2,
+      "change": -0.1,
+      "change_pct": -0.01,
+      "direction": "down",
+      "display": "1,336.2원",
+      "change_display": "▼ 0.01%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 66124000.0,
+      "change": -40000.0,
+      "change_pct": -0.06,
+      "direction": "down",
+      "display": "6,612만원",
+      "change_display": "▼ 0.06%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 1,
+    "t_min": -11,
+    "rain_pct": 0,
+    "sky": "구름 조금",
+    "display": "서울 -11~1°C · 구름 조금 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "keyword": "강진광주고속도로",
+      "headline": "[속보] 강진광주고속도로 영업소 광장부 승용차 관련 추돌사고 처리중",
+      "summary": "",
+      "source": "스페셜타임스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zZ0xFYk1XYmcwS1R1Z2dRM1B5NlZDUWdubFFaVENmbmFOcmQyZnBPQUJMMGk3RXRuSjZlYkN0Z21oNW92b2JyNndnMTY0ZTVRZjBGVGJqS3JZdUpIYWJabTFvSDFQNWFDRWZ4dmJqUnVoYWs?oc=5",
+      "sources": [
+        {
+          "name": "스페셜타임스",
+          "title": "[속보] 강진광주고속도로 영업소 광장부 승용차 관련 추돌사고 처리중",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zZ0xFYk1XYmcwS1R1Z2dRM1B5NlZDUWdubFFaVENmbmFOcmQyZnBPQUJMMGk3RXRuSjZlYkN0Z21oNW92b2JyNndnMTY0ZTVRZjBGVGJqS3JZdUpIYWJabTFvSDFQNWFDRWZ4dmJqUnVoYWs?oc=5",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502282"
+        }
+      ]
+    },
+    {
+      "keyword": "음주 운전",
+      "headline": "원주서 음주운전 승용차가 중앙선 넘어 연쇄 충돌…4명 사상",
+      "summary": "",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261225013100062",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "원주서 음주운전 승용차가 중앙선 넘어 연쇄 충돌…4명 사상",
+          "link": "https://www.yna.co.kr/view/AKR20261225013100062",
+          "image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225013100062_01_i_P4.jpg"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "성탄절 전날 강원 원주서 음주운전 참변‥1명 사망·2명 부상",
+          "link": "https://imnews.imbc.com/news/2026/society/article/10003101_36918.html",
+          "image": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/25/hjs123_20261225_010454_3c81a4e4.jpg"
+        }
+      ]
+    },
+    {
+      "keyword": "박주호",
+      "headline": "'여섯 식구' 박주호♥안나, 조리원 퇴소하자마자 갓난아이와 외출… \"100일 기다린 적 없어\"",
+      "summary": "",
+      "source": "Chosunbiz",
+      "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MZTDOMJSGY3GEOBSMMYGMYZXG4/",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "title": "'여섯 식구' 박주호♥안나, 조리원 퇴소하자마자 갓난아이와 외출… \"100일 기다린 적 없어\"",
+          "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MZTDOMJSGY3GEOBSMMYGMYZXG4/",
+          "image": "https://biz.chosun.com/resizer/v2/GVRDMNZYGU4TQZLBMM2TSNTEGI.png?auth=b902ba8ddcbc4cda0c2b966e9c9037f1232f526408e0381986cf4d7e7f4028a3&width=650&height=341&smart=true"
+        },
+        {
+          "name": "스포츠조선",
+          "title": "박주호♥' 안나, 생후 20일된 넷째 딸과 외출 \"100일 기다린 적 없어\"",
+          "link": "https://www.sportschosun.com/entertainment/2026-12-25/202612250100144260010808",
+          "image": "https://www.sportschosun.com/article/html/2026/12/25/2026122501001442600108081.jpg"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261225004151072",
+          "original_title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261225004151072",
+              "image": "https://img5.yna.co.kr/photo/etc/up/2026/12/22/PUP20261222004001009_P4.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감",
+              "link": "https://www.donga.com/news/Inter/article/all/20261225/135265458/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135265459.1.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…'산타랠리' 기대감",
+              "link": "https://www.newsis.com/view/NISX20261225_0003923834",
+              "image": "https://img1.newsis.com/2026/10/10/NISI20261010_0002259626_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "현대백화점 해외패션 시즌오프 최대 50% 할인",
+          "summary": "현대백화점이 해외 패션 F/W 상품을 10~50% 할인해 1월까지 판매한다.",
+          "source": "비즈월드",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wLTV6WVVQQm9SeUJtc3BuOTNJLV8xNGVoVm5XZmt4SGVySnpGUWx5Y1VWQjhEeHpCQUxyaXZZeHRlaHQxY3U1UkM0UTJlc0lMVHBnSjVZLWY0MzlnTEpJQldTaUJuOGZsUHc?oc=5",
+          "original_title": "현대백화점, 해외패션 50여개 브랜드 시즌오프...‘최대 50% 할인’",
+          "coverage": 20,
+          "sources": [
+            {
+              "name": "비즈월드",
+              "title": "현대백화점, 해외패션 50여개 브랜드 시즌오프...‘최대 50% 할인’",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wLTV6WVVQQm9SeUJtc3BuOTNJLV8xNGVoVm5XZmt4SGVySnpGUWx5Y1VWQjhEeHpCQUxyaXZZeHRlaHQxY3U1UkM0UTJlc0lMVHBnSjVZLWY0MzlnTEpJQldTaUJuOGZsUHc?oc=5",
+              "image": "https://cdn.bizwnews.com/news/thumbnail/202612/156423_174769_364_v150.jpg",
+              "url": "http://www.bizwnews.com/news/articleView.html?idxno=156423"
+            },
+            {
+              "name": "재경일보",
+              "title": "현대백화점, 해외패션 F/W 상품 10~50% 할인…내년 1월까지",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PQmU1SUQ4RHVJMElYWW9YQ0JFUTBtZTFnVjNJWVpDMHVJUjRsQ01vZ3Y5LTRjclJhOHZZSjVmVUx0bEpfRksyLVRWYw?oc=5",
+              "url": "https://news.jkn.co.kr/post/1194625"
+            },
+            {
+              "name": "뉴스락",
+              "title": "현대백화점, 해외패션 FW 할인 행사…최대 50% 할인",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tZTR0TEs2XzJ6MWlhOV9scmdxdUdqYlJPX3UwZmJWVExud3JlQmdNN1hMeXRBbGljZ2tUU0VuRkNnNDB2VU1ZLVZDdHRHU0FPS0ZBaEVsTjFEMk5XeEx5Zzlqa0t2UV94YWpjRA?oc=5",
+              "image": "https://cdn.newslock.co.kr/news/thumbnail/202612/143426_130264_56_v150.jpg",
+              "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143426"
+            },
+            {
+              "name": "뉴스저널리즘",
+              "title": "현대百, 해외 패션 '시즌오프' 돌입…최대 50% 할인",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82T0lrSjBZeVB5Q0w2VWdKWDVnZ1pKLWZHaDRyT0F4SUQyT2otYlE0Z1N4M0JQOGZPdVBuVDcxNF9qNkVRUEVCaTZYU3pEVWRtMVU0c3dnZ01IeVh0NEdycEsyRmI0b0Q0WEZv?oc=5",
+              "image": "https://cdn.ngetnews.com/news/thumbnail/202612/557416_125056_4929_v150.jpg",
+              "url": "https://www.ngetnews.com/news/articleView.html?idxno=557416"
+            },
+            {
+              "name": "일간대한뉴스",
+              "title": "현대백화점, 'F/W 시즌 오프' 돌입 … \"해외패션 겨울 상품 구입 적기\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4bnkzN1oxNVV2Ymt0cjFDYS0yTjRZODVDVGx1Z0NEVEJsRHRCQ244bDJkQ1M1cnpod3M2UV9JVFJxRjJoRFdHX0tzRVJIaGlFcUpwb0xTdThQcUk3Y19jOUZLZVJ6b2c?oc=5",
+              "url": "http://www.dhns.co.kr/news/articleView.html?idxno=391701"
+            }
+          ]
+        },
+        {
+          "headline": "29CM, 스타일링 콘텐츠로 FW 상품 거래액 86% 증가",
+          "summary": "무신사가 운영하는 29CM이 자체 제작 스타일링 콘텐츠를 통해 F/W 상품 거래액을 86% 상승시켰다.",
+          "source": "한국섬유신문",
+          "link": "http://www.ktnews.com/news/articleView.html?idxno=151165",
+          "original_title": "29CM, 스타일링 콘텐츠 통했다…FW 소개 상품 거래액 86% 증가",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "한국섬유신문",
+              "title": "29CM, 스타일링 콘텐츠 통했다…FW 소개 상품 거래액 86% 증가",
+              "link": "http://www.ktnews.com/news/articleView.html?idxno=151165",
+              "image": "https://www.ktnews.com/news/thumbnail/202612/151165_135583_5124_v150.jpg"
+            },
+            {
+              "name": "부산일보",
+              "title": "스타일 제안에… 29CM 콘텐츠 소개 상품 거래액 56% 증가",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qeFlFQzRHeUlhWThoV1M3bllzTVBfYVgxdTRoNEJSbFBjS0lTd1F3RTR1MGoxcVRFSWM2d1gwa1VEcC1ZZGtyakNBR2FHNWVzSWlvTHBnMlYyY09qYlV0ejRpSEFnTU11SnRYYmRGM1lzclR3?oc=5",
+              "url": "https://www.busan.com/view/busan/view.php?code=2026122415034116867"
+            },
+            {
+              "name": "데일리안",
+              "title": "29CM, 스타일링 제안이 구매로…가을·겨울 소개 상품 거래액 86%↑",
+              "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPcVVnSFdEMHhLQVlCaUFwMWd5S1U3ZU9IZ3BRMmZvZUdJci1LMEJSbDZMVXBpVm92c2xMOGZTUVAzckxQMGJScEtaSDhzM1owUGJKYWRTMTBoa2hBckVUWUo3aDJuc3c1RHh0M1EzM2dmTF9ZaFRZNVB2V01BZTZRTkVJOExRVFd1aXhPQ0o2R0xOLVFneVdRdTZ0N3BYLUppc0pwaTdZQXBLWmlUblByU2JZNnM4YXB2dEZOakpDMkxyaXpWNkRNVjlocVdNLWd6cVBmRHJGa29rTGdNMDJHVEpaMHZ2Q3lCVFpTenJOUERWMTB3OW14OGtUN0tpZHNhVFc4?oc=5",
+              "image": "https://cdnimage.dailian.co.kr/news/202612/news_1798067958106_1731483_m_1.jpg",
+              "url": "https://www.dailian.co.kr/news/view/1731483/29CM-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EC%A0%9C%EC%95%88-%EA%B5%AC%EB%A7%A4%EB%A1%9C%EA%B0%80%EC%9D%84%EA%B2%A8%EC%9A%B8-2026"
+            },
+            {
+              "name": "매일일보",
+              "title": "29CM, 패션 콘텐츠 효과…가을·겨울 상품 거래액 86% 증가",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54NzZ1SG90YjVaeWxsU3Zmd0p2Y1hUYlhNekNUUlg1VHBIei1wNmFpSHRkWDBSYnFaZnI3eFkwUXFSRkNOdlBRRnFsdUJjT1JreE0yMi1va3BqYXYwbFU2Z0dsLTQ?oc=5",
+              "image": "https://cdn.m-i.kr/news/photo/202612/2034990_2036360_4314.jpg",
+              "url": "https://www.m-i.kr/news/articleView.html?idxno=2034990"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "진흥원, K-뷰티 해외 거점 19개소 운영",
+          "summary": "진흥원이 2027년 해외 거점 19개소 운영을 지원한다.",
+          "source": "시장경제신문",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zY2s4VnBjVHlkUzBFaXJ5SjlTZDh2NWxqRWRJbjVqanBmMV96bmd6c240dV8xektuWkdaSWFNRnI1andFd1Z0MkFsdjhDdG9yZ1UwSmlZcnVZVTJrNFZicHJlVlZfM1N2Mk5sTmhHdkY?oc=5",
+          "original_title": "진흥원, K뷰티 해외 영토 확장 지원... 내년 해외 거점 19개소 운영",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "시장경제신문",
+              "title": "진흥원, K뷰티 해외 영토 확장 지원... 내년 해외 거점 19개소 운영",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zY2s4VnBjVHlkUzBFaXJ5SjlTZDh2NWxqRWRJbjVqanBmMV96bmd6c240dV8xektuWkdaSWFNRnI1andFd1Z0MkFsdjhDdG9yZ1UwSmlZcnVZVTJrNFZicHJlVlZfM1N2Mk5sTmhHdkY?oc=5",
+              "image": "https://cdn.meconomynews.com/news/photo/202612/205237_210775_3513.jpg",
+              "url": "https://www.meconomynews.com/news/articleView.html?idxno=205237"
+            },
+            {
+              "name": "코스인코리아닷컴",
+              "title": "보산진, 2027년 중국에 K-뷰티 플래그십허브 신설… 해외 거점 19개소 운영",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TeWhZbjA2YzF6UEJfeEFKZEJiYi1sTnRlakZYSHgyMXE4N3F2eDhhaEhfLTVxeUI2Mk82bnlJZzJ3N0w1T3JsNkQ0UmQyWnhidjlyZUtEcno4aEgzSzMxSVQ4cw?oc=5",
+              "image": "https://www.cosinkorea.com/data/photos/20261252/art_17980802127157_fd2ccc.jpg",
+              "url": "https://www.cosinkorea.com/news/article.html?no=58998"
+            },
+            {
+              "name": "CNC NEWS",
+              "title": "보산진, 2027년 중국에 K-뷰티 플래그십 허브 신설... 해외 팝업 등 19개소 운영",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15S2UtdktFVll5NFF0Mm9OTUdXeUlVS3VPVmhRblFYX0c1R1ZPNVZuRDBwODBTa1NQaEVJRDR6ajJ2LUp5NjFfOEJFd2tCNkg3dWcyLVZ2c3FfOEZiSUVqc1lB?oc=5",
+              "image": "https://www.cncnews.co.kr/data/photos/20261252/art_17980797032009_143a5d.jpg",
+              "url": "https://www.cncnews.co.kr/news/article.html?no=11517"
+            },
+            {
+              "name": "한국아이닷컴",
+              "title": "K뷰티 '해외영토' 확장...경쟁력과 과제는?",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KcnRnMk80SWp3MWRnbzJodTdwejFKNk9zbXZfUVB4VllTMFlmXzRESWlGVUdsUE12VFRCWVVyVlRYWmRoV0w1eGFVZHZ5dkxQbk0xak8yQWc5bmtFeDBSX1Y0OWt1TXVCdUdmcERKQdIBb0FVX3lxTE9KcnRnMk80SWp3MWRnbzJodTdwejFKNk9zbXZfUVB4VllTMFlmXzRESWlGVUdsUE12VFRCWVVyVlRYWmRoV0w1eGFVZHZ5dkxQbk0xak8yQWc5bmtFeDBSX1Y0OWt1TXVCdUdmcERKQQ?oc=5",
+              "url": "https://www.hankooki.com/news/articleViewAmp.html?idxno=351517"
+            },
+            {
+              "name": "주간코스메틱",
+              "title": "K-뷰티 해외 진출 거점 확대 지원",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HMHBhNFhLU1lkbUxOUHVrZ2l6aldWQzR5cEp3cXgyU3g3NnNxd25EZEtFUmFHMGZWNjc5VnhacFhFODNoTVdSQ2VxNk5iT1hTakR2S3R1WWxSeGM5Zi1RazJfeGtsb2FmOEt6QWx3?oc=5",
+              "image": "https://cdn.geniepark.co.kr/news/photo/202612/61835_52846_4653.jpg",
+              "url": "https://www.geniepark.co.kr/news/articleView.html?idxno=61835"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "염증 수치 높으면 인지 기능 저하 가속",
+          "summary": "연합뉴스TV에 따르면 혈액 염증 수치가 높거나 급격히 상승하면 인지 기능 저하가 가속될 수 있다.",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5",
+          "original_title": "\"혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스TV",
+              "title": "\"혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224112039hnh_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261224112039hnh"
+            }
+          ]
+        },
+        {
+          "headline": "mRNA 치료제, 알츠하이머 효과 입증",
+          "summary": "후생신보에 따르면 mRNA 기반 치료제가 알츠하이머병 치료에 효과가 있는 것으로 확인되었다.",
+          "source": "후생신보",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5",
+          "original_title": "'mRNA 치료제', 알츠하이머병에도 효과 입증",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "후생신보",
+              "title": "'mRNA 치료제', 알츠하이머병에도 효과 입증",
+              "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5",
+              "url": "http://www.whosaeng.com/176476"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "배현진 징계 무효 장동혁 반발",
+          "summary": "배현진 의원이 징계 무효 판결을 받으며 장동혁 대표가 도보 행진에 동참했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909116",
+          "original_title": "'징계 무효' 배현진 \"원흉 사퇴하라\"…수세 몰린 장동혁",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'징계 무효' 배현진 \"원흉 사퇴하라\"…수세 몰린 장동혁",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909116",
+              "image": "https://img.sbs.co.kr/newimg/news/20261224/202253293_1280.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "배현진 당원권 정지 무효… 장동혁 ‘하명 징계’ 커지는 책임론",
+              "link": "https://www.donga.com/news/Politics/article/all/20261225/135265137/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135265291.1.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "징계 무효소송 이긴 배현진 “장동혁 사퇴를”…장 “절차 하자 없어, 수위 문제”",
+              "link": "https://www.khan.co.kr/article/202612242122025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/24/l_2026122501000806300074511.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "배현진 징계 무효소송 승소…\"양정 과중·재량권 남용\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261224055351004",
+              "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406630001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "트럼프, 쿠바 군사행동 수주 내 결정",
+          "summary": "미국 대통령이 쿠바에 대한 군사작전 여부를 수주 내에 결정하겠다고 밝힘. 쿠바 인근에서 군사훈련을 진행 중.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261225/135265614/1",
+          "original_title": "이번엔 쿠바?…트럼프 “군사행동 여부 수주 내 결정”",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "이번엔 쿠바?…트럼프 “군사행동 여부 수주 내 결정”",
+              "link": "https://www.donga.com/news/Inter/article/all/20261225/135265614/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135265632.1.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "쿠바 무력 공습 임박했나…트럼프 \"군사작전 여부 몇 주 내 결정\"",
+              "link": "https://www.newsis.com/view/NISX20261225_0003923839",
+              "image": "https://img1.newsis.com/2026/12/23/NISI20261223_0002327762_web.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "트럼프, 쿠바 군사작전 여부 \"몇 주 안에 판단 내릴 것\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909380",
+              "image": "https://img.sbs.co.kr/newimg/news/20261225/202253364_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "트럼프, 쿠바 공격 여부에 \"몇주 안에 판단 내리겠다\"",
+              "link": "https://www.yna.co.kr/view/AKR20261225005500071",
+              "image": "https://img2.yna.co.kr/photo/ap/2026/12/24/PAP20261224048801009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "예보, 생성형 AI 안내 서비스 '예솜AI' 출시",
+          "summary": "",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9neXlRZmlsWDhzS3RkTTRXbFd6R0x1aUd1OXg4WmtFMk4xeTM3cnY0SnlWdnJFR2FZbDlINzh4d1AteGtaYU9uMThxRXlzd0lOYXpSVFNZWjFxZw?oc=5",
+          "original_title": "예보, 생성형 AI 안내 서비스 '예솜AI' 출시",
+          "coverage": 9,
+          "sources": [
+            {
+              "name": "아주경제",
+              "title": "예보, 생성형 AI 안내 서비스 '예솜AI' 출시",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9neXlRZmlsWDhzS3RkTTRXbFd6R0x1aUd1OXg4WmtFMk4xeTM3cnY0SnlWdnJFR2FZbDlINzh4d1AteGtaYU9uMThxRXlzd0lOYXpSVFNZWjFxZw?oc=5",
+              "image": "https://image.ajunews.com/content/image/2026/12/24/20261224150347152910.png",
+              "url": "https://www.ajunews.com/view/20261224150247379"
+            },
+            {
+              "name": "포인트데일리",
+              "title": "예보, 생성형 AI 안내 서비스 '예솜AI' 도입",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52YkhrUHRmUGFOVEx4RHZxVW1GbkQ5d05KQXNoQnZzMVdGMFJweGR0YVRCbWpPTGc4bXVwdnhLcVVxLXdoQ09QZy1VZDZsbDFrOFd6cXVHbXdHdV9TSl9PdDByWi1jTVRoVFRJemlyLVDSAXRBVV95cUxOd1pTQXFNZm5iRVVvaWluTXZpM05ULS04ZThMTl9lYVJEdjlPUGUzVGVvUDliTEdOMW5QYndralhCZng3VGxJbGJHZXNwYjdoc3V0X2dBS3dMcUhoYzZvLWNmVGRvYm5KSUdGX2l0SDBYMWtGMQ?oc=5",
+              "image": "https://cdn.pointdaily.co.kr/news/thumbnail/202612/331337_328833_5856_v150.jpg",
+              "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331337"
+            },
+            {
+              "name": "비즈트리뷴",
+              "title": "예보, 생성형 AI 대화형 안내 서비스 도입… '예솜AI' 선봬",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tSHptZTA2TTJ1U2JIWnd1Ylp5cGo5SGNJcDNZYWMxcDlzWEJrbklZT3poMjlReUxCaE9xRkZpaDc5WDJXWlRLOVlnQy1kZVQ3c3IzS0dxUG14YmY4OFlhUmRmdGEyRlZjc1BTWDZVUEk?oc=5",
+              "image": "https://www.biztribune.co.kr/news/thumbnail/202612/365114_271640_3911_v150.jpg",
+              "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=365114"
+            },
+            {
+              "name": "에너지경제신문",
+              "title": "예금보험공사, 대국민 안내 서비스에 생성형 AI 활용",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kckhXejc5NjJfdy13ZXJJVDBBeUl5RnF5VkxXVi1KQnM0eGpJclZZWXdMUGZ0cTZwUWVXQ0pZNkJ6UG1iUEVTd3ZvRFliM2VCQ0JWOXNpcFJYdDlqM1BqSzBSaw?oc=5",
+              "image": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261224.4e4471255e9c4bf7afe544cd4b1ce3c4_R.png",
+              "url": "https://www.ekn.kr/web/view.php?key=20261224024457970"
+            },
+            {
+              "name": "브릿지경제",
+              "title": "예보, 생성형 AI로 국민 접점 확대…‘예솜AI’ 서비스 개시",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54dDYzYU40LWhFbFlNRWViOW5TbnEyYnZPQlV0LXgyLU5CVWF4Vjd0OUpUWnBRZGM2WElPM1FDekFGTXk3Qi1Dc2Y3RTVOUkJfU0hJckEzZFY4QQ?oc=5",
+              "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/24/.cache/512/20261224500613.png?v=20261225090426",
+              "url": "https://www.viva100.com/article/20261224500615"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "섬비엔날레 AI 홍보영상 100일 앞두고 공개",
+          "summary": "2027 제1회 섬비엔날레 개막이 D-100일에 접어들며 보령 원산도·고대도 AI 홍보영상이 공개되었다.",
+          "source": "저널25방송",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Dc1J4V2NNLS1hZ1laYkF2VUEtaFhFdjJZc1VwcmFoRGNFX2xJaEZIRHhUUFhxdk5PZFJtQ2JzdzNhcjBNWFNZRkpNX3RDLUJ5VThRai1sSmxzS2VXY2ljX3NYMTRKaFFtaFh3Vw?oc=5",
+          "original_title": "[저널25방송] 2027 제1회 섬비엔날레 개막 D-100…보령 원산도·고대도 AI 홍보영상 공개",
+          "coverage": 8,
+          "sources": [
+            {
+              "name": "저널25방송",
+              "title": "[저널25방송] 2027 제1회 섬비엔날레 개막 D-100…보령 원산도·고대도 AI 홍보영상 공개",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Dc1J4V2NNLS1hZ1laYkF2VUEtaFhFdjJZc1VwcmFoRGNFX2xJaEZIRHhUUFhxdk5PZFJtQ2JzdzNhcjBNWFNZRkpNX3RDLUJ5VThRai1sSmxzS2VXY2ljX3NYMTRKaFFtaFh3Vw?oc=5",
+              "image": "https://cdn.journal25.com/news/thumbnail/202612/598872_593196_4651_v150.jpg",
+              "url": "https://www.journal25.com/news/articleView.html?idxno=598872"
+            },
+            {
+              "name": "유스연합",
+              "title": "[뉴스추적플러스] 2027 제1회 섬비엔날레 개막 D-100…AI 홍보영상으로 원산도·고대도 미리 공개",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZR1ZPUXZ6czUybGdsclhSTTlvanNpd2ZlbnpMbmI3SmRWbXpEQ2F4ekM0c0txT3lFeGdBZ3h3MFhHVlhYTEw2dDlNQ3NNaENta1VV?oc=5",
+              "image": "https://img.ehom.kr/news/2026/12/24/b7099ef74446694886f16195ce4efdf6183616_thumb.jpg",
+              "url": "https://www.youthassembly.kr/news/1085085"
+            },
+            {
+              "name": "잡포스트",
+              "title": "섬비엔날레 개막 100일 앞두고 AI 홍보영상 공개",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01MHI0S3ZCbjN3Yzh4eGs5VTNVN200OGhoSGZQUHY4RVFyY0t4RnpHWWl5cnFleWJtaXptV3d3WGc5czhRNGxNUEJvT0hyQUVFOWlsLXVJWUlRcHZoTEtad0xZWHItbU5FRXJmNVpR0gFyQVVfeXFMUHk5bGZueTBvUUxCSm9FaTVzZXJ0TEEzN3BIejBNbk1FMzd5YWZDSmFKMFdlMzVOOUhzXzBNU1AxZWR3X3FxRmVYcll4T3RNcXBtYTRwWUVmaVQ0ZGZmUTdqZWlMRkxRQW5XRzNESzhSSEZR?oc=5",
+              "image": "https://cdn.job-post.co.kr/news/photo/202612/247585_352401_2234.jpg",
+              "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247585"
+            },
+            {
+              "name": "뉴데일리 충청세종",
+              "title": "개막 D-100…2027 섬비엔날레, AI 홍보영상 공개",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjWUEyUWJnRElab3d3NU5sd0lqWDl6TGJ2djlSMHJGdVNQODRzUmV1YkU1NkJld1FudWJSbGZxMTZkSHFiQ1Y0M2RURHJDS0Rnam9Ua3dwWC1lRkd4dklYWGlmRGd5bXlnTVFlQ1BXZEw5UFUtYmdGamtn0gF_QVVfeXFMUHNVdEkzRDhkYnRyTzhIMG1lQW1yU0xBZ0xRajJlX3lzWTRUZXZVa0JiTWhyRnR3T1U1OTh4WS1wM2ZWeUtQUUxzemVfVlktVDlnVXlRamNKWFdBX2gxb251U09IU3lPc3JENHR1eUthcTc4aUR5TnIxM0hqZ1JDOA?oc=5",
+              "image": "https://image.newdaily.co.kr/site/data/img/2026/12/24/2026122450020_0.jpg?u=20261224100454",
+              "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/24/2026122450020.html"
+            },
+            {
+              "name": "국제뉴스",
+              "title": "보령 섬비엔날레 개막 100일 앞두고 홍보영상 공개",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95N3pyLUhYSHFpUXhGMWxQYnVBV1lQUzlYZzJHN2M0cFVnRFc0NDBRWmViSGZmQUVLTnZHZzMwLUVjMXBIMDkxMVYtd0VZdUFUVWUxeUM3X3RKRVR3N2UxQzhUNktRaTlOZDBvMmpB?oc=5",
+              "image": "https://cdn.gukjenews.com/news/photo/202612/3791931_3980645_5437.jpg",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791931"
+            }
+          ]
+        },
+        {
+          "headline": "CGV 아트하우스, 독립·예술영화 320여편 개봉",
+          "summary": "CGV 아트하우스는 올해 독립·예술영화 320여편을 개봉하며 1인 관람 비율이 80%를 넘어섰다.",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDMWh6TF83YUowM1FQLTlqdlRVeVFwVnNteEhnRkxpSW1Wc1dpOURiV2Myc1Bwanp0dE5RdEthUDEzRURGSE5WSXh6LWVDWThIQlZIZEMyVUFKeGVk?oc=5",
+          "original_title": "CGV 아트하우스, 올해 독립·예술영화 320여편 개봉…1인 관람 80% 넘어",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "뉴스핌",
+              "title": "CGV 아트하우스, 올해 독립·예술영화 320여편 개봉…1인 관람 80% 넘어",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDMWh6TF83YUowM1FQLTlqdlRVeVFwVnNteEhnRkxpSW1Wc1dpOURiV2Myc1Bwanp0dE5RdEthUDEzRURGSE5WSXh6LWVDWThIQlZIZEMyVUFKeGVk?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/24/2612241555092110_818_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261224000881"
+            },
+            {
+              "name": "JTBC",
+              "title": "CGV 아트하우스, 올해 독립·예술 영화 320여편 개봉",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01N2xRTnBYMF95RDBrR0h1NUlQZEk0TmUyUlpOaFB2aEtwdHNKLTRPV3hlSHJXTk84Y09sUDNOUklHZURXLXluVnpmRzlHaXdyTm1TMQ?oc=5",
+              "image": "https://photo.jtbc.co.kr/news/jam_photo/202612/24/1db7058c-c372-4050-9f62-92828fac862d.jpg",
+              "url": "https://news.jtbc.co.kr/article/NB12334677"
+            },
+            {
+              "name": "브레이크뉴스",
+              "title": "CGV 아트하우스, 올해 독립·예술영화 320여편 개봉..80%가 ‘혼영’",
+              "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkdkJ1NlppbjNXQ1lKMy1CU2J0WmplcW5UUVNHRldnNWxIcU52SVpiVEZuQXVuQ191QURoSk5yenA3YUtaN2Nv?oc=5",
+              "url": "http://www.breaknews.com/1263746"
+            },
+            {
+              "name": "이코노미사이언스",
+              "title": "CGV, 독립·예술영화 320편 개봉...2030 관객 절반 끌어모았다",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ka1lCWFRwWTlCTWZKQlhCTWJCTXMxUW1fRlB5cnZPaG5lSlJmaUFiWjAxZzlJak5XdDh4YTlhbTVvTFQ3WGx4aGkzdENqN2c2V0ZidERmakwteU9mdTNPN2lXeTdwUDhDd1NrQUFIaw?oc=5",
+              "image": "https://cdn.e-science.co.kr/news/photo/202612/143088_76398_4441.jpg",
+              "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143088"
+            },
+            {
+              "name": "SBS연예뉴스",
+              "title": "CGV 아트하우스, 2026년 독립·예술영화 320편 개봉…최다 관객은 '호루몽'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85Z1hteE5EbThzN3RwMVRTc1NzMkhRV3c0TFd5WEZrOUtKSnVBcXUzNndRb0ltVXBIbjhBd0ZNcWlmNVNiUFhXNU5vRjMxVjZ1WXpJaTlqQThwbEN1QzdUYU92WFM4cU5rd3pNTdIBbEFVX3lxTE85Z1hteE5EbThzN3RwMVRTc1NzMkhRV3c0TFd5WEZrOUtKSnVBcXUzNndRb0ltVXBIbjhBd0ZNcWlmNVNiUFhXNU5vRjMxVjZ1WXpJaTlqQThwbEN1QzdUYU92WFM4cU5rd3pNTQ?oc=5",
+              "image": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/24/30001108265_16v9.jpg",
+              "url": "https://ent.sbs.co.kr/amp/article.do?article_id=E10010326630"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "아히, 트리플 크라운으로 KB손해보험 4연패 탈출",
+          "summary": "아히가 34점을 기록해 프로배구에서 트리플 크라운을 달성했고, KB손해보험이 4연패에서 벗어났다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909422",
+          "original_title": "'트리플 크라운' 아히 활약…KB 손해보험 4연패 탈출",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'트리플 크라운' 아히 활약…KB 손해보험 4연패 탈출",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909422",
+              "image": "https://img.sbs.co.kr/newimg/news/20261225/202253401_1280.jpg"
+            },
+            {
+              "name": "서울신문",
+              "title": "프로배구 KB손해보험, 삼성화재 꺾으며 4연패 탈출",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SSDc5amhobDFiX1Q5dm1lMEtIY1Z3cVcyVnFveDMxNVRtRFlGWHRQa1Z5dllURzNnVC03NXdNQmp3ZkhWQmpfczVGWFRjWklQYkRQd21TRUJsRVV6UUY5UWxBaUR2d0lfeXp2NG9maV94cUFZU0Fwd1lGdw?oc=5",
+              "image": "https://img.seoul.co.kr//img/upload/2026/12/24/SSC_20261224222044_O2.jpg",
+              "url": "https://www.seoul.co.kr/news/sport/volleyball/2026/12/24/20261224500347"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "KB손해보험, '보이 공백' 딛고 삼성화재 제압…4연패 탈출",
+              "link": "https://www.yna.co.kr/view/AKR20261224173100007",
+              "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224173100007_01_i_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'아히 트리플크라운' KB손해보험, 삼성화재 꺾고 4연패 탈출(종합)",
+              "link": "https://www.newsis.com/view/NISX20261224_0003923734",
+              "image": "https://img1.newsis.com/2026/12/24/NISI20261224_0002330640_web.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "토트넘 히샤를리송, 트라브존스포르 이적 확정",
+          "summary": "브라질 출신 공격수 히샤를리송이 토트넘에서 트라브존스포르로 이적이 확정되었으며, 다음 달 1일에 합류할 예정이다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909538",
+          "original_title": "토트넘 히샤를리송, 트라브존스포르 이적 완료…다음 달 1일 합류",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "토트넘 히샤를리송, 트라브존스포르 이적 완료…다음 달 1일 합류",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909538",
+              "image": "https://img.sbs.co.kr/newimg/news/20261222/202252311_1280.jpg"
+            },
+            {
+              "name": "news.sbs.co.kr",
+              "title": "토트넘 히샤를리송, 트라브존스포르 이적 완료…다음 달 1일 합류",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzlsQjRlTTdSUG9wWENaaVhwemVZSTN5V3NXckctTnNSN1E1UjRjWnU4TVplOGlRelVDMEp3LUlaYk40RjBSTDNabmNaSVFMTmZrMUlBV1RidGtuajdrS2dQeUp2NU0zWmkwQ05CT09fTE1rWS1WelBSOXlWUHQtdW5udkY2bVJVMHd2YWdoOA?oc=5",
+              "image": "https://img.sbs.co.kr/newimg/news/20261222/202252311_1280.jpg",
+              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909538&plink=RSSLINK&cooper=GSTAND"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "토트넘 히샤를리송, 트라브존스포르 이적 완료…내달 1일 합류",
+              "link": "https://www.yna.co.kr/view/AKR20261225016100007",
+              "image": "https://img8.yna.co.kr/photo/ap/2026/10/23/PAP20261023099401009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "rule",
+    "title": "돌이켜보니 올해는 이런 패션이 유행했네요",
+    "tagline": "ELLE Korea 최신 기사",
+    "description": "",
+    "items": [],
+    "tips": [],
+    "weather_tip": "",
+    "weather": {
+      "city": "서울",
+      "t_max": 1,
+      "t_min": -11,
+      "rain_pct": 0,
+      "sky": "구름 조금",
+      "display": "서울 -11~1°C · 구름 조금 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "돌이켜보니 올해는 이런 패션이 유행했네요",
+        "name": "ELLE Korea",
+        "link": "https://www.elle.co.kr/article/1915442",
+        "image": "https://www.elle.co.kr/resources/online/thumbnail/hf/2026/12/23/a2b78a5f-f0bd-407d-8fcd-79be755a5ed7.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "제비 한 마리가 봄을 만들지는 않는다.",
+    "author": "아리스토텔레스",
+    "work": "니코마코스 윤리학"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 아이디어가 반짝인다."
+      },
+      {
+        "animal": "소",
+        "text": "마음이 편안해지는 시간."
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전이 길을 열어준다."
+      },
+      {
+        "animal": "토끼",
+        "text": "웃음이 하루를 가득 채우네."
+      },
+      {
+        "animal": "용",
+        "text": "새로운 기회가 닥친다."
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 길을 밝혀준다."
+      },
+      {
+        "animal": "말",
+        "text": "마음속 에너지, 가벼워져."
+      },
+      {
+        "animal": "양",
+        "text": "하루가 부드럽게 흐른다."
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머 감각이 빛난다."
+      },
+      {
+        "animal": "닭",
+        "text": "새벽의 소리가 영감이 된다."
+      },
+      {
+        "animal": "개",
+        "text": "신뢰가 깊어지는 순간."
+      },
+      {
+        "animal": "돼지",
+        "text": "풍성한 웃음이 넘쳐흘러."
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
