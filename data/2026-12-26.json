@@ -1,0 +1,644 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-26",
+  "weekday": "토요일",
+  "vol": 74,
+  "generated_at": "2026-12-26T08:49:15+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44,
+      "direction": "up",
+      "display": "5,246.43",
+      "change_display": "▲ 0.44%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1332.8,
+      "change": -3.5,
+      "change_pct": -0.26,
+      "direction": "down",
+      "display": "1,332.8원",
+      "change_display": "▼ 0.26%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 67370000.0,
+      "change": 1206000.0,
+      "change_pct": 1.82,
+      "direction": "up",
+      "display": "6,737만원",
+      "change_display": "▲ 1.82%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": -8,
+    "t_min": -14,
+    "rain_pct": 0,
+    "sky": "맑음",
+    "display": "서울 -14~-8°C · 맑음 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "교통사고",
+      "headline": "수도권 고속도로 트럭사고 사망",
+      "summary": "수도권 2순환고속도로에서 트럭 운전자가 레미콘차에 충돌해 사망했다.",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261225011700065",
+      "original_title": "수도권2순환고속도로서 레미콘차 추돌한 트럭 운전자 숨져",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "수도권2순환고속도로서 레미콘차 추돌한 트럭 운전자 숨져",
+          "link": "https://www.yna.co.kr/view/AKR20261225011700065",
+          "image": "https://img0.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225011700065_01_i_P4.jpg"
+        },
+        {
+          "name": "OBC 뉴스",
+          "title": "김포 고속도로 레미콘 들이받아…트럭 운전자 숨져",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JSkloWDBaQ2h2bnNuRXVFSmt5ODY1Z3BRa1pjRHRIalRLeWRUZm5hNTlmTXp4ZnJ3cG5RQnl0ZnAycGVib2ZhcW10X3BjZWR1Q1FZMjgxbTg4SHBNLTZodGx6RmptTXZaU0E?oc=5",
+          "image": "https://cdn.theonetv.kr/news/thumbnail/202612/258372_261873_5023_v150.jpg",
+          "url": "https://www.theonetv.kr/news/articleView.html?idxno=258372"
+        }
+      ]
+    },
+    {
+      "kicker": "금융논란",
+      "headline": "이상민·이혜영 20년 전 합의 재거론",
+      "summary": "이상민과 이혜영 간 20년 전 합의가 재거론되며 법조계가 이례적 논란에 직면했다.",
+      "source": "뉴시스",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922318",
+      "original_title": "이상민·이혜영 공방, 법조계 \"20년 전 합의 끝난 사안…재거론 이례적\"",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "이상민·이혜영 공방, 법조계 \"20년 전 합의 끝난 사안…재거론 이례적\"",
+          "link": "https://www.newsis.com/view/NISX20261224_0003922318",
+          "image": "https://img1.newsis.com/2026/12/16/NISI20261216_0002321976_web.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "산업신용",
+      "headline": "에코프로 신용등급 A-에서 BBB+로 강등",
+      "summary": "에코프로의 신용등급이 A-에서 BBB+로 강등되며 계열사 지원 부담이 늘어났다.",
+      "source": "연합인포맥스",
+      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451235",
+      "original_title": "에코프로 신용등급 'A-'서 'BBB+'로 강등…계열사 지원 부담",
+      "sources": [
+        {
+          "name": "연합인포맥스",
+          "title": "에코프로 신용등급 'A-'서 'BBB+'로 강등…계열사 지원 부담",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451235",
+          "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4451235_365797_255_v150.jpg"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출",
+          "summary": "",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261225/135268278/1",
+          "original_title": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출",
+              "link": "https://www.donga.com/news/Economy/article/all/20261225/135268278/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135268279.1.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUTNqU2NjMDhEeGRUQlMwQl9lWGNqZm9XTmxOTjM0N2c4czN4bGd6TVVtU0JaSWJ4eDdXeS1kOWh6VTJqQzN5VG5EMmtQWDhYLXFaMDBhX0p0bDNLcEFVTA?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/370/imgdb/original/2026/1225/20261225501583.webp",
+              "url": "https://www.hani.co.kr/arti/economy/it/1293728.html"
+            }
+          ]
+        },
+        {
+          "headline": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261225016900009",
+          "original_title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+              "link": "https://www.yna.co.kr/view/AKR20261225016900009",
+              "image": "https://img6.yna.co.kr/photo/reuters/2026/12/22/PRU20261222029601009_P4.jpg"
+            },
+            {
+              "name": "전자신문",
+              "title": "달러 7.9% 뛰며 4년 만 최대 상승 눈앞…유로 8.8% 하락·원화 7.8% 강세",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VTTctVGpRYlctM0tIdk1ZV1hBSUEtM1ZmR202R3RYdE1DVUp0TUdWb09kYTdpcmdCSjlDdExBaDBFV1VrVXZtd1l6U1N5QQ?oc=5",
+              "url": "https://www.etnews.com/20261225000041"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "남성 패션, 대담과 편안함이 주도",
+          "summary": "전통적 미니멀리즘에서 벗어나 대담한 미학이 등장, 옷을 온전히 즐기고 편안함을 강조한다.",
+          "source": "VOGUE Korea",
+          "link": "https://www.vogue.co.kr/2026/12/25/%ec%98%ac%ea%b2%a8%ec%9a%b8-%eb%9f%b0%ec%9b%a8%ec%9d%b4%ec%97%90%ec%84%9c-%ec%82%b4%ed%8e%b4%eb%b3%b8-%eb%82%a8%ec%84%b1-%ed%8c%a8%ec%85%98-%ed%8a%b8%eb%a0%8c%eb%93%9c-10/",
+          "original_title": "올겨울, 런웨이에서 살펴본 남성 패션 트렌드 10",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "VOGUE Korea",
+              "title": "올겨울, 런웨이에서 살펴본 남성 패션 트렌드 10",
+              "link": "https://www.vogue.co.kr/2026/12/25/%ec%98%ac%ea%b2%a8%ec%9a%b8-%eb%9f%b0%ec%9b%a8%ec%9d%b4%ec%97%90%ec%84%9c-%ec%82%b4%ed%8e%b4%eb%b3%b8-%eb%82%a8%ec%84%b1-%ed%8c%a8%ec%85%98-%ed%8a%b8%eb%a0%8c%eb%93%9c-10/",
+              "image": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b2684dc35292-1920x1080.jpg?ver=1.1.94",
+              "url": "https://www.vogue.co.kr/2026/12/25/%EC%98%AC%EA%B2%A8%EC%9A%B8-%EB%9F%B0%EC%9B%A8%EC%9D%B4%EC%97%90%EC%84%9C-%EC%82%B4%ED%8E%B4%EB%B3%B8-%EB%82%A8%EC%84%B1-%ED%8C%A8%EC%85%98-%ED%8A%B8%EB%A0%8C%EB%93%9C-10/"
+            },
+            {
+              "name": "Vogue korea",
+              "title": "올겨울, 런웨이에서 살펴본 남성 패션 트렌드 10",
+              "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPdnJTNDdFZGduUWl0N0c1MjIzVVpIMEtPclpSVmtfTmJUSDFuRmJGMkFSOHZvc0U1VW5tMmMyaXVpNjIwTFo2WnRLNm52eTF6a1luVGpmdHZTWTgweVBZVTRZTktUdmJ2MHlkTTFQOHp0akdrY0dfQ2xlbDRySjhaUDNQWEZfNGJXQk9PYi1vVFpyQTN1ekF3YlRjMFQ2eFJ4V2k4eXNldVNtTENDVXdkX3l1dkQzdEc4ZzNmdkFIdGhPN09XVEc3OHhKdE9BNm1yZG9zdUtya1hrRElOV1NfREE5SVlOU0VGR2NhRWNKMlAzZjZnblBWSy16Mm9vWUtlTFdhc3JtV0ZVZXN6ZHVTNUEyTW41aGE4bmZhU0Vhc252N2hveTUweE90RFZBR1U?oc=5",
+              "image": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b2684dc35292-1920x1080.jpg?ver=1.1.94",
+              "url": "https://www.vogue.co.kr/2026/12/25/%EC%98%AC%EA%B2%A8%EC%9A%B8-%EB%9F%B0%EC%9B%A8%EC%9D%B4%EC%97%90%EC%84%9C-%EC%82%B4%ED%8E%B4%EB%B3%B8-%EB%82%A8%EC%84%B1-%ED%8C%A8%EC%85%98-%ED%8A%B8%EB%A0%8C%EB%93%9C-10/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "윤채·다니엘라, 캣츠아이에서 K-사랑 전개",
+          "summary": "캣츠아이 윤채와 다니엘라가 K-사랑을 보여주는 모습이 화제다.",
+          "source": "엘르 코리아 │ ELLE KOREA",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdnFDelJ2NmpXaktYME05XzZTLU8tNWtGTmxZbG1RMDNZeHFHTXpsU0NHUkIxeHFMT24tbTEwbnZKUVUwckxVYmVUZFJBZ1E?oc=5",
+          "original_title": "캣츠아이 윤채와 다니엘라의 못 말리는 K-사랑",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "엘르 코리아 │ ELLE KOREA",
+              "title": "캣츠아이 윤채와 다니엘라의 못 말리는 K-사랑",
+              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdnFDelJ2NmpXaktYME05XzZTLU8tNWtGTmxZbG1RMDNZeHFHTXpsU0NHUkIxeHFMT24tbTEwbnZKUVUwckxVYmVUZFJBZ1E?oc=5",
+              "image": "https://www.elle.co.kr/resources/online/thumbnail/hf/2026/12/25/cca31fe4-cae2-4279-b66d-61c9a0565877.jpg",
+              "url": "https://www.elle.co.kr/article/1915540"
+            },
+            {
+              "name": "Howl.link",
+              "title": "캣츠아이 윤채와 다니엘라의 못 말리는 K-사랑 (KATSEYE, Yoonchae, Daniela, EYEKONS, K-Food, K-Beauty) I ELLE KOREA",
+              "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5OaE96WlVtbEtVNi1KYVFlaUxpVU94VlNteEtjaThpVUFnTHVjakpWb19HVUI5MmY1bWJ3?oc=5",
+              "url": "https://t.co/1iuypk1sI3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "20대 10명 중 7명 비타민D 부족",
+          "summary": "연합뉴스TV는 20대 10명 중 7명이 비타민D 부족을 보였다고 보도했다.",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZnZlX2FRZnhMVUsyZkVrZ29FNXQ0c3I0WHoyYkE2QlFxRFB1TklwUzhBWmpISkVMNy0wLTBrV0NrdGNFSkRlVFNUUC1RbW9aSmhGY3lXc3BwSDhlV1ZrQV9yejA0Um8?oc=5",
+          "original_title": "“젊으니 괜찮다?“…20대 10명 중 7명 ’비타민D’ 부족",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스TV",
+              "title": "“젊으니 괜찮다?“…20대 10명 중 7명 ’비타민D’ 부족",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZnZlX2FRZnhMVUsyZkVrZ29FNXQ0c3I0WHoyYkE2QlFxRFB1TklwUzhBWmpISkVMNy0wLTBrV0NrdGNFSkRlVFNUUC1RbW9aSmhGY3lXc3BwSDhlV1ZrQV9yejA0Um8?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261225/AKR202612251620019V1_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR202612251620019V1"
+            }
+          ]
+        },
+        {
+          "headline": "발톱 깎아 작은 상처, 발 절단 위험",
+          "summary": "미주중앙일보는 발톱을 깎은 후 작은 상처가 발 절단 위기로 이어질 수 있다고 보도했다.",
+          "source": "미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nOGZ5cE9DZWNSVlNMRllHZ3BQczZqRC1IZmVsYUlwblNNbzVPVl8yckRHbXhVbmtHd0h4dXVvd211S0hRT2g5dno4bkFyMVBjMFNhbmFMNmtCSHNYWnhXQ0tR?oc=5",
+          "original_title": "발톱 깎다 작은 상처…대수롭지 않게 넘겼다가 ‘발 절단’ 위기",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "미주중앙일보",
+              "title": "발톱 깎다 작은 상처…대수롭지 않게 넘겼다가 ‘발 절단’ 위기",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nOGZ5cE9DZWNSVlNMRllHZ3BQczZqRC1IZmVsYUlwblNNbzVPVl8yckRHbXhVbmtHd0h4dXVvd211S0hRT2g5dno4bkFyMVBjMFNhbmFMNmtCSHNYWnhXQ0tR?oc=5",
+              "image": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/26/ee1c4d2b-c470-4a6b-b9d0-144878da9f53.jpg",
+              "url": "https://www.koreadaily.com/article/20261225140046968"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "‘성탄절 화재 참변’ 삼남매 임시분향소 마련···영정 대신 생전 사진",
+          "summary": "",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612252057001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "‘성탄절 화재 참변’ 삼남매 임시분향소 마련···영정 대신 생전 사진",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "‘성탄절 화재 참변’ 삼남매 임시분향소 마련···영정 대신 생전 사진",
+              "link": "https://www.khan.co.kr/article/202612252057001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/25/news-p.v1.20261225.81e5c7edcb4142318935c95834e3dbff_P1.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "’성탄절 참변’ 삼남매 임시분향소…영정 대신 세 아이 웃는 사진",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZOFZqUHpONFU4Sm9Sd24wRkVUZEJiOEpuTl9BR2NkTjlPZTRkb3ZQVHNnSlhVR3o4UjVGMnJuSHhBV2pVWU92aHNndWxqN3RpYjhFbFUtMVZXT0ZxQk5SRFBmVFB3RFk?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261225/AKR20261225213128xKc_02_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261225213128xKc"
+            }
+          ]
+        },
+        {
+          "headline": "李대통령, 성탄 미사·예배 참석…靑 \"국민 평안·화합 기원\"",
+          "summary": "",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261225054300001",
+          "original_title": "李대통령, 성탄 미사·예배 참석…靑 \"국민 평안·화합 기원\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "李대통령, 성탄 미사·예배 참석…靑 \"국민 평안·화합 기원\"",
+              "link": "https://www.yna.co.kr/view/AKR20261225054300001",
+              "image": "https://img2.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410990001300_P4.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "이 대통령 부부, 성탄절 맞아 명동성당·새문안교회서 미사와 예배···“국민 평안·화합 기원”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UdW9zbUZyeHk5bFI2MXBWYnAtd3p1eTNNeXk0SWl2RHhvZXFJWDVJam9GTmx2SVp4cmk5UXhPNU9BTVhNYWRCRlh6dmJLWW43TVh5enZsMC1iZ9IBX0FVX3lxTE56djIxZ3c3NVdJWTlCdGZ1cWZaV2dhemhzQzRfWUkxUGxTWFFaNzctRXo3clhvblNFMGE1SVNRZHB2Mm9QMUd3UUVoRTJFdGdld21vYWtsT3YxdTVJWmdN?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/25/ams.V01.photo.KHN.P.20251225.P12025122520065578723738812_P1.jpg",
+              "url": "https://www.khan.co.kr/article/202612251822001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "이스라엘, 가자 공습으로 무기시설 파괴 시도",
+          "summary": "이스라엘이 24일 가자지구를 공습해 하마스 무기 생산시설 파괴를 목표로 했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261226/135268645/1",
+          "original_title": "이스라엘, 성탄절 전야 가자 공습…“하마스 무기 생산시설 파괴”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "이스라엘, 성탄절 전야 가자 공습…“하마스 무기 생산시설 파괴”",
+              "link": "https://www.donga.com/news/Inter/article/all/20261226/135268645/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135268646.1.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "이스라엘군, 성탄 전야 가자지구 공습‥\"무기 제조시설 파괴\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZWXNMQWNHUkV3MFE4OVM1WUJZTzlTRXowMjlpRlk5d2Q1UWFnTzg5UU11NTlyQ21IV2hLMDI0RmtIb0RFWFdDVHFBaFk0ZnZXM2RWc1pHZ2pDWlctZno4Nk0yX2JnaV9VU0hXX3M2RHZ2WXZ1RlHSAXZBVV95cUxNRlk3bzI3WEc1a3RFYWpGeE5MekM5UXVwMzdaSmExU054VkloZ0Z0LTFnTnBtcGR1ZXhQTnY1eUFnMk85MDh1Q0E1UE5qOFQ1WklRdEtzbDFBenFyLVllajk2WXNJX0JEVl93TWhfRWZVRTkxZmFB?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/26/jinykim0906_20261226_043551_90326bd9.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/10003241_36925.html"
+            },
+            {
+              "name": "뉴시스",
+              "title": "이스라엘, 성탄절 전야 가자 공습…\"하마스 무기 생산시설 파괴\"",
+              "link": "https://www.newsis.com/view/NISX20261225_0003924156",
+              "image": "https://img1.newsis.com/2026/12/22/NISI20261222_0001840010_web.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "이스라엘군, 성탄 전야 가자지구 공습…\"무기 제조시설 파괴\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910069",
+              "image": "https://img.sbs.co.kr/newimg/news/20261226/202253531_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "이스라엘군, 성탄 전야 가자지구 공습…\"무기 제조시설 파괴\"",
+              "link": "https://www.yna.co.kr/view/AKR20261225064500099",
+              "image": "https://img6.yna.co.kr/photo/etc/epa/2026/12/25/PEP20261225067101009_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "러시아, 휴전 직후 키이우에 탄도미사일 공격",
+          "summary": "성탄절 휴전이 끝난 뒤 1시간 후 러시아가 키이우에 탄도미사일을 발사했다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261226_0003924204",
+          "original_title": "러, 성탄절 휴전 직후 우크라 수도에 탄도미사일 발사",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "러, 성탄절 휴전 직후 우크라 수도에 탄도미사일 발사",
+              "link": "https://www.newsis.com/view/NISX20261226_0003924204",
+              "image": "https://img1.newsis.com/2026/12/25/NISI20261225_0001843582_web.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "성탄절 휴전 끝난 지 1시간 만에…러, 키이우에 탄도미사일 공격",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uOThVVmNseVNRTUhiRWlqc0E0UExGSkdVQm9BVUdqT3hqcXBxd2xZWFZtRVMzSjJTNF9WOFRVeXI2MTlGWlV5SktZNk1IMWpFTzVFSnI2SkFHZ9IBX0FVX3lxTE1pWm5IU1VncGp2VEFScmtPYXZTTTEwQWZWSDhBS2F1cW9ZcEtFT3dNbWNEdGw1ZTZPUjYxeXhMOFhjQ3FoSXZIb1NWNzdoTlpDV2xMMGFZejJkNXhBZFNZ?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/26/news-p.v1.20261226.71d4dc74232040c0a0fe5dada0700ee3_P1.jpg",
+              "url": "https://www.khan.co.kr/article/202612260825001"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "\"러-우 48시간 성탄절 휴전 끝나자마자 키이우에 미사일 공격\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910234",
+              "image": "https://img.sbs.co.kr/newimg/news/20261226/202253570_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "러, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격",
+              "link": "https://www.yna.co.kr/view/AKR20261226009600009",
+              "image": "https://img0.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226009600009_01_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "대통령, ‘모두아이’ AI 활용 독려",
+          "summary": "대통령은 ‘모두아이’ AI 활용을 권고하며 클로드 AI를 부러워하지 않는다.",
+          "source": "경기일보",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEZiTHBjQUpGNTNHR3dpdm5WcWs2VW0xdXluTV9nUl9sa3ZQUUlYOUlFRFRhQnpwUVJ6cDQ1NHlNRzlFck15T0dxVkc5bWthWmxKNUdkNXpEMTg?oc=5",
+          "original_title": "李대통령, “잘 키운 모두아이, 열 클로드 안 부럽다”...‘모두의 AI’ 이용 독려",
+          "coverage": 12,
+          "sources": [
+            {
+              "name": "경기일보",
+              "title": "李대통령, “잘 키운 모두아이, 열 클로드 안 부럽다”...‘모두의 AI’ 이용 독려",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEZiTHBjQUpGNTNHR3dpdm5WcWs2VW0xdXluTV9nUl9sa3ZQUUlYOUlFRFRhQnpwUVJ6cDQ1NHlNRzlFck15T0dxVkc5bWthWmxKNUdkNXpEMTg?oc=5",
+              "image": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/25/.cache/512/20261225580111.jpg",
+              "url": "https://www.kyeonggi.com/article/20261225580110"
+            },
+            {
+              "name": "세계일보",
+              "title": "李대통령 “잘 키운 ‘모두아이’, 열 ‘클로드’ 안 부럽다”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wWmRVbzVPR0lWSmNGZFVTaksyNWdOWkZkT1Rid2daYk9DSVhXbi1xODI1U3ZLZmxnUFkybUZEdlkyOG9McVJMRDZSWUljc255VVVVTkVFb0QyS3k1RDZFQzNZRmdVejR3SEZ3?oc=5",
+              "image": "https://www.segye.com/content/image/2026/12/25/20261225504392.jpg",
+              "url": "https://www.segye.com/newsView/20261225504168?OutUrl=google"
+            },
+            {
+              "name": "한국일보",
+              "title": "이재명 대통령 \"잘 키운 모두아이, 클로드 안 부럽다\"",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PWGtZM0doR0o4SmhQbkc5YWlLZ2VkWGE2TEloVlBFaUZsZTNrS1Y2SDBQZ3NJSlhURkpicnc4OVZsWG9MdWw2X3RGcENXRGwydm9JNGRQblY5Vl80QWpoakt5ekE1d0lYR1RkNXRR0gFzQVVfeXFMTnNzRHVXYWFBMWdYb2hHWU9DTDEzREFPejdxU2QzNXZ6ZVFwTTA4TVNlVk1VR2NMVHJMamZNQ1ctZXZqR2NUaVdsQXN0R25fQWJvZnltV2NKbUVBcnByTkkxME9NQWluNXliTjBTNjhSRGRFNA?oc=5",
+              "image": "https://newsimg.hankookilbo.com/2026/12/25/35d90cb0-da98-49da-b26c-999b8eb704db.jpg",
+              "url": "https://www.hankookilbo.com/news/article/A2026122515050001378"
+            },
+            {
+              "name": "경향신문",
+              "title": "이 대통령 “잘 키운 ‘모두아이’, 열 클로드 안 부럽다”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iM1g5alJhTGVSSVJEaWQ4LWg4SHd1UnE2dmtHZFhRYzhyaXoyYklYS2wyX3V4eDAzWWZOTS05TGFreHhqejVNMUtpZnNLOWtvckk4S1hpS3lGUdIBX0FVX3lxTFBlY1poLWpJMU54N1RtWFNfLXFBVHZoaUJaY3hIN0xfdk51U2JEZnItbllPeGpLTUliNzRLeFNCaUZhdnRaMW9lWENDTUs3M0tVUVFPeU5NalVRT2xzNGtj?oc=5",
+              "image": "https://img.khan.co.kr/news/2026/12/25/news-p.v1.20261222.ddd8c0e9c0554d64a47f3e752a3bb62d_P1.jpg",
+              "url": "https://www.khan.co.kr/article/202612251505001"
+            },
+            {
+              "name": "M이코노미뉴스",
+              "title": "李대통령 “잘 키운 모두아이, 열 클로드 안 부럽다”...국산 AI 활용 독려",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qRTIxS2tDc3o0UzhuNDl1NURNVWEtSW1GVDVRMUFlRDhnTnJQanRuNzdFbnlkaG55RVNxTlFyZnpRci1lUWtnOV85MmZtY0lHX2V3ZWo4ZVBjOEdFNDBYZXhDNWRaQW8?oc=5",
+              "url": "https://www.m-economynews.com/news/article.html?no=74807"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "듄 파트3 11일만 100만 관객 돌파",
+          "summary": "듄 파트3가 개봉 11일째 100만 관객을 돌파했다.",
+          "source": "bnt뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxTExfeGJqb3g3bDVWaVpPZ0RKNVoySnJ5NkFLLWw4bGJlWm5ZWlIxVWVsNzViTmx5THVnMlZEUEUwZjFwUEVaZ2Q1blJTa3R5dnZUaGExa2paeWdlNHJocjVYYUE?oc=5",
+          "original_title": "듄 파트3, 개봉 11일만 100만 돌파",
+          "coverage": 8,
+          "sources": [
+            {
+              "name": "bnt뉴스",
+              "title": "듄 파트3, 개봉 11일만 100만 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxTExfeGJqb3g3bDVWaVpPZ0RKNVoySnJ5NkFLLWw4bGJlWm5ZWlIxVWVsNzViTmx5THVnMlZEUEUwZjFwUEVaZ2Q1blJTa3R5dnZUaGExa2paeWdlNHJocjVYYUE?oc=5",
+              "url": "https://www.bntnews.co.kr/article/view/bnt202612260046"
+            },
+            {
+              "name": "싱글리스트",
+              "title": "'듄: 파트3' 개봉 11일째 100만 돌파...N차 관람 열풍",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yc2puRzJXSENTT0VlZXh1QW9CSEVldVVmbllwZG9RT3NUNnZvOHdzTV9SU2FVUHl2QXlBVUJIQUVfRzMyd1haMmExd3VDZUlCaGplYzZDT2hQQ0JFOHVYRnotc3pjdw?oc=5",
+              "image": "https://cdn.slist.kr/news/thumbnail/202612/792650_1208820_59_v150.jpg",
+              "url": "https://www.slist.kr/news/articleView.html?idxno=792650"
+            },
+            {
+              "name": "ER 이코노믹리뷰",
+              "title": "‘어벤져스: 둠스데이’ 400만명 돌파…‘듄: 파트 3’ 100억원 돌파 [12월 25일 영화 박스오피스]",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14d2R3UGhCVnMwV3NWcnE5TVhYUzAybk82SGRLM2FZdldjRzJTaHNiSFBEeFBPU2phRG5zcUZtZnJwNEkyTVhIMml1Y2xNWk4waDBOdEJqQnplV0RNcmRwRk1QRG9vNVB5NVBDYQ?oc=5",
+              "image": "https://cdn.econovill.com/news/thumbnail/202612/762275_741576_1949_v150.jpg",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=762275"
+            },
+            {
+              "name": "iMBC 연예",
+              "title": "‘어벤져스: 둠스데이’ 400만 관객 돌파…올해 외화 흥행 TOP3 등극",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UemlyaUQxbzhNODVHQ2dUM3RET1ZTUGRjQ1BxTnIyMV9QTnRQMDRoR0sxMDVDZU9va285MklUUjBlWmhxdDN3eDZCaHN3bDJBekxyMg?oc=5",
+              "image": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/25/ffd969b5-11b4-4c45-b40c-39fbcdd33aed.jpg",
+              "url": "https://enews.imbc.com/News/ViewAmp/529370"
+            },
+            {
+              "name": "SWTV",
+              "title": "′어벤져스: 둠스데이′, 개봉 열흘 만에 400만 관객 돌파…올해 국내 개봉 외화 흥행 ′톱3′",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10ZHNrWGJGTUsxSXZVZjVHUkF6MGtxcVpvbEpNbVdrRGY0QldRdHNiRWg5UXFxelVNTVlUMHBSanZ2Z25aUmhGSFFUcGt3SVRORkNMYkx3ZDJiRkNoV3VCdmpLZkZuQjBGOUhz0gFrQVVfeXFMTXRkc2tYYkZNSzFJdlVmNUdSQXowa3FxWm9sSk1tV2tEZjRCV1F0c2JFaDlRcXF6VU1NWVQwcFJqdnZnblpSaEZIUVRwa3dJVE5GQ0xiTHdkMmJGQ2hXdUJ2aktmRm5CMEY5SHM?oc=5",
+              "url": "https://m.swtvnews.com/news/amp.html?ncode=1065614046879449"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "정지석 트리플크라운, 대한항공 5연승",
+          "summary": "정지석이 트리플크라운을 기록하며 대한항공이 5연승을 달리고 선두에 올랐다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948",
+          "original_title": "'정지석 트리플크라운'…대한항공, 5연승 선두 도약",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'정지석 트리플크라운'…대한항공, 5연승 선두 도약",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948",
+              "image": "https://img.sbs.co.kr/newimg/news/20261225/202253525_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "남자배구 대한항공, 5연승 질주하며 1위로…정지석 트리플크라운(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CODNwWHBwRVgyTU1GU0dYM21EdjRPcjdRR2wxNWF2dlpVZW02MUZCMFdSSlpabG4wMTc2V0w2bVlmaFFGU0dKNk5RNlkyWURWMkJiZldpQUpCWGvSAWBBVV95cUxNRWsxdm9GVXdzRlVzZUI5Skhxd1RZbnlEM1FHc0JNdFZNbDRmMmVKRWdKd01tYk5uaEt3THIyTWpQcWZlaVMzWm9wTGdXeTJDbVJVOEowNUQ4TEFwXzNOOXI?oc=5",
+              "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225046851007_01_i_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261225046851007"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "리틀 블랙 드레스",
+    "tagline": "모든 순간에 어울리는 클래식",
+    "description": "리틀 블랙 드레스는 단색의 우아한 드레스다. 깔끔한 실루엣과 다채로운 매치가 가능해 일상과 행사 모두에서 활용된다. 세련된 분위기를 연출하면서도 편안함을 제공한다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "블랙 트렌치 코트",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "dress",
+        "name": "블랙 미디 드레스",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "shoes",
+        "name": "블랙 로퍼",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "bag",
+        "name": "블랙 클러치",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "scarf",
+        "name": "블랙 실크 스카프",
+        "color": "블랙",
+        "hex": "#000000"
+      }
+    ],
+    "tips": [
+      "블랙 드레스를 슬림한 상의와 매치해 드레스라인을 강조한다.",
+      "스커트와 상의가 같은 색이면 깔끔한 라인을 완성한다.",
+      "다채로운 액세서리로 포인트를 주면 스타일이 살아난다."
+    ],
+    "weather_tip": "서울 -14~-8°C, 맑음, 강수 0%: 두툼한 울 코트와 스카프를 매치해 따뜻함을 유지한다.",
+    "weather": {
+      "city": "서울",
+      "t_max": -8,
+      "t_min": -14,
+      "rain_pct": 0,
+      "sky": "맑음",
+      "display": "서울 -14~-8°C · 맑음 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "연말 약속마다 꺼내 입기 좋은 리틀 블랙 드레스 8",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/25/%ec%97%b0%eb%a7%90-%ec%95%bd%ec%86%8d%eb%a7%88%eb%8b%a4-%ea%ba%bc%eb%82%b4-%ec%9e%85%ea%b8%b0-%ec%a2%8b%ec%9d%80-%eb%a6%ac%ed%8b%80-%eb%b8%94%eb%9e%99-%eb%93%9c%eb%a0%88%ec%8a%a4-8/",
+        "note": "리틀 블랙 드레스는 2026 연말 파티 스타일링에서 핵심 아이템으로 제안되었다",
+        "image": "https://www.wkorea.com/wp_data/w/2026/12/style_6b2df6c19f8d3-scaled-1920x1080.jpg?x=1721&y=1482&ver=1.2.21",
+        "url": "https://www.wkorea.com/2026/12/25/%EC%97%B0%EB%A7%90-%EC%95%BD%EC%86%8D%EB%A7%88%EB%8B%A4-%EA%BA%BC%EB%82%B4-%EC%9E%85%EA%B8%B0-%EC%A2%8B%EC%9D%80-%EB%A6%AC%ED%8B%80-%EB%B8%94%EB%9E%99-%EB%93%9C%EB%A0%88%EC%8A%A4-8/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "같은 강물에 두 번 발을 담글 수는 없다.",
+    "author": "헤라클레이토스",
+    "work": "단편"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 길을 탐험해 보세요"
+      },
+      {
+        "animal": "소",
+        "text": "친구와 웃음꽃을 피워요"
+      },
+      {
+        "animal": "호랑이",
+        "text": "용기 있게 도전하면 보람이"
+      },
+      {
+        "animal": "토끼",
+        "text": "부드러운 하루가 기다려요"
+      },
+      {
+        "animal": "용",
+        "text": "창조력이 폭발하는 순간"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜로운 선택이 좋은 결과를"
+      },
+      {
+        "animal": "말",
+        "text": "마음껏 달려보는 즐거움"
+      },
+      {
+        "animal": "양",
+        "text": "따뜻한 관계가 풍성해질 거예요"
+      },
+      {
+        "animal": "원숭이",
+        "text": "새로운 아이디어가 빛날 때"
+      },
+      {
+        "animal": "닭",
+        "text": "명확한 목표가 정리됩니다"
+      },
+      {
+        "animal": "개",
+        "text": "친밀감이 깊어지는 순간"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 가득 담긴 하루가"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
