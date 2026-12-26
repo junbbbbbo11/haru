@@ -1,0 +1,682 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-27",
+  "weekday": "일요일",
+  "vol": 75,
+  "generated_at": "2026-12-27T08:29:55+09:00",
+  "edit_mode": "ai",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44,
+      "direction": "up",
+      "display": "5,246.43",
+      "change_display": "▲ 0.44%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1332.8,
+      "change": -3.5,
+      "change_pct": -0.26,
+      "direction": "down",
+      "display": "1,332.8원",
+      "change_display": "▼ 0.26%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 66544000.0,
+      "change": -709000.0,
+      "change_pct": -1.05,
+      "direction": "down",
+      "display": "6,654만원",
+      "change_display": "▼ 1.05%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": -1,
+    "t_min": -12,
+    "rain_pct": 90,
+    "sky": "눈",
+    "display": "서울 -12~-1°C · 눈 · 강수 90%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "주식",
+      "headline": "김영철, 청담 아파트 차익 18억7000만원",
+      "summary": "김영철이 청담동 아파트를 매수해 18억7000만원 차익을 기록했다.",
+      "source": "재경일보",
+      "link": "https://news.jkn.co.kr/post/1199456",
+      "original_title": "김영철 청담동 아파트 18억7000만원 차익…“잘 안 한다”",
+      "sources": [
+        {
+          "name": "재경일보",
+          "title": "김영철 청담동 아파트 18억7000만원 차익…“잘 안 한다”",
+          "link": "https://news.jkn.co.kr/post/1199456"
+        },
+        {
+          "name": "세계일보",
+          "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+          "link": "https://www.segye.com/newsView/20261218509655",
+          "image": "https://www.segye.com/content/image/2026/12/18/20261218511395.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "예금",
+      "headline": "연 4%대 예금 복귀, SC제일 최고 4.25%",
+      "summary": "연 4%대 예금이 복귀해 SC제일은행이 4.25%를 제공했다.",
+      "source": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90bl82ZnhtY2s2QUJ1OTFNOW82WUlZZFRfT3RZcmp3amtNN1d3Ni1QZWVIaWFVSFlkdWljdHNEQlBMR2dIOUFlV3NPTQ?oc=5",
+      "original_title": "연 4%대 은행 정기예금 복귀…SC제일 최고 4.25%",
+      "sources": [
+        {
+          "name": "재경일보",
+          "title": "연 4%대 은행 정기예금 복귀…SC제일 최고 4.25%",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90bl82ZnhtY2s2QUJ1OTFNOW82WUlZZFRfT3RZcmp3amtNN1d3Ni1QZWVIaWFVSFlkdWljdHNEQlBMR2dIOUFlV3NPTQ?oc=5",
+          "url": "https://news.jkn.co.kr/post/1199470"
+        }
+      ]
+    },
+    {
+      "kicker": "영화",
+      "headline": "어벤져스: 둠스데이 400만명 돌파",
+      "summary": "영화 '어벤져스: 둠스데이'가 400만 명 시청을 돌파했다.",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261226017800005",
+      "original_title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
+          "link": "https://www.yna.co.kr/view/AKR20261226017800005",
+          "image": "https://img7.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121511880001300_P4.jpg"
+        },
+        {
+          "name": "문화일보",
+          "title": "‘둠스데이’·‘듄3’, 각각 400만·100만 고지 점령",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3MWZSUm00dzVMaDVQYXJ2Qko3dXRlbnA1SkFfVkxNSjUyRHN0aHpyM3NhNGtoT0MxeXRMOURyZXd6OFBsU18zTUxOcl9BaHU3?oc=5",
+          "image": "https://wimg.munhwa.com/news/cms/2026/12/27/news-p.v1.20261227.3d9d3f9cbe4440fda78b1b3d3dfd4d3b_R.jpg",
+          "url": "https://www.munhwa.com/article/11641381"
+        },
+        {
+          "name": "베타뉴스",
+          "title": "'어벤져스: 둠스데이' 개봉 열흘 만 400만 돌파…'듄 3'도 100만 넘어",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OenJOR1ZqeklmMHNHTEFzV202cWg2SVNGbkdEMjNVa1JTMUNvS0ZtSXpOOWMwZk5QeEZQLWd6cklGSjYtNlRaLThPYmFQbHBfQkpabFQ4bnNuVWY3MTl0dEpKNzA?oc=5",
+          "image": "https://www.betanews.net/data/beta/image/2026/12/26/beta20261226000024.jpg",
+          "url": "https://www.betanews.net/article/view/beta202612260012"
+        },
+        {
+          "name": "재경일보",
+          "title": "어벤져스: 둠스데이, 개봉 10일 만에 400만 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzcGxwQ01yNWNLMGg5a0hvNTJrcnAycnhwMFh2RzduRTZJVVV4Slp2SmdaTUpUbVBLOXN5bGpmOEhrek1ITWIyNzhuNA?oc=5",
+          "url": "https://news.jkn.co.kr/post/1197999"
+        },
+        {
+          "name": "스포츠동아",
+          "title": "‘듄: 파트 3’, 개봉 11일째 100만 돌파 [DA박스]",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GSFZxQ0JPRWhldmdrMHY0Q2VZNVlrN0owb3pnSWVJbkxoakxTUkhHdldQZlY1M3dScnZxRlg3b3hBYThvRHYtWWE3dldteGx6M1JWZHRxV25TaFJjQVpMNkw0cnR4QmJLUTE0REVn?oc=5",
+          "image": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/26/135269041.1.jpg",
+          "url": "https://sports.donga.com/ent/article/all/20261226/135269042/1"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "부동산 상위 1% 기준 34억 원",
+          "summary": "지난해 부동산 자산 상위 1% 가구 진입 기준선이 34억 원으로 1년 새 4억 원이 상승했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261225000200002",
+          "original_title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
+              "link": "https://www.yna.co.kr/view/AKR20261225000200002",
+              "image": "https://img8.yna.co.kr/photo/yna/YH/2026/03/17/PYH2026031714170001300_P4.jpg"
+            },
+            {
+              "name": "KBC광주방송",
+              "title": "부동산 상위 1% 기준 34억 원…1년 새 문턱 4억 원 높아져",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93aWJ6VlBUS0UwY1V3Q195X20wdlNraUgtSkRJTHltWmctNHZ5RndoQ2p5RUtYdVo0VXhhVmppQ3FMcXc5aHVJMWctMzhhQTQxV1huZWFuT3J3aDVsZ1o0T3NR?oc=5",
+              "image": "https://www.ikbc.co.kr/data/kbc/image/2026/12/27/kbc202612270002.jpg",
+              "url": "https://news.ikbc.co.kr/article/view/kbc202612270003"
+            }
+          ]
+        },
+        {
+          "headline": "AI 확산 시 2035년 GDP 6.94% 증가",
+          "summary": "인공지능 활용 기업 생산성 4.5% 상승, 금융업 고용은 최대 5.39% 감소하면서 2035년 한국 GDP가 AI 도입 대비 6.94% 상승한다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12243189",
+          "original_title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
+              "link": "https://www.mk.co.kr/news/economy/12243189",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/26/rcv.NEWSIS.NEWSIS.20260908.NISI20260908_0021428010_R.jpg"
+            },
+            {
+              "name": "재경일보",
+              "title": "AI 급진 확산하면 2035년 GDP 6.94% 증가",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45UTlKRGxFaFpfME1KaUxjOTZOT3g0Y29jOXlTUllGLXhGZ0FIelBoNGNSNVQ4VkotOUFkX21PbEVVYWxyYXFaTW9oQQ?oc=5",
+              "url": "https://news.jkn.co.kr/post/1198143"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "킴 카다시안 스킴스, 국내 첫 매장 내년 서울 도산공원",
+          "summary": "킴 카다시안이 설계한 스킴스 브랜드가 내년 서울 도산공원에 첫 매장을 오픈한다.",
+          "source": "서울경제TV",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMZ3hpbmIyMG5CaHNtLWhXdG1TTkFQRTBCMGJHM3JwSHlrZHFremYxVy1JSU5VOG5LMWNISTVWMm52NkVicHRhZlBQcGpKeXBGa09vVmhyR3JuOG5DMDl5dy15QWU?oc=5",
+          "original_title": "킴 카다시안 ‘스킴스’ 내년 국내 상륙…한섬 단독 매장",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "서울경제TV",
+              "title": "킴 카다시안 ‘스킴스’ 내년 국내 상륙…한섬 단독 매장",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMZ3hpbmIyMG5CaHNtLWhXdG1TTkFQRTBCMGJHM3JwSHlrZHFremYxVy1JSU5VOG5LMWNISTVWMm52NkVicHRhZlBQcGpKeXBGa09vVmhyR3JuOG5DMDl5dy15QWU?oc=5",
+              "image": "https://www.sentv.co.kr/data/sentv/image/2026/12/27/sentv20261227000002.jpg",
+              "url": "https://www.sentv.co.kr/article/view/sentv202612270002"
+            },
+            {
+              "name": "재경일보",
+              "title": "킴 카다시안의 스킴스, 내년 서울 도산공원에 첫 매장",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hRUJ2TFZwWXlkRFJ0R2RIbGhBUThqWEFiUjdsbHJLTWM3eU0xRzdjTHIxMENVd1NrZXZVT0U5Mzh2emU5MUZJSm5HYw?oc=5",
+              "url": "https://news.jkn.co.kr/post/1199406"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "오송화장품뷰티엑스포, 국제인증 최초 획득",
+          "summary": "오송화장품뷰티엑스포가 국제인증 전시회 인증을 최초로 획득했다.",
+          "source": "국민기자뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3X3BqNzljMGFyOGsxaE81ajdsMUQ1clFoVlR1WFZiOHhxWDEzdEZBVGpjc1FLaVd0bFhuRDdHbS1nSjdCX1hoWV9kVmlvR2hqRzdnZ1piY29hVmdzSGgxLWFWN2g5X3PSAWdBVV95cUxQd19wajc5YzBhcjhrMWhPNWo3bDFENXJRaFZUdVhWYjh4cVgxM3RGQVRqY3NRS2lXdGxYbkQ3R20tZ0o3Ql9YaFlfZFZpb0doakc3Z2daYmNvYVZnc0hoMS1hVjdoOV9z?oc=5",
+          "original_title": "오송화장품뷰티엑스포, ‘국제인증 전시회’인증 최초 획득",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "국민기자뉴스",
+              "title": "오송화장품뷰티엑스포, ‘국제인증 전시회’인증 최초 획득",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3X3BqNzljMGFyOGsxaE81ajdsMUQ1clFoVlR1WFZiOHhxWDEzdEZBVGpjc1FLaVd0bFhuRDdHbS1nSjdCX1hoWV9kVmlvR2hqRzdnZ1piY29hVmdzSGgxLWFWN2g5X3PSAWdBVV95cUxQd19wajc5YzBhcjhrMWhPNWo3bDFENXJRaFZUdVhWYjh4cVgxM3RGQVRqY3NRS2lXdGxYbkQ3R20tZ0o3Ql9YaFlfZFZpb0doakc3Z2daYmNvYVZnc0hoMS1hVjdoOV9z?oc=5",
+              "url": "http://www.kmkj.kr/news/articleViewAmp.html?idxno=153378"
+            },
+            {
+              "name": "코리아아트뉴스",
+              "title": "오송화장품뷰티엑스포, ‘국제인증 전시회’인증 최초 획득",
+              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1odWpmbExYTVZybGNpY0tGZkdUREVyaWtNUktCQU5lS1YxTWJkQXFFWlliY09oMWpjQ3dLZFJmdFRjRlJYNlU2UVpGUXZJXzA?oc=5",
+              "image": "https://koreaartnews.cdn.presscon.ai/prod/125/images/20261226/1798272840706_221156524.jpg",
+              "url": "https://koreaartnews.com/post/dTKgHF1v"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "베트남 뎅기열 22만 명, 캄보디아 13만 명",
+          "summary": "베트남에서 뎅기열 감염자 수가 22만 명을 초과하고, 캄보디아에서도 13만 명이 보고되었다. 한국인 여행객은 주의가 필요하다.",
+          "source": "뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wQzQtNUtFb0Fya1lISDZXUEJkZnRENlRyZVZrVkNhcXJVTEcyX1FqSUVYd05SWHQxMnZzeDlZdW5rbnNfWFprNzhqcVVUcE1mV2luYlhQdS0wcF9YSHZIMVJkeENfckk5dlBDcnJ3?oc=5",
+          "original_title": "베트남 뎅기열 22만 명 넘어…캄보디아도 13만 명, 한국인 여행객 주의",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴스코리아",
+              "title": "베트남 뎅기열 22만 명 넘어…캄보디아도 13만 명, 한국인 여행객 주의",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wQzQtNUtFb0Fya1lISDZXUEJkZnRENlRyZVZrVkNhcXJVTEcyX1FqSUVYd05SWHQxMnZzeDlZdW5rbnNfWFprNzhqcVVUcE1mV2luYlhQdS0wcF9YSHZIMVJkeENfckk5dlBDcnJ3?oc=5",
+              "image": "https://cdn.newskorea.ne.kr/news/photo/202612/22504_57711_103.png",
+              "url": "https://www.newskorea.ne.kr/news/articleView.html?idxno=22504"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "한동훈, 탄핵 취소 요청",
+          "summary": "무소속 한동훈 의원이 서울 여의도 국회 본청 앞에서 이재명 대통령에게 조희대 대법원장 탄핵소추를 취소하라고 요구했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Politics/article/all/20261226/135269273/2",
+          "original_title": "한동훈 “李대통령, 끌려내려오기 싫으면 탄핵 취소하시라”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "한동훈 “李대통령, 끌려내려오기 싫으면 탄핵 취소하시라”",
+              "link": "https://www.donga.com/news/Politics/article/all/20261226/135269273/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269274.2.jpg"
+            },
+            {
+              "name": "한국일보",
+              "title": "한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ubTZRaXVYX0s5Skt1V0RJekVGamV6YjJzNXNMVk11aTZxZHlzS0doMGxzbGVTNExQVW9zS04xSEVXR3VOei1MT3VtMEtSNF9XWGFubDNza1dzampWU3lsRjN2b3kxWUo1dnRzTDdR0gFzQVVfeXFMUDg0cUdCeXVmZXR4MUhjSWZWV3FHRENHeEN2cXBaOHlwUGxsa3MtWU9scTNFcXU5ZlpBY0plUW5KWnBqdFdvOVNHQUsxNXJtdW8ybVhvdHFaTVAzdGdlSGlCWVJjWVVVQnFteVZZSkpKeVhEYw?oc=5",
+              "image": "https://newsimg.hankookilbo.com/2026/12/26/a2fe644a-b066-4023-899e-420a357062bb.jpg",
+              "url": "https://www.hankookilbo.com/news/article/A2026122617380000810"
+            },
+            {
+              "name": "경향신문",
+              "title": "한동훈 “이 대통령이 탄핵 취소 말해야…이런 식으로 가다간 끌려내려올 것”",
+              "link": "https://www.khan.co.kr/article/202612261659001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/26/rcv.YNA.20261226.PYH2026122602990001300_P1.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "韓 \"李대통령이 탄핵 취소 말해야…이리 가면 끌려내려 올 것\"",
+              "link": "https://www.yna.co.kr/view/AKR20261226041100001",
+              "image": "https://img5.yna.co.kr/photo/yna/YH/2026/12/26/PYH2026122602920001301_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "이재명, 국힘에 필버 철회 요청",
+          "summary": "이재명 대통령이 국민의힘에 연장이 시급한 일몰법안에 대한 필리버스터 방침을 철회해줄 것을 요청했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910528",
+          "original_title": "정점식, 이 대통령 '필버 중단 요청'에 \"탄핵 입장부터 표명하라\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "정점식, 이 대통령 '필버 중단 요청'에 \"탄핵 입장부터 표명하라\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910528",
+              "image": "https://img.sbs.co.kr/newimg/news/20261226/202253628_1280.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "정점식, 이재명 대통령 ’필버 철회 요청’에 “’조희대 탄핵’ 입장 표명부터“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TZW5QOW1rcFlwaC00N3laejVLR0pJVVFzOG4wQlQ3ME9BckF5dTFFcGYzZlp3WDJqT2V1NV9VbWp1Q2tvTzRsYjdmaG1tc2k2Szhxbm02Q2dJN1JBV2I4S0Z0VXlCckU?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261226/AKR20261226152153EBD_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261226152153EBD"
+            },
+            {
+              "name": "경향신문",
+              "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
+              "link": "https://www.khan.co.kr/article/202612261409001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/26/news-p.v1.20261226.b41f533dcb9444cea16e78130265530d_P1.png"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "정점식, 李대통령 '필버 중단 요청'에 \"탄핵 입장부터 표명하라\"",
+              "link": "https://www.yna.co.kr/view/AKR20261226032000001",
+              "image": "https://img3.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122306440001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "우크라 공격, 성탄 휴전 끝나자마자",
+          "summary": "우크라이나 키이우 주택가에 러시아가 공격을 시작했다. 성탄절 휴전이 끝난 지 약 1시간 만에 발생.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910688",
+          "original_title": "러, 성탄 휴전 끝나자마자 우크라 공격…\"북한산 미사일 사용\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "러, 성탄 휴전 끝나자마자 우크라 공격…\"북한산 미사일 사용\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910688",
+              "image": "https://img.sbs.co.kr/newimg/news/20261226/202253689_1280.jpg"
+            },
+            {
+              "name": "노컷뉴스",
+              "title": "러시아, 성탄절 휴전 끝나자 우크라 공격…\"북한산 미사일 사용\"",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NOEc2SUJNaVN3dXVTQjNHTVl4Q0g4VENkUnpqZUJ5dVlPcmpBcTN4V0todE1JdW83Y09zX3ExaVVXNVR1ZVJfYkRQb2wtYVg5X2c?oc=5",
+              "image": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/26/202612262313570251_0.jpg",
+              "url": "https://www.nocutnews.co.kr/news/6627391"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "러, 성탄 휴전 끝나자마자 우크라 공격…\"북한산 미사일도 사용\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261226009651009",
+              "image": "https://img7.yna.co.kr/photo/reuters/2026/12/26/PRU20261226073401009_P4.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "러, 성탄절 휴전 끝나자 우크라 공습…키이우서 15명 사상",
+              "link": "https://www.donga.com/news/Inter/article/all/20261226/135269301/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269302.1.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "러, 성탄절 휴전 끝나자 우크라 공습…키이우서 15명 사상",
+              "link": "https://www.newsis.com/view/NISX20261226_0003924454",
+              "image": "https://img1.newsis.com/2026/12/26/NISI20261226_0002331686_web.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "브라질 요양원 화재, 14명 사망",
+          "summary": "브라질 남부 포르투벨루시 요양원에서 화재가 발생해 최소 14명이 사망했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910765",
+          "original_title": "성탄절 요양원 참변…화재로 최소 14명 사망",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "성탄절 요양원 참변…화재로 최소 14명 사망",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910765",
+              "image": "https://img.sbs.co.kr/newimg/news/20261227/202253706_1280.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "브라질서 성탄절 노인요양시설 화재…14명 사망",
+              "link": "https://www.newsis.com/view/NISX20261227_0003924523",
+              "image": "https://img1.newsis.com/2026/12/27/NISI20261227_0002331808_web.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "성탄절 참변…브라질 요양원 화재로 최소 14명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByTkFRNWNraVh3ckkySndlYXRfM3N3TlBncFkzc1hsUXRoQTgwaEJBSFQwRGYtZFVoR2dfU01LWk5KMC1KT3ZablNST1NWbU1keHZQakFaTFRrWXRGS1NhQW5jbnJqcDA?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261226/AKR20261227014432lsx_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227014432lsx"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "성탄절 참변…브라질 요양원 화재로 최소 14명 사망",
+              "link": "https://www.yna.co.kr/view/AKR20261227001400087",
+              "image": "https://img0.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227001400087_01_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "북한 해커, 가짜 영상통화로 4억 달러 가상화폐 탈취",
+          "summary": "북한 해커가 AI를 이용해 가짜 영상통화를 유도해 가상화폐 4억 달러를 탈취했다.",
+          "source": "시애틀N",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sVGVBLXJaMFJlTzNfSG9jeW14Y2xPQzVpb1dTdGUwWGhpcVZpOHVoTThXOERTYmp1RkdHbHB3ME1ubUpueUxJcE4zVQ?oc=5",
+          "original_title": "北해커들 이제 얼굴까지 훔친다…가짜 영상통화 유도해 4억달러 탈취",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "시애틀N",
+              "title": "北해커들 이제 얼굴까지 훔친다…가짜 영상통화 유도해 4억달러 탈취",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sVGVBLXJaMFJlTzNfSG9jeW14Y2xPQzVpb1dTdGUwWGhpcVZpOHVoTThXOERTYmp1RkdHbHB3ME1ubUpueUxJcE4zVQ?oc=5",
+              "url": "https://www.seattlen.com/hot/105888"
+            },
+            {
+              "name": "YTN",
+              "title": "\"AI로 얼굴까지 훔친 북한 해커들...영상통화 유도해 가상화폐 탈취\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82TjJ2VlNydUVveW1TQXp3WUxOWWM1WklEajdyWEtyWWNUQkVZREczYVpOWWhNSUVoRzJzNjhDOUp4N1dIQ1dVVkFaTFd2dFBOZU1waVlTOTlPUjEzaFE?oc=5",
+              "image": "https://image.ytn.co.kr/general/jpg/2026/1226/202612262215367425_t.jpg",
+              "url": "https://www.ytn.co.kr/_ln/0104_202612262215367425"
+            },
+            {
+              "name": "캐나다 한국일보",
+              "title": "북한 해커들, AI로 영상통화 유도해 가상화폐 탈취",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuN2NUa09CWGNQMndnN2cxa3R6ZW5EaHdKR205THU0MmZQZW9uZDNtUXhNTG85THYzU1VPMDNEV1BTX1NVOTBianVPeDdjOGdfZGlJ?oc=5",
+              "image": "https://media.koreatimes.net/articles/2026/12/52092cff1a094d18b08a1e6f71d58866.jpg",
+              "url": "https://www.koreatimes.net/society/181415"
+            },
+            {
+              "name": "공감신문",
+              "title": "북한 해커들, AI로 얼굴 위장해 지인 영상통화 유인…가상화폐 4억달러 탈취",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSzJzWXJBaEJuSFJ6WHdMSWY1SE9hT243YVZXdk5sbHVEaXc4S3JWdTdocmhpMGpOS1dzUGdYRi1rdk9DMHp3QlVHbm9hRUNBT1I0UTNMdWxRekpoU0R0WVlvYVBJcXU2?oc=5",
+              "image": "https://cdn.gokorea.kr/news/thumbnail/202612/890613_168550_5750_v150.jpg",
+              "url": "https://www.gokorea.kr/news/articleView.html?idxno=890613"
+            },
+            {
+              "name": "글로벌경제신문",
+              "title": "북한 해커, 美 AI 악용해 얼굴 위장…가상화폐 4억달러 털었다",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pRzZiVkR5VGlxempsVllrUTJackRGSlNwWFd2dG56U3ZIUWk0VXZhSXBBR3NqMTF3Ym9lamNoWUNwNDdYX19xSjBWOGt1REh0QWhvQVdzN2U1d1o3b25Vd1VnSG5aRnR1Z1NmctIBcEFVX3lxTE9qZXNnRkNXNHdyNThzbTZ6R1BVX3cwOGhDeHA4ZHlJUW1HMlBESFdDRG5veHkxc1VBVnhyRGN4bkpNY0NXVmt5V1lwVHJHdlNkLV8wcG5OSkhpamFneTUtblQxbW04N3RYbWxiaHRtbXk?oc=5",
+              "image": "https://cdn.getnews.co.kr/news/photo/202612/892034_552004_3413.jpg",
+              "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892034"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "신병 더 무비, 군병원 괴담 극장판 30일 개봉",
+          "summary": "‘신병 더 무비’가 30일 개봉돼 군병원 괴담을 담은 첫 극장판으로 관객을 맞이한다.",
+          "source": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VbW1YLWVlRmVOcTdKYzZRcEdtaVhrMy1UYU5Rc0ozd3hFWmNKSEFYY2hDWEhkYTg2d0xMLUtEazRMcjN0THRPQmdJdw?oc=5",
+          "original_title": "신병 더 무비 30일 개봉…군병원 괴담 담은 첫 극장판",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "재경일보",
+              "title": "신병 더 무비 30일 개봉…군병원 괴담 담은 첫 극장판",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VbW1YLWVlRmVOcTdKYzZRcEdtaVhrMy1UYU5Rc0ozd3hFWmNKSEFYY2hDWEhkYTg2d0xMLUtEazRMcjN0THRPQmdJdw?oc=5",
+              "url": "https://news.jkn.co.kr/post/1199228"
+            },
+            {
+              "name": "금강일보",
+              "title": "'신병', 공포 영화로 돌아왔다… '신병 더 무비' 30일 개봉",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tQWhJQzdyNUZSN2stSzB5cDJwZFNGTmVlUHpOanpZYkpRM2REM29iRWJQaVRYcnhtbk4ydlNRRDhITlk5eXl4QzFOei1VS2Q5UV8wWVhkTk9kbWdkOHNZSS1QM2ZHY2RNclE?oc=5",
+              "image": "https://cdn.ggilbo.com/news/photo/202612/1200949_1054594_2535.jpg",
+              "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200949"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "전북현대, 서재민 영입",
+          "summary": "전북현대가 인천유나이티드에서 미드필더 서재민을 영입했다고 26일 밝혔다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261226_0003924361",
+          "original_title": "벤투 감독이 찍었다…프로축구 전북, 미드필더 서재민 영입",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "벤투 감독이 찍었다…프로축구 전북, 미드필더 서재민 영입",
+              "link": "https://www.newsis.com/view/NISX20261226_0003924361",
+              "image": "https://img1.newsis.com/2026/12/26/NISI20261226_0002331537_web.jpg"
+            },
+            {
+              "name": "YTN",
+              "title": "K리그1 '벤투호' 전북, 인천에서 미드필더 서재민 영입",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oWGc0VXNTdWtodlZ6bmJibVdXdmFEQ1E2TENLTjl4TktHSDc4cTZ2OWdBdThQU2NGZ2tNUXdMaUgtenlzbzFhT1Zsbi1uUXQ5Q0RPbGZJQ1NVTkRHUXc?oc=5",
+              "image": "https://image.ytn.co.kr/general/jpg/2026/1226/202612261551243580_t.jpg",
+              "url": "https://www.ytn.co.kr/_ln/0107_202612261551243580"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "K리그1 '벤투호' 전북, 인천서 미드필더 서재민 영입",
+              "link": "https://www.yna.co.kr/view/AKR20261226035800007",
+              "image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226035800007_01_i_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "한국전력, 현대캐피탈 역전승",
+          "summary": "한국전력이 블로킹으로 현대캐피탈을 제압해 남자 프로배구 1위를 재탈환했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261226040351007",
+          "original_title": "남자배구 한국전력, 허수봉 빠진 현대캐피탈에 역전승(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "남자배구 한국전력, 허수봉 빠진 현대캐피탈에 역전승(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261226040351007",
+              "image": "https://img0.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226040351007_03_i_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "사우나 패션",
+    "tagline": "여름과 겨울을 잇는 온열 스타일",
+    "description": "사우나 패션은 사우나 분위기를 옷차림에 반영한 스타일로, 가벼운 소재와 밝은 색상이 특징이다. 최근 패션계에서 인기를 얻으며 온열 감각을 일상에 접목한다. 전통적인 온천 의상을 재해석해 옷으로 표현한다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "흰색 리넨 재킷",
+        "color": "흰색",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "top",
+        "name": "연회색 데님 티셔츠",
+        "color": "연회색",
+        "hex": "#D3D3D3"
+      },
+      {
+        "category": "bottom",
+        "name": "카키 치노 팬츠",
+        "color": "카키",
+        "hex": "#8B795E"
+      },
+      {
+        "category": "shoes",
+        "name": "흰색 캔버스 스니커즈",
+        "color": "흰색",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bag",
+        "name": "카키 레더 토트",
+        "color": "카키",
+        "hex": "#8B795E"
+      },
+      {
+        "category": "hat",
+        "name": "흰색 해머햇",
+        "color": "흰색",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "tips": [
+      "밝은 색상의 리넨 재킷에 반투명 티셔츠를 매치하면 사우나의 시원함을 연출한다.",
+      "카키 치노 팬츠와 흰색 스니커즈를 조합해 편안하면서도 깔끔한 라인을 완성한다.",
+      "카키 토트백을 활용해 실용성과 스타일을 동시에 갖춘다."
+    ],
+    "weather_tip": "눈 오는 오늘, 사우나 패션에 니트 레이어를 더해 따뜻함을 유지.",
+    "weather": {
+      "city": "서울",
+      "t_max": -1,
+      "t_min": -12,
+      "rain_pct": 90,
+      "sky": "눈",
+      "display": "서울 -12~-1°C · 눈 · 강수 90%"
+    },
+    "articles": [
+      {
+        "title": "현실과 비현실의 사이, 사우나 패션씬",
+        "name": "Harper's BAZAAR Korea",
+        "link": "https://www.harpersbazaar.co.kr/article/1915164",
+        "note": "사우나 패션은 사우나 분위기를 옷으로 재현한 스타일로 가벼운 소재와 밝은 색상이 특징이다.",
+        "image": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/18/7a17f2ad-648d-4d7c-9310-41af8cbee28d.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "너 자신을 알라.",
+    "author": "델포이 신전의 격언",
+    "work": ""
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 아이디어가 눈에 띠네"
+      },
+      {
+        "animal": "소",
+        "text": "친절이 늘어나는 하루"
+      },
+      {
+        "animal": "호랑이",
+        "text": "용기 넘치는 도전이 기다려"
+      },
+      {
+        "animal": "토끼",
+        "text": "가벼운 발걸음으로 소풍"
+      },
+      {
+        "animal": "용",
+        "text": "창의력 폭발, 새로운 프로젝트"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜로운 선택이 보상을 가져다"
+      },
+      {
+        "animal": "말",
+        "text": "여행이 마음을 채워줄 거야"
+      },
+      {
+        "animal": "양",
+        "text": "따뜻한 인연이 다가올 때"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머 감각이 빛나는 순간"
+      },
+      {
+        "animal": "닭",
+        "text": "정확한 계획이 성공을 이끈다"
+      },
+      {
+        "animal": "개",
+        "text": "충실한 친구가 곁에 있다"
+      },
+      {
+        "animal": "돼지",
+        "text": "풍요로운 기회가 찾아온다"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
