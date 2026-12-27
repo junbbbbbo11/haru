@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-28",
+  "weekday": "월요일",
+  "vol": 76,
+  "generated_at": "2026-12-28T08:37:06+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44,
+      "direction": "up",
+      "display": "5,246.43",
+      "change_display": "▲ 0.44%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1333.1,
+      "change": -3.1,
+      "change_pct": -0.23,
+      "direction": "down",
+      "display": "1,333.1원",
+      "change_display": "▼ 0.23%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 66139000.0,
+      "change": -436000.0,
+      "change_pct": -0.65,
+      "direction": "down",
+      "display": "6,614만원",
+      "change_display": "▼ 0.65%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 3,
+    "t_min": -2,
+    "rain_pct": 60,
+    "sky": "눈",
+    "display": "서울 -2~3°C · 눈 · 강수 60%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "세제",
+      "headline": "부동산 세제 실거주자 중심 전환",
+      "summary": "정부가 부동산 세제를 실거주자 중심으로 개편해 비거주자에 대한 과세를 강화할 방침을 밝혔다.",
+      "source": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yeGxtbS1sSUdkc3ZtN18tbkJUX3pUOUF0ZVh0Tko1anR2NDI4M0VVbjhac1dWbExPVHNnLXpJVTRJTDdwd0ZFc0dqOA?oc=5",
+      "original_title": "조세 개편 본격화…부동산 세제 실거주 중심으로 바뀐다",
+      "sources": [
+        {
+          "name": "재경일보",
+          "title": "조세 개편 본격화…부동산 세제 실거주 중심으로 바뀐다",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yeGxtbS1sSUdkc3ZtN18tbkJUX3pUOUF0ZVh0Tko1anR2NDI4M0VVbjhac1dWbExPVHNnLXpJVTRJTDdwd0ZFc0dqOA?oc=5",
+          "url": "https://news.jkn.co.kr/post/1200308"
+        }
+      ]
+    },
+    {
+      "kicker": "인신매매",
+      "headline": "경주 공무원 인신매매 혐의로 구금",
+      "summary": "경주 시 공무원이 캄보디아에서 인신매매 혐의로 구속돼 외교적 대응이 이어지고 있다.",
+      "source": "MBC 뉴스",
+      "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003500_37012.html",
+      "original_title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 '인신매매 혐의' 구금",
+      "sources": [
+        {
+          "name": "MBC 뉴스",
+          "title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 '인신매매 혐의' 구금",
+          "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003500_37012.html",
+          "image": "https://image.imnews.imbc.com/replay/2026/nwtoday/article/__icsFiles/afieldfile/2026/12/28/today_20261228_071928_2_15_Large.jpg"
+        },
+        {
+          "name": "경향신문",
+          "title": "계절노동자 데리러 갔다가···경주시 공무원, 캄보디아서 인신매매 혐의로 구금",
+          "link": "https://www.khan.co.kr/article/202612271611001",
+          "image": "https://img.khan.co.kr/news/2026/12/27/news-p.v1.20240807.da94a47e001f4827bf5072e9a642a310_P1.png"
+        },
+        {
+          "name": "뉴스핌",
+          "title": "경주시 공무원, 캄보디아서 인신매매 혐의로 구금",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CTktnRC1aYVA3UzEwck52ZGwzYTBRRVo3Tm1tVmRldENFSlY3RUs0ZTFoZ1hZMVFGSWcxaVFmeGFEaXB5V2FaZ1VyTEowTVNhRC1WM193Zjk0d0pG?oc=5",
+          "image": "https://img.newspim.com/news/2026/12/28/2612280036121040_t1.jpg",
+          "url": "https://www.newspim.com/news/view/20261228000013"
+        }
+      ]
+    },
+    {
+      "kicker": "M&A",
+      "headline": "대동, 세계 3위 인도 기업·미국 PE 참여 M&A 추진",
+      "summary": "대동이 인도 타페와 미국 플래티넘이 참여한 M&A를 추진하며 글로벌 투자자들의 관심을 받고 있다.",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612241308r",
+      "original_title": "[단독] 대동 M&A에 '세계 3위'印기업·美 PE 참전…ARS로 기사회생하나",
+      "sources": [
+        {
+          "name": "한국경제",
+          "title": "[단독] 대동 M&A에 '세계 3위'印기업·美 PE 참전…ARS로 기사회생하나",
+          "link": "https://www.hankyung.com/article/202612241308r",
+          "image": "https://img.hankyung.com/photo/202612/01.46858388.1.jpg"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "KB금융 25조원 생산적 금융 공급",
+          "summary": "KB금융그룹이 올해 11월까지 생산적 금융을 25조원 공급해 연간 목표의 153%를 달성했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261227/135272738/2",
+          "original_title": "[단신]KB금융 11월까지 생산적 금융 25조원 공급 外",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "[단신]KB금융 11월까지 생산적 금융 25조원 공급 外",
+              "link": "https://www.donga.com/news/Economy/article/all/20261227/135272738/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/27/135273473.1.jpg"
+            },
+            {
+              "name": "매일경제",
+              "title": "KB금융 \"올해 생산적 금융 1.5배 달성\"",
+              "link": "https://www.mk.co.kr/news/economy/12243734",
+              "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+            },
+            {
+              "name": "조선일보",
+              "title": "KB금융, 올 들어 생산적 금융에 25조원 공급…연간 목표의 153% 달성",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZkllOFhBQndXUVhwV1Fqcno2YWp1SGNHVmxKa3ZkMGVpa1MwSU1XRlZSbHFWbmJneGRkY21hSEFpdGFmVW5tZmptVThsaDB5LWR6T2hRSWViX0xjY0h3NlppTzNjc1FadlJyT1pwS29fb2J3cFFLNFBMYlllR1Zob2g1bl9pZXloU3FkR1dB?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/53VJQVCQXNGRRNXG3SAGJRX63U.jpg?auth=5077599ee0e0abf906da8178918f2a25520dc2615462b4e8d8585f817f0b8c6a&width=1200&height=630&smart=true",
+              "url": "https://www.chosun.com/economy/economy_general/2026/12/27/3DLVIITBVZHLFBV33KKGN6KMGQ/"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
+              "link": "https://www.yna.co.kr/view/AKR20261226044700002",
+              "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226044700002_02_i_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "국내 벤처기업 매출 251조원",
+          "summary": "지난해 국내 벤처기업의 매출이 251조원으로 삼성·현대자동차그룹에 이어 재계 3위 수준을 기록했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261227/135272766/2",
+          "original_title": "국내 벤처기업 매출 251조 ‘재계 3위’ 수준",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "국내 벤처기업 매출 251조 ‘재계 3위’ 수준",
+              "link": "https://www.donga.com/news/Economy/article/all/20261227/135272766/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/27/135273370.1.jpg"
+            },
+            {
+              "name": "KBC광주방송",
+              "title": "''개미' 벤처 기업들의 놀라운 성과\"...매출 251조원 기록",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96b0ROQktUaGxfY1FXYWkxWUk5SkhwbGFwd0hZTUZQbTBucTEyeDFNT2cyRXlLZUVFTEh3VmpicWhVRnQ4amdNcHh3Z2FJeXpVekxHNHZheVQzXzZqZzVIOFF3?oc=5",
+              "image": "https://www.ikbc.co.kr/data/kbc/image/2026/12/27/kbc202612270075.png",
+              "url": "https://news.ikbc.co.kr/article/view/kbc202612270049"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "벤처기업 작년 매출 251조원…고용 84만명으로 4대 그룹 웃돌아",
+              "link": "https://www.yna.co.kr/view/AKR20261224144700030",
+              "image": "https://img4.yna.co.kr/photo/cms/2023/03/20/54/PCM20230320000254990_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "2026 연기대상 MBC·SBS·KBS 참여",
+          "summary": "2026 연기대상에서 MBC, SBS, KBS가 참여해 패션 무대 연출을 선보였다.",
+          "source": "Harper's BAZAAR Korea",
+          "link": "https://www.harpersbazaar.co.kr/article/1915588",
+          "original_title": "주연 빠진 MBC, 넷플릭스 업은 SBS, 대기록 노리는 KBS…2026 연기대상",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "Harper's BAZAAR Korea",
+              "title": "주연 빠진 MBC, 넷플릭스 업은 SBS, 대기록 노리는 KBS…2026 연기대상",
+              "link": "https://www.harpersbazaar.co.kr/article/1915588",
+              "image": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/27/2f2afd6d-5052-4789-aaa6-74251918800e.jpg"
+            },
+            {
+              "name": "어패럴뉴스",
+              "title": "[송년기획] 2026 '올해의 기록'",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXVUUFJaUkl6N2ZNeGk0dUdQTW5GbjNUNVZFd0JPQzhGNFkwQWw2WWJJeFduZjJMOXMtbDF3UlJwNkYwQVRqbnpabjdXaVVhbS1samdlQTRzOHBubmlXOWJ3OEJGRlRwUnktZUZ3R1dyZUVxR0VYYWV3SlY2NUV2ZTQ4aXk?oc=5",
+              "image": "https://www.apparelnews.co.kr/upfiles/manage/202612/5e5ea369bc4a204e8214d4e595a3e7ca.jpg",
+              "url": "https://www.apparelnews.co.kr/news/news_view/?cat=CAT100?cat=CAT11Z&idx=229870"
+            },
+            {
+              "name": "데일리비즈온",
+              "title": "[D-BIZ K브랜드대상] 김예숙 감독, ‘2026 올해의 대한민국 K브랜드대상’ 올해의 패션무대연출대상 영예",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QQ2dCNU9UaEpVZDZ4VjdGMXhGWWJ1R0g0OFRtcUc2SXR1OEFaY1lKZU0wZkhnbWhKU0o2anQwLW4zdThnTjNCVUhkR1hORmxnUHRtSkRRT0pVMDV0enJnN0dHRlFaTElqSjV1bw?oc=5",
+              "image": "https://cdn.dailybizon.com/news/photo/202612/73089_78337_2353.jpg",
+              "url": "https://www.dailybizon.com/news/articleView.html?idxno=73089"
+            },
+            {
+              "name": "Vietnam.vn",
+              "title": "2026년 메건 마클의 기억에 남을 만한 패션 순간 10가지",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQUVvVkZHcXNpOUhWVmd2R08zTXpFSDJmYm0zY1paSWRoZHRlNUg5MmdqLXBpZmVtRjJzbktPUkdSSGk1WHZhdDZIVDlsc3lXSXp2Vm1oampEZFdodW5fUnZ0cHM5UEFkU3J3VUpVQlo4ejNGbWJsOGVmZ0k5VGdQV00zVW1pNTlRUXNfT3dGZjk?oc=5",
+              "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/27/1798378216208_17983362813242075331320-197-0-1537-2560-crop-17983373951851423168750.webp",
+              "url": "https://www.vietnam.vn/ko/10-khoanh-khac-thoi-trang-dang-nho-cua-meghan-markle-nam-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "오송화장품뷰티엑스포 국제 인증 획득",
+          "summary": "오송화장품뷰티엑스포가 최초로 국제전시회 인증을 획득했다.",
+          "source": "서울일보",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RRHVfam1lbVlIWGZRN2tTSkJUazhfYWJBeWNaQmpBdWtySmRIMUxwdTBOdzhsT3V3ZG5tbUhrWW1jZEZmWmJ4QVRHRkt0V2g2akkzNHpRcl93SVRraTBWT2FuRlNNcURvT25j0gFvQVVfeXFMT2JPUVhQbXVLU19xaUdHeExFbjA2UlViVkJfenBxdlJ2ZEdzRDBGYndZdW1SZ2VEcThSVUZmSDU2UkZkdXB5WFVBS1hmcDNMbkpTME5URUN4R1FUeVJZUFh1MkdaMjV4T3FtdDh5MlFr?oc=5",
+          "original_title": "오송화장품뷰티엑스포, 국제인증 전시회 최초 획득",
+          "coverage": 15,
+          "sources": [
+            {
+              "name": "서울일보",
+              "title": "오송화장품뷰티엑스포, 국제인증 전시회 최초 획득",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RRHVfam1lbVlIWGZRN2tTSkJUazhfYWJBeWNaQmpBdWtySmRIMUxwdTBOdzhsT3V3ZG5tbUhrWW1jZEZmWmJ4QVRHRkt0V2g2akkzNHpRcl93SVRraTBWT2FuRlNNcURvT25j0gFvQVVfeXFMT2JPUVhQbXVLU19xaUdHeExFbjA2UlViVkJfenBxdlJ2ZEdzRDBGYndZdW1SZ2VEcThSVUZmSDU2UkZkdXB5WFVBS1hmcDNMbkpTME5URUN4R1FUeVJZUFh1MkdaMjV4T3FtdDh5MlFr?oc=5",
+              "image": "https://cdn.seoulilbo.com/news/thumbnail/202612/874149_629193_148_v150.jpg",
+              "url": "http://www.seoulilbo.com/news/articleView.html?idxno=874149"
+            },
+            {
+              "name": "충청타임즈",
+              "title": "오송화장품뷰티엑스포 첫 국제전시회 인증 획득",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZckpmcXdKeVh3bXpIZnRad3E5S2VTNTRBaHdMQVhEak1Tc1hmaWNqSWJlbzZ6NVBWNTlmbHhRN3h5THR6RlN5U2M0d1JFLVcwcEJLTUVRMnF1V0R4X0Rja20waWFGUUsz?oc=5",
+              "image": "https://www.cctimes.kr/news/thumbnail/202612/944314_426032_958_v150.jpg",
+              "url": "https://www.cctimes.kr/news/articleView.html?idxno=944314"
+            },
+            {
+              "name": "충청매일",
+              "title": "오송화장품뷰티엑스포, 첫 국제인증 획득 쾌거",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFLXR1X1lZYmlvQkxXb2dzVllVV2RwcDdkWU11UmJ2VEdiUEtHTVpoSG5Id3VjYUFwZ21aNGNXbDY4ME82RVZXNXV3aTBVMXR5ZjkxbmdMMDU3bE1kZDBhOFJxVUs3TXNmY2c?oc=5",
+              "image": "https://cdn.ccdn.co.kr/news/thumbnail/202612/1120019_633922_4515_v150.jpg",
+              "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120019"
+            },
+            {
+              "name": "국제뉴스",
+              "title": "오송화장품뷰티엑스포, 국제인증 전시회 최초 획득",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50M20zX0NiZkNpM2pRY09vQVd6cnlEWVQ2QWpiNmtpTFF2blJuU3NGWVY5VDNkRjFkS1NYai04VHBQcGZvaDZ4eVB4bkROTG05bnpHQ0pKajNJUkh5UFlpV0tNZWFaWHlXWjVjeFln?oc=5",
+              "image": "https://cdn.gukjenews.com/news/photo/202612/3793404_3982400_2846.jpg",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793404"
+            },
+            {
+              "name": "청주일보",
+              "title": "오송화장품뷰티엑스포, ‘국제인증 전시회’인증 최초 획득",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SdmROd2o4R19xWklRbEJfZmVFRVVMTF9xX05HbnNUM2FtT1MxUllRSk41d2NKTHFtb1l5ODJTNUVxQy0tXzFYcURCSWd2Q2huTXdBYk9lRVpkVG10bk5BQndMUEp6NWFYMHhZ?oc=5",
+              "image": "https://www.cj-ilbo.com/news/thumbnail/202612/1190085_1108938_011_v150.jpg",
+              "url": "https://www.cj-ilbo.com/news/articleView.html?idxno=1190085"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "GS25 밀크티 매출 81% 상승",
+          "summary": "GS25가 밀크티와 웰니스 음료를 전략 상품으로 육성해 매출이 81% 증가했다.",
+          "source": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTmN3MDdLeG14dDhTaE9LU2NHNklXbUtkV0l3Y2haVkg0VkJxVmdqaGFNVm9MaEo3NlpuWkp6N0RqZVoteHZabkpSQ09fNWphdFE4dUZXOWt1S3RkUTdN?oc=5",
+          "original_title": "\"커피·탄산 대신 밀크티\"…GS25, 매출 81% 뛴 밀크티 키운다",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "뉴스1",
+              "title": "\"커피·탄산 대신 밀크티\"…GS25, 매출 81% 뛴 밀크티 키운다",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTmN3MDdLeG14dDhTaE9LU2NHNklXbUtkV0l3Y2haVkg0VkJxVmdqaGFNVm9MaEo3NlpuWkp6N0RqZVoteHZabkpSQ09fNWphdFE4dUZXOWt1S3RkUTdN?oc=5",
+              "url": "https://www.news1.kr/industry/distribution/6399730"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "GS25, 밀크티·웰니스 음료 키운다…올해 매출 81%·55%↑",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81T1BiSjZRNXpJWmdULVlKLVZ6RFRYZklwRGpqdGQ5S1BPdEdJZXN6TlNNUnVxdEt2R2ZpMWN4ZktabUp0cDNicm5td21ucmdYeEJYYUVFd3c1bm84?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/28/2612280802080920_t1.jpg",
+              "url": "https://www.newspim.com/news/view/20261228000033"
+            },
+            {
+              "name": "싱글리스트",
+              "title": "GS25, ‘밀크티·웰니스 음료’ 전략 상품으로 육성",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KVjdPNkNKSU9BNnFPbGRyQ21SLVVDMlVWaXdLUXlxdGhXNElfamhiSTFReERjTzc3eVRQa1VIajlZZUNLbkp2dEFhM3VlT2FPN0U0ZDVnWlhvR2luWWNPbm9WcmNIdw?oc=5",
+              "image": "https://cdn.slist.kr/news/thumbnail/202612/792945_1209282_52_v150.jpg",
+              "url": "https://www.slist.kr/news/articleView.html?idxno=792945"
+            },
+            {
+              "name": "팝콘뉴스",
+              "title": "GS25, 2027년 음료 전략 축에 ‘밀크티·웰니스’ 올린다",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04Rm9aMDlfN1p3clpQV0tOU0JfUThQak44OUFPbWhKNTFEYVJpdVR0WWlZOWFPTlg0SXl5dEJ6UXdaT1VsU0FleWhJeVZaNC1Xb1psZV9Kb19STklNSFk2RkRrN3ZsZlJJSk44RU9B0gFyQVVfeXFMUFoyUTZleEJzZHoyQ0FNS1lYV3F3Z0s3TTNDamJxYzZESDBVMkt5b25SaUExMXdBMk1HTDlEM3NPNEVfM21GZXYydjF4NzdPcmNEVlR0TC01UEJHS1FRWFk2MkVZZXJNNkhKb0tsRk9qc0xB?oc=5",
+              "image": "https://cdn.popcornnews.net/news/thumbnail/202612/145544_173011_4849_v150.jpg",
+              "url": "http://www.popcornnews.net/news/articleView.html?idxno=145544"
+            }
+          ]
+        },
+        {
+          "headline": "노인들, 머리 쌩쌩한 장수마을의 비밀",
+          "summary": "장수마을에 거주하는 노인들의 머리카락이 건강한 이유가 장에 있는 물질에 있다.",
+          "source": "매일신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82YldqUXJfM1Vmd0Fja3N2d0lLU05HUlJpUmh0azZvaW9WRnpCRU9MZjhIMmI5Nm9haW5IYV8tNTNaTkZ5MTh4aDhwd1V4NXJXYkRQQkQ5V1lORW10cy1iYTNR?oc=5",
+          "original_title": "나이 들어도 머리 쌩쌩한 `장수마을` 노인들…장 속에 `이것` 많았다 [매일비타민]",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일신문",
+              "title": "나이 들어도 머리 쌩쌩한 `장수마을` 노인들…장 속에 `이것` 많았다 [매일비타민]",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82YldqUXJfM1Vmd0Fja3N2d0lLU05HUlJpUmh0azZvaW9WRnpCRU9MZjhIMmI5Nm9haW5IYV8tNTNaTkZ5MTh4aDhwd1V4NXJXYkRQQkQ5V1lORW10cy1iYTNR?oc=5",
+              "image": "https://www.imaeil.com/photos/2026/12/26/2026122615111234349_l.jpg",
+              "url": "https://www.imaeil.com/page/view/2026122615111672001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "이 대통령 “일각서 집값 폭락 걱정···경착륙해도 시장 개입 안 할 것”",
+          "summary": "",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612272013001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "이 대통령 “일각서 집값 폭락 걱정···경착륙해도 시장 개입 안 할 것”",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "이 대통령 “일각서 집값 폭락 걱정···경착륙해도 시장 개입 안 할 것”",
+              "link": "https://www.khan.co.kr/article/202612272013001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/27/rcv.YNA.20261224.PYH2026122410810001300_P1.jpg"
+            },
+            {
+              "name": "한국경제",
+              "title": "李대통령 \"집값 경착륙해도 시장개입 않을 것…'망국적 투기' 잡는다\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5",
+              "image": "https://img.hankyung.com/photo/202612/01.46858264.1.jpg",
+              "url": "https://www.hankyung.com/article/2026122743087"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "이 대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911479",
+              "image": "https://img.sbs.co.kr/newimg/news/20261227/202253767_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+              "link": "https://www.yna.co.kr/view/AKR20261227055000001",
+              "image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227055000001_01_i_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "이 대통령 \"해야 할 일은 한다\"…국힘 \"독재 선언\"",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911632",
+          "original_title": "이 대통령 \"해야 할 일은 한다\"…국힘 \"독재 선언\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "이 대통령 \"해야 할 일은 한다\"…국힘 \"독재 선언\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911632",
+              "image": "https://img.sbs.co.kr/newimg/news/20261228/202253905_1280.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "이 대통령 “권한은 의사 반해 강제할 수 있는 힘”…국힘 “독재 선언”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/868/585/imgdb/original/2026/1227/20261227502037.webp",
+              "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293873.html"
+            },
+            {
+              "name": "경향신문",
+              "title": "이 대통령 “권한, 강제할 수 있는 힘”…2024년엔 “절제 중요”",
+              "link": "https://www.khan.co.kr/article/202612272030015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/27/l_2026122801000848700077911.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "야운데 압사 사고 21명 사망",
+          "summary": "카메룬 야운데에서 프랑스 래퍼 콘서트 전날 압사 사고가 발생해 최소 21명이 사망했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261228/135273848/1",
+          "original_title": "카메룬서 프랑스 래퍼 공연 앞두고 압사 사고…21명 사망",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "카메룬서 프랑스 래퍼 공연 앞두고 압사 사고…21명 사망",
+              "link": "https://www.donga.com/news/Inter/article/all/20261228/135273848/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135273849.1.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "카메룬서 프랑스 래퍼 공연에 관객 몰려 압사사고‥21명 사망",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03QUxwMFhzTDZjTXYyRk12VGNOSGc2Ml9HYW5FZWk2d0dTcUdqMXNVVmRzQmJEejVNa040WV9PWmhpYzliOUJKby1pNldSRkROMFE2ekJCTFFwaDJHanlUMDNJcHMxbGpfdlVjSWRpTVFMY1ppZVHSAXZBVV95cUxNRTNSQnpqX3pjTzBRakdTanFCT20wVklVLU92azA5V0piMWVoTmExcTdkOHFRWGRkMUVJWmJJQjZJNDVzTkc0UTFRZmVyNmVPdV9YdlNlZTRwejJkbzlHX2tHNFhtbVNvdDhFR3c1U2tKanpCXzVR?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/28/jinykim0906_20261228_023635_15f11423.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/10003467_36925.html"
+            },
+            {
+              "name": "뉴시스",
+              "title": "프랑스 래퍼 공연 앞두고 카메룬서 압사 사고…21명 사망",
+              "link": "https://www.newsis.com/view/NISX20261228_0003925040",
+              "image": "https://img1.newsis.com/2026/12/28/NISI20261228_0001846642_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "카메룬서 프랑스 래퍼 공연에 관객 몰려 압사사고…21명 사망(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261227055451099",
+              "image": "https://img7.yna.co.kr/photo/etc/af/2026/12/27/PAF20261227057601009_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "헤즈볼라 군사령관 사망",
+          "summary": "이스라엘이 레바논 베이루트 남쪽을 공습해 헤즈볼라 군사령관이 사망한 사건이 발생했다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261227_0003924821",
+          "original_title": "헤즈볼라 군사령관 사망…이스라엘 새 정부, 레바논 첫 대규모 공습",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "헤즈볼라 군사령관 사망…이스라엘 새 정부, 레바논 첫 대규모 공습",
+              "link": "https://www.newsis.com/view/NISX20261227_0003924821",
+              "image": "https://img1.newsis.com/2026/12/27/NISI20261227_0001845399_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "이스라엘, 헤즈볼라 군사조직 고위인사 공습…레바논 긴장 고조",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00VjBVREJGMjBCRkdYSjFTcW90U1prU2pyajBmSERxSUhNVUVxbm5QZWRSSFRSUkc5UzVjTTlabmpHQU1FYmY5Z3NzU2p4UkdVdUd5MDRMazhLZjlDUHhCQVVxdXJDcXRjNjRiX2xBRzMyWHc3QWo3dw?oc=5",
+              "image": "https://img6.yna.co.kr/photo/etc/af/2026/12/27/PAF20261227034001009_P4.jpg",
+              "url": "https://www.yna.co.kr/view/IPT20261227000006365?section=gallery/index"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "SK하이닉스, HBM4E 8단 조기 양산 돌입",
+          "summary": "SK하이닉스가 7세대 HBM인 HBM4E 개발을 마치고 8단 제품을 조기 양산에 돌입했다. 글로벌 빅테크 수요에 대응해 12단보다 8단을 먼저 생산한다.",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=682466",
+          "original_title": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "블로터",
+              "title": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응",
+              "link": "https://www.bloter.net/news/articleView.html?idxno=682466",
+              "image": "https://cdn.bloter.net/news/thumbnail/202612/682466_298537_4647_v150.jpg"
+            },
+            {
+              "name": "전자신문",
+              "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
+              "link": "https://www.etnews.com/20261227000005",
+              "image": "https://img.etnews.com/news/article/2026/12/27/news-p.v1.20261227.a2c59ed1b8cc447db916f7e401d8eaaf_P1.png"
+            },
+            {
+              "name": "JTBC",
+              "title": "SK하이닉스, ‘HBM4E 8단’ 세계 최초 양산…처리 속도 최고 수준·전력 효율 20%↑",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iekQ4LTAwelN4WU84OTFuWDJLY2RzbFc1RlpOcHJrZldkdnY2UllHUHZ0LURmazRocWsxWXJVOUc5TFFjMHo0bkJUeE9NQ2J5cGcwdg?oc=5",
+              "image": "https://photo.jtbc.co.kr/news/jam_photo/202612/27/64f08ba6-3de8-4193-a0ff-7fab1bab0c4c.jpg",
+              "url": "https://news.jtbc.co.kr/article/NB12334953"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "국중박 ‘뮷즈’ 전시, 442억원 매출 기록",
+          "summary": "전시회 ‘뮷즈’가 올해 442억원을 판매해 국내 미술 시장에 큰 반향을 일으켰다.",
+          "source": "서울컬처",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZcXpUWTR6Yy13NEdvZkl5eF9iWXNJMF8yX1paNDk1SkpHbXl6MDFaT1puQzltcHlaWEN3THJyRWl0ZTdkT2EwcFlZN3o2eWFOTl84QXZFTktkeDN3cjBuQy1hYm5XQUpMNHhlNDgyQUI?oc=5",
+          "original_title": "전시회 필수 코스 국중박 ‘뮷즈’… 올해만 442억원 팔렸다",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "서울컬처",
+              "title": "전시회 필수 코스 국중박 ‘뮷즈’… 올해만 442억원 팔렸다",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZcXpUWTR6Yy13NEdvZkl5eF9iWXNJMF8yX1paNDk1SkpHbXl6MDFaT1puQzltcHlaWEN3THJyRWl0ZTdkT2EwcFlZN3o2eWFOTl84QXZFTktkeDN3cjBuQy1hYm5XQUpMNHhlNDgyQUI?oc=5",
+              "image": "https://img.seoul.co.kr//img/upload/2026/12/27/SSC_20261227174946.jpg",
+              "url": "https://culture.seoul.co.kr/news/newsView.php?id=20261228015001"
+            },
+            {
+              "name": "서울신문",
+              "title": "전시회 필수 코스 국중박 ‘뮷즈’… 올해만 442억원 팔렸다",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIWk5lOUJMWHFwdHpBdjRVbHNxTU9ubFdRMFdOU3JhSzFNbUJPLVJYcXM0QS1IRTVXQTFPelEzVDM4Sm5CVEY3XzhoOXRxQ0Q5U0lQOWdBUkNkdUdFTGE4NTZOT3dwRFRuUlVaSTVsQjdVX3c0ak5BdktR?oc=5",
+              "image": "https://img.seoul.co.kr//img/upload/2026/12/27/SSC_20261227174946_O2.jpg",
+              "url": "https://www.seoul.co.kr/news/life/exhibition/2026/12/28/20261228015001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "짜릿한 '26.5m'…역대 최장거리 버저비터",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911578",
+          "original_title": "짜릿한 '26.5m'…역대 최장거리 버저비터",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "짜릿한 '26.5m'…역대 최장거리 버저비터",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911578",
+              "image": "https://img.sbs.co.kr/newimg/news/20261228/202253931_1280.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "현대모비스 베즐리, 26.5m 프로농구 최장거리 버저비터 쐈다!",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzU1NDdmdxQjNNcHRsb2FCaTd0UFJORElVY29oS3hSOXMzMThzTkRaS0ZONXBlTUJtTF9Zc1pXb200WEFCaTJHWXBpYlZ5WTVJdG5QWkdOTmpFME5lTnd4Qms1UDhFYkVpNFE?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/700/467/imgdb/original/2026/1227/20261227501746.webp",
+              "url": "https://www.hani.co.kr/arti/sports/basketball/1293841.html"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'베즐리 역대 최장 버저비터' 모비스, SK 꺾고 2연패 탈출…소노, 3연승 질주(종합)",
+              "link": "https://www.newsis.com/view/NISX20261227_0003924941",
+              "image": "https://img1.newsis.com/2026/12/27/NISI20261227_0002332140_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "시어링 무톤",
+    "tagline": "무톤 시어링 재킷으로 겨울 정장",
+    "description": "시어링 소재가 부드러운 무톤 재킷을 중심으로 한 스타일이다. 재킷의 시어링 디테일과 트리밍된 램스킨이 포인트이며, 전체적으로 중립 색상으로 차분한 분위기를 연출한다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "그레이 시어링 재킷",
+        "color": "그레이",
+        "hex": "#808080"
+      },
+      {
+        "category": "top",
+        "name": "화이트 니트",
+        "color": "화이트",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bottom",
+        "name": "블랙 슬림 팬츠",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "shoes",
+        "name": "브라운 스웨이드 부츠",
+        "color": "브라운",
+        "hex": "#8B4513"
+      },
+      {
+        "category": "bag",
+        "name": "카키 토트백",
+        "color": "카키",
+        "hex": "#C3B091"
+      }
+    ],
+    "tips": [
+      "레이어링 시 시어링 재킷과 얇은 니트의 두께를 조절해 온도를 맞춘다.",
+      "시어링 재킷은 슬림 핏 바지와 매치하면 몸매 라인이 돋보인다.",
+      "액세서리는 무톤으로 정돈해 전체 룩이 깔끔하게 완성된다."
+    ],
+    "weather_tip": "오늘 눈이 오고 강수 60%이므로 시어링 재킷으로 따뜻함을 유지한다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 3,
+      "t_min": -2,
+      "rain_pct": 60,
+      "sky": "눈",
+      "display": "서울 -2~3°C · 눈 · 강수 60%"
+    },
+    "articles": [
+      {
+        "title": "뻔한 겨울 외투 말고, 색다른 무언가를 원한다면 바로 ‘이거’요",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/27/%eb%bb%94%ed%95%9c-%ea%b2%a8%ec%9a%b8-%ec%99%b8%ed%88%ac-%eb%a7%90%ea%b3%a0-%ec%83%89%eb%8b%a4%eb%a5%b8-%eb%ac%b4%ec%96%b8%ea%b0%80%eb%a5%bc-%ec%9b%90%ed%95%9c%eb%8b%a4%eb%a9%b4-%eb%b0%94%eb%a1%9c/",
+        "note": "시어링 디테일과 무톤 재킷이 겨울 아우터로 주목받고 있다.",
+        "image": "https://www.wkorea.com/wp_data/w/2026/12/style_6b304887ecc30-1920x1080.jpg?x=1101&y=968&ver=1.2.21",
+        "url": "https://www.wkorea.com/2026/12/27/%EB%BB%94%ED%95%9C-%EA%B2%A8%EC%9A%B8-%EC%99%B8%ED%88%AC-%EB%A7%90%EA%B3%A0-%EC%83%89%EB%8B%A4%EB%A5%B8-%EB%AC%B4%EC%96%B8%EA%B0%80%EB%A5%BC-%EC%9B%90%ED%95%9C%EB%8B%A4%EB%A9%B4-%EB%B0%94%EB%A1%9C/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "인생은 짧고 예술은 길다.",
+    "author": "히포크라테스",
+    "work": "잠언"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 아이디어가 도약합니다"
+      },
+      {
+        "animal": "소",
+        "text": "인내가 보상을 가져옵니다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "열정이 곧 성과로 이어집니다"
+      },
+      {
+        "animal": "토끼",
+        "text": "웃음이 하루를 가볍게 만듭니다"
+      },
+      {
+        "animal": "용",
+        "text": "창의력이 빛을 발합니다"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 길을 밝힙니다"
+      },
+      {
+        "animal": "말",
+        "text": "자유로운 발걸음이 기쁨을 줍니다"
+      },
+      {
+        "animal": "양",
+        "text": "조화로운 팀워크가 성장합니다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유머가 분위기를 밝게 합니다"
+      },
+      {
+        "animal": "닭",
+        "text": "열정이 목표를 향해 닿습니다"
+      },
+      {
+        "animal": "개",
+        "text": "우정이 마음을 따뜻하게 합니다"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 풍성하게 흐릅니다"
+      }
+    ]
+  },
+  "reading_minutes": 2
+}
