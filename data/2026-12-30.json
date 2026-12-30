@@ -1,0 +1,753 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-30",
+  "weekday": "수요일",
+  "vol": 78,
+  "generated_at": "2026-12-30T10:15:45+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5178.46,
+      "change": 39.37,
+      "change_pct": 0.77,
+      "direction": "up",
+      "display": "5,178.46",
+      "change_display": "▲ 0.77%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1333.5,
+      "change": -3.6,
+      "change_pct": -0.27,
+      "direction": "down",
+      "display": "1,333.5원",
+      "change_display": "▼ 0.27%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 64844000.0,
+      "change": -9000.0,
+      "change_pct": -0.01,
+      "direction": "down",
+      "display": "6,484만원",
+      "change_display": "▼ 0.01%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 4,
+    "t_min": -6,
+    "rain_pct": 0,
+    "sky": "흐림",
+    "display": "서울 -6~4°C · 흐림 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "총학생회",
+      "headline": "제주대 총학생회장 탄핵 가결",
+      "summary": "제주대 총학생회에서 총학생회장 탄핵이 가결되었다. 총학생회 내부와 외부에서 논란이 일고 있다.",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/society/12245720",
+      "original_title": "‘조희대 탄핵’ 규탄하러 모였다가 총학생회장 탄핵…제주대서 무슨 일이",
+      "sources": [
+        {
+          "name": "매일경제",
+          "title": "‘조희대 탄핵’ 규탄하러 모였다가 총학생회장 탄핵…제주대서 무슨 일이",
+          "link": "https://www.mk.co.kr/news/society/12245720",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261224.a96b542045f74b629510cf755034ffbb_R.png"
+        },
+        {
+          "name": "연합뉴스TV",
+          "title": "전국서 심야 학생총회…제주대 총학생회장 탄핵 가결",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261230095310Z9P",
+          "image": "https://media.yonhapnewstv.co.kr/article/MYH/20261230/MYH20261230095310Z9P.jpg"
+        },
+        {
+          "name": "주간시사매거진",
+          "title": "제주대 양유준 총학생회장 탄핵…학생총회서 76.2% 찬성",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kT2xkZTNaMXBQN2J4U1E4M2RtUzJVbHZpdlZTYTAxc1p1bzVyZ1BRVXNJczZaYmdPU1BlNGpFb2lTdEk4QnFIYUNya1VKZkF0bS1Uc1Vsc0RaQnQ0Tmk5Tkx4VWpyalhHVjN5NndB?oc=5",
+          "url": "http://www.weeklysisa.co.kr/news/articleView.html?idxno=44312"
+        }
+      ]
+    },
+    {
+      "kicker": "북한",
+      "headline": "김정은 '트럼프에 좋은 감정…한국 배척'",
+      "summary": "김정은이 트럼프에 좋은 감정이 남아있고 한국은 무조건 배척해야 한다고 밝혔다. 발언이 국제사회에서 주목받고 있다.",
+      "source": "JTBC",
+      "link": "https://news.jtbc.co.kr/article/NB12335415",
+      "original_title": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
+      "sources": [
+        {
+          "name": "JTBC",
+          "title": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
+          "link": "https://news.jtbc.co.kr/article/NB12335415",
+          "image": "https://photo.jtbc.co.kr/news/jam_photo/202612/30/436fccc8-3ce4-4e30-9b73-e93f5655d706.jpg"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
+          "link": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
+          "image": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/30/sieun_20261230_072155_f0d3a079.jpg"
+        },
+        {
+          "name": "뉴스토마토",
+          "title": "\"트럼프에 좋은 감정, 한국은 무조건 배척\"…김정은 '통미봉남' 노골화",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqUTNTUWhaejBtUFNOdnNBU2lmdnF4SnFmbFdsLTZFeDd2alBzU3otUUtsazM1d2Jxc3UzbmJSSnpjcG0wQWI0YnB6X1UtQWFBS3VnQ2F0bklDYlFmd2owQg?oc=5",
+          "image": "https://image.newstomato.com/newsimg/2026/12/30/1325767/attach.jpg?v=202612301009",
+          "url": "https://www.newstomato.com/ReadNews.aspx?no=1325767"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "김정은 “미국, 적대 정책 철회시 못 지낼 것 없어…한국, 무조건 배척”",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ONkw1NVczWjdpeUtZR1hiNEpqcHJiLWllcVcydVBPOU93a3dZV1c4N0pJdWZaYlJSd1AzdUJhdC1UODdjTkF3NmJNeExZaDcxM3pxSFRkal9rV3dXQ0x6cXRFSVdWQQ?oc=5",
+          "image": "https://news.kbs.co.kr/data/news/2026/12/30/20261230_mNCVc3.jpg",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751612"
+        },
+        {
+          "name": "연합뉴스TV",
+          "title": "[속보] 김정은 \"韓 무조건 배척…국경선 공사 마치면 충돌위험 낮아져\"",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoRFBxS0VOb3JwSlN4bGlTUFBZNll1elU2RHhlaHd5b3B5TTl6NWw0UUtiQVpacW15clExZWhPSURQS09sT0hLRUczcmlSUUtoTmtCbkhqNVFsVmhIdS1WZ0h4N1pnTlU?oc=5",
+          "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261229/AKR20261230063341nTq_01_i.jpg",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230063341nTq"
+        }
+      ]
+    },
+    {
+      "kicker": "패션",
+      "headline": "무신사 일본 팝업 23만명 모았다",
+      "summary": "무신사가 일본에서 팝업을 열어 23만 명이 방문했다. K‑패션 브랜드 160여 개가 진출 지원을 받았다.",
+      "source": "뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hY3hOblRFZnFLWmZPVFVjMzFPNER1b2VzYnFfOGRrUnV6ZzYxOWZDRVI4eFRhdWZTRnpLOGFYbHdOalpVVDFsNnMxbW1FU0o1R2Vxa1NQNkdXQWdtMGc?oc=5",
+      "original_title": "무신사, 일본 팝업에 23만명 모았다…K패션 160여개 브랜드 진출 지원",
+      "sources": [
+        {
+          "name": "뉴스투데이",
+          "title": "무신사, 일본 팝업에 23만명 모았다…K패션 160여개 브랜드 진출 지원",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hY3hOblRFZnFLWmZPVFVjMzFPNER1b2VzYnFfOGRrUnV6ZzYxOWZDRVI4eFRhdWZTRnpLOGFYbHdOalpVVDFsNnMxbW1FU0o1R2Vxa1NQNkdXQWdtMGc?oc=5",
+          "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/30/.cache/512/20261230500049.png",
+          "url": "https://www.news2day.co.kr/article/20261230500050"
+        },
+        {
+          "name": "Fashion Insight",
+          "title": "‘일본통’ 무신사, 올해 日 팝업에 23만 명 몰렸다",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFa0k4LUV2eTVjWU5MWWZvMXM0QzA4MWJOS0dIcC1MNF9XRHd5Q0I1U1JtVjZiT1k5a2FwNFlFZk04S0xnSkV0ZXlsa29hM25VZnQ1Ui13?oc=5",
+          "image": "https://image.fi.co.kr/ImgData/970/12.png",
+          "url": "http://www.fi.co.kr/main/view.asp?idx=89429"
+        },
+        {
+          "name": "패션비즈",
+          "title": "무신사, 일본 팝업 네 차례에 23만명… 47개 브랜드 첫 진출",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkbXZpXzBXYmtGekRTcEJTRjFMQ2tUQzBKbDViMmo5ZkpSVFE1bndNbFg0bmNpZHpJY2Z0THBaLUNuUGJWYmVsc284Wkg2MkVS?oc=5",
+          "image": "https://www.fashionbiz.co.kr/images/articleImg/mainImg/1798588141457-1.png",
+          "url": "https://fashionbiz.co.kr/article/232191"
+        },
+        {
+          "name": "로이슈",
+          "title": "무신사, 일본 팝업 4회 개최…국내 패션 브랜드 160여곳 진출 지원",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pRUNOOTc1b2F5ZVRYMXZqcEJaaTRGZ01kSVNGT2tjNGp1TVNUMHl0VTFJS1RkVjllcmR5V2F3Wm5ZdjE2ZjVHdUg3Tm9YQ2lYOFFFWFpwMjNYSVNwZU9ndlo0X2pNeXN3WlZCaG9IZ3BOWlF0dW9PUWxB?oc=5",
+          "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261230084740070810204ead079118023320059.jpg&nmt=12",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612300846579009204ead0791_12"
+        },
+        {
+          "name": "뉴스1",
+          "title": "무신사 올해 일본 팝업에 23만 명 방문…K-패션 판로 확대",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45ZHZPMzJrWXh0a1ZWeHpWcjh1RHlEVEplcVpVZ1Fqd0ZlZUNqVzVJVW95U1FLa0Z1UXZvRmNzNWNNYTRPR29HMWNiRldUZmYwVk1ETV9UaHJJNjNBTTNZ?oc=5",
+          "url": "https://www.news1.kr/industry/distribution/6402506"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "11월 산업생산 0.6%↑ 제조업·소매판매 두달째 마이너스",
+          "summary": "11월 산업생산이 0.6% 증가했으나 제조업과 광공업은 두 달 연속 마이너스를 기록했고, 소매판매와 설비투자도 부진했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261230/135289256/1",
+          "original_title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스",
+              "link": "https://www.donga.com/news/Economy/article/all/20261230/135289256/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135289257.1.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스(종합)",
+              "link": "https://www.newsis.com/view/NISX20261230_0003928896",
+              "image": "https://img1.newsis.com/2026/12/01/NISI20261201_0021551342_web.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "11월 산업생산 0.6% 증가‥소매 판매는 1.8% 감소",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4bXpMZEtRUGZpUVQ1MjJCaVI3ZjN0bC1LeHlQRlg1MVNCTldGa0Q2My1jQzE4ajRWZlZ1SnRMQ294Z2duZ0o0VkNYeUNPQk11dlBTMGFaSS1hekpWY1kwTDVfTF9BQTdPN2s1ZEFsSE8tQzBaSHfSAXZBVV95cUxOMFgxRjJiaFhkYjdqQ1JNdENEZ2ZUYTZnUnBqa2JaQ3lCaDJZcXZMU2dZVV8wVWFMamtIUW9rMnlRbC16bHhJeEEycWUySHFlaG1PWFU3RzdoN3BzdEVnWmg5dTFsRmFhYjlIRlZvandTLVBrZHpB?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/30/jh1215_20261230_090402_29f7acb0.jpg",
+              "url": "https://imnews.imbc.com/news/2026/econo/article/10004119_36932.html"
+            },
+            {
+              "name": "매일경제",
+              "title": "[속보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자도 1.3%↓",
+              "link": "https://www.mk.co.kr/news/economy/12245690",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261019.8359575eb4484ef88ae0253c8ab317cd_R.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "뉴욕증시 29일 미국 국채 금리 상승에 하락",
+          "summary": "뉴욕증시는 29일 미국 장기 국채 금리 상승과 기술주 약세로 다우존스30산업평균지수와 나스닥이 각각 0.05%와 0.6% 하락했다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261230_0003928514",
+          "original_title": "뉴욕증시, 美 국채 금리 상승에 하락…나스닥 0.62% ↓",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "뉴욕증시, 美 국채 금리 상승에 하락…나스닥 0.62% ↓",
+              "link": "https://www.newsis.com/view/NISX20261230_0003928514",
+              "image": "https://img1.newsis.com/2026/11/09/NISI20261109_0002287234_web.jpg"
+            },
+            {
+              "name": "네이버페이 머니스토리",
+              "title": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZdFUzbG9CWFJ5RjFYWkJKelFha0lvVFhmb1FqSnVvaWZEWlBwekZWWkQwZWRQVHZ0dDRUcHJ4UnFrcFdHM3QxYlFzUUl2aUZSb3J1QWRsU1g?oc=5",
+              "image": "https://moneystory-phinf.pstatic.net/MjAyNjEyMzBfMTgy/MDAxNzk4NTg0NzIzNzY0.T-QhrG7tj6Ji1pN95nIzYFagVxnQ7PaRsf2DQOJuasog.GTWBIFJOnyRtEISCCwVfvTMDUq1YMtctWbvzBfKhs6Ig.JPEG/%EA%B5%AD%EC%B1%84_%EA%B8%88%EB%A6%AC_%EC%83%81%EC%8A%B9%EC%97%90_%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C_%ED%95%98%EB%9D%BD%2C_%EA%B5%AC%EA%B8%80_AI_%EC%BD%94%EB%93%9C_%ED%83%88%EC%B7%A8_2026.12.30._Daily%EA%B8%80%EB%A1%9C%EB%B2%8C%EA%B2%BD%EC%A0%9C.jpg",
+              "url": "https://story.pay.naver.com/content/4345_2_C1"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
+              "link": "https://www.yna.co.kr/view/AKR20261230009600072",
+              "image": "https://img5.yna.co.kr/photo/etc/gt/2026/11/26/PGT20261126006601009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "현대백화점 새해 세일 70% 할인",
+          "summary": "현대백화점이 새해 맞이 정기세일을 진행하며 300여 브랜드를 최대 70% 할인했다.",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lbHh0bkFSakc4eXE3MkgyMGtzUEpKSzVISnNGWG41T2dLN0k3aEVaOG0wMm9JNmVSQlY3SDB0TkR0VVhtSWRjSk5mQ3N4QQ?oc=5",
+          "original_title": "현대백화점, 새해 맞이 '더 세일' 진행…300여개 브랜드 최대 70% 할인",
+          "coverage": 16,
+          "sources": [
+            {
+              "name": "전자신문",
+              "title": "현대백화점, 새해 맞이 '더 세일' 진행…300여개 브랜드 최대 70% 할인",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lbHh0bkFSakc4eXE3MkgyMGtzUEpKSzVISnNGWG41T2dLN0k3aEVaOG0wMm9JNmVSQlY3SDB0TkR0VVhtSWRjSk5mQ3N4QQ?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/30/news-p.v1.20261230.e3153775a1ee4a1580fabdb5a7c73d5c_P1.jpg",
+              "url": "https://www.etnews.com/20261230000086"
+            },
+            {
+              "name": "뷰어스",
+              "title": "백화점 3사, 새해 첫 정기세일…1000여개 브랜드 최대 70% 할인",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HYWJLQU9vQmNtNWFER0ZYbjk1TWx2d25EdVI1R25DemxUbWxiZWk5Y1B5REZGVFNaYWxSMFVlVFY4WGUxUWl2Vi1QQnJJSHRUenRhczhBTG8?oc=5",
+              "image": "https://cdn.coenworks.com/Files/30/News/202612/8305_20261230083735388.jpg",
+              "url": "https://theviewers.co.kr/View.aspx?No=4379423"
+            },
+            {
+              "name": "지디넷코리아",
+              "title": "최대 70% 할인…백화점 3사, 새해 첫 세일",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPc0ZiNWZlV1g4ME1sQVlpOUlpZ21HQWY3VkhYMWk5Q0htWUo0R2c4eUNIbE1HQk5fV0tNLTUyaE43Q2JHRUJtNVJ6ZkRnUC1wczVKRmtn?oc=5",
+              "image": "https://image.zdnet.co.kr/2026/12/30/6d5eddb2f3382e3576d9ffffc0e53b61.jpg",
+              "url": "https://zdnet.co.kr/view/?no=20261230085720"
+            },
+            {
+              "name": "이데일리",
+              "title": "백화점 3사, 새해 첫 세일…겨울 아우터 최대 70% 할인",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQlVkRnJLbXlmVnY1WjBUeHRCNlYxSUd6bEFMcm9KeFh5Z1NhR2M5UTJmcTk2Vk15VzlkQjBseFJyVjhodHFUWXFkbHpseVRBMnVOcF94U3o0eHllZ1VhN1BDWUlkelViaFFBbHpUSlVhWGdJLUhHSWtUSUlLMmlzMw?oc=5",
+              "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003645200382131.jpg",
+              "url": "https://www.edaily.co.kr/News/Read?newsId=02735526645683768&mediaCodeNo=257"
+            },
+            {
+              "name": "매일일보",
+              "title": "현대백화점, 새해 첫 정기 할인 행사…300여개 브랜드 최대 70% 할인",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XZTY0OUE0OW9hZTRJVmtLWTBZY2JLZWlBbm1uY2tFZVJJeGRaTlcyX0FCVTBEbVFkVFJhSHVaQS1GNGVlVjNnSjhFWHgtTEZWU1lZU1JzR1dhekJSQjdSYlUyVko?oc=5",
+              "image": "https://cdn.m-i.kr/news/photo/202612/2036560_2038006_1233.jpg",
+              "url": "https://www.m-i.kr/news/articleView.html?idxno=2036560"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "숭실대, K-뷰티 수출 인재 양성 사업 재선정",
+          "summary": "숭실대가 산업통상부 GTEP 사업을 재선정해 청년 무역전문가 양성 프로그램을 통해 K-뷰티 수출 인재를 육성한다.",
+          "source": "아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrSGRTRzkxcVJ4ajVsZGdudThBVGF2dVNpUTVIZk9uRkdjWVFUZFhaWW1IaFlHN0dyaHJWTjhBcUE2bkRabDlMU1dYQzFpU25GR2UyRkRWV0g1TWlCNjlyc2dfYmVoVVNjSFU2ejZn?oc=5",
+          "original_title": "숭실대, 'K뷰티 특화' 청년 무역전문가 양성…판로 개척",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "아시아경제",
+              "title": "숭실대, 'K뷰티 특화' 청년 무역전문가 양성…판로 개척",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrSGRTRzkxcVJ4ajVsZGdudThBVGF2dVNpUTVIZk9uRkdjWVFUZFhaWW1IaFlHN0dyaHJWTjhBcUE2bkRabDlMU1dYQzFpU25GR2UyRkRWV0g1TWlCNjlyc2dfYmVoVVNjSFU2ejZn?oc=5",
+              "image": "https://cphoto.asiae.co.kr/listimglink/1/2026122914333261485_1798522411.jpg",
+              "url": "https://www.asiae.co.kr/article/education/2026122914365793702"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "숭실대, 청년무역전문가양성사업 재선정…K-뷰티 수출 인재 육성",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hd0JvX3lTR2VjSXA1ZG8yTmNFc2tUYXh3SmZtNnkyVmpINzFaSkRvR255NUJhY19HbU96cmxoak1IcDVjbk52ODh5eWtKbmg0TFhTT3hQT3ZZZFZw?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/29/2612291532466470_436_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261229000885"
+            },
+            {
+              "name": "스마트경제",
+              "title": "“K-뷰티 수출 현장에 청년 무역인 투입”… 숭실대, GTEP 사업 재선정",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OZ3hOb0g1bHBhaWVuSlY3cFd2aGluMUEtSElMY3hZOVdkUW5rb3N1M21CUnU1MDVOd2UwZ0NRQkxud0xXZmdIZW1DazJWUHpyeGtGTFBUU21LNlVtNkVxM3E0RTNpMTI3RXQ0UmpEc3M?oc=5",
+              "image": "https://cdn.dailysmart.co.kr/news/photo/202612/134720_134039_926.jpg",
+              "url": "https://www.dailysmart.co.kr/news/articleView.html?idxno=134720"
+            },
+            {
+              "name": "대학IN",
+              "title": "숭실대, 산업통상부 GTEP 사업 수행 대학 재선정",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10TVBnc2N2b0pKb0NDWkhqWkdVN3VvWjZNS3VCOW1VeDFCWXhwdW1zSWZZNEN4Z1RQbmRqaDRnX1VjSU5BbXNaNkN6RldCaG9sTWpHTFZha1Nsa1RleE9UMmpob2NGWDRVVDBUX9IBcEFVX3lxTE1DWXViN3hySU9HdERtUTZwOWU1VzZKTVp0NG5mbUE3LVBNZEJVczVYY29pa0REa0F4T2gyZzZjS3ktajlZY1dFWE5UMzNhekZwZEhsLTNnT1JTZl9PTHJadGZRVV83bVJoQXozOFhhMXc?oc=5",
+              "image": "https://cdn.dhinsight.co.kr/news/thumbnail/202612/28502_29478_285_v150.jpg",
+              "url": "http://www.dhinsight.co.kr/news/articleView.html?idxno=28502"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "20대 시드니, 50대 구마모토 선호",
+          "summary": "트리니티항공 데이터에 따르면 20대는 시드니, 50대는 구마모토를 선호한다.",
+          "source": "뉴스투데이",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRTRqREVSNTdmNEZuTDVOc3czNTJjWDFub0VQQ0l3Yl9EWXBTeVk5QmZobTMzcXlpRFI4ZnpaN0xYTm9Vd3hJT2VQU2NlblBkUjM4RlVFZGlkZ1hkaFE?oc=5",
+          "original_title": "\"20대 시드니·50대 구마모토\"…트리니티항공 여행 트렌드 분석",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴스투데이",
+              "title": "\"20대 시드니·50대 구마모토\"…트리니티항공 여행 트렌드 분석",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRTRqREVSNTdmNEZuTDVOc3czNTJjWDFub0VQQ0l3Yl9EWXBTeVk5QmZobTMzcXlpRFI4ZnpaN0xYTm9Vd3hJT2VQU2NlblBkUjM4RlVFZGlkZ1hkaFE?oc=5",
+              "image": "https://cdn.news2day.co.kr/data2/content/image/2026/12/30/.cache/512/20261230500065.jpg",
+              "url": "https://www.news2day.co.kr/article/20261230500066"
+            },
+            {
+              "name": "시사캐스트",
+              "title": "2026년 여행 트렌드는?…트리니티항공 데이터 분석결과",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94b2RwUXhBYzlqdVplRThWYy1OdlZXVlc2aXRMYUlfRXZVdmNFaTd3X3J0UjNOT2hyc1FmOE1yOUJGclN5WjdaSjd2RkNXcDN2NTRKTHFwQjlMV1YzbHZucFVJMEpkWEcx?oc=5",
+              "url": "http://www.sisacast.kr/news/articleView.html?idxno=103800"
+            },
+            {
+              "name": "브릿지경제",
+              "title": "트리니티항공 ‘올해 여행 트렌드’ 보니… 20대는 시드니·50대는 구마모토 선호",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZOEVXRXlQbDlVU3VKa2otdEtMVXNnczVpMGJTSXpzYkpJYnAwN0psek96N1o2cnVmams2WTlaQnAtaW1NR0drZ21BZFFibzRrcUFyQ3pBcHBpZw?oc=5",
+              "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/30/.cache/512/20261230500213.jpg?v=20261230101827",
+              "url": "https://www.viva100.com/article/20261230500218"
+            },
+            {
+              "name": "핀포인트뉴스",
+              "title": "20대는 시드니, 50대는 구마모토…트리니티항공이 본 2026 여행 트렌드",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43TTVac2NaRURWRUhiamRhaGY1ZDBadUFVWGFweFpSLVlDRWlEMlFUTEtBMWxwTVRQWVlZbGZKYTJjbzZFNzU2TTY2Q0YwejVvVnpPVGpabGt0ZXJJelBJRVVWQzVIX1ZXYnZNV194VVlVSUU?oc=5",
+              "image": "https://cdn.pinpointnews.co.kr/news/photo/202612/519106_502904_3723.png",
+              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519106"
+            },
+            {
+              "name": "데일리안",
+              "title": "20대는 시드니, 50대는 구마모토…트리니티항공이 분석한 여행 트렌드",
+              "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZDlxLUJUZWhJMXNPdTJoNDF4UkYtRTBrSm1Da0tQLTl6aFBhMkVRSG1VRG1fZEpwaWg0ZU1tWUNwWU5ENkJzMnlPQ1FYX3RqWExUUF95WU1QWGk5RFo3aFZHUC1BTXFHQzZXWEdvMTU5bTB3c1lmV2REeFJ5dnU2eHBQSDJxcXhHV1F6b1dVUkV6RW5qdTQxQUREVkdyREE5SklGQTlNNms3MVdhUTd6SWRJX0lpV19TZHBfR0lFTldycG1PcHZ3ZWVsZl9JSDFxazZIYlVTM09aNDNPdEJlZkljZFpjY0VibWpXa3FWQ1R6c0ZrbzdtQ2F2N1BuV3hLSnJ3?oc=5",
+              "image": "https://cdnimage.dailian.co.kr/news/202612/news_1798589855837_1733578_m_1.png",
+              "url": "https://www.dailian.co.kr/news/view/1733578/20%EB%8C%80-%EC%8B%9C%EB%93%9C%EB%8B%88-50%EB%8C%80-%EA%B5%AC%EB%A7%88%EB%AA%A8%ED%86%A0%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0-2026"
+            }
+          ]
+        },
+        {
+          "headline": "림프종 진단 후 뇌졸중 발생 시 암 사망 위험 2배",
+          "summary": "림프종 진단 후 6개월 내 뇌졸중이 발생하면 암 사망 위험이 두 배가 된다.",
+          "source": "MEDI:GATE NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94Znl5YkFhSFFfVjVCdER4LXpaY0JqWV8wbDdPRmpUWXpYMzlaSWhyaWRjS3Rhc1N6UUFjQ2M5akZwMzRINHZUWnNXaTNldGtUaF9faFU0RQ?oc=5",
+          "original_title": "림프종 진단 후 뇌졸중 발생하면 암 사망 위험 2배…첫 6개월 집중 관리해야",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "MEDI:GATE NEWS",
+              "title": "림프종 진단 후 뇌졸중 발생하면 암 사망 위험 2배…첫 6개월 집중 관리해야",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94Znl5YkFhSFFfVjVCdER4LXpaY0JqWV8wbDdPRmpUWXpYMzlaSWhyaWRjS3Rhc1N6UUFjQ2M5akZwMzRINHZUWnNXaTNldGtUaF9faFU0RQ?oc=5",
+              "image": "https://www.medigatenews.com/file/news/555414",
+              "url": "https://www.medigatenews.com/news/2981111197"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "정청래·김민석 징계 기각, 부정 논란 재조명",
+          "summary": "정청래 전 대표가 김민석 대표의 징계 기각을 비판하며 부정 가능성을 제기했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915304",
+          "original_title": "정청래, 김민석 징계 기각 작심 비판…\"면죄부 준 것\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "정청래, 김민석 징계 기각 작심 비판…\"면죄부 준 것\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915304",
+              "image": "https://img.sbs.co.kr/newimg/news/20261229/202254634_1280.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "정청래, 김민석 징계 기각에 “더 큰 부메랑으로 돌아올 것” 반발",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nazlKc3U1LW9hSVRVd21WN0NhUHl4Vnhfb01odWd0REc4c3pYN0VBNEZneWdlTFVyMnIyeEViQk5lVHBzQS1pTFJGNktNM0Y5bWFIMGdxR3lROFRCRFU4NDJmNHp5N3lfOGdWRzVWakxCUERM?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/800/600/imgdb/original/2026/1229/20261229503530.webp",
+              "url": "https://www.hani.co.kr/arti/politics/politics_general/1294233.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "정청래, 김민석 징계 기각에 \"면죄부 준 것…당 통합에도 지장\"",
+              "link": "https://www.yna.co.kr/view/AKR20261229181000001",
+              "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121408170001300_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "충남·충북대, 대법원장 탄핵 규탄 결의",
+          "summary": "충남대학교와 충북대학교 학생회가 대법원장 탄핵 소추에 대해 규탄 결의를 가결했다.",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYnhaVDR6MWFHYmFfYVhQRzRTbWpiVjU0UW9PTlFheUxaUEQ0MTcxV1ZMb0lpUzcyQVBkUDdVWU1uZkNFdUowZzV4VWZvNXFtdE9fTmt1NmpyemVTYjFiLS1HZ3NFZDdsZTRSdUptSlpXTXpfME9uNEdzbi1qTDd5eUxlMXVyUQ?oc=5",
+          "original_title": "충남대 95.4% 찬성으로 대법원장 탄핵 규탄… 충북대도 총회 소집",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "조선일보",
+              "title": "충남대 95.4% 찬성으로 대법원장 탄핵 규탄… 충북대도 총회 소집",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYnhaVDR6MWFHYmFfYVhQRzRTbWpiVjU0UW9PTlFheUxaUEQ0MTcxV1ZMb0lpUzcyQVBkUDdVWU1uZkNFdUowZzV4VWZvNXFtdE9fTmt1NmpyemVTYjFiLS1HZ3NFZDdsZTRSdUptSlpXTXpfME9uNEdzbi1qTDd5eUxlMXVyUQ?oc=5",
+              "image": "https://www.chosun.com/resizer/v2/YAS2J4M4IZLCTPUGAMZ4AP5WAM.jpg?auth=db3c76b69389d3c57c1298c84f97f24aff3a3b6c7243cfeffa3324c64a6629e8&width=1200&height=630&smart=true",
+              "url": "https://www.chosun.com/national/regional/2026/12/29/FHSXI52KCJBJNIH25SB5AHDYP4/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "라울 카스트로, 미군 생포 시 죽여달라 요청",
+          "summary": "라울 카스트로 전 국가평의회 의장이 미군에 생포될 경우 차라리 죽여달라 가족과 최측근에 요청했다고 전해졌다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261230/135288355/1",
+          "original_title": "라울 카스트로 “생포 위기땐 나를 죽여달라” 가족에 지시",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "라울 카스트로 “생포 위기땐 나를 죽여달라” 가족에 지시",
+              "link": "https://www.donga.com/news/Inter/article/all/20261230/135288355/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135288353.1.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "‘쿠바 혁명 원로’ 라울 카스트로 “미군에 생포되느니 죽여달라” 지시",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPck9wM3hVN1o5SzJlaHpLNDBiR2FzWDI3TE5IQkxoUXIyblZDWTIzeURCZTdHMGxRcVJ5MG5HeWFuN0ViS1FPYWZJdklQSS1KM2pUaGIzZi10SXVPRmhDcEstUXF4d09iYkJvYkx2cGNiVmNEUHM3WEJDeVNGUG9uVFh3?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/774/515/imgdb/original/2026/1230/20261230500057.webp",
+              "url": "https://www.hani.co.kr/arti/international/international_general/1294257.html"
+            },
+            {
+              "name": "뉴시스",
+              "title": "[美 쿠바 공습]라울 카스트로 \"생포되느니 차라리 죽여달라\" 가족에 요구",
+              "link": "https://www.newsis.com/view/NISX20261230_0003928506",
+              "image": "https://img1.newsis.com/2026/05/23/NISI20260523_0021293949_web.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "이란 혁명수비대, 호르무즈 유조선 3척 기뢰 충돌 폭발",
+          "summary": "이란 혁명수비대가 호르무즈 해협에서 유조선 3척이 기뢰에 부딪혀 폭발했다고 발표했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915590",
+          "original_title": "이란 혁명수비대 \"호르무즈서 유조선 3척 기뢰 부딪혀 폭발\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "이란 혁명수비대 \"호르무즈서 유조선 3척 기뢰 부딪혀 폭발\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915590",
+              "image": "https://img.sbs.co.kr/newimg/news/20261126/202244337_1280.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "이란 혁명수비대 \"호르무즈서 유조선 3척 기뢰 충돌 폭발\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CRXg4MVdWVTlPcldrZ1VrSVJBcEFGRzE1clVhNVJTOUszbGE0bU82T3RpMlgyb2F2MXBNWG9XZjJWMmp4YXp4MW1DUjVDTGhOb01RVGFzdHgyb01TWDJ6SGNYeTExN00?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261229/AKR20261230053506nbF_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230053506nbF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "코웨이, 침대·소파 겸용 ‘비렉스 세렌토 프레임’ 출시…폴딩 헤드보드 적용",
+          "summary": "",
+          "source": "https://www.diarypoint.com/",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rQ1ZZZWFwcHQxRHk4TkpaSnZoRFNGdjVuamY2MXBKSHpOblp3eTdjYTNVWXJiQmNtblJRY0ZRamhDeDAwRkVZRDE2VkF5ei1yN0Fsc3BYcWJLdXR2YjB6YjBQWjFVYzRVRUw4?oc=5",
+          "original_title": "코웨이, 침대·소파 겸용 ‘비렉스 세렌토 프레임’ 출시…폴딩 헤드보드 적용",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "diarypoint.com",
+              "title": "코웨이, 침대·소파 겸용 ‘비렉스 세렌토 프레임’ 출시…폴딩 헤드보드 적용",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rQ1ZZZWFwcHQxRHk4TkpaSnZoRFNGdjVuamY2MXBKSHpOblp3eTdjYTNVWXJiQmNtblJRY0ZRamhDeDAwRkVZRDE2VkF5ei1yN0Fsc3BYcWJLdXR2YjB6YjBQWjFVYzRVRUw4?oc=5",
+              "image": "https://www.diarypoint.com/media/65c2c31a-a98e-45b0-8076-3842d5aba230.jpg",
+              "url": "https://www.diarypoint.com/news/articleView.html?idxno=8937"
+            },
+            {
+              "name": "이투데이",
+              "title": "“침대에서도 소파처럼”…코웨이, 비렉스 세렌토 프레임 출시",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WX1N0a0FrMnFZM0hIb1dSR0Q2ZkVWak13dTRicTFNbnI0U2gzemdpaEJIbWNfeHlnM2MxaGpWMTJOVE9wMXItR2FnQWJHTldPMlZXMQ?oc=5",
+              "image": "https://img.etoday.co.kr/pto_db/2026/12/20261229164219_2440708_655_437.jpg",
+              "url": "https://www.etoday.co.kr/news/view/2666533"
+            },
+            {
+              "name": "한국면세뉴스",
+              "title": "\"침대 위에서도 소파처럼\"...코웨이, 비렉스 세렌토 프레임 출시",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nWUhoOEtFcjgzOUh1N3kxREhLamZPaWtrc3ktdU1jOEVhWUdWXzhjSkVHWl8zb2dhRHp0Z2ozcUJhTEpsdGN1b1FQM1pUMFBLTUtZWDFFeFRqSTROODFHell4VUgydWpybHc?oc=5",
+              "image": "https://www.kdfnews.com/news/thumbnail/202612/192881_248019_1948_v150.jpg",
+              "url": "https://www.kdfnews.com/news/articleView.html?idxno=192881"
+            },
+            {
+              "name": "ppss.kr",
+              "title": "침대의 쓰임새 넓힌 코웨이, ‘비렉스 세렌토 프레임’ 출시",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zSWtELUtFY2FyZGdYTmo1SmRFWGZleEQ5dEQ4ejNZSk9sMWNrN1ZuNDE1THVWRHM3ODMyMUtBNWlTMkJ1Z00wT1lXaXJUcTRhc2RNSnhaR01yM2pMVnk2QlVTUF8?oc=5",
+              "image": "https://cdn.ppss.kr/news/photo/202612/329098_154498_4610.jpg",
+              "url": "https://www.ppss.kr/news/articleView.html?idxno=329098"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "조선 모자 갓, 28점 국가민속문화유산 지정",
+          "summary": "국가유산청이 17세기 중기부터 20세기 초까지의 갓을 대표하는 28점을 국가민속문화유산으로 지정 예고했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Culture/article/all/20261229/135281935/1",
+          "original_title": "17세기부터 20세기까지…전통 갓 28점 국가민속문화유산 된다",
+          "coverage": 2,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "17세기부터 20세기까지…전통 갓 28점 국가민속문화유산 된다",
+              "link": "https://www.donga.com/news/Culture/article/all/20261229/135281935/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135282077.1.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "변천사 담긴 조선 모자 '갓', 국가민속문화유산 된다",
+              "link": "https://www.newsis.com/view/NISX20261229_0003927026",
+              "image": "https://img1.newsis.com/2026/12/29/NISI20261229_0002334284_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "광주FC 감독 해임·감사 착수",
+          "summary": "광주광주시가 광주FC 경영 정상화를 위해 감사를 시작했다. 감독을 해임하고 해외 전지훈련을 취소했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915384",
+          "original_title": "광주, 감독 경질·해외 전훈 취소…감사 착수",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "광주, 감독 경질·해외 전훈 취소…감사 착수",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915384",
+              "image": "https://img.sbs.co.kr/newimg/news/20261230/202254696_1280.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "광주FC 이정규 감독 전격 경질…감사 착수에 전훈 취소까지",
+              "link": "https://www.newsis.com/view/NISX20261229_0003928427",
+              "image": "https://img1.newsis.com/2026/12/09/NISI20261209_0002314793_web.jpg"
+            },
+            {
+              "name": "뉴스핌",
+              "title": "[프로축구] '해산 위기' 광주FC, 이정규 감독 경질…전남광주통합시 고강도 감사 착수",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TMnVtcFp4WHdMOXZEUTNnRy1oLWZ0VDV4QVZaZXl0dmJMdmJONF9RSnJhYXpHZUw5bE1nQjNEMnFubnJ5ZnBrRTBGeklzemZSTkRSYmdRbjdaM2xj?oc=5",
+              "image": "https://img.newspim.com/news/2026/12/12/2612121716001831_336_tc.jpg",
+              "url": "https://www.newspim.com/news/view/20261229001216"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "광주FC 이정규 감독 전격 경질…전남광주시, 구단 고강도 감사",
+              "link": "https://www.yna.co.kr/view/AKR20261229176800054",
+              "image": "https://img3.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112207020005400_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "컬러 스타킹",
+    "tagline": "다리까지 색다른 포인트",
+    "description": "컬러 스타킹은 겨울 스타일에 색상과 텍스처를 더하는 아이템이다. 색다른 색감이 눈길을 끈다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "블루 트렌치 코트",
+        "color": "블루",
+        "hex": "#0000FF"
+      },
+      {
+        "category": "top",
+        "name": "화이트 니트",
+        "color": "화이트",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bottom",
+        "name": "블랙 스키니 진",
+        "color": "블랙",
+        "hex": "#000000"
+      },
+      {
+        "category": "shoes",
+        "name": "화이트 스니커즈",
+        "color": "화이트",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bag",
+        "name": "베이지 토트백",
+        "color": "베이지",
+        "hex": "#F5F5DC"
+      },
+      {
+        "category": "scarf",
+        "name": "레드 스카프",
+        "color": "레드",
+        "hex": "#FF0000"
+      }
+    ],
+    "tips": [
+      "컬러 스타킹을 매치해 다리 컬러를 강조한다.",
+      "스커트와 함께 입어 발목 라인을 살린다.",
+      "니트와 함께 착용해 전체적으로 색 대비를 만든다."
+    ],
+    "weather_tip": "흐린 날, 컬러 스타킹으로 겨울 옷에 포인트를 주면 따뜻한 느낌을 더한다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 4,
+      "t_min": -6,
+      "rain_pct": 0,
+      "sky": "흐림",
+      "display": "서울 -6~4°C · 흐림 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "컬러 스타킹으로 다리도 메이크업해 보세요",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2026/12/29/%ec%bb%ac%eb%9f%ac-%ec%8a%a4%ed%83%80%ed%82%b9%ec%9c%bc%eb%a1%9c-%eb%8b%a4%eb%a6%ac%eb%8f%84-%eb%a9%94%ec%9d%b4%ed%81%ac%ec%97%85%ed%95%b4-%eb%b3%b4%ec%84%b8%ec%9a%94/",
+        "note": "컬러 스타킹이 겨울 옷에 생기를 부여하는 스타일",
+        "image": "https://www.wkorea.com/wp_data/w/2026/12/style_6b321e47a6f1a-scaled-1920x1080.jpg?x=1920&y=1228&ver=1.2.21",
+        "url": "https://www.wkorea.com/2026/12/29/%EC%BB%AC%EB%9F%AC-%EC%8A%A4%ED%83%80%ED%82%B9%EC%9C%BC%EB%A1%9C-%EB%8B%A4%EB%A6%AC%EB%8F%84-%EB%A9%94%EC%9D%B4%ED%81%AC%EC%97%85%ED%95%B4-%EB%B3%B4%EC%84%B8%EC%9A%94/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "삶이 짧은 것이 아니라, 우리가 많은 시간을 허비하는 것이다.",
+    "author": "세네카",
+    "work": "인생의 짧음에 관하여"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "창의력 폭발, 아이디어가 빛난다"
+      },
+      {
+        "animal": "소",
+        "text": "근면 성실, 작은 성과가 큰 기쁨을"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전정신으로 새로운 길을 열다"
+      },
+      {
+        "animal": "토끼",
+        "text": "부드러운 매너로 주변을 따뜻하게"
+      },
+      {
+        "animal": "용",
+        "text": "열정이 불타오르며 목표를 향해 달린다"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜로운 판단으로 기회를 포착"
+      },
+      {
+        "animal": "말",
+        "text": "자유로운 에너지로 일상을 활기차게"
+      },
+      {
+        "animal": "양",
+        "text": "협력으로 팀워크를 강화하며 성장"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유연한 사고로 문제를 창의적으로 해결"
+      },
+      {
+        "animal": "닭",
+        "text": "정확한 계획으로 목표를 차근차근"
+      },
+      {
+        "animal": "개",
+        "text": "충성심이 드러나며 주변을 보호"
+      },
+      {
+        "animal": "돼지",
+        "text": "풍요로운 마음으로 부드럽게 살다"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
