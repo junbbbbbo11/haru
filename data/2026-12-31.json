@@ -1,0 +1,697 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2026-12-31",
+  "weekday": "목요일",
+  "vol": 79,
+  "generated_at": "2026-12-31T09:57:16+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5238.44,
+      "change": 99.35,
+      "change_pct": 1.93,
+      "direction": "up",
+      "display": "5,238.44",
+      "change_display": "▲ 1.93%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1332.7,
+      "change": 2.1,
+      "change_pct": 0.16,
+      "direction": "up",
+      "display": "1,332.7원",
+      "change_display": "▲ 0.16%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 68580000.0,
+      "change": 1332000.0,
+      "change_pct": 1.98,
+      "direction": "up",
+      "display": "6,858만원",
+      "change_display": "▲ 1.98%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": 1,
+    "t_min": -8,
+    "rain_pct": 100,
+    "sky": "이슬비",
+    "display": "서울 -8~1°C · 이슬비 · 강수 100%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "야구",
+      "headline": "한국야구 2026 판타지 최고 타자 오스틴 딘",
+      "summary": "한국프로야구 리그 2026 시즌에 판타지 시리즈 최고 타자가 미국 출신 아스틴 딘으로 확정됐다. 리그 정리 기록에 따라 다수 팬들이 관심을 보이고 있다.",
+      "source": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTX0IwSFExZHdrS0thdkZrb01wS3Rpa3E2dEpXYi1maGhUWnNNX0lCbDdCZ0hzOEF0SlU0V2hORTMwdUZSWGRic29zTQ?oc=5",
+      "original_title": "KBO리그 2026 판타지 최고 타자는 오스틴 딘",
+      "sources": [
+        {
+          "name": "재경일보",
+          "title": "KBO리그 2026 판타지 최고 타자는 오스틴 딘",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTX0IwSFExZHdrS0thdkZrb01wS3Rpa3E2dEpXYi1maGhUWnNNX0lCbDdCZ0hzOEF0SlU0V2hORTMwdUZSWGRic29zTQ?oc=5",
+          "url": "https://news.jkn.co.kr/post/1214068"
+        },
+        {
+          "name": "일요신문",
+          "title": "2027 KBO리그 5강 전망…KT·삼성·SSG·두산과 함께할 한 팀은",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ranhGV0tUcnM3OV9kVk5EYi1wSjZNSGxLQ2JzRWRiWkhjNVUwTkZzSlo5Q2owelU0TXZDMDBldnNyYVVrcm0zMkN3ajV2ekV4VC1rRFR4U0REUU5qaVI2QlM5VDEzdw?oc=5",
+          "image": "https://ilyo.co.kr/contents/article/images/2026/1230/1798612144763936.jpg",
+          "url": "https://www.ilyo.co.kr/?ac=article_view&entry_id=514326"
+        }
+      ]
+    },
+    {
+      "kicker": "학생운동",
+      "headline": "제주대 총학생회 탄핵 조희대 규탄 결의문 거론",
+      "summary": "제주대학교 총학생회장 탄핵 사안이 대학 무대에서 논란을 일으켰다. 조희대의 결의문에서 사안에 대한 규탄 표현이 잘못 사용돼 거론됐다.",
+      "source": "경향신문",
+      "link": "https://www.khan.co.kr/article/202612301000001",
+      "original_title": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
+      "sources": [
+        {
+          "name": "경향신문",
+          "title": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
+          "link": "https://www.khan.co.kr/article/202612301000001",
+          "image": "https://img.khan.co.kr/news/2026/12/30/news-p.v1.20261230.391c023c096f423ea19e34879569d046_P1.jpg"
+        }
+      ]
+    },
+    {
+      "kicker": "재정",
+      "headline": "광명시 통합재정수지 8.37% 1천82억 흑자",
+      "summary": "광명시가 통합재정수지비율 8.37%를 기록하며 1천82억 원 흑자를 실현했다. 지방정부 재정적 파키를 타다 내세웠다.",
+      "source": "www.gukjenews.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XRzFVMFZqY256ZXl2YmllcmxGZjhUcWpha3Jkdmg3cEZuR2tNaFVMbEc3REt1dFJURVJVZlgzRXJCVGhaTmtkaG50Wm9fZjlPYkVWcE1WN005dU82VHNaWUNJcURMWUJXTm53dGNR?oc=5",
+      "original_title": "광명시, 통합재정수지비율 8.37%로 전국 1위…1천82억 원 흑자",
+      "sources": [
+        {
+          "name": "www.gukjenews.com",
+          "title": "광명시, 통합재정수지비율 8.37%로 전국 1위…1천82억 원 흑자",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XRzFVMFZqY256ZXl2YmllcmxGZjhUcWpha3Jkdmg3cEZuR2tNaFVMbEc3REt1dFJURVJVZlgzRXJCVGhaTmtkaG50Wm9fZjlPYkVWcE1WN005dU82VHNaWUNJcURMWUJXTm53dGNR?oc=5",
+          "image": "https://cdn.gukjenews.com/news/photo/202612/3797460_3987067_4253.jpg",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797460"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "12월 소비자물가 2.9%↑",
+          "summary": "12월 소비자물가 상승률이 2.9%로 3년 만에 최고치를 기록했다. 물가 상승은 IT기기·서비스 가격 상승과 가공식품이 4%대 오름폭을 보인 것이 원인이다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261231_0003930675",
+          "original_title": "올해 소비자물가 2.7% 올라 3년만에 최고…12월 2.9%↑(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "올해 소비자물가 2.7% 올라 3년만에 최고…12월 2.9%↑(종합)",
+              "link": "https://www.newsis.com/view/NISX20261231_0003930675",
+              "image": "https://img1.newsis.com/2025/05/23/NISI20250523_0020822483_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "부산 12월 소비자물가 2.9% 올라…생활물가↑·신선식품↓",
+              "link": "https://www.yna.co.kr/view/AKR20261231033700051",
+              "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231033700051_01_i_P4.jpg"
+            },
+            {
+              "name": "동아일보",
+              "title": "올해 소비자물가 2.7% 상승 ‘3년만에 최고’…고유가 여파 컸다",
+              "link": "https://www.donga.com/news/Economy/article/all/20261231/135296206/1",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135294958.1.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "네이버-두나무 결합 불허",
+          "summary": "네이버파이낸셜과 두나무의 기업결합이 공정위 경쟁심사에서 거절되었다. 독과점 우려와 경쟁력 제동이 판단 요인으로 작용했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20261231/135294794/2",
+          "original_title": "공정위, 네이버-두나무 기업결합 불허",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "공정위, 네이버-두나무 기업결합 불허",
+              "link": "https://www.donga.com/news/Economy/article/all/20261231/135294794/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135295384.1.jpg"
+            },
+            {
+              "name": "KBS 뉴스",
+              "title": "네이버-두나무, 거물의 결합 ‘불허’…“독과점 우려”",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaQjdfU1VkenZMVkdzYTM3Sjl5VURDOGt5SzAtSEJldXBPVHRHNE1hMm1QSFdzUUZOSjVaYXRfZmo3RWZlN0lxbkNyQm5yMUV5WUVBQlBtOVp3TEpqd29OanlXbFA2dw?oc=5",
+              "image": "https://news.kbs.co.kr/data/news/2026/12/30/20261230_beFkCP.png",
+              "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752391"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "두나무, 네이버와 결합 불허에 장중 30% 급락…52주 최저가",
+              "link": "https://www.yna.co.kr/view/AKR20261230156800002",
+              "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012600001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "T1·OHTNYC, 스타바운드 팝업 개최",
+          "summary": "T1이 패션 브랜드 OHTNYC와 협업한 ‘STARBOUND’ 컬렉션을 서울 팝업스토어에서 출시했다.",
+          "source": "캠페인 인사이트",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sSkJIRFRxejNnNmRFNjlnT1RibVpuZ2tFd1hzZmcxVDFXYjVUak9jLWFNNkxUSF9FVjRsdmNGRDNlNTNKa21iVHRLdU9JS3luZklvYUtwbnlBZEhpMVJDWENBZmVOM0hHa1JpeGdwSHJJdzQw?oc=5",
+          "original_title": "T1, 패션 브랜드 OHTNYC와 손잡고 팝업스토어 연다",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "캠페인 인사이트",
+              "title": "T1, 패션 브랜드 OHTNYC와 손잡고 팝업스토어 연다",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sSkJIRFRxejNnNmRFNjlnT1RibVpuZ2tFd1hzZmcxVDFXYjVUak9jLWFNNkxUSF9FVjRsdmNGRDNlNTNKa21iVHRLdU9JS3luZklvYUtwbnlBZEhpMVJDWENBZmVOM0hHa1JpeGdwSHJJdzQw?oc=5",
+              "image": "https://cdn.campaigninsight.co.kr/news/photo/202612/8425_10957_531.png",
+              "url": "https://www.campaigninsight.co.kr/news/articleView.html?idxno=8425"
+            },
+            {
+              "name": "www.xportsnews.com",
+              "title": "T1, 패션 브랜드 OHTNYC와 협업 컬렉션 'STARBOUND' 출시…31일 더현대 서울 팝업",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkOUJ5Y0tQR3FvTTVockhkc25SSDRlOFZ4aGxJX3FnaDU5YnZZRzJHMTZRVFd0Ulcyam5DVDNsS3BpaldGWENrOXlSVG5SN2FYX0YzTg?oc=5",
+              "image": "https://image.xportsnews.com/contents/images/upload/article/2026/1230/1798596545346065.webp",
+              "url": "https://www.xportsnews.com/article/2233554"
+            },
+            {
+              "name": "경향게임스",
+              "title": "T1, 패션 브랜드 OHTNYC와 협업 컬렉션 ‘스타바운드’ 출시",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GSFB2M29TR3pHNDhrVXVwR3hVSXl3ZGlpOVZ2a0pYTnhweXoxcTF4RlBuRGNOZUNGUFRmN2JsNGRTRWhSZTNWQWFFNmlOa1NjV1h4S1FBZjhxSlRzMzFfdDBOTVBBaDFmT2JYRw?oc=5",
+              "image": "https://cdn.khgames.co.kr/news/photo/202612/311812_321274_5755.png",
+              "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311812"
+            },
+            {
+              "name": "게임메카",
+              "title": "T1, 패션 브랜드 'OHTNYC'와 협업 컬렉션 출시",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ua3JYSXJuZWxBMHNnLV9VOFBYOWJXQm5ScUlKeWZWZ3NFYjFDUlFEZkNpMEhkT1dVbi04VURfY0Q2Z0JLYXNkVW9nNV9OSjNzT1REdzNB0gFbQVVfeXFMTzdqUGtra3lFNlRDMFlOeXFTVHZGdDRvQW0tUk5oUGFLMzJLUERuMFlubFhDTWN0YV9WOWdQb0txcVg4dXhOZHBuVEFsZGs3a1Nwb0ZWb2RMY1BObw?oc=5",
+              "url": "https://www.gamemeca.com/mv.php?gid=1786616"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "2026 화장품 수출 52.8% 확대",
+          "summary": "산업통상부 산하 통계에 따르면 2026년 11월 수출액이 14억5000만달러, 전년 대비 52.8% 증가했다.",
+          "source": "뷰티경제",
+          "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313489",
+          "original_title": "[K-뷰티 수출 빅데이터 리포트 종합] 수출 46.7% 증가…8대 품목 성장 구조는 제각각",
+          "coverage": 1,
+          "sources": [
+            {
+              "name": "뷰티경제",
+              "title": "[K-뷰티 수출 빅데이터 리포트 종합] 수출 46.7% 증가…8대 품목 성장 구조는 제각각",
+              "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313489",
+              "image": "https://cdn.thebk.co.kr/news/photo/202612/313489_83902_4557.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "이마트, 자연주의 설 선물세트 확대",
+          "summary": "이마트가 설 선물용 웰니스 세트를 확대하고 자연주의 상품을 최대 35% 할인한다.",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XcEtiSWpjUlo1MVowOVpWR2NILWFuakZPUzh3YkdqNjFpSFF4NlFlLUVUSm02d2szbXNRa3hCWlB1UHVLMlVvalhJZXFra2paMElXY1VKWm96VWpTX2QtbVc4bzZQRV9JMnfSAW9BVV95cUxPd0FUbUQ1eG1wb1ViM2phMEhVMFBuX0JkN1pwSVotNnlSeVZnOUF6MTRWbldrYkIyZzI5U0U3bW5fQjBzR0t2U1JuODFvc2VGTXROVVJrak1DTjliT1NVRDNOM2pjT0pua25uellaTDA?oc=5",
+          "original_title": "\"설 선물도 웰니스\"…이마트, 자연주의 세트 확대",
+          "coverage": 14,
+          "sources": [
+            {
+              "name": "머니투데이",
+              "title": "\"설 선물도 웰니스\"…이마트, 자연주의 세트 확대",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XcEtiSWpjUlo1MVowOVpWR2NILWFuakZPUzh3YkdqNjFpSFF4NlFlLUVUSm02d2szbXNRa3hCWlB1UHVLMlVvalhJZXFra2paMElXY1VKWm96VWpTX2QtbVc4bzZQRV9JMnfSAW9BVV95cUxPd0FUbUQ1eG1wb1ViM2phMEhVMFBuX0JkN1pwSVotNnlSeVZnOUF6MTRWbldrYkIyZzI5U0U3bW5fQjBzR0t2U1JuODFvc2VGTXROVVJrak1DTjliT1NVRDNOM2pjT0pua25uellaTDA?oc=5",
+              "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026123109373220383_1.jpg",
+              "url": "https://www.mt.co.kr/living/2026/12/31/2026123109373220383"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "title": "명절 선물에도 웰니스 열풍…이마트 '자연주의', 설 선물세트 확대",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pbllNcEhaTjE4TWRuOVJrNmszOHFSMjFuS3NBQnJJQTlnUkk3d0JMUU5JdUdRcHlocWhISWNaeVcybnVGb2QwRjlOS0dfaDlJTVNSRDZTNmhSUQ?oc=5",
+              "image": "https://image.fnnews.com/resource/media/image/2026/12/31/202612310902197084_e.jpg",
+              "url": "https://www.fnnews.com/news/202612310900336825"
+            },
+            {
+              "name": "뷰어스",
+              "title": "[유통갤러리] 이마트, ‘웰니스’ 열풍에 자연주의 설 선물세트 확대…최대 35% 할인 外",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lWEllaGRyblZEb2dBbnM4SFRKdjdxZ3JiQ01fNVU4dHNNX0IwaHYzYTZxd1dyQ01MaFNUdnFYV0VaNWdscEczczE0bmtoaU5Va2NWZElaU1A?oc=5",
+              "image": "https://cdn.coenworks.com/Files/30/News/202612/8305_20261231091834442.jpg",
+              "url": "https://theviewers.co.kr/View.aspx?No=4381179"
+            },
+            {
+              "name": "헤럴드경제",
+              "title": "설 선물도 ‘웰니스’가 대세…이마트, ‘자연주의’ 선물세트 확대",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQT2lFSE1XbEFkRWxmVzVTLTRsTTZreEprT3RBenpfQXN2QUN3YlJmYVMyajlScVFmejZlckRhQnkwWXI2OEQteF9OWmJ4ODdlTVI4UWd3?oc=5",
+              "image": "https://wimg.heraldcorp.com/news/cms/2026/12/31/news-p.v1.20261231.3179e928b5fe4a6393968c398e26dfd2_P1.jpg",
+              "url": "https://biz.heraldcorp.com/article/10984912"
+            },
+            {
+              "name": "아시아경제",
+              "title": "이마트, 설 선물도 웰니스…자연주의 프리미엄 라인업 강화",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSHdkc1R6NlgtZzVRUWZOdW93T24tUkQzV2RHTlhjRlljaWVnX05CMTN1ZV9WX20zMnJKeE1td0NnNmprVmFRVEJVTnJrdV9PTFpNVVFNZmR6eTJ1TFNBWQ?oc=5",
+              "image": "https://cphoto.asiae.co.kr/listimglink/1/2026123108152963730_1798672529.jpg",
+              "url": "https://www.asiae.co.kr/article/2026123108155809504"
+            }
+          ]
+        },
+        {
+          "headline": "트립닷컴, 2027 한국 여행 트렌드 발표",
+          "summary": "트립닷컴이 2027년 한국 여행 트렌드를 발표하며 키워드는 ‘K.O.R.E.A.’라고 밝혔다.",
+          "source": "비욘드포스트",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GZld2R3NyNDFnSVZIUGlMY3NPTDNBN1YwR3ROc2FnQXV6UzhBYm82dlYwbGhSb1VrUGxMVHdFUzVvYzJ2R1lEdXdHeHNLdUhjRjNCaXFmUl9GNG54R25IdzQxa1gzWDEzZFllZUptNGZsd1BZazFhTUk1R24?oc=5",
+          "original_title": "트립닷컴 그룹, 2027년 한국 여행 트렌드 발표",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "비욘드포스트",
+              "title": "트립닷컴 그룹, 2027년 한국 여행 트렌드 발표",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GZld2R3NyNDFnSVZIUGlMY3NPTDNBN1YwR3ROc2FnQXV6UzhBYm82dlYwbGhSb1VrUGxMVHdFUzVvYzJ2R1lEdXdHeHNLdUhjRjNCaXFmUl9GNG54R25IdzQxa1gzWDEzZFllZUptNGZsd1BZazFhTUk1R24?oc=5",
+              "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026123109324708081046a9e4dd7f1822257147.jpg&nmt=30",
+              "url": "https://www.beyondpost.co.kr/view.php?ud=20261231093144608346a9e4dd7f_30"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "title": "2027년 한국 여행 트렌드 키워드는 'K.O.R.E.A.'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ud096WTRQeXRqazg1eGMzZnJ6TFotelJnZU83Rzk0Y1Y1d09UbU9reTRlZ1BSMHEyNmpmcjY4c0FRQ3U4N2Rxckd2cnR0dE14dThHV2twX3FuZw?oc=5",
+              "image": "https://image.fnnews.com/resource/media/image/2026/12/31/202612310915577361_e.jpg",
+              "url": "https://www.fnnews.com/news/202612310914390910"
+            },
+            {
+              "name": "열린뉴스통신",
+              "title": "클룩, 2027년 일본 여행 트렌드 ‘A.G.A.I.N’ 발표…소도시·테마파크 주목",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzdHJtVjNFVy1zbENPMVdIclkta2FaSloyT0hySkVMUm1DN3dPaGhjWHUzWkNjdEs1UEl4M3MxUTFaeDdqTk9ZRXMtWkxNblU0U0NrMXFlUEdQVDg3bWkxaXRaVWdBUQ?oc=5",
+              "image": "https://cdn.onews.tv/news/thumbnail/202612/294960_358084_5450_v150.jpg",
+              "url": "https://www.onews.tv/news/articleView.html?idxno=294960"
+            },
+            {
+              "name": "브레이크뉴스",
+              "title": "클룩, 2027 일본 여행 키워드 'A.G.A.I.N'..소도시 예약 최대 4.1배↑",
+              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9MdGU0SVlmWEVfQUhGTXlqWGlBVXhFakJjX1V3b2tWb3I5RlFRTU5hZU10c0lLdzQxNnVyWVFsc0lKZw?oc=5",
+              "image": "https://www.breaknews.com/data/breaknews_com/bigimg/2026123009185129.jpg",
+              "url": "http://breaknews.com/1265534"
+            },
+            {
+              "name": "호텔앤레스토랑",
+              "title": "클룩, 2027년 일본 여행 키워드 ‘A.G.A.I.N’ 발표",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoZy1Kc2dVSEt2dnBPQlVXRTNqUm1rd21wbEtxb0pORlFxVjVRd3I2c1hLVnkydUVYQWhPSTFUTEtSUi1maFFxeUd6RkdlSTRldXliSmVqVnRjRnBVeVphenJabHdfQ0V5cmhkTnBmZDYzOHJaLWc?oc=5",
+              "image": "https://cdn.hotelrestaurant.co.kr/news/photo/202612/22746_74845_368.jpg",
+              "url": "https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22746"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "YTN 최대주주 자격 취소, 유진이엔티 법적대응",
+          "summary": "방미통위가 YTN 최대주주 자격을 취소했고, 유진이엔티가 법적 대응을 예고했다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612302123035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "방미통위, YTN 민영화 승인 ‘취소’",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "방미통위, YTN 민영화 승인 ‘취소’",
+              "link": "https://www.khan.co.kr/article/202612302123035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2026/12/30/l_2026123101000992900092371.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "방미통위 'YTN 최대주주' 자격 직권취소…유진, 법적대응 예고(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5YjlOM094RS1ya2lvbnBPenI2TWZocGttMTd0SWZHQUJ4ZDloQ2pzUTRxRWtCX0lTQWs5b2pua0lQWmVCTTZRTDl3Zk1jSXV0a1VFRXhTRjRkYzTSAWBBVV95cUxOVGZ5RVdUSV9aakZpRnF2Y1hrc2Y5QTY4WHNoWE9CV0Z3Nk41UExJNzNaZ3c4QkxORlFTWVlobWpXZ1QyUGhmMGxRaTVNSGRyaXlvY0tJN0VyekF0bEZ0TDI?oc=5",
+              "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123017660001300_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261230138653017"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "방미통위, 유진이엔티의 'YTN 최대 주주 자격' 취소…의결권 제한 통보 예정",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917033",
+              "image": "https://img.sbs.co.kr/newimg/news/20261230/202254926_1280.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "대구가톨릭 대법원장 탄핵 규탄 결의",
+          "summary": "대구가톨릭대와 대구교대 학생회가 대법원장 탄핵소추를 비판하는 결의를 의결했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261230182100053",
+          "original_title": "대구가톨릭·대구교대 학생회, 대법원장 탄핵규탄 결의안 의결",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "대구가톨릭·대구교대 학생회, 대법원장 탄핵규탄 결의안 의결",
+              "link": "https://www.yna.co.kr/view/AKR20261230182100053",
+              "image": "https://img2.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230182100053_01_i_P4.jpg"
+            },
+            {
+              "name": "연합뉴스TV",
+              "title": "대구가톨릭대·전주대 등도 ’탄핵 규탄’ 결의…일부는 난항",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UUGZpOFdSUmRWcmsxdi13R3MyeGRmbTNqSGFiRnlvTjhwNURPYVg1Ml94YjFSQ25WREoxN2RCeGxsWmNBdF9PdU5iMXNiazZOSk00QXdkTTRtNUJSVzRxTE9zemd4YTQ?oc=5",
+              "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261230/AKR20261231020052Pxx_01_i.jpg",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261231020052Pxx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "미국정보기관 쿠바정권 붕괴조짐없음",
+          "summary": "미국 정보기관이 트럼프 행정부 1년 넘는 압박에도 쿠바 정권이 견고하며 붕괴 조짐이 없다고 평가했다. 미국의 군사행동이 쿠바 지도부의 결속을 강화할 가능성도 있다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20261231_0003930365",
+          "original_title": "[美 쿠바 공습] 美 정보당국 \"쿠바 정권 붕괴 조짐 없어\"…공습 역효과 우려",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "[美 쿠바 공습] 美 정보당국 \"쿠바 정권 붕괴 조짐 없어\"…공습 역효과 우려",
+              "link": "https://www.newsis.com/view/NISX20261231_0003930365",
+              "image": "https://img1.newsis.com/2026/12/30/NISI20261230_0002336096_web.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "미 정보당국 “쿠바 정권, 붕괴 조짐 없어”…공습 역효과 우려",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HYkRWX05GZjJmOGloTnRLZ3FjNGxZX3Q4ZGRZTms4Wl96b3ZCUFdXdl9ZcVR4Q0V4SVhGVC1SVXkwUllvZy1hTzB6ODZyWGFWc29WRUgwcEQ3NDlzVUNvTy10TTN5YVUwdHl1b0FtVQ?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/800/imgdb/original/2026/1231/20261231500136.webp",
+              "url": "https://www.hani.co.kr/arti/international/america/1294445.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "美정보당국 \"1년간 고강도 압박에도 쿠바 정권 붕괴 조짐 없다\"",
+              "link": "https://www.yna.co.kr/view/AKR20261231005900071",
+              "image": "https://img4.yna.co.kr/photo/reuters/2026/12/30/PRU20261230107501009_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "이스라엘군 레바논북부버스공습 헤즈볼라무기차단",
+          "summary": "이스라엘군이 레바논 북부 트리폴리 고속도로에서 버스를 공습해 헤즈볼라 무기 운송을 차단했다고 밝혔다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917361",
+          "original_title": "이스라엘군 \"레바논 북부서 버스 공습…헤즈볼라 무기 운송\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "이스라엘군 \"레바논 북부서 버스 공습…헤즈볼라 무기 운송\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917361",
+              "image": "https://img.sbs.co.kr/newimg/news/20261231/202255041_1280.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "이스라엘군 \"레바논 북부서 버스 공습‥헤즈볼라 무기 운송\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YczB5ZEZjMDBaSHN0U2VfbUlidWljX3U2SDBzQ3pUbk5VRkRGUjdLQjNLc2dzZ3hrVlZwdkFOUEpXeU0weWFaamhQbFhYOFZ1X2h1SEZzMUtlZnZENWFRNlEtcFJLZWJNNThXcHl0Zmwwd0NiUnfSAXZBVV95cUxOOFVPNndTd3R5VEhiOFJOM19EXzlRa1lhM0tfS2o1R2RJUHlnR3dod0M5OWVVeTRrX0VVc3VwWGU5TDBfZGktVXdaczJGeFhuNGJSY2loakNuVHB1ZzZpNU53cmpEbHJTWmdlSmhtbGNCNmNYaElR?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/31/hjs123_20261231_051506_5a5a281c.jpg",
+              "url": "https://imnews.imbc.com/news/2026/world/article/10004334_36925.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "이스라엘군 \"레바논 북부서 버스 공습…헤즈볼라 무기 운송\"(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261231002851099",
+              "image": "https://img9.yna.co.kr/photo/etc/af/2026/12/31/PAF20261231006001009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "카카오뱅크 AI 이용자 700만 돌파",
+          "summary": "카카오뱅크의 대화형 AI 서비스 이용자가 700만명을 돌파했다.",
+          "source": "스트레이트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56X0Y5WFQxWC1QeTRvUUxTdGtwMDlDRUFTLWZHVHY4c2FTazZPQVFYVWd0S2kxbVJwNzFaRVJXR1hlMXpSeFE2NEJ1ZkZLWENRWVNfWl9BZmdVangyVURWTkFCNEQ3SkRjMHZod1dzaDFlY03SAXdBVV95cUxQRzlBS3pUV25Ib3FKSW5qOWNTMldzZk5obUhGZzBoX2pvM2tZeWhDNU5iclNVbVBob0oxdm1xb042c2RtYklUUy1VWC1mcmhyMlNLSlIyak9xb1BDRHNLZHlxbEZqa1FtM2VWT3pmdXNEVXNlSUtUVQ?oc=5",
+          "original_title": "‘카카오뱅크 AI’ 금융 비서로 진화...이용자 700만 돌파",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "스트레이트뉴스",
+              "title": "‘카카오뱅크 AI’ 금융 비서로 진화...이용자 700만 돌파",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56X0Y5WFQxWC1QeTRvUUxTdGtwMDlDRUFTLWZHVHY4c2FTazZPQVFYVWd0S2kxbVJwNzFaRVJXR1hlMXpSeFE2NEJ1ZkZLWENRWVNfWl9BZmdVangyVURWTkFCNEQ3SkRjMHZod1dzaDFlY03SAXdBVV95cUxQRzlBS3pUV25Ib3FKSW5qOWNTMldzZk5obUhGZzBoX2pvM2tZeWhDNU5iclNVbVBob0oxdm1xb042c2RtYklUUy1VWC1mcmhyMlNLSlIyak9xb1BDRHNLZHlxbEZqa1FtM2VWT3pmdXNEVXNlSUtUVQ?oc=5",
+              "image": "https://cdn.straightnews.co.kr/news/thumbnail/202612/318961_233401_4124_v150.jpg",
+              "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318961"
+            },
+            {
+              "name": "뉴시안",
+              "title": "카카오뱅크 대화형 AI 이용자 700만명 돌파…출시 1년7개월 만",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aMFYtQ2hRbGJHTG1JNTFSc3YxNDQ0MHNiQ3FVTHl4c3NYd18tMEI2U19FSktWdnhRVG5RYm1xZWxGMlFUeEhFaUV5VWFia0lNQWtJSG5tNmt6eXBHQzNTWXVEVDhJNm1CWkVwZQ?oc=5",
+              "image": "https://cdn.newsian.co.kr/news/photo/202612/104164_105473_2358.png",
+              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104164"
+            },
+            {
+              "name": "전자신문",
+              "title": "카카오뱅크, 대화형 AI 이용자 700만명 시대 열었다",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93X2MtLTVVME83TDBjNlVGWEdYcFJOUGxFS3YyTm40bWpEM0kwNFFrUnBxZHpaZDVKcy1PX1dVQUtqeGZBRG9FMFRYOEJSdw?oc=5",
+              "image": "https://img.etnews.com/news/article/2026/12/30/news-p.v1.20261230.a6dfeb67ab504edbad1310eee8335b56_P1.png",
+              "url": "https://www.etnews.com/20261230000262"
+            },
+            {
+              "name": "브릿지경제",
+              "title": "카카오뱅크 AI 이용자 700만명 돌파…생활금융 서비스 고도화",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vckJVQkZJdDBkSGpIYXFhWkR0aVNkck1HVmR5N3poZkxhRV9iU2JQQVY5UGpiT05VeE9HTDJiOFZXUzlGc0xsUEtZRzU4T0FuTFNMWUF3TDVwQQ?oc=5",
+              "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/30/.cache/512/20261230500587.png?v=20261231100034",
+              "url": "https://www.viva100.com/article/20261230500594"
+            },
+            {
+              "name": "디지털데일리",
+              "title": "카카오뱅크 대화형 AI 이용자 700만명 돌파…송금·자산관리로 서비스 확대",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52UHktT0NvbkFZUHJnRHVIenVHdHFET0wzM2x2RGhuczhfUHBnUmtLdDFCZmZ4N0haSGNEbHo1TzRiMzNuTVk4YjBtU1lTR0lwT0Z5emx0X29hWm8zdGJMa2hZLWo?oc=5",
+              "url": "https://www.ddaily.co.kr/page/view/2026123009513899581"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "보경사 영산회상도 20년 후 보물 지정",
+          "summary": "보경사 영산회상도가 20여 년 만에 반환돼 보물로 지정됐다. 강원 평창 상원사 목조선재동자상 등 8건이 보물에 올을 예정.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Culture/article/all/20261231/135294379/2",
+          "original_title": "도난당했다 20년 만에 되찾은 ‘보경사 영산회상도’ 보물 된다",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "도난당했다 20년 만에 되찾은 ‘보경사 영산회상도’ 보물 된다",
+              "link": "https://www.donga.com/news/Culture/article/all/20261231/135294379/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135293244.4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "환수 불화 '보경사 영산회상도·팔상도', 보물 된다",
+              "link": "https://www.newsis.com/view/NISX20261230_0003928928",
+              "image": "https://img1.newsis.com/2023/05/23/NISI20230523_0019897585_web.jpg"
+            },
+            {
+              "name": "경향신문",
+              "title": "도난 24년 만에 돌아온 보경사 불화…팔상도와 함께 보물 된다",
+              "link": "https://www.khan.co.kr/article/202612301022001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+              "image": "https://img.khan.co.kr/news/2026/12/30/news-p.v1.20261230.9d3c9a7f34bb433b9e95afb793811029_P1.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "'멀티골' 레인저스 김민수, 4경기 연속골…12월 6골 맹활약",
+          "summary": "",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917562",
+          "original_title": "'멀티골' 레인저스 김민수, 4경기 연속골…12월 6골 맹활약",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "'멀티골' 레인저스 김민수, 4경기 연속골…12월 6골 맹활약",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917562",
+              "image": "https://img.sbs.co.kr/newimg/news/20261231/202255101_1280.jpg"
+            },
+            {
+              "name": "news.sbs.co.kr",
+              "title": "'멀티골' 레인저스 김민수, 4경기 연속골…셀틱 양현준, PK 유도",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WeDZKbHp5cGo2WUJXRXJPbXdvN2lkWlZpM0VTSjJpYTkzTmcxVkZaMXhnYlByVDh4VjE2d1BMMHhSazdOVnhzSzVjemxHZ0lNTEVOaXBCWDlkSzcwZUFhbGJBX2VwLUNmQTU5LVRVNlVpY3QzZ3NZMw?oc=5",
+              "image": "https://img.sbs.co.kr/newimg/news/20261231/202255101_1280.jpg",
+              "url": "https://news.sbs.co.kr/section_news/news_read.jsp?news_id=N1008917604"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'멀티골' 김민수, 4경기 연속 득점…던디전 최고 평점(종합)",
+              "link": "https://www.newsis.com/view/NISX20261231_0003930482",
+              "image": "https://img1.newsis.com/2026/12/31/NISI20261231_0002337704_web.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "멈출 수 없는 득점 본능…'멀티골' 김민수, 공식전 4경기 연속골(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261231018651007",
+              "image": "https://img1.yna.co.kr/photo/ap/2026/12/21/PAP20261221011901009_P4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "코듀로이",
+    "tagline": "포근함과 체온을 지키는 겨울",
+    "description": "코듀로이는 부드러운 면직조와 거친 무늬가 특징이며, 보온성과 편안함을 제공한다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "카키 코듀로이 베스트",
+        "color": "카키",
+        "hex": "#8B7355"
+      },
+      {
+        "category": "top",
+        "name": "카키 코듀로이 스웨터",
+        "color": "카키",
+        "hex": "#8B7355"
+      },
+      {
+        "category": "bottom",
+        "name": "카키 코듀로이 팬츠",
+        "color": "카키",
+        "hex": "#8B7355"
+      },
+      {
+        "category": "shoes",
+        "name": "카키 코듀로이 부츠",
+        "color": "카키",
+        "hex": "#8B7355"
+      }
+    ],
+    "tips": [
+      "코듀로이 아이템을 레이어드해 보온성을 높인다.",
+      "어두운 톤의 베이지나 블루와 조합해 심플한 분위기를 만든다.",
+      "거친 질감이 눈에 띄므로, 정제된 라인의 아우터를 매치해 균형을 잡는다."
+    ],
+    "weather_tip": "이슬비가 내리면 무거운 코듀로이 외투로 방수 기능에 주의한다.",
+    "weather": {
+      "city": "서울",
+      "t_max": 1,
+      "t_min": -8,
+      "rain_pct": 100,
+      "sky": "이슬비",
+      "display": "서울 -8~1°C · 이슬비 · 강수 100%"
+    },
+    "articles": [
+      {
+        "title": "추운 날일수록 손이 가는 겨울 팬츠, 기모 데님부터 코듀로이까지!",
+        "name": "Harper's BAZAAR Korea",
+        "link": "https://www.harpersbazaar.co.kr/article/1915784",
+        "note": "겨울 팬츠로 기모 데님과 코듀로이 등 보온 소재가 인기를 끌고 있다.",
+        "image": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/30/3c0c1623-62f3-4c2c-b560-39aa6ec2f569.jpg"
+      }
+    ]
+  },
+  "quote": {
+    "text": "우리는 현실보다 상상 속에서 더 자주 괴로워한다.",
+    "author": "세네카",
+    "work": "루킬리우스에게 보내는 편지"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 아이디어가 날아오른다"
+      },
+      {
+        "animal": "소",
+        "text": "의욕이 넘쳐 흐른다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "도전이 보상을 가져온다"
+      },
+      {
+        "animal": "토끼",
+        "text": "마음이 편안해지는 순간"
+      },
+      {
+        "animal": "용",
+        "text": "승리를 향해 가슴이 두근거려"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 빛을 발한다"
+      },
+      {
+        "animal": "말",
+        "text": "신선한 에너지가 넘친다"
+      },
+      {
+        "animal": "양",
+        "text": "사랑이 소파보다 편안하다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유연성이 밝은 미래를 만든다"
+      },
+      {
+        "animal": "닭",
+        "text": "날아올라 새로운 목표를 맞추다"
+      },
+      {
+        "animal": "개",
+        "text": "신뢰가 강한 동반자가 된다"
+      },
+      {
+        "animal": "돼지",
+        "text": "행복이 풍성한 현재를 만끽"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
