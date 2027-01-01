@@ -1,0 +1,730 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2027-01-01",
+  "weekday": "금요일",
+  "vol": 80,
+  "generated_at": "2027-01-01T10:18:38+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5177.8,
+      "change": -60.64,
+      "change_pct": -1.16,
+      "direction": "down",
+      "display": "5,177.80",
+      "change_display": "▼ 1.16%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1333.6,
+      "change": 3.1,
+      "change_pct": 0.23,
+      "direction": "up",
+      "display": "1,333.6원",
+      "change_display": "▲ 0.23%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 66550000.0,
+      "change": -198000.0,
+      "change_pct": -0.3,
+      "direction": "down",
+      "display": "6,655만원",
+      "change_display": "▼ 0.30%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": -6,
+    "t_min": -12,
+    "rain_pct": 0,
+    "sky": "구름 조금",
+    "display": "서울 -12~-6°C · 구름 조금 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "화산",
+      "headline": "휘와이 킬라우에아 용암 속도 2시간 기록",
+      "summary": "하와이 킬라우에아 화산이 단 2시간만에 분화하며 용암 분출 속도 신기록을 세웠다.",
+      "source": "지디넷코리아",
+      "link": "https://zdnet.co.kr/view/?no=20261230094631",
+      "original_title": "[영상] 단 2시간 분화했는데…하와이 킬라우에아 화산, 용암 분출 속도 신기록",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "title": "[영상] 단 2시간 분화했는데…하와이 킬라우에아 화산, 용암 분출 속도 신기록",
+          "link": "https://zdnet.co.kr/view/?no=20261230094631",
+          "image": "https://image.zdnet.co.kr/2026/12/30/4b27e3280f18362f0f9ddf6ef10ade65.jpg"
+        },
+        {
+          "name": "재경일보",
+          "title": "하와이 킬라우에아 59번째 분화…최단 시간 기록",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QUFJTRHNyNDdNYjZweThkUnZ5MDFIUnJISkxxSjI1LUtZakZCMmdfVjhYQ1NrUEdvTE5Va0llY3RoTTNWV2FKcXR3TQ?oc=5",
+          "url": "https://news.jkn.co.kr/post/1218401"
+        }
+      ]
+    },
+    {
+      "kicker": "버스사고",
+      "headline": "터키 버스 사고 23명 사망 26명 부상",
+      "summary": "튀르키예 새해맞이 관광버스가 빙판길에서 추락해 23명이 사망하고 26명이 부상했다.",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83VzNsYXlOOUNMclFCZEU0VDlHc3RvWEc5bmlKZ1BhSkJOTl9fYTBxd283Z3lfOEpIZmUyNEFHZWRIVEhPNFZiLUNKSjBXdThta1V3NUZGMUZ4eTlMRHl3ZHRoeWF2T3pqQTQ5RXRydHhuQ0NnU0HSAXZBVV95cUxPUXBmb3JKYmdLM0pBU0thSjhvTGo4Yld1aFJUMkdCUkt5czlBdEI5cWhMOWUtdkhibEFBbk1oMmJUbS1hYlAtSHRLeGNjUVlZNTZQN0M4TmkxTFBZQ1NXbWZ4bW9iQndaUk9qd0I0UUs5Z05tUnFB?oc=5",
+      "original_title": "튀르키예 새해맞이 관광버스 빙판길 추락‥23명 사망·26명 부상",
+      "sources": [
+        {
+          "name": "MBC 뉴스",
+          "title": "튀르키예 새해맞이 관광버스 빙판길 추락‥23명 사망·26명 부상",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83VzNsYXlOOUNMclFCZEU0VDlHc3RvWEc5bmlKZ1BhSkJOTl9fYTBxd283Z3lfOEpIZmUyNEFHZWRIVEhPNFZiLUNKSjBXdThta1V3NUZGMUZ4eTlMRHl3ZHRoeWF2T3pqQTQ5RXRydHhuQ0NnU0HSAXZBVV95cUxPUXBmb3JKYmdLM0pBU0thSjhvTGo4Yld1aFJUMkdCUkt5czlBdEI5cWhMOWUtdkhibEFBbk1oMmJUbS1hYlAtSHRLeGNjUVlZNTZQN0M4TmkxTFBZQ1NXbWZ4bW9iQndaUk9qd0I0UUs5Z05tUnFB?oc=5",
+          "image": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/31/jm003l_20261231_194740_25d335fc.jpg",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10004536_36925.html"
+        }
+      ]
+    },
+    {
+      "kicker": "AI해킹",
+      "headline": "LG AI 연구원 개인정보 유출 해킹 피해",
+      "summary": "LG AI 연구원과 LG CNS 직원의 주민등록번호·연봉·건강정보가 유출돼 개인정보 유출 사고가 발생했다.",
+      "source": "데일리시큐",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
+      "original_title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
+          "image": "https://cdn.dailysecu.com/news/photo/202612/210634_211781_1734.jpg"
+        },
+        {
+          "name": "내외경제TV",
+          "title": "LG AI연구원, LG CNS 침해로 전·현직 임직원 정보 유출",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12QzlHZFFMY2ltZll6T056d3I5NzlJYjJqZTJBYTlsVVRxRGFaVnVheVVQcWdSYkJoaUlZZTIwVlVKS05TUWIwMFR1ZFNyUFFqZmsxMU1iNGQxZC1YYXVvV1AwNXZQLXZFc1RZ?oc=5",
+          "image": "https://cdn.nbntv.co.kr/news/photo/202612/4030070_306226_5618.jpg",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030070"
+        },
+        {
+          "name": "보안뉴스",
+          "title": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148284",
+          "image": "https://cdn.boannews.com/news/photo/202612/148284_131420_100.jpg"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "한은·예보 등 노조, 1만명 대규모 집회",
+          "summary": "한국은행 및 예금보험원 등 6개 금융기관 노조가 지방 이전 철회를 촉구하며 1만명 규모의 집회를 소집하였다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12246923",
+          "original_title": "“강제 이전 즉각 철회”…한은·예보 등 6개 금융기관 노조, 1만명 대규모 집회",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "“강제 이전 즉각 철회”…한은·예보 등 6개 금융기관 노조, 1만명 대규모 집회",
+              "link": "https://www.mk.co.kr/news/economy/12246923",
+              "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.9e0e6afbe1354d819b3e975954ece07d_R.jpg"
+            },
+            {
+              "name": "YTN",
+              "title": "한은·예보 등 6개 노조, 연말 대규모 집회...\"지방이전 철회\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWmVhaDVzbGs1R01UU2N6YnJ3NWFEdE5hQ2thWTlBeEphQ3VVRERETXRHajROWnVlZmZWVFdKNXF0MUtLNWY4YTRpTk9Ib0pxaHhOejVzbkx6aGlYTlE?oc=5",
+              "image": "https://image.ytn.co.kr/general/jpg/2026/1231/202612311911445653_t.jpg",
+              "url": "https://www.ytn.co.kr/_ln/0102_202612311911445653"
+            }
+          ]
+        },
+        {
+          "headline": "휘발유 최고가격제 10개월 만에 해제",
+          "summary": "정부가 1월 1일부터 휘발유 최고가격제를 해제하며, 최근 국제유가 하락으로 시장가격이 규제보다 낮아진 상황을 반영하였다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20270101/135300906/2",
+          "original_title": "휘발유 최고가격제, 10개월 만에 해제",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "휘발유 최고가격제, 10개월 만에 해제",
+              "link": "https://www.donga.com/news/Economy/article/all/20270101/135300906/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135300216.3.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeGRfejZyUG5USlViemdLYmRVQzQ0cXI1ZjZqdG1vbThjcUtrYWpoR3JjTTQwM0lNaHJ2ZXZ6VE1yZVNRUEdGbnBhdnFPMWlmMEhYNjY3VUF2bUVuc0JnQWsxZjE1M19yRy1QWVVoOVI1QQ?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/925/imgdb/original/2026/1231/20261231502585.webp",
+              "url": "https://www.hani.co.kr/arti/economy/economy_general/1294563.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "휘발유 최고가격제 1월 1일부로 해제…가격 더 내려갈 듯(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261231135451003",
+              "image": "https://img4.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107390001300_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "휘발유 최고가격제 10개월 만에 해제…기름값 ℓ당 20원 내리나",
+              "link": "https://www.newsis.com/view/NISX20261231_0003931636",
+              "image": "https://img1.newsis.com/2026/12/27/NISI20261227_0021580391_web.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "무신사·티몰, 글로벌 라이징 스타상 수상",
+          "summary": "무신사 스토어·스탠다드와 중국 티몰이 글로벌 패션라이징 스타상 수상. 거래액이 173% 상승.",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pTi1EdzNfZENEWWdDeWdvS0laTi1rQzVHT2lFTUl6ZTZ0T1Q3QkxVOTJYbXdHNGJmLWp0d3hkdW1SeDgzNEQySTRFckg1NEEtUmR3TDJvWGxkdw?oc=5",
+          "original_title": "무신사, 中 티몰 '글로벌 패션 라이징 스타상' 수상…거래액 173%↑",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "아주경제",
+              "title": "무신사, 中 티몰 '글로벌 패션 라이징 스타상' 수상…거래액 173%↑",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pTi1EdzNfZENEWWdDeWdvS0laTi1rQzVHT2lFTUl6ZTZ0T1Q3QkxVOTJYbXdHNGJmLWp0d3hkdW1SeDgzNEQySTRFckg1NEEtUmR3TDJvWGxkdw?oc=5",
+              "image": "https://image.ajunews.com/content/image/2026/12/31/20261231161419786388.jpg",
+              "url": "https://www.ajunews.com/view/20261231160729102"
+            },
+            {
+              "name": "데일리한국",
+              "title": "무신사 스토어·스탠다드, 中 티몰 ‘글로벌 패션 라이징 스타상’ 동반 수상",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44TVlCRkl4d3VwWlVoVzZZTHV0MDc1SnE2N2VkSElRdDBLV1FwcjRjTk12a2dybVBrWmo1V2ZZaGQ3TjVkVThsTWViY1A0bWtLSkNvdGU0RGlXeFphQk8yVW5wS0RuWkNHT056WTlvRdIBc0FVX3lxTE5BM0dmUGNjRlJ4UFoxZS1pQVhYUXhDUlpkcGVNa1o5T21GOUllRjVfQktvQVhxSlpZb3ktVmVVaC1lMnBuRzFfamJFN2l4SHJiS3VjNUlBVExGWVRGZ3Vfb2pzclhCeXlOTjd0cy1NeUlucms?oc=5",
+              "image": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1440758_1617737_2015_v150.jpg",
+              "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440758"
+            },
+            {
+              "name": "디지털데일리",
+              "title": "무신사, 中 티몰 거래액 173%↑…현지 판매망 공략 속도",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RR1BWandQcWt3eWFqSlhWX3lfZnZhb2hDMmZObGd6X3hWMF9TUERWR0RlbDhERDM3d3FiaVdjdndwaUV4MHFJRmZHbjZ4cWVrYUFRU0hONHZpM2tRS21yOEhoblA?oc=5",
+              "image": "https://www.ddaily.co.kr/photos/2026/12/31/2026123113283317355_l.png",
+              "url": "https://www.ddaily.co.kr/page/view/2026123113284013518"
+            },
+            {
+              "name": "남다른디테일",
+              "title": "무신사, 中 티몰서 ‘글로벌 패션 라이징 스타상’ 수상",
+              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1vak4tNVBrb1gwLVJHekQ1RFYtMDBkWEJBRGs4RG1LLU52eHhab185MEFYTldEZ0xOLTR4TjhnVWZydw?oc=5",
+              "url": "https://namdi.co.kr/?p=31329"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "[신년사] 한국약국화장품학회장 양덕숙",
+          "summary": "",
+          "source": "약업신문",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04YjZGN0czS2NCVFZOanRGZU1tTXRuQkdsN01hN1kwRG5KSDh3LVVLRlR3OVVhUTUxbXR1dnZVRmwzLV9OeW9xUHBiTUZfYkVGNURkbGdwaUVrWVZFTWo2dmFLa1dJR2xpYV9MUnl3MVAzSEpDLU1N?oc=5",
+          "original_title": "[신년사] 한국약국화장품학회장 양덕숙",
+          "coverage": 3,
+          "sources": [
+            {
+              "name": "약업신문",
+              "title": "[신년사] 한국약국화장품학회장 양덕숙",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04YjZGN0czS2NCVFZOanRGZU1tTXRuQkdsN01hN1kwRG5KSDh3LVVLRlR3OVVhUTUxbXR1dnZVRmwzLV9OeW9xUHBiTUZfYkVGNURkbGdwaUVrWVZFTWo2dmFLa1dJR2xpYV9MUnl3MVAzSEpDLU1N?oc=5",
+              "url": "http://m.yakup.com/news/?mode=view&cat=12&cat2=122&cat3=0&nid=337299"
+            },
+            {
+              "name": "뷰티누리",
+              "title": "화장품신문 (Beautynury.com) :: [신년사] 한국약국화장품학회장 양덕숙",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3MjBjUXJiTWdiNEZocXRtNUNaSThJNTJ4THM3akNUanRBcjg0cTdVNmVmSW9Ec1pyT0FXcjdkeUxRdm9pRXpyeEtHNGdCZWxWTlZnWVB5Tk4tS0pfQWJN?oc=5",
+              "url": "https://www.beautynury.com/news/view/112898/cat/10"
+            },
+            {
+              "name": "시장경제신문",
+              "title": "서경배 화장품협회장 \"성장의 속도만큼 품질과 안전에 대한 신뢰 쌓아야\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XQlRIbm5JTGxnd2lIdWhrNnN6QVJkdlFFWi03RXlvZ0pQbngzeTZLSUVXMEJQSjVfcWNoMmQydkJiYWpEOVZBcWJiVl96U09BTWV5Y3RtYmhHRDllbHk0QmMxZnJ4aTNVTi1ocHEwM1k?oc=5",
+              "image": "https://cdn.meconomynews.com/news/photo/202701/205399_211106_2654.jpg",
+              "url": "https://www.meconomynews.com/news/articleView.html?idxno=205399"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "전북 산림치유원 2027 우수 웰니스 관광지 선정",
+          "summary": "2027년도에 전북 국립진안고원 산림치유원이 우수 웰니스 관광지로 선정되었다.",
+          "source": "전북의소리",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DYTB4N1NGazhuT3hBUWFjZUJHUE56eHpUZkx5Q2U1OVl6eFFFX2dodzFUd3lLNXRWMWZXd1RlUTRfMFN6UnlLN1Y1Q2dLbVVhcmpXZ0xvQ0h1empfVFkxMDg1M2ZIME0?oc=5",
+          "original_title": "국립진안고원산림치유원, 개원 1년여 만에 '우수웰니스관광지' 선정",
+          "coverage": 19,
+          "sources": [
+            {
+              "name": "전북의소리",
+              "title": "국립진안고원산림치유원, 개원 1년여 만에 '우수웰니스관광지' 선정",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DYTB4N1NGazhuT3hBUWFjZUJHUE56eHpUZkx5Q2U1OVl6eFFFX2dodzFUd3lLNXRWMWZXd1RlUTRfMFN6UnlLN1Y1Q2dLbVVhcmpXZ0xvQ0h1empfVFkxMDg1M2ZIME0?oc=5",
+              "image": "https://cdn.jbsori.com/news/thumbnail/202701/18449_41342_2814_v150.jpg",
+              "url": "https://www.jbsori.com/news/articleView.html?idxno=18449"
+            },
+            {
+              "name": "내외통신",
+              "title": "국립진안고원산림치유원, ‘2027년 우수 웰니스 관광지’ 신규 선정",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95TXhXZ2dwbmtmWGNkV2JLNkVwVXF6a0NsZTZjaHhMT2lFYm9idTdyVHNISUNmNFFuZFdOd2lNRkZqSkFhbTREY3BPa0F0TUZ2UlVoeDNLaE9NTGJPU2JmVTFGX2ZhV1pFQ25z?oc=5",
+              "url": "http://www.nwtnews.co.kr/news/articleView.html?idxno=139849"
+            },
+            {
+              "name": "ACN아시아콘텐츠뉴스",
+              "title": "문체부, 2027년 우수 웰니스 관광지 88곳 선정…24곳 신규 선정",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YY182dndSeVQ0cUFINVpQQWpjbHhfMnEwMnQxY0l4dVlkUkkzcHg4aENYbHA4TTdTYUlXOTQ2YnVVX1lCbTJwOWdjX012UVpIeVVWTkJPTDJZMkV4TERHUktZVzNsY1Bf?oc=5",
+              "image": "https://cdn.acn-news.com/news/thumbnail/202612/13538_84828_3836_v150.jpg",
+              "url": "http://www.acn-news.com/news/articleView.html?idxno=13538"
+            },
+            {
+              "name": "서남투데이",
+              "title": "문체부, 2027년 우수 웰니스 관광지 88선 선정",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92RDJGWncxcldNeGc3OUFQOGZpakxQYmhGTl9pWlU5T3MyNExnS3VwWWhRVm5YZUVfcm56TmRtQ2ZXUENubnZ3Mzl1N080b29IME9XdkZtcGcwZw?oc=5",
+              "url": "http://seonamtoday.com/news/view.php?idx=57935"
+            },
+            {
+              "name": "뉴시스",
+              "title": "1조 달러 세계 웰니스 관광 시장 공략……‘2027년 우수 웰니스 관광지 88선’",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ycWx3QUZZNlBlMjF4cEpqN25jS3pxXzVkQkUzbzdMdmZ2U0w0Ymd3TExkZ0FZUldjTzU3T2ozNm9OZElHWVlmUi14WFhESlliVmIwaVZZWGlnM2ktVGUxddIBeEFVX3lxTE1fRWJjQUg5azIwX3ZxTm0wZ1VaQlN5M3djWGFQdk1wWUdpenFqMXowbXNsWjJBSC1CRzFlb0VicGhsV2xCNm1XbXJHUGxvU014TXdZN2ttdTl0RXRGa0hGbkE5MWdHa2NSY00zNTlXWXIxUFA3OFN3Qg?oc=5",
+              "image": "https://img1.newsis.com/2019/04/03/NISI20190403_0000301573_web.jpg",
+              "url": "https://www.newsis.com/view/NISX20261231_0003930938"
+            }
+          ]
+        },
+        {
+          "headline": "2027년 여행 트렌드 9가지 주목",
+          "summary": "2027년 한국 여행 트렌드로 ‘K.O.R.E.A.’가 발표되며 지역 관광이 주목받을 전망이다.",
+          "source": "트래비 매거진",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IaHFIbkxiR1lkektueHVMRFI2V29rMm1hT1BZZGhabFFxaUppMUE1ZV9nTDI4YjVDRGQ1SFJDM2c4aXJ2Zl9DbF90X0tkOUp4T3NDLUJGMkZMdEl1Q3VvZ1JOWGVHbzTSAWtBVV95cUxPbTZkQlpKcnRxWXRMMUl2MFc3TjllRVZzLXJMbkVGcVVuYTZFSXYtM01Nb0N1ZWdkSmFtOUQydzN6ZnpSajhOeVZhN3hBbjBuZDVibkliTG1kOU9Hc3ZFMDNlUUdUakNEd0lLRQ?oc=5",
+          "original_title": "2027년, 당신이 주목해야 할 9가지 여행 트렌드",
+          "coverage": 7,
+          "sources": [
+            {
+              "name": "트래비 매거진",
+              "title": "2027년, 당신이 주목해야 할 9가지 여행 트렌드",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IaHFIbkxiR1lkektueHVMRFI2V29rMm1hT1BZZGhabFFxaUppMUE1ZV9nTDI4YjVDRGQ1SFJDM2c4aXJ2Zl9DbF90X0tkOUp4T3NDLUJGMkZMdEl1Q3VvZ1JOWGVHbzTSAWtBVV95cUxPbTZkQlpKcnRxWXRMMUl2MFc3TjllRVZzLXJMbkVGcVVuYTZFSXYtM01Nb0N1ZWdkSmFtOUQydzN6ZnpSajhOeVZhN3hBbjBuZDVibkliTG1kOU9Hc3ZFMDNlUUdUakNEd0lLRQ?oc=5",
+              "image": "https://cdn.travie.com/news/thumbnail/202612/56387_49652_1127_v150.jpg",
+              "url": "https://www.travie.com/news/articleView.html?idxno=56387"
+            },
+            {
+              "name": "국제뉴스",
+              "title": "트립닷컴, 2027년 한국 여행 트렌드 'K.O.R.E.A.' 발표…서울 넘어 지역 관광 주목",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzSjFaenE1RGhDUVBFYnZBUDRzVDNaZnFoZFRFU0VmY09PTU5xWTFCclItNmR3Nk5RdF9NSzlTdE5qMUJ1bFhsZGc0Y0pEUVhwSU9uLUY4Rm1OanJiRU5YSTdrNHRsUlFVUjhkcFdB?oc=5",
+              "image": "https://cdn.gukjenews.com/news/photo/202612/3797936_3987615_3840.jpg",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797936"
+            },
+            {
+              "name": "숙박매거진",
+              "title": "2027년 한국 여행 트렌드 키워드 ‘K.O.R.E.A.’",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tWGR0ejh0Skw0VlJrT0JEOTlqNlM2dWFLcE1DQmpjRzJEa2NvZE56VGNBaDRhY1lWb24wNmpoc3l2T3lVMGxqTF9RTVdtSDBsSGxCS0hBNUlMbzJDVks3cktHQU0wekZrcUFlaXY0Zzc?oc=5",
+              "image": "https://cdn.sukbakmagazine.com/news/thumbnail/202612/70496_520628_254_v150.jpg",
+              "url": "http://www.sukbakmagazine.com/news/articleView.html?idxno=70496"
+            },
+            {
+              "name": "스타트업엔(StartupN)",
+              "title": "트립닷컴, 2027년 한국 여행 트렌드 ‘K.O.R.E.A.’ 발표…지역 관광 주목",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jb0duY0FnSmYyVldvdVUwVnN5SWlSWVVBNGxLVUVyUkR4aTJTQlc4NzByeFVSZElib3BSSzJ1bHIzSE41eUVGckY2cS1mcTdFV2tlT2c4anJtTUh0VTJzZ3hsbW9ZNTFU0gFsQVVfeXFMTlBiYTFEblBZR2RBcFA4Z1Z4ZlNxMFNVWG5vcG82RGlha3VhZjZ5TmwtcHluZUF6TXdxTElpcTBpSEYyUzdnOEtUVEpXdWM4QklrTnhMT05PQjNSRU92aFp5VDdRTDFUa09tQ1V0?oc=5",
+              "image": "https://cdn.startupn.kr/news/thumbnail/202612/61223_63108_4724_v150.jpg",
+              "url": "https://www.startupn.kr/news/articleView.html?idxno=61223"
+            },
+            {
+              "name": "헤럴드경제",
+              "title": "트립닷컴, 2027년 한국 여행 트렌드 ‘K.O.R.E.A.’ 발표",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kUGVZQlZZZVFwbkhFN09kYVIzZ3ZDS0FyR01acVpTS0lLX3ZMUHZyTXVFQ2loOUlFRUh0YUFpSEhDLVlhQnRDdkF1N1hSS083MHliTURB?oc=5",
+              "image": "https://wimg.heraldcorp.com/news/cms/2026/12/31/news-p.v1.20261231.0b7f5069111a432fae987f8a60df98fc_P1.jpg",
+              "url": "https://biz.heraldcorp.com/article/10985291"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "캄보디아 구금 한국인 2명 석방",
+          "summary": "경주·서울 출신 공무원과 통역사가 캄보디아에서 18일 구금된 뒤 석방됐다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261231161851053",
+          "original_title": "캄보디아 구금 경주시 공무원 등 한국인 2명 18일 만에 석방(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "캄보디아 구금 경주시 공무원 등 한국인 2명 18일 만에 석방(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20261231161851053",
+              "image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231161851053_01_i_P4.jpg"
+            },
+            {
+              "name": "데일리대구경북뉴스",
+              "title": "경주시 공무원 등 캄보디아 구금 한국인 2명 석방",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xcWo3OXRRandSdVJoUnRrQWM0OVVpMDVta2VJYnIxUlZ5N1JCWW9LcDhIbHVQbDczNGtPZUNGYS1yYTFkR1c3YUxYMHo0ZU4xQk45WE1wenFjY0lhdnhCOV9zaDN6UQ?oc=5",
+              "image": "https://www.dailydgnews.com/data/photos/20270153/art_17987657536926_1a6e91.jpg",
+              "url": "https://www.dailydgnews.com/news/article.html?no=274369"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "캄보디아 구금 경주시 공무원 등 한국인 2명 18일 만에 석방",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918871",
+              "image": "https://img.sbs.co.kr/newimg/news/20261231/202255412_1280.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "국민의힘 필리버스터 중단",
+          "summary": "참담원내대표가 오후 8시부터 필리버스터를 중단하고 지방세·지방세기본법 신속 처리에 나섰다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918745",
+          "original_title": "국민의힘, 오늘 밤 8시 필리버스터 중단…지방세법 등 2건 처리키로",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "국민의힘, 오늘 밤 8시 필리버스터 중단…지방세법 등 2건 처리키로",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918745",
+              "image": "https://img.sbs.co.kr/newimg/news/20261231/202255320_1280.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "국민의힘 \"밤 8시 필리버스터 중단‥지방세·지방세기본법 처리\"",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lUDVZU1NxY3lOQl9PTnlTeDFjTnk3eTl3US03bkRhd2dCTTJ2Ym9wX1NlbUZpQUJJMllSZGJVNGlNTVU1Y2taZDg1TjRNR2R4ck81THQwYjRGWFFHM3A2UFE4VjMzajI0b0ZvVFZZSU5jM1NGWUZ5QXNB0gF6QVVfeXFMUDVEYzVvaGF0SmFnNllMdUtnRnc5NnRTUGluUG9sZV9YS2cwMDc2dEx1ckJKdUc2aUttWm1ZLUxPTkdFTXJVekhRNUJ3R3ctRWVJWFlZTHBKRDRNLVJDMEFoS2QtWXVrSUtkM2tsU213WVA0TWZmeFRvV1E?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/31/lyj0411_20261231_192147_74d3f75b.jpg",
+              "url": "https://imnews.imbc.com/news/2026/politics/article/10004533_36911.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "[속보] 국힘 \"오후 8시 필버 중단…지방세기본법·지방세법 처리 협조\"",
+              "link": "https://www.yna.co.kr/view/AKR20261231156300001",
+              "image": "https://img6.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123105860001300_P4.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "트럼프, 쿠바 드론 별장 공격 가능성 인정",
+          "summary": "미국 전 대통령 도널드 트럼프가 NBC 인터뷰에서 쿠바 드론이 플로리다 마러라고 별장을 공격할 수 있다고 언급했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919112",
+          "original_title": "트럼프 \"쿠바 드론, 내 별장 닿을 수 있다…위험하진 않아\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "트럼프 \"쿠바 드론, 내 별장 닿을 수 있다…위험하진 않아\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919112",
+              "image": "https://img.sbs.co.kr/newimg/news/20261231/202255388_1280.jpg"
+            },
+            {
+              "name": "한겨레",
+              "title": "트럼프 “쿠바 드론, 마러라고 별장에 닿을 수 있다는 첩보 받아”",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRURXeVk2ZlUzaEJLdFJpTmpuXzA5MHlIay14MnJzU0JPQ0pnenFfaC1ibTlvdkZRcm1Gb2tGdlhWcS13bjVQOEJ6eHZYY3pyVnFUT3FRMEYxTktGS2hSNlNlWXRqLXJPd0VObFlXLTVfekxqeTFOOE81TDJ1TnFzVWpR?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/896/606/imgdb/original/2027/0101/20270101500155.webp",
+              "url": "https://www.hani.co.kr/arti/international/international_general/1294603.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "트럼프 \"쿠바 드론, 내 별장 닿을 수 있어…위험하진 않아\"",
+              "link": "https://www.yna.co.kr/view/AKR20270101008100071",
+              "image": "https://img3.yna.co.kr/photo/ap/2026/02/22/PAP20260222354701009_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "구테흐스, 유엔 사무총장 10년 재임 마무리",
+          "summary": "뉴욕 유엔본부에서 연설한 안토니우 구테흐스 사무총장이 10년간 유엔을 이끌며 재임을 마감했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919221",
+          "original_title": "구테흐스 유엔총장 10년 임기 마무리…\"환상 없이 떠난다\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "구테흐스 유엔총장 10년 임기 마무리…\"환상 없이 떠난다\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919221",
+              "image": "https://img.sbs.co.kr/newimg/news/20270101/202255492_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "구테흐스 유엔총장 10년 임기 마무리…\"세계에 환상없이 떠난다\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kcWxidUpkQmhzdU8zbzlhZkdrYXJRN2hRYUxfdFVaME5nZEFWdzVqUng2SWNrU09TdU0yVVd2aW5KX25UNGdnMlotUDdOa0ZFQWxwUVMxLTRwZU3SAWBBVV95cUxOY0xQeGJ5NG1zOFoydFAtR0F0V01HN21rdDM5WG91bk5FaHdOa3A1STF4VFZMbDlGMWlWTUtGSWNqeU5WSVdyXzBuUDdiaHQ0YlktZl9ibzlJelVQVXNDeGw?oc=5",
+              "image": "https://img7.yna.co.kr/photo/ap/2026/12/31/PAP20261231093301009_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20270101008200072"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "KT 이음큐브, KTX 예매·결제까지 인공지능 활용",
+          "summary": "KT는 이음큐브 AI 서비스를 통해 KTX 열차 조회·예매·결제까지 가능하도록 지원한다.",
+          "source": "포쓰저널",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6WDNsd2c2M2JNZTZidzVZWWpRVkNpOVlYTE5NVzRocmRpTktzRkVzd0U2eGM0T3kzY2tfN2I3aTUweV9HMFZWczNvc0FFQjFpM2RELTV1LXFGMkt0QkpxNGs4T1M?oc=5",
+          "original_title": "말 한마디로 KTX 예매·결제까지…'모두의 AI' 생활밀착형 경쟁",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "포쓰저널",
+              "title": "말 한마디로 KTX 예매·결제까지…'모두의 AI' 생활밀착형 경쟁",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6WDNsd2c2M2JNZTZidzVZWWpRVkNpOVlYTE5NVzRocmRpTktzRkVzd0U2eGM0T3kzY2tfN2I3aTUweV9HMFZWczNvc0FFQjFpM2RELTV1LXFGMkt0QkpxNGs4T1M?oc=5",
+              "image": "https://cdn.4th.kr/news/thumbnail/202612/2125331_229858_373_v150.jpg",
+              "url": "https://www.4th.kr/news/articleView.html?idxno=2125331"
+            },
+            {
+              "name": "한국일보",
+              "title": "KT 모두의 AI '이음큐브'도 KTX 예매·결제 된다",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fT0wwLUVyQkYwNC1xaTdDOS1XY2JrT05QMUZkd0l0T2QtU202bDZETHZQZDY3dnhRNmtEbE5ROGpEbTZXcVdyYVJ3S2tRQmlaZG9FczhxeU1ielQxVUh2Q2E5QnZEaFZibXFzN3pR0gFzQVVfeXFMTXA2UzBETnlUcUE0NE4xZ1lrNnJlbi1LMDFENkpOR0ZaVDdhTUppa0ZmUVN3RHl4Q3JIRXBNUVY4b1htblBqb29JbUNoVVBlbVd3eUhmWG41aEphRXFzWFBTa25wSnBRbWdVSW9TQWlZN2FvTQ?oc=5",
+              "image": "https://newsimg.hankookilbo.com/2026/12/31/e0be4d29-189c-4cef-82b8-01dc22844f1f.jpg",
+              "url": "https://www.hankookilbo.com/news/article/A2026123111500001375"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "KT AI 서비스 '이음큐브', KTX 열차 조회·예매·결제 지원",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwRWUybTZtbTFXcjQ0V09maDFVcFIxc1NoMkVySTM4NXY0TkZPTWltN0xHSDJ3eVZUaWFoVmJNNHktLXVxRS01WEE1bFZqMTJLeFRJYXJnX2lxOU9vQTg4T2RCWXduOFFXRFE?oc=5",
+              "image": "https://img.sbs.co.kr/newimg/news/20261231/202255155_1280.jpg",
+              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917927"
+            },
+            {
+              "name": "데이터투자",
+              "title": "KT 이음큐브, KTX 예매·결제 서비스 시작했다",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBneWNDMzZMdnJRNjdNbnJXYnVIbnFqTldXbGQ0emZnc04zaGczYzlKSDFCRTZscmxJRFl4cXN3ZURqbmlTMXhFS2FxUTlUUzFfOUFVZzBYakpBRnR0TnMwR1ZQT3lpb1d4cXZxUTZtR2tpOGs?oc=5",
+              "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612311038203213_extnews_164a03_0.jpg&nmt=80",
+              "url": "https://www.datatooza.com/article/2026123110382053315e62b98235_80"
+            },
+            {
+              "name": "뉴데일리 경제",
+              "title": "KT 이음큐브, KTX 예매·결제까지 … 생활밀착형 AI 서비스 강화 | 프린트 | BIZ 뉴데일리",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QaGtYU2hxcUJRY2NyVS1saGpVQXRTRFctd1VtMEhFYUxWQU94cXpEUUNxeVg5ZUJiQjhsNUlKcllDQk5lbVpBVTdGWjQ5Rmc2SjIzeTNLX0pxYnN1SllzQ1hYRHRaY3Z5aVlJYWZNbFNnWjJE?oc=5",
+              "url": "https://biz.newdaily.co.kr/svc/article_print.html?no=2026123150080"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "‘둠스데이’ 17일 차 관객수 500만 돌파",
+          "summary": "‘어벤져스: 둠스데이’가 개봉 17일 차에 관객수 500만 명을 넘어섰다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20270101026000005",
+          "original_title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+              "link": "https://www.yna.co.kr/view/AKR20270101026000005",
+              "image": "https://img1.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005490001300_P4.jpg"
+            },
+            {
+              "name": "스포츠조선",
+              "title": "[공식] \"새해에도 흥행은 계속된다\"…'어벤져스: 둠스데이', 개봉 17일째 500만 돌파",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9xaHdiTGo1dG1kUDIzWjRFbkRaQkNJM2czZ0JsNGtpM3lmOHBpdUdPYnhsY1EtMzVBT1QxRnBNRGE3a2kxY2hxTjcxbnp2ajhlclVYcjVpMzJEeWNqQkNHOER6WURudTNrV1pmejJjdXBiYV9tR3gwQ21vb0lFSGJvay0?oc=5",
+              "image": "https://www.sportschosun.com/article/html/2027/01/01/2027010101000029000000681_w.jpg",
+              "url": "https://www.sportschosun.com/entertainment/2027-01-01/202701010100002900000068"
+            },
+            {
+              "name": "ER 이코노믹리뷰",
+              "title": "2026년 마지막 1위 ‘어벤져스: 둠스데이’…2027년 첫날 500만 돌파 [12월 31일 영화 박스오피스]",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LelpqaEVMb08ySVVsTXhjUmcwMVUteUVrZUIwZmxiZjhhamFWRmZsZ2oyQnpMbGdhYWVQNjlWdjhnY0prazd1eTNRcXJHWXJIMXY3Tk44YlU1TTB4OUZ5Q0tEYzA0OXgyVkFnMQ?oc=5",
+              "image": "https://cdn.econovill.com/news/thumbnail/202701/763109_742488_1711_v150.jpg",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=763109"
+            },
+            {
+              "name": "재경일보",
+              "title": "어벤져스: 둠스데이, 개봉 2주 만에 486만 관객 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TNm1aZVM0QU5zQnMyT18tWEt2RUIyd3locXg4dzVVZzJZV1A5VUIxZHVYY3FrbU9kOHpULVRwNWVRUjBtQ0V4YmRVOA?oc=5",
+              "url": "https://news.jkn.co.kr/post/1216374"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "프로야구 FA 총액 1천억 원 돌파",
+          "summary": "시즌 단일 자유계약 총액이 사상 처음으로 1천억 원을 넘어 김민혁 20억 원에 잔류했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918524",
+          "original_title": "프로야구 FA 총액 1천억 원 돌파…kt 김민혁 20억 원에 잔류",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "프로야구 FA 총액 1천억 원 돌파…kt 김민혁 20억 원에 잔류",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918524",
+              "image": "https://img.sbs.co.kr/newimg/news/20261231/202255263_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "프로야구 FA 총액 1천억원 돌파…kt 김민혁 20억원에 잔류(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83VXlidEQ2R3dwNmhmME1KSHlSZGgwTWdyUFFnQ0lkWXVrTEpTR044VTh0aGxMZ2wzUy02bGZJZ2dpNF9JZ1JxaWxDVjlObTNWWlhWN3lCS1U5bGM?oc=5",
+              "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231102851007_02_i_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20261231102851007"
+            },
+            {
+              "name": "뉴시스",
+              "title": "KT, 김민혁과 4년 20억원에 계약…사상 첫 FA 총액 1000억원 돌파",
+              "link": "https://www.newsis.com/view/NISX20261231_0003931260",
+              "image": "https://img1.newsis.com/2026/12/31/NISI20261231_0002338478_web.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "맥시멀리스트",
+    "tagline": "과다한 요소로 새해 룩 완성",
+    "description": "맥시멀리스트는 대담한 색상과 패턴을 겹쳐 입는 스타일이다. 대형 액세서리와 풍성한 소재를 활용해 무게감 있는 룩을 선보인다. 2027년 새해가 되면 주목받는 동시대 패션이다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "네이비 트위드 자켓",
+        "color": "네이비",
+        "hex": "#000080"
+      },
+      {
+        "category": "top",
+        "name": "화이트 린넨 티셔츠",
+        "color": "화이트",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bottom",
+        "name": "카키 체크 치노",
+        "color": "카키",
+        "hex": "#C3B091"
+      },
+      {
+        "category": "shoes",
+        "name": "브라운 가죽 부츠",
+        "color": "브라운",
+        "hex": "#8B4513"
+      },
+      {
+        "category": "bag",
+        "name": "베이지 캔버스 백",
+        "color": "베이지",
+        "hex": "#F5F5DC"
+      }
+    ],
+    "tips": [
+      "대형 액세서리와 장신구를 두 배로 매치한다.",
+      "색상 대비를 활용해 포인트 컬러를 강조한다.",
+      "보호 기능이 있는 아이템을 위주로 복합 레이어링한다."
+    ],
+    "weather_tip": "서울은 -12~-6°C, 덥스 테이크온을 적셔 보이엔드와 맞춤형 부츠를 매치한다.",
+    "weather": {
+      "city": "서울",
+      "t_max": -6,
+      "t_min": -12,
+      "rain_pct": 0,
+      "sky": "구름 조금",
+      "display": "서울 -12~-6°C · 구름 조금 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "새해 첫 가방 쇼핑은 이걸로 하면 됩니다",
+        "name": "VOGUE Korea",
+        "link": "https://www.vogue.co.kr/2027/01/01/%ec%83%88%ed%95%b4-%ec%b2%ab-%ea%b0%80%eb%b0%a9-%ec%87%bc%ed%95%91%ec%9d%80-%ec%9d%b4%ea%b1%b8%eb%a1%9c-%ed%95%98%eb%a9%b4-%eb%90%a9%eb%8b%88%eb%8b%a4/",
+        "note": "새해 가방 트렌드는 백과 매트릭스 패턴으로 맥시멀리스트가 강조되었다.",
+        "image": "https://www.vogue.co.kr/wp_data/vogue/2027/01/style_6b360f40c6f46-scaled-1920x1080.jpg?x=1707&y=2128&ver=1.1.95",
+        "url": "https://www.vogue.co.kr/2027/01/01/%EC%83%88%ED%95%B4-%EC%B2%AB-%EA%B0%80%EB%B0%A9-%EC%87%BC%ED%95%91%EC%9D%80-%EC%9D%B4%EA%B1%B8%EB%A1%9C-%ED%95%98%EB%A9%B4-%EB%90%A9%EB%8B%88%EB%8B%A4/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "사람을 괴롭히는 것은 일 그 자체가 아니라 그 일에 대한 생각이다.",
+    "author": "에픽테토스",
+    "work": "엥케이리디온"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 기회가 밀려온다"
+      },
+      {
+        "animal": "소",
+        "text": "당신의 노력이 빛을 발한다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "활동적 에너지가 충만하다"
+      },
+      {
+        "animal": "토끼",
+        "text": "새로운 친구가 생긴 듯한 기분"
+      },
+      {
+        "animal": "용",
+        "text": "당신의 열정이 궤적을 바꿔요"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜가 당신을 안내합니다"
+      },
+      {
+        "animal": "말",
+        "text": "멋진 순간이 향해 온다"
+      },
+      {
+        "animal": "양",
+        "text": "작은 선물에 기쁨을 느껴라"
+      },
+      {
+        "animal": "원숭이",
+        "text": "유연한 사고가 이득이 된다"
+      },
+      {
+        "animal": "닭",
+        "text": "시간을 잘 활용하면 웃음이 나온다"
+      },
+      {
+        "animal": "개",
+        "text": "친구와의 대화가 힘이 된다"
+      },
+      {
+        "animal": "돼지",
+        "text": "마음의 여유가 풍성해진다"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
