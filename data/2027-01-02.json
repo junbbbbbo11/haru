@@ -1,0 +1,616 @@
+{
+  "schema_version": 1,
+  "title": "하루 한 장",
+  "date": "2027-01-02",
+  "weekday": "토요일",
+  "vol": 81,
+  "generated_at": "2027-01-02T10:08:31+09:00",
+  "edit_mode": "partial",
+  "indicators": [
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ok": true,
+      "value": 5177.8,
+      "change": -60.64,
+      "change_pct": -1.16,
+      "direction": "down",
+      "display": "5,177.80",
+      "change_display": "▼ 1.16%"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러",
+      "ok": true,
+      "value": 1333.6,
+      "change": 3.1,
+      "change_pct": 0.23,
+      "direction": "up",
+      "display": "1,333.6원",
+      "change_display": "▲ 0.23%"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "ok": true,
+      "value": 63919000.0,
+      "change": -480000.0,
+      "change_pct": -0.75,
+      "direction": "down",
+      "display": "6,392만원",
+      "change_display": "▼ 0.75%"
+    }
+  ],
+  "weather": {
+    "city": "서울",
+    "t_max": -4,
+    "t_min": -10,
+    "rain_pct": 0,
+    "sky": "흐림",
+    "display": "서울 -10~-4°C · 흐림 · 강수 0%"
+  },
+  "cover_stories": [
+    {
+      "kicker": "K‑POP",
+      "headline": "우주소녀, 7년째 1월 1일 차트 1위",
+      "summary": "우주소녀의 신곡 “이루리”가 새해 첫날 차트 1위를 차지하며 7년째 연속이다",
+      "source": "제민일보",
+      "link": "http://www.jemin.com/news/articleView.html?idxno=856812",
+      "original_title": "‘이루리’ 또 새해 첫 곡 1위…우주소녀, 7년째 1월 1일 차트 접수",
+      "sources": [
+        {
+          "name": "제민일보",
+          "title": "‘이루리’ 또 새해 첫 곡 1위…우주소녀, 7년째 1월 1일 차트 접수",
+          "link": "http://www.jemin.com/news/articleView.html?idxno=856812",
+          "image": "https://cdn.jemin.com/news/thumbnail/202701/856812_445061_79_v150.jpg"
+        },
+        {
+          "name": "재경일보",
+          "title": "우주소녀 ‘이루리’ 새해 차트 1위…“모두 이루시길”",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03MnkwbGxncHZDZDJCWTFFT0lrbHBmMTNDME1fMUg5QkdlU1o0ZklHY1kyTGg2dkVGeTRGZGpseE5jOTdEVTdrRFRoZw?oc=5",
+          "url": "https://news.jkn.co.kr/post/1221596"
+        }
+      ]
+    },
+    {
+      "kicker": "전기차",
+      "headline": "LS그룹, 제주도 충전시설 선점",
+      "summary": "LS그룹 계열사가 제주도 스마트그리드 실증단지에 전기차 충전시설을 설치해 시장 선점을 꾀하고 있다",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMizxFBVV95cUxPeUY2Q2pmekFTenZ4OGhZdThTQlRreXMwdjFyaEs5ZVBSUVJJV0lSR3JhY3dfRGFiVVBEZC1LYXVHRFQzNzFHRzZkekIyMy04b0l6VENKUUFORXB0SXpuT1BPUWM2ZklBd3ZsNWVEeElQM2ZJRjNiXzItcWdZUlNSNU1ZZTJ1ZVh6bGtib25XUDNtbFVLQmlDTVJLZklucWlXSzBnNkNUdVJJSVhYVkoxbUlJRTVBS3NWQWJGZ1pCdWRLMVN2YzlTcUxQSy1HOElyNWV1aFZXSGgyMDd6Z3ZOQmRnV2R0cmdZcVN4ZGtCXzFiX0JMQzU0RVpMYjNOY19NUHBHZDBJOUNZYmNyLUVieEUzSHA2S0V3WnhiNkxDbkx4NUR4V1Z6SVlaU0kxMDBVUlJFT2FNLVhLa2lpU24tR3hyRTFjZmx5c1hSUDFYVnlTWE1rZDZ5Q1NCdTBsX3BNLXRLdFNhUkRkMWUwcGtkMFdJUnNkdWJ0cnlxOHh6dVpEVnp2OFlxSVdydk1lQXA3UGFoaXYxRTlNMlk5dlp1Zm1wVmdOU1VjTnRCa1RaS1o0bVNwVUsxTGZ1bkYzbEl4SkhLN2hWVlhpdU9ncmtaOFNBTWRjT0h3TDRlaWdRVTd3ai1yQlhfUWN6QVNDS0x5Smw1S0lCUjhIMnhYUDdxMlpRZDc5LUk1V01TVS16clV6eUhkUDhoT2ZiUFhteUxBajFycld1eXhDcmwwcmY4bU9LcFpyTHJWVlhRMFFyaEhrRmNLSldLSTJaQXV3R2ZPVHI5Wi1ZN211ZjREeVk5aGUzbm5nTGtGbjdHM2RqRERBQVJPWEpBZk1hQ2ZtcW9jcHZkTl9TLXBGYk43cTRDNEZJOTduNjRJam9Bd0hnX1Z4SlA4QVdGc3JmUWlmaExDM1dwYjVvLTRROWcxVU96elpWZ2hMaHh3NHg2Q0VYeXVQelNvNmFRcDE2alBLQnpXSFZENExqUUwyUXJUbUZlNWcyMW5Vb0JadmJibzNiQ2Vjem5CQ1Bral9jT0VNenRzUnlTdlEyVkJhWFEtRmx2dm9ZT0E1SGVtdkRwTjFwQmlvalpKc1VZOTB6OG9EV01Pc0NtblplRUNfWXA5OW1ZV3A4cTdyNV8wMVFFb040MUdadU5SelR4MjctZFRrWk9EbE5tZnRydk5ub2lSUmdiVXlPSHpMZ3pZMm1RcXlvS244dFlSanRaMDRSZ2VtNnZqZk9PWVdTLU9hNU5yYUlUZ2ZkLW1vdUdFSk9qbEFHcUppOTRhTGNickptU2xJZkJ3VU1HeWF5cXBhdWRGLVVUZl94TnN5bUl4UjdVR2JsbndQVEVJQ0lRM3FSUldWcERnSHJ0OGhub2hGS3JRa2RJTEM1VWgtV3BJY3o3Q3dCVWR5QXFQOG5nVWdvdnZSMUwtS0NQaWo2RkRQaHE3VlpJQ053N0xQTFV2VFZxMy1SaWVvZ3VvOWI3N2FFYWFSY3czbTI4U1JDbHNsUjE3cFFjR3liTm4tbWsxWjZzc2dUUkFrejd3MEJSYUwxYmtySVp1bTZOQkhtRXN1WDRaVE1NcDVXeUgxUGtGWXVqclM4ekxZUW1GMHFWQ0tHX0pJb012SlM0SjEtLXFSUUtsX0laTGVJT0Y2N0lGeVN3dWwwVFN1TzUwbVpuSFRldHpUejlXcnRad2dhM1JGUFFTQWJrYkhPOXlXSlA0TDdmblFpcE9JbEpNanFNempzNjJmbFhjakE0emtNUGktaUt5TGlfR3dueDRnU0d2YmYtRmliY1RoUzFEUU1oOVZZUFdXQkpKbXVhMGlrQ0RZeDJKUXdpQzFicHRSWTRhYmFZZDRZRlhIQmlPRjVNYVVjQm9PY2VraDMyUldKSGFnSURTOXZOT0I4S1BleVA0VndPWEhDZ0FLQTZldGhJWWpDb0U0MUZYQTctbXZicWQ1bG52d2t4ZmJNVXNQc1lLWW9ta21ydmtiVmw4S3VCbmU0d0YtcDVubERPTGUzeWFhMlFEcXNSR2UzU1c0MlljWE13TXJ5SVNqMWZzVUlidDJ3MXhOcHJreGhwY2s2OEZYTUNBLWV1NE5yVVhxRGltY2tzTVhhaXpQMVdLQjNXNHRJRU9Ka0ZfMjV1Z1liSGRjRUh4NDVTM0xLMS13TXFsbnZPZXlSa2tQYmRDQlUtNzBHZDk0NVlVWUZfUGV5U0hTdnZaSWJfNENVRjNxdV9oQi1iMnJnVUppbGFaRjdNRWt4bXotdmszNGU4aXNEZ01ZYW4xU25GRXpQNjFCSWJtR0JyT1F1d3U4cThERm4zMEVZRkhnenJJT2xaa1A4czd0X0NVbXpfRnBELTFVOS0tajhKY3FsVFFobUpicmZKQkU3XzF5SU9uajhURlBBLThnRDZ1XzJ0bDFXZHY0R1FTdUVJWklDNE9reGtmZl9lblpwSE0xandRZ1VUek0zZjZZRFZ2eEJQdkxINVczSFNyNjhra05hN09JTGFDY0xTR1dkVWlIVFlqeG1vN1BZTS1Pd1NqWnpTTHl4dDZoWkdSWEptNjU4WGIwY3hUUTA1Z1ZuUWVtSXI3dEJjTzMzTjJrdjMwbEdzaWpXZFpyemFHWl9lMFIzVnA4aGk4SjMzb1JqcDJVckl1TmpWSUNUVUlnS3BteVZTbnh6MGt0dl81TGdxWkhVTHFMNkkxTGFrWkd3bUVQRmllc0pzM0ppbmRicm0teEx6RlRpcHZJR2w1NlpjekJSWC03c1JTdG05dmlsNlJQUzZJMGVET3BfNHYyQmlLeG9sX1ZKNkloUlRZQl9TTXZHOXVOd2RHWEZzVllQWllMOXpldWhnYkY2cGc2bUlxTkZvOUUtMmYwRmlRRDlXMjhabmdSaE5mVlpLc0FlcEpwbGhYZHRxRGRlWk56TmlvQzV2UVc4aXRfR3NHRFRWLUZfZ2FpWVUwSGZRZmZZM0dIZkphcnBaR1MxQVZmdmhuclN4THhudFNpUlMxS1dxdTBRMA?oc=5",
+      "original_title": "LS그룹은 전기자동차 충전 시설을 공격적으로 설치하는 등 차세대 전기차 시장 선점을 위해 발 빠른 행보에 나서고 있다. 계열사인 LS전선과 LS산전은 환경공단에 이어 제주도 스마트그리드 실증단지에 충전시설을 구축했다. 구자홍 회장(왼쪽 두 번째)이 전기자동차",
+      "sources": [
+        {
+          "name": "전자신문",
+          "title": "LS그룹은 전기자동차 충전 시설을 공격적으로 설치하는 등 차세대 전기차 시장 선점을 위해 발 빠른 행보에 나서고 있다. 계열사인 LS전선과 LS산전은 환경공단에 이어 제주도 스마트그리드 실증단지에 충전시설을 구축했다. 구자홍 회장(왼쪽 두 번째)이 전기자동차",
+          "link": "https://news.google.com/rss/articles/CBMizxFBVV95cUxPeUY2Q2pmekFTenZ4OGhZdThTQlRreXMwdjFyaEs5ZVBSUVJJV0lSR3JhY3dfRGFiVVBEZC1LYXVHRFQzNzFHRzZkekIyMy04b0l6VENKUUFORXB0SXpuT1BPUWM2ZklBd3ZsNWVEeElQM2ZJRjNiXzItcWdZUlNSNU1ZZTJ1ZVh6bGtib25XUDNtbFVLQmlDTVJLZklucWlXSzBnNkNUdVJJSVhYVkoxbUlJRTVBS3NWQWJGZ1pCdWRLMVN2YzlTcUxQSy1HOElyNWV1aFZXSGgyMDd6Z3ZOQmRnV2R0cmdZcVN4ZGtCXzFiX0JMQzU0RVpMYjNOY19NUHBHZDBJOUNZYmNyLUVieEUzSHA2S0V3WnhiNkxDbkx4NUR4V1Z6SVlaU0kxMDBVUlJFT2FNLVhLa2lpU24tR3hyRTFjZmx5c1hSUDFYVnlTWE1rZDZ5Q1NCdTBsX3BNLXRLdFNhUkRkMWUwcGtkMFdJUnNkdWJ0cnlxOHh6dVpEVnp2OFlxSVdydk1lQXA3UGFoaXYxRTlNMlk5dlp1Zm1wVmdOU1VjTnRCa1RaS1o0bVNwVUsxTGZ1bkYzbEl4SkhLN2hWVlhpdU9ncmtaOFNBTWRjT0h3TDRlaWdRVTd3ai1yQlhfUWN6QVNDS0x5Smw1S0lCUjhIMnhYUDdxMlpRZDc5LUk1V01TVS16clV6eUhkUDhoT2ZiUFhteUxBajFycld1eXhDcmwwcmY4bU9LcFpyTHJWVlhRMFFyaEhrRmNLSldLSTJaQXV3R2ZPVHI5Wi1ZN211ZjREeVk5aGUzbm5nTGtGbjdHM2RqRERBQVJPWEpBZk1hQ2ZtcW9jcHZkTl9TLXBGYk43cTRDNEZJOTduNjRJam9Bd0hnX1Z4SlA4QVdGc3JmUWlmaExDM1dwYjVvLTRROWcxVU96elpWZ2hMaHh3NHg2Q0VYeXVQelNvNmFRcDE2alBLQnpXSFZENExqUUwyUXJUbUZlNWcyMW5Vb0JadmJibzNiQ2Vjem5CQ1Bral9jT0VNenRzUnlTdlEyVkJhWFEtRmx2dm9ZT0E1SGVtdkRwTjFwQmlvalpKc1VZOTB6OG9EV01Pc0NtblplRUNfWXA5OW1ZV3A4cTdyNV8wMVFFb040MUdadU5SelR4MjctZFRrWk9EbE5tZnRydk5ub2lSUmdiVXlPSHpMZ3pZMm1RcXlvS244dFlSanRaMDRSZ2VtNnZqZk9PWVdTLU9hNU5yYUlUZ2ZkLW1vdUdFSk9qbEFHcUppOTRhTGNickptU2xJZkJ3VU1HeWF5cXBhdWRGLVVUZl94TnN5bUl4UjdVR2JsbndQVEVJQ0lRM3FSUldWcERnSHJ0OGhub2hGS3JRa2RJTEM1VWgtV3BJY3o3Q3dCVWR5QXFQOG5nVWdvdnZSMUwtS0NQaWo2RkRQaHE3VlpJQ053N0xQTFV2VFZxMy1SaWVvZ3VvOWI3N2FFYWFSY3czbTI4U1JDbHNsUjE3cFFjR3liTm4tbWsxWjZzc2dUUkFrejd3MEJSYUwxYmtySVp1bTZOQkhtRXN1WDRaVE1NcDVXeUgxUGtGWXVqclM4ekxZUW1GMHFWQ0tHX0pJb012SlM0SjEtLXFSUUtsX0laTGVJT0Y2N0lGeVN3dWwwVFN1TzUwbVpuSFRldHpUejlXcnRad2dhM1JGUFFTQWJrYkhPOXlXSlA0TDdmblFpcE9JbEpNanFNempzNjJmbFhjakE0emtNUGktaUt5TGlfR3dueDRnU0d2YmYtRmliY1RoUzFEUU1oOVZZUFdXQkpKbXVhMGlrQ0RZeDJKUXdpQzFicHRSWTRhYmFZZDRZRlhIQmlPRjVNYVVjQm9PY2VraDMyUldKSGFnSURTOXZOT0I4S1BleVA0VndPWEhDZ0FLQTZldGhJWWpDb0U0MUZYQTctbXZicWQ1bG52d2t4ZmJNVXNQc1lLWW9ta21ydmtiVmw4S3VCbmU0d0YtcDVubERPTGUzeWFhMlFEcXNSR2UzU1c0MlljWE13TXJ5SVNqMWZzVUlidDJ3MXhOcHJreGhwY2s2OEZYTUNBLWV1NE5yVVhxRGltY2tzTVhhaXpQMVdLQjNXNHRJRU9Ka0ZfMjV1Z1liSGRjRUh4NDVTM0xLMS13TXFsbnZPZXlSa2tQYmRDQlUtNzBHZDk0NVlVWUZfUGV5U0hTdnZaSWJfNENVRjNxdV9oQi1iMnJnVUppbGFaRjdNRWt4bXotdmszNGU4aXNEZ01ZYW4xU25GRXpQNjFCSWJtR0JyT1F1d3U4cThERm4zMEVZRkhnenJJT2xaa1A4czd0X0NVbXpfRnBELTFVOS0tajhKY3FsVFFobUpicmZKQkU3XzF5SU9uajhURlBBLThnRDZ1XzJ0bDFXZHY0R1FTdUVJWklDNE9reGtmZl9lblpwSE0xandRZ1VUek0zZjZZRFZ2eEJQdkxINVczSFNyNjhra05hN09JTGFDY0xTR1dkVWlIVFlqeG1vN1BZTS1Pd1NqWnpTTHl4dDZoWkdSWEptNjU4WGIwY3hUUTA1Z1ZuUWVtSXI3dEJjTzMzTjJrdjMwbEdzaWpXZFpyemFHWl9lMFIzVnA4aGk4SjMzb1JqcDJVckl1TmpWSUNUVUlnS3BteVZTbnh6MGt0dl81TGdxWkhVTHFMNkkxTGFrWkd3bUVQRmllc0pzM0ppbmRicm0teEx6RlRpcHZJR2w1NlpjekJSWC03c1JTdG05dmlsNlJQUzZJMGVET3BfNHYyQmlLeG9sX1ZKNkloUlRZQl9TTXZHOXVOd2RHWEZzVllQWllMOXpldWhnYkY2cGc2bUlxTkZvOUUtMmYwRmlRRDlXMjhabmdSaE5mVlpLc0FlcEpwbGhYZHRxRGRlWk56TmlvQzV2UVc4aXRfR3NHRFRWLUZfZ2FpWVUwSGZRZmZZM0dIZkphcnBaR1MxQVZmdmhuclN4THhudFNpUlMxS1dxdTBRMA?oc=5",
+          "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYUpBNytPMStLVCt4WGtiTi8vZ0JPUWZKb0xncmRUNk5CMyt1dDNUQzAreGpKVnUxOEVRcjR3c29ST29nWEJEN051SnNkVXYvSVhFMDU3bXlTS09URXVLclNCdXoySHdBRFhtUXY0aUFBUS9GYzU3MzNrRlJNdlZ0TVZKb25hdmJxalQ3V0ZFSTFka1l5UEltWXdCSTBEdDg4Q3lUNGp3MDg4cENTUWg3eUhUMC85UW90YndGMHlYSXg4RFJNY001MXpjRk9odzBXbEpNNGtPK2lkUDFLZnVuTXo4TjkrN3g5UEM3K05yZUhHdTg2eldpbVg5T1B0SzNDTS8rNTl6Zy9QbS9nUjZYeWxDL0J5RmF6TmR4TTZzaXo5QmhYeVoySFphTkJUeHozMGJkTTNsSWJsL0Iwc3NWbUhRaThNbElkSW94a0w5VFI3eFZNYXhMbUY3bEJ1bS9wKzhSQzhZTkpWMG5qZnJsZE9nZFQ2QXBtcFdYZHZEYWlRODB4OEZVaXZXKzlGd09hL3VJWGdOeXAwUjRnc2NYOU9sVVUzU2hiL3ZscWtaVXpDWlRLV3dDTVVGN3MzNDlpS0VSZlV5dEVGZXdVMWlmMjhReFZnd1ZwTjhmemJ0RVUzTTY3T01VYnI4cVBta2piT2FSalhjczBnLzJsV0xmZlFTUXVNeWZOSTNqelBZbDArLzNkam43aHVqRlRscUlubWFVQk9tbEJVNjU4UEphbEhsWDc0MU5KWXRkS1l0a29NaitXc3dTaUNnMTJKT0QyV05hZ0tqRW1USEgxLzJZVDVNbEF5NnN1OWV3V1p6aXNxakNlckNDcktabzl6K25PNUhGUjNLNk15UWtsdEk5S2c0bDRHNFFTRUhZUG5nd0NZL2FpNlFLRFVpR25kdVY3enBIYm1EZDl2aktzOUNUR1BYeFNrWnNKbnhSbDdCcVJPOEhUMjVrSTRFcDJIZTZDdGszeGhuVHBnVmFjcW91VjBRL2VPbjVLdHRWRWhsTEgyd0ZQR3VjZFJvRmtMWit5T3luY1FFWkhweVI0aVNWQmxWNThpR0RSSzJCcmZzaU5EYXJwUW1Za1RNbmI3Q1B0eUJWWGVvbm9zYXRHV1VUbFo1TXNkZEprRzBTWHRVYTYwSzJUV0VWTjZDeFNvYlM2aUQvc0dPcUlMZnFLWWxUaUhFR1BSeEVKcVJ6ano1OHd2YktkZ3BQRUwzVWI4RXc5ekprZHpVbk5yMmNqeUNkMmdna3dxdFQ4WWZRNUlOdHhSVitxMFIxNmhwbk1VZUNNcDB2ek12cWdUQVVQMUkvM2lRdmNremZjVUpNdXZwdDlrWVpHTk1RRnBVcHpNSmNQdWMwc04xaE1zandwaC9jcEQ3VHhVaDBDdVQyeER6dUVNbzRHWUl6bWdva0txdHJqaGQzem1SRFA5YmVmRXNlN1F1WEdtQm9KUnNPWVJ2Q3BSY1IzcERka2dPdmJ2bGVpT3lDNXQwM0NTd1ZWZ1ZLV0ZUNkVGWlNYY1k2dnc4N3pFMnJ3QUlPZlBaU1hMREg0Tmt2blB4b0ZyeEVzUg"
+        }
+      ]
+    },
+    {
+      "kicker": "야구",
+      "headline": "삼성 라이온즈, KIA와 162표 차 기록",
+      "summary": "삼성 라이온즈가 KIA 타이거즈와 162표 차를 기록하며 한국시리즈를 승리로 이끌었다",
+      "source": "CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fQVhtcW55Q3VEb0FjVERUaEVJc0FGaXhuZmdTTkVadGtsSklEU3pwMmhfZkFROVhCM0tfVTJUMjlwLWFodkZ6R1B5cXptYXRFMnluRnNRcklibjRCY1pvQVZaR0hGZ1pU?oc=5",
+      "original_title": "KIA 타이거즈, 프로야구상 3개월 연속 1위…삼성라이온즈와 162표 차 [연말 결선]",
+      "sources": [
+        {
+          "name": "CBC뉴스",
+          "title": "KIA 타이거즈, 프로야구상 3개월 연속 1위…삼성라이온즈와 162표 차 [연말 결선]",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fQVhtcW55Q3VEb0FjVERUaEVJc0FGaXhuZmdTTkVadGtsSklEU3pwMmhfZkFROVhCM0tfVTJUMjlwLWFodkZ6R1B5cXptYXRFMnluRnNRcklibjRCY1pvQVZaR0hGZ1pU?oc=5",
+          "image": "https://www.cbci.co.kr/news/thumbnail/202701/640501_440491_4533_v150.jpg",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640501"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "economy",
+      "name": "경제·금융",
+      "items": [
+        {
+          "headline": "한국, 수출 1조1931억 달러 기록",
+          "summary": "한국이 지난해 수출액이 1조1931억 달러를 기록해 세계 4위에 올랐다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20270101/135304534/2",
+          "original_title": "韓, 작년 수출 역대 최대 1조1931억달러 ‘세계 4위’",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "동아일보",
+              "title": "韓, 작년 수출 역대 최대 1조1931억달러 ‘세계 4위’",
+              "link": "https://www.donga.com/news/Economy/article/all/20270101/135304534/2",
+              "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135304640.1.jpg"
+            },
+            {
+              "name": "매일경제",
+              "title": "작년 수출 1조1931억달러 '세계 4강'",
+              "link": "https://www.mk.co.kr/news/economy/12247849",
+              "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
+              "link": "https://www.yna.co.kr/view/AKR20270101023953003",
+              "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515520005100_P4.jpg"
+            },
+            {
+              "name": "뉴시스",
+              "title": "반도체 호황에 작년 수출 1조2000억弗 육박…세계 4강 눈앞(종합)",
+              "link": "https://www.newsis.com/view/NISX20270101_0003932191",
+              "image": "https://img1.newsis.com/2026/12/01/NISI20261201_0021551341_web.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "코스피 5100선, 1만 시대 꿈꾸다",
+          "summary": "코스피는 상반기 101% 상승 후 하반기에 39% 급락하며 5100선에 밀렸다. 외국인 투자자 규모가 262조원으로 감소했다.",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/stock/12247696",
+          "original_title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "매일경제",
+              "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
+              "link": "https://www.mk.co.kr/news/stock/12247696",
+              "image": "https://pimg.mk.co.kr/news/cms/202701/01/news-p.v1.20261231.3a894b11bdd14fd8bda5e0625ca29685_R.png"
+            },
+            {
+              "name": "매일경제 마켓",
+              "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BU2FwdkpReHAtZEV1Q1dQcWNCMkwzNXlDNmlGTzB0a0dkbGptSTBfZFdIQmZ5a1h4blZGb1hwYkpRbTFpN2x0bURnYUZGempneWc?oc=5",
+              "image": "https://stock.mk.co.kr/uploads/20270101/1798789353_ff4b9a440402bd67d39b.jpg",
+              "url": "https://stock.mk.co.kr/news/view/1226603"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "패션",
+      "items": [
+        {
+          "headline": "에피 소재 가방, 2027 트렌드",
+          "summary": "에피 레더 가방이 2027년 주목받는 소재이다.",
+          "source": "VOGUE Korea",
+          "link": "https://www.vogue.co.kr/2027/01/02/2027%eb%85%84-%ec%83%88%ed%95%b4-%ea%b0%80%ec%9e%a5-%ec%a3%bc%eb%aa%a9%ed%95%b4%ec%95%bc-%ed%95%a0-%ea%b0%80%eb%b0%a9/",
+          "original_title": "2027년, 새해 가장 주목해야 할 가방!",
+          "coverage": 1,
+          "sources": [
+            {
+              "name": "VOGUE Korea",
+              "title": "2027년, 새해 가장 주목해야 할 가방!",
+              "link": "https://www.vogue.co.kr/2027/01/02/2027%eb%85%84-%ec%83%88%ed%95%b4-%ea%b0%80%ec%9e%a5-%ec%a3%bc%eb%aa%a9%ed%95%b4%ec%95%bc-%ed%95%a0-%ea%b0%80%eb%b0%a9/",
+              "image": "https://www.vogue.co.kr/wp_data/vogue/2027/01/style_6b3755a09f256-1920x1080.jpg?x=1011&y=569&ver=1.1.95",
+              "url": "https://www.vogue.co.kr/2027/01/02/2027%EB%85%84-%EC%83%88%ED%95%B4-%EA%B0%80%EC%9E%A5-%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC-%ED%95%A0-%EA%B0%80%EB%B0%A9/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "뷰티",
+      "items": [
+        {
+          "headline": "CES 2027, 1분 립제조·피부진단",
+          "summary": "K-뷰티가 CES 2027에 출격, 1분 만에 립스틱 제조 및 피부 노화 진단 기술을 선보인다.",
+          "source": "한국AI부동산신문",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iT19KNUU5TjlBczh1SnFaM2YyV3BabzNOUDJTYm1nb3BTaml1aG5mQU9VMGxTcm80cG56N0VXdl9nVEJaY2tLd09mNVU?oc=5",
+          "original_title": "‘립 1분 만에 제조·피부 노화 30초 진단’…K-뷰티, CES 2027 출격",
+          "coverage": 1,
+          "sources": [
+            {
+              "name": "한국AI부동산신문",
+              "title": "‘립 1분 만에 제조·피부 노화 30초 진단’…K-뷰티, CES 2027 출격",
+              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iT19KNUU5TjlBczh1SnFaM2YyV3BabzNOUDJTYm1nb3BTaml1aG5mQU9VMGxTcm80cG56N0VXdl9nVEJaY2tLd09mNVU?oc=5",
+              "image": "https://img.ehom.kr/news/2027/01/02/e77ec32c415f7545970c7e6d3da30e95083937.jpg",
+              "url": "https://www.kairnews.com/news/605739"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "라이프스타일",
+      "items": [
+        {
+          "headline": "비타민D 결핍자 암 사망률 13% 감소",
+          "summary": "UK Biobank 23만 명 분석 결과 비타민D 부족이 암 사망률을 13% 낮춘 것으로 나타났다.",
+          "source": "이뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WdDZSVm5oRFRsS2xMRk5xbVZnalRHY0RCY19WT3FIUk4zblBQbjhKUWVpODNyNjRTT2xxNlFZT05JQjBVWWtzWEgwNVhRU3c?oc=5",
+          "original_title": "비타민D 결핍자만 암 사망 13% 줄었다… UK Biobank 23만 명 분석",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "이뉴스코리아",
+              "title": "비타민D 결핍자만 암 사망 13% 줄었다… UK Biobank 23만 명 분석",
+              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WdDZSVm5oRFRsS2xMRk5xbVZnalRHY0RCY19WT3FIUk4zblBQbjhKUWVpODNyNjRTT2xxNlFZT05JQjBVWWtzWEgwNVhRU3c?oc=5",
+              "image": "https://www.enewko.com/wp-content/uploads/2026/12/enewko-vitamin-d-deficiency-cancer-mortality-uk-biobank.jpg",
+              "url": "https://www.enewko.com/archives/40723/"
+            }
+          ]
+        },
+        {
+          "headline": "황반변성 환자 5년간 약 70% 급증",
+          "summary": "연구에 따르면 황반변성 진료 환자가 5년 동안 약 70% 증가했으며, 8명 중 10명은 60세 이상이다.",
+          "source": "리서치페이퍼",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SejZWNHU4cWtfV3dWUkdnMks0YXBNc0djVzc3TzRGX2FMSjB0MmVpMThiRzF0dW8yNzNzajk5RkJaTEJWM2oxTnJCeWg5VzBhVzZWMlJ2NzZ2WUZ4XzJvRFN6RmYwYnQ0dGVPY2hVNjBEUWdZOUE?oc=5",
+          "original_title": "황반변성 진료 환자 5년 새 약 70% 증가…'10명 중 8명은 60세 이상'",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "리서치페이퍼",
+              "title": "황반변성 진료 환자 5년 새 약 70% 증가…'10명 중 8명은 60세 이상'",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SejZWNHU4cWtfV3dWUkdnMks0YXBNc0djVzc3TzRGX2FMSjB0MmVpMThiRzF0dW8yNzNzajk5RkJaTEJWM2oxTnJCeWg5VzBhVzZWMlJ2NzZ2WUZ4XzJvRFN6RmYwYnQ0dGVPY2hVNjBEUWdZOUE?oc=5",
+              "image": "https://cdn.research-paper.co.kr/news/thumbnail/202612/313184_12186_3215_v150.jpg",
+              "url": "https://www.research-paper.co.kr/news/articleView.html?idxno=313184"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내",
+      "items": [
+        {
+          "headline": "신장식 혁신당, 3월 3일까지 당명 변경·제2창당",
+          "summary": "신장식 혁신당 대표가 3월 3일까지 당명을 변경하고 제2 창당을 선언했다.",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919640",
+          "original_title": "신장식 혁신당 대표 \"3월 3일까지 당명 바꾸고 제2 창당\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "SBS 뉴스",
+              "title": "신장식 혁신당 대표 \"3월 3일까지 당명 바꾸고 제2 창당\"",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919640",
+              "image": "https://img.sbs.co.kr/newimg/news/20270101/202255543_1280.jpg"
+            },
+            {
+              "name": "MBC 뉴스",
+              "title": "혁신당 신장식 \"3월까지 당명 바꾸고 제2 창당‥호남 민심 반영\"",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBabEIwVU8xVUxraTVwcWNxWThselh0cEVRVUxEbXBoSTFCY0pydnVSb0s2T0J3MnJGLXRFYno1VktNSnoxaUhkMXNVLVZWSU9oRE9MZkFEeVdyRFJOUEpyRUJySzRZNDliUEpISWxhVlBDazBkTG1scFJR0gF6QVVfeXFMUDRNWTBUeTVHa3FHNmU3dE9rRXU5YTJCWnJEVTEzd2Z5Nm12NGhDTVBScnhkdU9rV2pFb2xfTk12bDI0N1hsNklzYUVtX25MY0k3aDJRWGRTUG93M0tmNmlGdFl5bmpabUpCdExQRkJzd25ja1hHNzBBQWc?oc=5",
+              "image": "https://image.imnews.imbc.com/news/2027/politics/article/__icsFiles/afieldfile/2027/01/01/jm003l_20270101_190549_80a0bc46.jpg",
+              "url": "https://imnews.imbc.com/news/2027/politics/article/10004703_36911.html"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "신장식 혁신당 대표 \"3월 3일까지 당명 바꾸고 제2 창당\"",
+              "link": "https://www.yna.co.kr/view/AKR20270101046700054",
+              "image": "https://img2.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101046700054_01_i_P4.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "제주 해안 기름유출 방지 구역 성산리까지 확대",
+          "summary": "제주도는 1일 제주시 구좌읍 행원리 앞바다 유류 유출 방제 구역을 성산리까지 확대했다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202701011952001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+          "original_title": "제주 해안 기름유출 방제 성산리까지 확대…제2보급센터 설치 추진",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "제주 해안 기름유출 방제 성산리까지 확대…제2보급센터 설치 추진",
+              "link": "https://www.khan.co.kr/article/202701011952001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+              "image": "https://img.khan.co.kr/news/2027/01/01/news-p.v1.20270101.a330f52ff2564907b39f765153792b84_P1.png"
+            },
+            {
+              "name": "KBC광주방송",
+              "title": "제주 기름 유출사고 방제 성산까지 확대…물자 보급센터 마련",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fa2E5VXQ5eTQ2UUtzQndlZk8zNElFcGNZN3d4NkpnV0dRV1ltYTVQT2YzZWZpeGVNaGFOVUV6eDdhUzJ4VUxaLUljNC1ldmxydEJPNVNicFRvaU52cGVibQ?oc=5",
+              "image": "https://www.ikbc.co.kr/data/kbc/image/2027/01/02/kbc202701020001.jpg",
+              "url": "https://www.ikbc.co.kr/article/view/kbc202701020001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "국제",
+      "items": [
+        {
+          "headline": "새해 첫날캘리포니아 악천후",
+          "summary": "새해 첫날 캘리포니아 남부에서 토네이도와 폭설이 발생해 도시가 물에 잠겼다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20270102_0003932497",
+          "original_title": "캘리포니아 남부 새해 첫날에도 홍수, 토네이도, 폭설",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "캘리포니아 남부 새해 첫날에도 홍수, 토네이도, 폭설",
+              "link": "https://www.newsis.com/view/NISX20270102_0003932497",
+              "image": "https://img1.newsis.com/2027/01/02/NISI20270102_0001856607_web.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "새해 첫날 초대형 '악천후' 맞은 캘리포니아…20년 만의 토네이도 주의보",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919887",
+              "image": "https://img.sbs.co.kr/newimg/news/20270102/202255663_1280.jpg"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "새해 첫날 비에 잠긴 캘리포니아…20년 만의 토네이도 주의보",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ENU4wVFdYS2hjVlFTTTdSUVJjYzN1R3JBRVdkbXZyWTB2VXhKZUtyZlVKaVVmM2RLQlphcHhyNGdJb3VNSzVENmtvdEVJc1ZDRllpRlFMRlZpQTjSAWBBVV95cUxNVGN2TTdFSkhjOWc0bXJZT0UtdEstZGZCM3FoLUIwVXFvMi1SZnFXeWpFUVFyVkNFM1ZaZEV5Ym5PbVRRVk42Zi1QVGJUYnpVbEFyc183b3FSVU1yeGV0cVU?oc=5",
+              "image": "https://img8.yna.co.kr/photo/ap/2027/01/01/PAP20270101185401009_P4.jpg",
+              "url": "https://www.yna.co.kr/view/AKR20270102003800075"
+            }
+          ]
+        },
+        {
+          "headline": "미·이스라엘, 이란에 대규모 공습",
+          "summary": "미국과 이스라엘이 이란을 대상으로 대규모 공습을 재개해 군사 긴장이 재고하였다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20270102_0003932511",
+          "original_title": "[속보] 트럼프, \"이스라엘과 함께 이란 공격했다\"",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "[속보] 트럼프, \"이스라엘과 함께 이란 공격했다\"",
+              "link": "https://www.newsis.com/view/NISX20270102_0003932511"
+            },
+            {
+              "name": "한겨레",
+              "title": "트럼프 “이란에 현대사 유례없는 공습”…이스라엘, 모즈타바 암살 시도",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTR5MWJLeFBfSlNfUjlGXzRfejdyNzVMOE1pQ2tROWcyOE1JN25VU0R4TFJKS0Zkdk10MU9Pd0RXT2Y1WTJ4Um5veWtKVmwwRFZpY09nVXF4a2U0ajc2OEhnSjBHa1dHQ0NWbFAwUVFmYzloYmN2WFFXakNhYjd4TkJn?oc=5",
+              "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/800/imgdb/original/2027/0102/20270102500170.webp",
+              "url": "https://www.hani.co.kr/arti/international/international_general/1294717.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "items": [
+        {
+          "headline": "정재헌 SKT CEO \"통신·AI 결합이 경쟁력…사업화 확대\"",
+          "summary": "",
+          "source": "ZDNet Korea",
+          "link": "https://zdnet.co.kr/view/?no=20270101103823",
+          "original_title": "정재헌 SKT CEO \"통신·AI 결합이 경쟁력…사업화 확대\"",
+          "coverage": 4,
+          "sources": [
+            {
+              "name": "ZDNet Korea",
+              "title": "정재헌 SKT CEO \"통신·AI 결합이 경쟁력…사업화 확대\"",
+              "link": "https://zdnet.co.kr/view/?no=20270101103823",
+              "image": "https://image.zdnet.co.kr/2027/01/01/16c786e75639238ea45555db71304a4e.png"
+            },
+            {
+              "name": "아시아투데이",
+              "title": "정재헌 SKT CEO “통신 혁신·AI 사업화로 실질적 성과 창출”",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13X2RHTmVYUENWalhNdFpUeEhpSzB3VjFMN1c5a0NUejQ4UHg2OEw4S3h5UmRlQXl6RkNmdEItUVNaSjVreGRYMWM4U3BGT0lDZWlfRDBZZEdZVUZJVWN0S1d0UjM0QTh1NEZvaHJn?oc=5",
+              "image": "https://img.asiatoday.co.kr/file/2027y/01m/01d/2027010101000007000000251.jpg",
+              "url": "https://www.asiatoday.co.kr/kn/view.php?key=20270101010000025"
+            },
+            {
+              "name": "매일일보",
+              "title": "[신년사]정재헌 SKT CEO “통신 혁신·AI 사업화 결실 맺을 것”",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJdno3bWpjbUx4WTRYak9zUkJGOVRDb1VUMnEtWUdobVBtZ1p3R3VzZWpZRV8tU3RDZ20tbk1Qdy1HN2hVSlVQSVJaeUozTUh6WVdhRTB1RC1McVo5dS1IcFdVNnE?oc=5",
+              "image": "https://cdn.m-i.kr/news/photo/202701/2037515_2038958_2713.png",
+              "url": "https://www.m-i.kr/news/articleView.html?idxno=2037515"
+            },
+            {
+              "name": "뉴시스",
+              "title": "정재헌 SKT 사장 \"통신 혁신·AI 사업화 결실 맺자\"[신년사]",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5COFU0WVhWZHBCTUxpV3lWVldlRDhCZ3F6djRZMTRsRXRlQUJWaU5fV3BzSUQ4NUxuNFN4UG9wNDVrUDFXdHhQQ1VqdWd0dE44OUFROE5TVWd5aWdnbDdxctIBeEFVX3lxTFBKc3lNbnIxTklja0lzWEwySlRkYUFoeXBobzY4RndkVVdMNHd3N0kwTjVsLVhkSVQtZ1dfSS1KelRKQnNack9wTnprV2RnbjdmVFhtS044R1U5SW1MXy1FNC0xSksxbm5pc2RWZ3N2dkwwRmluUW53WA?oc=5",
+              "image": "https://img1.newsis.com/2026/12/14/NISI20261214_0021568023_web.jpg",
+              "url": "https://www.newsis.com/view/NISX20270101_0003932209"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화",
+      "items": [
+        {
+          "headline": "어벤져스 둠스데이 관객 500만마해",
+          "summary": "어벤져스: 둠스데이가 개봉 17일 차에 500만 관객을 돌파했다. 월트디즈니 컴퍼니 코리아가 발표한 수치다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202701011116021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+          "original_title": "‘어벤져스: 둠스데이’ 500만명 돌파…예매율은 ‘듄3’가 앞서",
+          "coverage": 6,
+          "sources": [
+            {
+              "name": "경향신문",
+              "title": "‘어벤져스: 둠스데이’ 500만명 돌파…예매율은 ‘듄3’가 앞서",
+              "link": "https://www.khan.co.kr/article/202701011116021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+              "image": "https://img.khan.co.kr/news/2027/01/01/news-p.v1.20270101.24ffd019d85c4331bcc3974534fcba1b_P1.jpg"
+            },
+            {
+              "name": "ER 이코노믹리뷰",
+              "title": "‘어벤져스: 둠스데이’ 500만·‘듄: 파트 3’ 150만…새해 첫날 48만명 [1월 1일 영화 박스오피스]",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vd3JKbll1U1M1NGZRd2llOTJTWHJKNWpsandlVEdKQjVaSmdjdEZyTnYzTDBKWGtqXzVTbk5PQlhYMlRPaDd5SXFLU216UmN5S3FlOTBZWmJkeVUyamdlaE8xd2hldkVrdjRqdw?oc=5",
+              "image": "https://cdn.econovill.com/news/thumbnail/202701/763155_742534_741_v150.jpg",
+              "url": "https://www.econovill.com/news/articleView.html?idxno=763155"
+            },
+            {
+              "name": "뉴시스",
+              "title": "'어벤져스: 둠스데이' 개봉 17일 만에 500만 관객 돌파",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VRzB0Q1dXVnMxSTJ4VnlXTUhQTHA5NUpZMkdjdTRBVDJiSV9RQ3pibjlrS3NybVNhb2RBYUh4NXBsN0d4QzBaV3phcUk3bThJYXBCZWpocjRuNUp5WGFoTU50Q0JNODdRLXM4ZGUyX01Za0hoR2pLa9IBeEFVX3lxTE9VRzB0Q1dXVnMxSTJ4VnlXTUhQTHA5NUpZMkdjdTRBVDJiSV9RQ3pibjlrS3NybVNhb2RBYUh4NXBsN0d4QzBaV3phcUk3bThJYXBCZWpocjRuNUp5WGFoTU50Q0JNODdRLXM4ZGUyX01Za0hoR2pLaw?oc=5",
+              "image": "https://img1.newsis.com/2027/01/01/NISI20270101_0002340077_ext.jpg",
+              "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISI20270101_0002340077"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "스포츠",
+      "items": [
+        {
+          "headline": "대한항공 새해 첫 경기 3-0 완파",
+          "summary": "대한항공이 인천 계양체육관에서 삼성화재를 3-0으로 완파해 V-리그 2위를 차지했다.",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISX20270101_0003932363",
+          "original_title": "대한항공, 새해 첫날 2위 탈환…SOOP은 창단 첫 연승(종합)",
+          "coverage": 5,
+          "sources": [
+            {
+              "name": "뉴시스",
+              "title": "대한항공, 새해 첫날 2위 탈환…SOOP은 창단 첫 연승(종합)",
+              "link": "https://www.newsis.com/view/NISX20270101_0003932363",
+              "image": "https://img1.newsis.com/2027/01/01/NISI20270101_0002340113_web.jpg"
+            },
+            {
+              "name": "노컷뉴스",
+              "title": "'대한항공 2위 탈환·SOOP 창단 첫 연승'…새해 첫날 V리그 뒤흔든 반전 드라마",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sdC1fdmFZSU00SjNMREJMSEZJcDJjcE84dTMtWnA5Q3hzZmR6TnEyaHVJUVZlOVdHNVVzZkhmVkVBWlgwbU1GUE1sblRUa1pnQnc?oc=5",
+              "image": "https://file2.nocutnews.co.kr/newsroom/image/2027/01/02/202701020702165543_0.jpg",
+              "url": "https://www.nocutnews.co.kr/news/6630167"
+            },
+            {
+              "name": "연합뉴스",
+              "title": "프로배구 대한항공, 새해 첫날 삼성화재 완파하고 2위 탈환(종합)",
+              "link": "https://www.yna.co.kr/view/AKR20270101052151007",
+              "image": "https://img1.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101052151007_01_i_P4.jpg"
+            },
+            {
+              "name": "SBS 뉴스",
+              "title": "프로배구 대한항공, 새해 첫날 삼성화재 완파하고 2위 탈환",
+              "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919610",
+              "image": "https://img.sbs.co.kr/newimg/news/20270101/202255533_1280.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": {
+    "by": "ai",
+    "title": "화이트 퍼",
+    "tagline": "겨울, 화사하고 포근한 퍼 코트",
+    "description": "화이트 퍼 코트는 부드러운 퍼 소재와 맑은 화이트 컬러가 결합돼 겨울에 따뜻함과 세련미를 동시에 제공한다. 2027년 패션계에서 눈길을 끈다.",
+    "items": [
+      {
+        "category": "outer",
+        "name": "화이트 퍼 코트",
+        "color": "화이트",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "shoes",
+        "name": "화이트 레이스업 부츠",
+        "color": "화이트",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "bag",
+        "name": "그레이 가죽 백",
+        "color": "그레이",
+        "hex": "#808080"
+      },
+      {
+        "category": "hat",
+        "name": "화이트 비니",
+        "color": "화이트",
+        "hex": "#FFFFFF"
+      },
+      {
+        "category": "scarf",
+        "name": "화이트 벨벳 스카프",
+        "color": "화이트",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "tips": [
+      "간결한 화이트 티셔츠와 레더 재킷을 레이어링에 활용한다",
+      "시원한 컬러의 슬림 핏 슬랙스로 코트를 균형 있게 꾸민다",
+      "프랑스 발 코트에 스웨트 팬츠를 매치해 부드러움을 강조한다"
+    ],
+    "weather_tip": "-10~-4°C 흐림 날, 화이트 퍼 코트에 캐주얼 스타킹과 오버사이즈 부츠를 매치해 따뜻함을 유지한다",
+    "weather": {
+      "city": "서울",
+      "t_max": -4,
+      "t_min": -10,
+      "rain_pct": 0,
+      "sky": "흐림",
+      "display": "서울 -10~-4°C · 흐림 · 강수 0%"
+    },
+    "articles": [
+      {
+        "title": "추울수록 블랙보다 더 매력적인 화이트 퍼 코트",
+        "name": "W Korea",
+        "link": "https://www.wkorea.com/2027/01/01/%ec%b6%94%ec%9a%b8%ec%88%98%eb%a1%9d-%eb%b8%94%eb%9e%99%eb%b3%b4%eb%8b%a4-%eb%8d%94-%eb%a7%a4%eb%a0%a5%ec%a0%81%ec%9d%b8-%ed%99%94%ec%9d%b4%ed%8a%b8-%ed%8d%bc-%ec%bd%94%ed%8a%b8/",
+        "note": "화이트 퍼 코트를 화사하고 포근한 겨울 아이템으로 소개한다",
+        "image": "https://www.wkorea.com/wp_data/w/2027/01/style_6b3749e0d3cf1-scaled-1920x1080.jpg?x=2048&y=1419&ver=1.2.21",
+        "url": "https://www.wkorea.com/2027/01/01/%EC%B6%94%EC%9A%B8%EC%88%98%EB%A1%9D-%EB%B8%94%EB%9E%99%EB%B3%B4%EB%8B%A4-%EB%8D%94-%EB%A7%A4%EB%A0%A5%EC%A0%81%EC%9D%B8-%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%8D%BC-%EC%BD%94%ED%8A%B8/"
+      }
+    ]
+  },
+  "quote": {
+    "text": "우리의 삶은 우리의 생각이 만들어 가는 것이다.",
+    "author": "마르쿠스 아우렐리우스",
+    "work": "명상록"
+  },
+  "fortune": {
+    "type": "zodiac",
+    "items": [
+      {
+        "animal": "쥐",
+        "text": "새로운 아이디어, 신나게 시작해"
+      },
+      {
+        "animal": "소",
+        "text": "조용한 정탐으로 숨은 기회를 찾다"
+      },
+      {
+        "animal": "호랑이",
+        "text": "자신감 폭발, 도전은 자연스러운 흐름"
+      },
+      {
+        "animal": "토끼",
+        "text": "활기찬 웃음을 퍼뜨리면 좋은 기운이 돌아온다"
+      },
+      {
+        "animal": "용",
+        "text": "용감히 웃으며 불가능을 가능으로 바꿔라"
+      },
+      {
+        "animal": "뱀",
+        "text": "지혜로 퍼즐 맞춰 해결까지 이어지다"
+      },
+      {
+        "animal": "말",
+        "text": "서로를 이어주는 대화가 마법이 된다"
+      },
+      {
+        "animal": "양",
+        "text": "포근한 마음으로 주변을 감싸면 행복이 배가된다"
+      },
+      {
+        "animal": "원숭이",
+        "text": "농담으로 분위기를 띄우면 스트레스가 사라진다"
+      },
+      {
+        "animal": "닭",
+        "text": "정시 출발은 작은 승리의 상징이다"
+      },
+      {
+        "animal": "개",
+        "text": "완벽한 충실함으로 목표를 달성하라"
+      },
+      {
+        "animal": "돼지",
+        "text": "풍부한 맛과 따뜻한 인연으로 행복을 채워라"
+      }
+    ]
+  },
+  "reading_minutes": 3
+}
